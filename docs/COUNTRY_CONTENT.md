@@ -315,7 +315,7 @@ Each value is the contribution of the enacted law in vanilla → KMPMP. Institut
 | Wealth Voting | Migration Attraction 0% → +5%. |
 | Census Suffrage | Migration Attraction 0% → +10%. |
 | Universal Suffrage | Migration Attraction 0% → +15%. |
-| Anarchy | Authority -50% → -25%. |
+| Anarchy | Authority −50% → −25%. Grants +10% qualifications, +5 percentage points of education access, and a 25-point minimum legitimacy floor. The floor rises to 50 points with Ideological Truth III. |
 | Single-Party State | Authority +250 → +200, Migration Attraction 0% → -10%. |
 | Traditionalism | Market Access Price Impact -15% → -10%. |
 | Interventionism | Government Dividends Efficiency +25% → +30%. |
