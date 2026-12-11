@@ -24,14 +24,18 @@ policy. These safeguards apply to automated work:
   Do not run the branch-deletion utility as part of routine setup.
 - Follow CONTRIBUTING.md's validation policy and review the final diff. Report
   what each check established and any material gaps.
-- Follow CONTRIBUTING.md's source-comment convention. Verify the scope of
-  every `# kmpmp` marker against the applicable upstream definition: use
-  inline annotations for changed/individual added fields, a leading marker
-  only for a wholly added block or new KMPMP definition, and paired
-  `# kmpmp: begin` / `# kmpmp: end` markers for related consecutive additions
-  without their own block. Never infer scope from blank lines or mark an
-  inherited mixed block as wholly custom. Identify verified templates once
-  above new definitions, not as same-key Vanilla field comparisons.
+- Follow CONTRIBUTING.md's source-comment convention and verify actual
+  upstream provenance and merge behavior. For replacements (including
+  nonadditive injected blocks), use inline markers for changed/added fields,
+  leading markers for wholly added blocks or definitions, and paired
+  `# kmpmp: begin` / `# kmpmp: end` only where they distinguish consecutive
+  additions from retained upstream content. For purely additive injections,
+  omit redundant ownership markers on new contributions; require verified
+  `# kmpmp: total = X` on additive changes to existing numeric modifiers
+  whenever their effective contribution can be established. Use the actual
+  modifier path, recipient and applicable inherited contributions.
+  Never infer scope from blank lines or mark an inherited mixed block as
+  wholly custom. Identify verified templates once above new definitions.
   Preserve inherited comments and distinguish verified `vanilla =`,
   third-party `upstream =`, and effective `total =` references. Never guess
   provenance or values or erase unverified context. Before treating
