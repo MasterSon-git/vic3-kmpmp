@@ -333,6 +333,7 @@ Each value is the contribution of the enacted law in vanilla → KMPMP. Institut
 | Corporate State | Max Number of Companies 0 → +1, Free Company Charters 0 → +1. |
 | Charity Hospitals | Per institution level — Mortality -3% → -1%, Birth Rate 0% → +1.5%. |
 | Private Health Insurance | Per institution level — Mortality per Wealth -0.2% → -0.3%, Pollution Health Effects Reduction -10% → -17.5%, Standard of Living for the Upper Strata +0.5 → +1, Standard of Living for the Middle Strata 0 → +0.5. |
+| [Old Age Pension](../src/common/laws/kmpmp_02_welfare.txt) | Mortality falls by 1% per Social Security level in incorporated states, reaching −5% at level 5. The existing workforce reduction, welfare payments, dependent wages and minimum wage still apply. |
 | Secret Police | Per institution level — Suppression impact on Political Movement attraction -5% → -10%, Political Movement Activism -5% → -10%. |
 | Guaranteed Liberties | Per institution level — Conscriptable Battalions 0% → -0.5%, Migration Attraction 0% → +8%. |
 | No Migration Controls | Leverage Resistance -25% → 0%, Migration Restrictiveness 0 → +20. |
