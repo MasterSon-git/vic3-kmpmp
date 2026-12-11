@@ -71,8 +71,8 @@ KMPMP adds the listed buildings in each named country and state. Where a product
 
 | Country | Added buildings and selected production methods |
 | --- | --- |
-| Prussia (PRU) | West Prussia: 3 ports (basic port), 1 shipyard (basic shipbuilding); East Prussia: 1 basic port; Lower Silesia: 2 government administrations (vertical filing cabinets). |
-| Austria (AUS) | Bohemia: 15 government administrations (horizontal drawer cabinets); Istria: 2 subsidized basic ports. |
+| Prussia (PRU) | West Prussia: 3 ports (basic port), 1 shipyard (basic shipbuilding); East Prussia: 1 basic port; Lower Silesia: 2 government administrations (vertical filing cabinets); Pomerania: +3 Naval Administration levels (5 total). |
+| Austria (AUS) | Bohemia: 15 government administrations (horizontal drawer cabinets); Istria: 2 subsidized basic ports; Venetia: +1 Naval Administration level (5 total). |
 | France (FRA) | Languedoc: 3 government administrations (vertical filing cabinets). |
 | Great Britain (GBR) | Midlands: 7 government administrations (vertical filing cabinets). |
 | Sardinia-Piedmont (SAR) | Piedmont: 6 government administrations (horizontal drawer cabinets). |
@@ -84,7 +84,7 @@ KMPMP adds the listed buildings in each named country and state. Where a product
 | Persia (PER) | Irakajemi: 1 logging camp (simple forestry, no hardwood or equipment, road carts), 1 paper mill (pulp pressing, automation disabled); Tabriz: 6 government administrations (simple organization), 3 logging camps with the Irakajemi methods, 1 tooling workshop (pig iron, automation disabled), 3 iron mines (picks and shovels, no explosives or steam automation, road carts), 2 iron-frame construction sectors, 1 paper mill (pulp pressing, automation disabled). |
 | Siam (SIA) | Bangkok: 5 government administrations (simple organization). |
 | Japan (JAP) | Hokkaido: 1 port; Tohoku: 1 port, 1 iron mine, 1 cotton plantation, 5 government administrations, 1 paper mill, 1 wooden construction sector; Kanto: 2 shipyards, 1 iron mine, 1 wooden construction sector, 2 logging camps, 2 cotton plantations, 3 subsidized ports, 4 government administrations; Tokai: 1 fishing wharf, 1 port; Kansai: 6 government administrations, 5 universities, 1 paper mill, 2 logging camps, 1 port; Chugoku: 2 cotton plantations, 1 port; Shikoku: 1 port. Japan’s source selects basic ports and shipyards, horizontal drawer cabinets for government administrations, picks-and-shovels mining, road-cart cotton plantations, pulp pressing with automation disabled, scholastic education and religious academia at Kansai’s universities, and simple fishing without refrigeration at Tokai. |
-| Spain (SPA) | Valencia: 7 government administrations (horizontal drawer cabinets). |
+| Spain (SPA) | Valencia: 7 government administrations (horizontal drawer cabinets) and +2 Naval Administration levels (12 total). |
 | Portugal (POR) | Alentejo: 1 government administration (horizontal drawer cabinets). |
 | Netherlands (NET) | Holland: 4 government administrations (horizontal drawer cabinets). |
 | Carlist Spain (SPC) | Basque Country: 4 arms industries (muskets, automation disabled). |
@@ -229,7 +229,7 @@ The sections below list the country-facing changes found in the supplied KMPMP f
 
 The [global start script](../src/common/history/global/kmpmp_global.txt), [culture lists](../src/common/history/global/kmpmp_country_lists_global.txt), [central-American radical adjustment](../src/common/history/global/kmpmp_remove_radicals_global.txt), [Mexico lobby setup](../src/common/history/lobbies/kmpmp_lobbies.txt), and [China start event](../src/common/history/global/kmpmp_china_buff_global.txt) contain these changes.
 
-KMPMP adds frigates to the largest existing fleet for each country below; these are ship additions, not the fleet’s final total.
+KMPMP adds the following frigates to each country’s largest existing fleet. The extra Naval Administration levels in Pomerania, Venetia, and Valencia cover the corresponding crew shortfalls at full staffing.
 
 | Country | Frigates added |
 | --- | ---: |
