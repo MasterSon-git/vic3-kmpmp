@@ -45,12 +45,42 @@ unresolved work, and comments to explain current behaviour or constraints.
 ## Source annotations for KMPMP changes
 
 - Use the exact, searchable marker `# kmpmp` (lowercase, one space after `#`)
-  for intentional KMPMP deviations within inherited Vanilla or bundled-mod
-  definitions. Put it inline for an individual changed field or immediately
-  before a changed/added block. Do not label unchanged inherited lines or
-  duplicate the marker on every line of a marked block. Entirely original KMPMP
-  definitions do not need a marker on each field; keep upstream attribution
-  and existing source comments intact.
+  for intentional KMPMP deviations from the applicable Vanilla or bundled-mod
+  source. Every marker must have an unambiguous scope:
+  - **Existing definition or mixed block:** mark each changed or individually
+    added field/list entry inline, e.g. `unit_recovery_rate_add = -0.1 # kmpmp`.
+    Leave unchanged inherited content unmarked. Do not mark an entire inherited
+    block merely because some or all of its fields were changed. This applies
+    to both replacements and injections; the entry mode does not establish
+    provenance.
+  - **Entirely added block:** place one marker immediately above the opening
+    assignment. Its matching closing brace defines the end of the scope.
+    Do not repeat the marker on the contained fields. An existing upstream
+    block with altered contents is not an entirely added block.
+  - **Consecutive additions without their own enclosing block:** prefer inline
+    markers for isolated additions. Where a group of related additions benefits
+    from one annotation, use paired standalone `# kmpmp: begin` and
+    `# kmpmp: end` comments (the begin marker may explain the group). Both
+    must be at the same nesting level. Only new KMPMP entries belong inside
+    the range; do not include unchanged upstream entries or hide individual
+    changed upstream values in it. Blank lines never define marker scope.
+    Do not introduce a script block solely to group comments.
+  - **Entirely new KMPMP definition:** place one marker immediately above the
+    definition, even when it uses `REPLACE_OR_CREATE`. If adapted from a
+    verified existing definition, identify the template by its source and
+    exact key, with an issue/PR reference where useful. A template is not
+    the same-key Vanilla baseline. Consolidate useful verified template
+    comparisons in the header comment rather than labeling individual
+    fields as deviations from that template. Do not repeat ownership
+    markers within the definition; retain useful technical explanations
+    and third-party attribution. Do not mark unchanged imported third-party
+    definitions as new KMPMP content.
+- A deliberately disabled, verified upstream field or block is visibly removed
+  by commenting it out; no additional marker is needed on each commented line.
+  Preserve its original scope/content and explain non-obvious suppression
+  as described above. Do not turn every omitted upstream field into a
+  commented reference, and never invent one to make the annotations look
+  complete.
 - For a value changed in a full replacement, optionally record the verified
   Vanilla reference value: `building_example_mult = 0.15 # kmpmp: vanilla = 0.10`.
   When the source is a bundled third-party mod instead, use
