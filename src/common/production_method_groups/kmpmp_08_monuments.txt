@@ -1,0 +1,5 @@
+INJECT:pmg_base_building_power_bloc_statue = {
+	production_methods = {
+		pm_kmpmp_power_bloc_statue_cultural
+	}
+}

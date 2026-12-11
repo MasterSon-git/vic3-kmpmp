@@ -470,3 +470,17 @@ INJECT:principle_companies_3 = {
 		state_capitalists_investment_pool_efficiency_mult = 0.1
 	}
 }
+
+### Shared Canon
+
+INJECT:principle_shared_canon_2 = {
+	member_modifier = {
+		state_assimilation_mult = 0.15 # kmpmp: total = 0.25
+	}
+}
+
+INJECT:principle_shared_canon_3 = {
+	member_modifier = {
+		state_assimilation_mult = 0.15 # kmpmp: total = 0.25
+	}
+}
