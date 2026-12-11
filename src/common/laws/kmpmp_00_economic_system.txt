@@ -31,7 +31,8 @@ INJECT:law_industry_banned = {
 
 INJECT:law_laissez_faire = {
 	modifier = {
-		country_loan_interest_rate_mult = 0.05 # kmpmp: total = -0.2
+		# Increase the cost of borrowing under Laissez-Faire (#669).
+		country_loan_interest_rate_mult = 0.45 # kmpmp: total = 0.2
 		building_throughput_add = 0.1
 	}
 }
