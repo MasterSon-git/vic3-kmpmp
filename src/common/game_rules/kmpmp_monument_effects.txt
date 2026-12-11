@@ -1,4 +1,4 @@
-REPLACE:monument_effects = {
+﻿REPLACE:monument_effects = {
 	default = allow_monument_effects
 
 	allow_monument_effects = {
