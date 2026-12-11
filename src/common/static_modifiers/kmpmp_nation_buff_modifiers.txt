@@ -28,6 +28,8 @@ kmpmp_buff_small_nation = {
     state_migration_pull_mult = 0.1
     # +4 mandate progress
     country_kmpmp_power_bloc_mandate_progress_add = 4
+    # Speed up incorporation by nation-size tier (#663).
+    state_incorporation_speed_mult = 0.15
 }
 
 # 50% of small nation buffs, no authority buff
@@ -46,6 +48,7 @@ kmpmp_buff_medium_nation = {
     building_mobilization_cost_mult = -0.025
     state_building_barrack_max_level_add = 5
     country_kmpmp_power_bloc_mandate_progress_add = 4
+    state_incorporation_speed_mult = 0.10
 }
 
 # kmpmp
@@ -60,6 +63,7 @@ kmpmp_debuff_massive_empire = {
     goods_input_artillery_mult = 0.05
     goods_input_small_arms_mult = 0.05
     country_kmpmp_power_bloc_mandate_progress_mult = -0.2
+    state_incorporation_speed_mult = 0.05
 }
 
 # still implemented to support older save games
