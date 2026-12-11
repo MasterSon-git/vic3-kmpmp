@@ -15,7 +15,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 ### Austria
 
 - **Start and balance:** Receives the 15-year Habsburg Legacy modifier (−15% radicals from political movements, +5 base legitimacy, +10% authority) and the medium-nation tier. The shared tier’s complete effects are in [country balance](COUNTRY_CONTENT.md#country-balance).
-- **Buildings and fleet:** Starts with 15 government administrations in Bohemia using horizontal drawer cabinets, two subsidized basic ports in Istria, and five added frigates.
+- **Buildings and fleet:** Starts with 15 government administrations in Bohemia using horizontal drawer cabinets, two subsidized basic ports in Istria, and five added frigates. Venetia gains one Naval Administration level, for five total.
 - **Empire of the Three Crowns:** The entry requires Pan-Nationalism, full control of Croatia, Slovenia, Bosnia, Wallachia, Moldavia, and Dobrudja, plus one state in each Serbian region. Completion adds Serbian, Bosniak, Croat, and Romanian primary cultures, creates loyalists among them, and gives claims on unowned parts of Serbia, Kosovo, Montenegro, Volhynia, Kiev, and Cherson.
 - **Three Crowns presentation:** The flag and map color require Hungarian alongside the four cultures awarded by the journal. The name also requires a Habsburg monarchy and the script’s geographic exclusion. [Name, flag and color conditions](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities) The separate Kingdom of the Three Crowns modifier gives +2% birth rate, +5% authority, and +5% state construction efficiency.
 - **Interest Group trait:** Austrian Landowners receive Wiener Walzer: +15% prestige and +15% aristocrat investment-pool efficiency. Germany formed from Austria keeps this Landowner trait.
@@ -159,7 +159,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 
 ### Prussia and the German states
 
-- **Prussia’s start:** Receives the 15-year Rising Great Power modifier (+3% birth rate, +5% construction efficiency, and +5% production and military technology spread), adds 9 frigates, and starts with 3 basic ports and a basic shipyard in West Prussia, a basic port in East Prussia, and 2 government administrations in Lower Silesia.
+- **Prussia’s start:** Receives the 15-year Rising Great Power modifier (+3% birth rate, +5% construction efficiency, and +5% production and military technology spread), adds 9 frigates, and starts with 3 basic ports and a basic shipyard in West Prussia, a basic port in East Prussia, and 2 government administrations in Lower Silesia. Pomerania gains three Naval Administration levels, for five total.
 - **Prussian and North German decisions:** Prussia’s North German Federation formation decision is modified and remains usable when its conditions are met. The North German Federation can use Turn Your Eye on the South to claim Franconia, Bavaria, Württemberg, Baden, and Rhineland. Its one-use Emser Depeche decision requires Nationalism, a war with France, the year 1871 or earlier, no Germany, no German unification candidacy, and incomplete ownership of Alsace-Lorraine; it gives 8% North German loyalists and a four-year military modifier.
 - **North German Federation formation.** Prussia has a peacetime formation decision gated by SGF or the aggressive-Austria flag. It can annex eligible AI minors and earn a ten-year bonus. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
 - **South German Federation and Germany.** The regional journals require a sole German candidate in the Confederation. An empire-tier southern unifier can sponsor SGF. Germany itself requires 78% of Greater Germany. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
@@ -183,7 +183,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 
 ### Spain and Carlist Spain
 
-- **Spain’s start and balance:** Receives the medium-nation modifier, starts with claims on Sardinia and Sicily, and begins Regain Influence in America. Valencia receives 7 government administrations with horizontal drawer cabinets; 14 frigates are added to Spain’s largest existing fleet.
+- **Spain’s start and balance:** Receives the medium-nation modifier, starts with claims on Sardinia and Sicily, and begins Regain Influence in America. Valencia receives 7 government administrations with horizontal drawer cabinets; 14 frigates are added to Spain’s largest existing fleet. Valencia gains two Naval Administration levels, for twelve total.
 - **Spain’s diplomacy:** Adds a 24-month truce with France and a five-year truce with Portugal. The France–Spain Quadruple Alliance is removed.
 - **Iberia formation.** Nationalism and 90% of the culture homelands are required. Iberian subjects may also have to be below 75 liberty desire. Winning Reino Unido blocks that country’s Iberia route. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
 - **Latin Empire.** Spanish primary culture qualifies Spain for the Latin Empire. Pan-Nationalism and the separate 32-region ownership and incorporation test apply. [Territory and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
