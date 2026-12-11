@@ -6,9 +6,10 @@ const { fixed, numericPath, view } = require('./effective-modifiers.cjs');
 function annotation(comment) {
     const match = /^# kmpmp:\s*(total|vanilla|upstream)\s*=\s*(.*)$/.exec(comment || '');
     if (!match) return;
-    const value = /^([+-]?(?:\d+(?:\.\d+)?|\.\d+))(?=$|\s|[.(#])/.exec(match[2]);
-    if (!value || /^\.\d/.test(match[2].slice(value[0].length))) return { name: match[1] };
-    return { name: match[1], value: fixed(value[1]), raw: value[1], tail: match[2].slice(value[0].length) };
+    const value = /^([+-]?(?:\d+(?:\.\d+)?|\.\d+))(?=$|\s|[.,(#])/.exec(match[2]);
+    const tail = value && match[2].slice(value[0].length);
+    if (!value || /^\.\d/.test(tail) || /^,\s*\d/.test(tail)) return { name: match[1] };
+    return { name: match[1], value: fixed(value[1]), raw: value[1], tail };
 }
 
 // Only a unique literal at the matching active source path is a reference.

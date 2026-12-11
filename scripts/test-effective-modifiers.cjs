@@ -308,6 +308,20 @@ test('Vanilla drift, comment-only repair, and missing versus new-only totals', (
     assert.equal(docs(compare(stale, stale))[0].existing, true);
 });
 
+test('numeric annotations allow explanatory commas but reject decimal commas', () => {
+    const state = comment => one('laws', 'law = { modifier = { x = 0 } }',
+        'INJECT:law = { modifier = { x = -10 ' + comment + '\n } }');
+    const correct = state('# kmpmp: total = -10, half the Vanilla cohesion penalty (#688).');
+    assert.deepEqual(compare(correct, correct), []);
+
+    for (const decimal of ['-10,5', '-10, 5']) {
+        const [finding] = docs(compare(state('# kmpmp: total = ' + decimal),
+            state('# kmpmp: total = ' + decimal)));
+        assert.equal(finding.level, 'DOC_MISMATCH');
+        assert.match(finding.reason, /missing verifiable numeric total/);
+    }
+});
+
 test('full replacement changes and same-key Vanilla references', () => {
     const state = (v, x, note) => one('laws', 'law = { modifier = { x = ' + v + ' } }',
         'REPLACE:law = { modifier = { x = ' + x + ' # kmpmp: vanilla = ' + note + '\n } }');
