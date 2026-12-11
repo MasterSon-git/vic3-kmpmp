@@ -1,0 +1,6 @@
+﻿INJECT:law_old_age_pension = {
+	institution_modifier = {
+		# Offset some of the long-term demographic cost of lower workforce participation (#679).
+		state_mortality_mult = -0.01
+	}
+}
