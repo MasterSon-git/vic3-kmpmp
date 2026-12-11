@@ -72,6 +72,10 @@ ase_perform_effect_for_every_market_goods = {
     $effect$ = {
         goods = lead
     }
+    # kmpmp: Stockpile copper using the existing lead settings (#658).
+    $effect$ = {
+        goods = copper
+    }
     $effect$ = {
         goods = liquor
     }

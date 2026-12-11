@@ -127,6 +127,13 @@
  modifier_goods_output_lead_mult_desc:0 "A bonus or penalty to the amount of @lead! output produced by buildings"
  ase_stockpile_input_mult_lead:0 "$ASE_STOCKPILE_WORD$ $lead$ $ASE_INPUT_WORD$"
  ase_stockpile_output_mult_lead:0 "$ASE_STOCKPILE_WORD$ $lead$ $ASE_OUTPUT_WORD$"
+ # kmpmp: Stockpile copper using the existing lead settings (#658).
+ modifier_goods_input_copper_mult: "@copper![Nbsp]$copper$ input"
+ modifier_goods_input_copper_mult_desc: "The amount of @copper![Nbsp]$copper$ consumed by buildings"
+ modifier_goods_output_copper_mult:0 "Building @copper! $copper$ output"
+ modifier_goods_output_copper_mult_desc:0 "A bonus or penalty to the amount of @copper! output produced by buildings"
+ ase_stockpile_input_mult_copper:0 "$ASE_STOCKPILE_WORD$ $copper$ $ASE_INPUT_WORD$"
+ ase_stockpile_output_mult_copper:0 "$ASE_STOCKPILE_WORD$ $copper$ $ASE_OUTPUT_WORD$"
  modifier_goods_input_liquor_mult: "@liquor![Nbsp]$liquor$ input"
  modifier_goods_input_liquor_mult_desc: "The amount of @liquor![Nbsp]$liquor$ consumed by buildings"
  ase_stockpile_input_mult_liquor:0 "$ASE_STOCKPILE_WORD$ $liquor$ $ASE_INPUT_WORD$"
