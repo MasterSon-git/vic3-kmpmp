@@ -65,6 +65,64 @@ is not needed for normal development.
 Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues/new/choose)
 for reports and proposals.
 
+### Windows engine smoke tests
+
+The following headless launch was verified with Victoria 3 1.15.3 in #705.
+
+1. Keep Steam running. Use a disposable working directory and an isolated user
+   profile. In the profile's `content_load.json`, set `enabledMods` to an array
+   containing one object with the current mod package's absolute `path`. Use an
+   empty array for Vanilla. Set `disabledDLC` and `enabledUGC` to empty arrays
+   for an all-available-DLC test with only the selected mod.
+2. Use the native `-nosounds` flag. In the profile's `pdx_settings.json`, set
+   these keys under `Audio` to numeric zero. Read them back before each launch
+   and skip the test if silence cannot be established.
+
+   ```json
+   {
+     "Audio": {
+       "volume.bus:/": 0,
+       "volume.vca:/AMBIENT": 0,
+       "volume.vca:/MUSIC": 0,
+       "volume.vca:/MUSIC_STINGERS": 0,
+       "volume.vca:/SFX": 0,
+       "volume.vca:/SOUNDTRACK": 0,
+       "volume.vca:/UI": 0
+     }
+   }
+   ```
+
+3. Use a temporary PowerShell session to set the Steam app IDs and launch the
+   installed `binaries/victoria3.exe`. Set `$exe`, `$profile` and `$scratch`
+   to the executable, isolated profile and disposable working directory.
+   Adjust the end date to exercise the relevant pulses.
+
+   ```powershell
+   $env:SteamAppId = '529340'
+   $env:SteamGameId = '529340'
+   $arguments = @(
+       '--renderer=null'
+       '-nosounds'
+       '--no_crash_reporter'
+       '--nopopup'
+       '--no_notifications'
+       '-handsoff'
+       '-run_until=1836.3.15'
+       ('-userdir="' + $profile + '"')
+   )
+   Start-Process -FilePath $exe -ArgumentList $arguments -WorkingDirectory $scratch `
+       -WindowStyle Hidden -PassThru `
+       -RedirectStandardOutput (Join-Path $profile 'stdout.txt') `
+       -RedirectStandardError (Join-Path $profile 'stderr.txt')
+   ```
+
+4. Check `logs/debug.log` for initialization, mounted DLCs and shutdown, and
+   `logs/dedicated_server.log` for the final tick. Compare `logs/error.log`
+   with earlier KMPMP logs or a same-version Vanilla control as needed. For
+   targeted script checks, inspect the isolated autosaves. Set
+   `game.save_file_format` to `zip_text_all` in the isolated settings for
+   readable saves.
+
 ## Effective-modifier validation
 
 Use Node.js 18.15+ from the mod repository root. For an ordinary PR, compare the
