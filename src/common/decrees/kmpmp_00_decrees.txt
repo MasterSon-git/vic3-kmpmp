@@ -1,29 +1,27 @@
 ﻿INJECT:decree_road_maintenance = {
 	modifier = {
-		building_construction_sector_throughput_add = 0.1 # kmpmp
+		building_construction_sector_throughput_add = 0.1
 	}
 }
 
 INJECT:decree_emergency_relief = {
 	modifier = {
-		# kmpmp: begin Reduce radicalism across all acceptance levels.
+		# Reduce radicalism across all acceptance levels.
 		state_radicalism_increases_full_acceptance_mult = -0.35
 		state_radicalism_increases_second_rate_citizen_mult = -0.35
 		state_radicalism_increases_open_prejudice_mult = -0.35
 		state_radicalism_increases_cultural_erasure_mult = -0.35
 		state_radicalism_increases_violent_hostility_mult = -0.35
-		# kmpmp: end
-		state_peasants_education_access_add = 0.1 # kmpmp
-		state_bureaucracy_population_base_cost_factor_mult = 0.15 # kmpmp
+		state_peasants_education_access_add = 0.1
+		state_bureaucracy_population_base_cost_factor_mult = 0.15
 	}
 }
 
 INJECT:decree_promote_social_mobility = {
 	modifier = {
-		# kmpmp: begin Add University and Arts Academy throughput.
+		# Add University and Arts Academy throughput.
 		building_university_throughput_add = 0.1
 		building_art_academy_throughput_add = 0.1
-		# kmpmp: end
 	}
 }
 
@@ -471,7 +469,7 @@ REPLACE:decree_promote_national_values = {
 
 INJECT:decree_encourage_manufacturing_industry = {
 	modifier = {
-		state_construction_mult = 0.05 # kmpmp
+		state_construction_mult = 0.05
 	}
 }
 

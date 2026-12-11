@@ -1,20 +1,20 @@
 ﻿# Imperial Arsenal
 INJECT:company_imperial_arsenal = {
 	building_types = {
-		building_iron_mine # kmpmp
+		building_iron_mine
 	}
 
 	prosperity_modifier = {
-		building_motor_industry_throughput_add = 0.1 # kmpmp
-		ship_armor_mult = -0.0125 # kmpmp
-		ship_hull_damage_mult = 0.0375 # kmpmp
+		building_motor_industry_throughput_add = 0.1
+		ship_armor_mult = -0.0125 # kmpmp: total = 0.0375
+		ship_hull_damage_mult = 0.0375
 	}
 }
 
 # Ottoman Tobacco Company, later Tekel
 INJECT:company_ottoman_tobacco_regie = {
 	prosperity_modifier = {
-		country_society_tech_spread_mult = 0.15 # kmpmp
+		country_society_tech_spread_mult = 0.15
 	}
 }
 
@@ -125,8 +125,8 @@ REPLACE:company_allatini_mills = {
 # Chemins de fer Orientaux
 INJECT:company_orient_express = {
 	prosperity_modifier = {
-		building_sulfur_mine_throughput_add = 0.1 # kmpmp
-		building_lead_mine_throughput_add = 0.1 # kmpmp
+		building_sulfur_mine_throughput_add = 0.1
+		building_lead_mine_throughput_add = 0.1
 	}
 }
 
@@ -225,7 +225,7 @@ REPLACE:company_sunhwaguk = {
 # Nam Định Textile Factory
 INJECT:company_nam_dinh = {
 	prosperity_modifier = {
-		country_tech_spread_mult = -0.025 # kmpmp
+		country_tech_spread_mult = -0.025 # kmpmp: total = 0.075
 	}
 }
 

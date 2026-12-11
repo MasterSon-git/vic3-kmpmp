@@ -11,7 +11,7 @@ INJECT:GGGG_mo_refrigerated_rations = {
 
     unit_modifier = {
         unit_morale_recovery_mult = -0.1 # kmpmp: total = 0
-        unit_recovery_rate_add = 0.05 # kmpmp
+        unit_recovery_rate_add = 0.05
     }
 }
 
@@ -31,14 +31,14 @@ TRY_INJECT:GGGG_mo_coffee = {
 
 INJECT:GGGG_mo_wine = {
     unit_modifier = {
-        unit_morale_damage_mult = 0.05 # kmpmp
-        unit_recovery_rate_add = 0.05 # kmpmp
+        unit_morale_damage_mult = 0.05
+        unit_recovery_rate_add = 0.05
     }
 }
 
 INJECT:GGGG_mo_traditional_uniforms = {
     upkeep_modifier = {
-        goods_input_clothes_add = 0.5 # kmpmp
+        goods_input_clothes_add = 0.5
     }
     
     unit_modifier = {

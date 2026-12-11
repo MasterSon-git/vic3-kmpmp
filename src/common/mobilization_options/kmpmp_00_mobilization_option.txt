@@ -33,15 +33,15 @@ INJECT:mobilization_option_luxurious_supplies = {
 
 INJECT:mobilization_option_chocolate = {
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05 # kmpmp
-		unit_recovery_rate_add = 0.05 # kmpmp
+		unit_morale_damage_mult = 0.05
+		unit_recovery_rate_add = 0.05
 	}
 }
 
 INJECT:mobilization_option_tobacco = {
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05 # kmpmp
-		unit_morale_loss_mult = -0.05 # kmpmp
+		unit_morale_damage_mult = 0.05
+		unit_morale_loss_mult = -0.05
 	}
 }
 
@@ -50,15 +50,15 @@ INJECT:mobilization_option_liquor = {
 		goods_input_liquor_add = 0.5 # kmpmp: total = 1. Restore the original KMPMP price for the supplement bonuses (#61).
 	}
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05 # kmpmp
-		unit_recovery_rate_add = 0.05 # kmpmp
+		unit_morale_damage_mult = 0.05
+		unit_recovery_rate_add = 0.05
 	}
 }
 
 INJECT:mobilization_option_opium = {
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05 # kmpmp
-		unit_recovery_rate_add = 0.05 # kmpmp
+		unit_morale_damage_mult = 0.05
+		unit_recovery_rate_add = 0.05
 	}
 }
 

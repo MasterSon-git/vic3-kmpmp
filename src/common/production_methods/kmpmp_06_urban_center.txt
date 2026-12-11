@@ -80,7 +80,7 @@ REPLACE:pm_film_art = {
 INJECT:pm_principle_freedom_of_movement_3 = {
 	state_modifiers = {
 		unscaled = {
-			state_migration_pull_mult = -0.1 # kmpmp
+			state_migration_pull_mult = -0.1 # kmpmp: total = 0.1
 		}
 	}
 }

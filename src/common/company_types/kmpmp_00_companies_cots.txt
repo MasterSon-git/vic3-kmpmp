@@ -1,12 +1,12 @@
 ﻿# Estaleiro Mauá
 INJECT:company_estaleiro_maua = {
 	extension_building_types = {
-		building_port # kmpmp
+		building_port
 	}
 
 	prosperity_modifier = {
-		building_iron_mine_throughput_add = 0.05 # kmpmp
-		state_infrastructure_mult = 0.2 # kmpmp
+		building_iron_mine_throughput_add = 0.05
+		state_infrastructure_mult = 0.2
 	}
 }
 
@@ -115,7 +115,7 @@ REPLACE:company_pernambuco_textiles = {
 # Amadeo Rossi SA
 INJECT:company_rossi = {
 	prosperity_modifier = {
-		country_military_goods_cost_mult = -0.05 # kmpmp
+		country_military_goods_cost_mult = -0.05
 	}
 }
 
@@ -283,15 +283,15 @@ REPLACE:company_argentinian_wine = {
 # Córdoba Central Railway
 INJECT:company_cordoba_railway = {
 	prosperity_modifier = {
-		building_livestock_ranch_throughput_add = 0.05 # kmpmp
-		building_motor_industry_throughput_add = 0.1 # kmpmp
+		building_livestock_ranch_throughput_add = 0.05 # kmpmp: total = 0.1
+		building_motor_industry_throughput_add = 0.1
 	}
 }
 
 # Empresas Eléctricas Asociadas
 INJECT:company_eea = {
 	prosperity_modifier = {
-		state_infrastructure_from_population_mult = 0.05 # kmpmp
-		state_infrastructure_mult = 0.05 # kmpmp
+		state_infrastructure_from_population_mult = 0.05 # kmpmp: total = 0.1
+		state_infrastructure_mult = 0.05
 	}
 }

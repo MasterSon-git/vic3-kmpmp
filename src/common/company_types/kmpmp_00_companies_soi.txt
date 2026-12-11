@@ -1,53 +1,50 @@
 ﻿# Də Afḡān Nasājī Šerkat
 INJECT:company_da_afghan_nassaji_sherkat = {
 	prosperity_modifier = {
-		building_textile_mill_throughput_add = 0.1 # kmpmp
+		building_textile_mill_throughput_add = 0.1
 	}
 }
 
 # MM. Nicolas Portalis et Cie.
 INJECT:company_nicolas_portalis = {
 	prosperity_modifier = {
-		building_oil_rig_throughput_add = 0.1 # kmpmp
-		country_legitimacy_base_add = 10 # kmpmp
+		building_oil_rig_throughput_add = 0.1
+		country_legitimacy_base_add = 10
 	}
 }
 
 # Hanseong Jeongi Hoesa
 INJECT:company_hanseong_jeongi_hoesa = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_oil_rig
 		building_coal_mine
 		building_motor_industry
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		building_art_academy_throughput_add = 0.05 # kmpmp
-		building_railway_throughput_add = 0.1 # kmpmp
+		building_art_academy_throughput_add = 0.05 # kmpmp: total = 0.1
+		building_railway_throughput_add = 0.1 # kmpmp: total = 0.15
 	}
 }
 
 # Kirgizian Mining Joint Stock Company
 INJECT:company_kirgizian_mining_company= {
 	prosperity_modifier = {
-		building_steel_mill_throughput_add = 0.1 # kmpmp
-		building_tooling_workshop_throughput_add = 0.1 # kmpmp
+		building_steel_mill_throughput_add = 0.1
+		building_tooling_workshop_throughput_add = 0.1
 	}
 }
 
 # Arthur Guinness Son & Co. Ltd
 INJECT:company_guinness = {
 	prosperity_modifier = {
-		state_birth_rate_mult = 0.06 # kmpmp
+		state_birth_rate_mult = 0.06
 	}
 }
 
 # Oriental Development Company
 INJECT:company_oriental_development_company = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_rye_farm
 		building_coffee_plantation
 		building_tea_plantation
@@ -55,19 +52,18 @@ INJECT:company_oriental_development_company = {
 		building_tobacco_plantation
 		building_opium_plantation
 		building_cotton_plantation
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		state_migration_pull_mult = 0.15 # kmpmp
-		state_mortality_mult = -0.01 # kmpmp
+		state_migration_pull_mult = 0.15 # kmpmp: total = 0.25
+		state_mortality_mult = -0.01
 	}
 }
 
 # Turkish Petroleum Company
 INJECT:company_turkish_petroleum = {
 	prosperity_modifier = {
-		state_trade_capacity_mult = 0.2 # kmpmp
-		building_railway_throughput_add = 0.1 # kmpmp
+		state_trade_capacity_mult = 0.2 # kmpmp: total = 0.25
+		building_railway_throughput_add = 0.1 # kmpmp: total = 0.15
 	}
 }

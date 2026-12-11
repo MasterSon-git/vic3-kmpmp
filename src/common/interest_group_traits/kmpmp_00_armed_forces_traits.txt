@@ -1,14 +1,13 @@
 ﻿INJECT:ig_trait_elan_vital = {
 	modifier = {
-		unit_defense_mult = 0.05 # kmpmp
+		unit_defense_mult = 0.05
 	}
 }
 
 INJECT:ig_trait_el_buen_jefe = {
 	modifier = {
-		# kmpmp: begin Add El Buen Jefe’s offense and defense bonuses.
+		# Add El Buen Jefe’s offense and defense bonuses.
 		unit_offense_mult = 0.1
 		unit_defense_mult = 0.1
-		# kmpmp: end
 	}
 }

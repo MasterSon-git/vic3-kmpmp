@@ -1,62 +1,62 @@
 ﻿INJECT:law_autocracy = {
 	modifier = {
-		state_migration_pull_mult = -0.1 # kmpmp
+		state_migration_pull_mult = -0.1
 	}
 }
 
 INJECT:law_technocracy = {
 	modifier = {
-		country_max_companies_add = -1 # kmpmp
-		country_free_charters_add = -1 # kmpmp
+		country_max_companies_add = -1 # kmpmp: total = 0
+		country_free_charters_add = -1 # kmpmp: total = 0
 
-		country_consumption_tax_cost_mult = -0.2 # kmpmp
-		state_education_access_add = 0.05 # kmpmp
-		state_migration_pull_mult = 0.05 # kmpmp
-		state_working_adult_ratio_add = 0.03 # kmpmp
+		country_consumption_tax_cost_mult = -0.2
+		state_education_access_add = 0.05
+		state_migration_pull_mult = 0.05
+		state_working_adult_ratio_add = 0.03
 	}
 }
 
 INJECT:law_oligarchy = {
 	modifier = {
-		country_authority_add = 50 # kmpmp
+		country_authority_add = 50 # kmpmp: total = 150
 
-		state_migration_pull_mult = -0.05 # kmpmp
+		state_migration_pull_mult = -0.05
 	}
 }
 
 INJECT:law_landed_voting = {
 	modifier = {
-		state_aristocrats_investment_pool_efficiency_mult = 0.15 # kmpmp
+		state_aristocrats_investment_pool_efficiency_mult = 0.15
 	}
 }
 
 INJECT:law_wealth_voting = {
 	modifier = {
-		state_migration_pull_mult = 0.05 # kmpmp
+		state_migration_pull_mult = 0.05
 	}
 }
 
 INJECT:law_census_voting = {
 	modifier = {
-		state_migration_pull_mult = 0.1 # kmpmp
+		state_migration_pull_mult = 0.1
 	}
 }
 
 INJECT:law_universal_suffrage = {
 	modifier = {
-		state_migration_pull_mult = 0.15 # kmpmp
+		state_migration_pull_mult = 0.15
 	}
 }
 
 INJECT:law_anarchy = {
 	modifier = {
-		country_authority_mult = 0.25 # kmpmp
+		country_authority_mult = 0.25 # kmpmp: total = -0.25
 	}
 }
 
 INJECT:law_single_party_state = {
 	modifier = {
-		country_authority_add = -50 # kmpmp
-		state_migration_pull_mult = -0.1 # kmpmp
+		country_authority_add = -50 # kmpmp: total = 200
+		state_migration_pull_mult = -0.1
 	}
 }

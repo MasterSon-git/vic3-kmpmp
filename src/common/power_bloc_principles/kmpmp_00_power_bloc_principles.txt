@@ -2,16 +2,16 @@
 
 INJECT:principle_construction_2 = {
 	member_modifier = {
-		country_loan_interest_rate_mult = -0.1 # kmpmp
+		country_loan_interest_rate_mult = -0.1
 	}
 }
 
 INJECT:principle_construction_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		country_loan_interest_rate_mult = -0.1 # kmpmp
+		country_loan_interest_rate_mult = -0.1
 
-		building_construction_sector_throughput_add = 0.15 # kmpmp
+		building_construction_sector_throughput_add = 0.15
 	}
 }
 
@@ -19,21 +19,21 @@ INJECT:principle_construction_3 = {
 
 INJECT:principle_internal_trade_1 = {
 	member_modifier = {
-		building_group_bg_manufacturing_throughput_add = 0.05 # kmpmp
+		building_group_bg_manufacturing_throughput_add = 0.05
 	}
 }
 
 INJECT:principle_internal_trade_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		building_group_bg_manufacturing_throughput_add = 0.1 # kmpmp
+		building_group_bg_manufacturing_throughput_add = 0.1
 	}
 }
 
 INJECT:principle_internal_trade_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		building_group_bg_manufacturing_throughput_add = 0.1 # kmpmp
+		building_group_bg_manufacturing_throughput_add = 0.1
 		
 		# unit_convoy_requirements_mult = -0.1 # Removed in 1.12
 	}
@@ -122,7 +122,7 @@ REPLACE:principle_defensive_cooperation_3 = {
 
 INJECT:principle_aggressive_coordination_1 = {
 	member_modifier = {
-		country_kmpmp_war_support_from_power_bloc_principles_add = 0.75 # kmpmp
+		country_kmpmp_war_support_from_power_bloc_principles_add = 0.75
 	}
 }
 
@@ -130,7 +130,7 @@ INJECT:principle_aggressive_coordination_2 = {
 	member_modifier = {
 		country_war_support_casualties_mult = -0.2 # kmpmp: total = -0.35
 
-		country_kmpmp_war_support_from_power_bloc_principles_add = 1.0 # kmpmp
+		country_kmpmp_war_support_from_power_bloc_principles_add = 1.0
 	}
 }
 
@@ -142,12 +142,12 @@ INJECT:principle_aggressive_coordination_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 		country_war_support_casualties_mult = -0.2 # kmpmp: total = -0.35
-		country_kmpmp_war_support_from_power_bloc_principles_add = 1.0 # kmpmp
+		country_kmpmp_war_support_from_power_bloc_principles_add = 1.0
 	
 		country_infamy_generation_mult = -0.25 # kmpmp: total = -0.1
 
 		unit_recovery_rate_add = 0.05 # kmpmp: Supplement the bloc identity while keeping their combined bonus below Field Hospitals (#677).
-		country_military_goods_cost_mult = -0.1 # kmpmp
+		country_military_goods_cost_mult = -0.1
 	}
 }
 
@@ -155,28 +155,28 @@ INJECT:principle_aggressive_coordination_3 = {
 
 INJECT:principle_external_trade_1 = {
 	member_modifier = {
-		country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp
+		country_ship_group_supply_ships_construction_efficiency_add = 0.1
 	}
 }
 
 INJECT:principle_external_trade_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp
+		country_ship_group_supply_ships_construction_efficiency_add = 0.1
 
-		building_group_bg_manufacturing_throughput_add = 0.05 # kmpmp
-		state_trade_capacity_add = 100 # kmpmp
+		building_group_bg_manufacturing_throughput_add = 0.05
+		state_trade_capacity_add = 100
 	}
 }
 
 INJECT:principle_external_trade_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp
-		building_group_bg_manufacturing_throughput_add = 0.1 # kmpmp
-		state_trade_capacity_add = 100 # kmpmp
+		country_ship_group_supply_ships_construction_efficiency_add = 0.1
+		building_group_bg_manufacturing_throughput_add = 0.1
+		state_trade_capacity_add = 100
 
-		state_trade_quantity_mult = 0.3 # kmpmp
+		state_trade_quantity_mult = 0.3
 	}
 }
 
@@ -209,22 +209,22 @@ INJECT:principle_food_standardization_3 = {
 
 INJECT:principle_police_coordination_1 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_home_affairs_mult = 0.25 # kmpmp
-		country_institution_cost_institution_home_affairs_mult = -0.1 # kmpmp
+		country_institution_size_change_speed_institution_home_affairs_mult = 0.25
+		country_institution_cost_institution_home_affairs_mult = -0.1
 	}
 }
 
 INJECT:principle_police_coordination_2 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_home_affairs_mult = 0.4 # kmpmp
-		country_institution_cost_institution_home_affairs_mult = -0.25 # kmpmp
+		country_institution_size_change_speed_institution_home_affairs_mult = 0.4
+		country_institution_cost_institution_home_affairs_mult = -0.25
 	}
 }
 
 INJECT:principle_police_coordination_3 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_home_affairs_mult = 0.5 # kmpmp
-		country_institution_cost_institution_home_affairs_mult = -0.5 # kmpmp
+		country_institution_size_change_speed_institution_home_affairs_mult = 0.5
+		country_institution_cost_institution_home_affairs_mult = -0.5
 	}
 	institution_modifier = {
 		country_authority_add = 15 # kmpmp: total = 65
@@ -236,26 +236,26 @@ INJECT:principle_police_coordination_3 = {
 
 INJECT:principle_transport_1 = {
 	member_modifier = {
-		state_pollution_reduction_health_mult = -0.025 # kmpmp
+		state_pollution_reduction_health_mult = -0.025
 	}
 }
 
 INJECT:principle_transport_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		state_pollution_reduction_health_mult = -0.05 # kmpmp
+		state_pollution_reduction_health_mult = -0.05
 
-		state_infrastructure_mult = 0.025 # kmpmp
+		state_infrastructure_mult = 0.025
 	}
 }
 
 INJECT:principle_transport_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		state_pollution_reduction_health_mult = -0.1 # kmpmp
-		state_infrastructure_mult = 0.05 # kmpmp
+		state_pollution_reduction_health_mult = -0.1
+		state_infrastructure_mult = 0.05
 
-		state_market_access_price_impact = 0.05 # kmpmp
+		state_market_access_price_impact = 0.05
 	}
 }
 
@@ -263,21 +263,21 @@ INJECT:principle_transport_3 = {
 
 INJECT:principle_military_industry_1 = {
 	member_modifier = {
-		building_munition_plant_throughput_add = 0.1 # kmpmp
+		building_munition_plant_throughput_add = 0.1
 	}
 }
 
 INJECT:principle_military_industry_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		building_munition_plant_throughput_add = 0.1 # kmpmp
+		building_munition_plant_throughput_add = 0.1
 	}
 }
 
 INJECT:principle_military_industry_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		building_munition_plant_throughput_add = 0.1 # kmpmp
+		building_munition_plant_throughput_add = 0.1
 	}
 }
 
@@ -285,30 +285,29 @@ INJECT:principle_military_industry_3 = {
 
 INJECT:principle_colonial_offices_1 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_health_system_mult = 0.25 # kmpmp
-		country_institution_cost_institution_health_system_mult = -0.1 # kmpmp
+		country_institution_size_change_speed_institution_health_system_mult = 0.25
+		country_institution_cost_institution_health_system_mult = -0.1
 	}
 }
 
 INJECT:principle_colonial_offices_2 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_health_system_mult = 0.4 # kmpmp
-		country_institution_cost_institution_health_system_mult = -0.25 # kmpmp
+		country_institution_size_change_speed_institution_health_system_mult = 0.4
+		country_institution_cost_institution_health_system_mult = -0.25
 	}
 }
 
 INJECT:principle_colonial_offices_3 = {
 	member_modifier = {
-		country_institution_size_change_speed_institution_health_system_mult = 0.5 # kmpmp
-		country_institution_cost_institution_health_system_mult = -0.5 # kmpmp
-		building_unincorporated_throughput_add = 0.05 # kmpmp
+		country_institution_size_change_speed_institution_health_system_mult = 0.5
+		country_institution_cost_institution_health_system_mult = -0.5
+		building_unincorporated_throughput_add = 0.05
 	}
 
 	institution_modifier = {
-		# kmpmp: begin Apply the Authority and unincorporated construction bonuses through the institution.
+		# Apply the Authority and unincorporated construction bonuses through the institution.
 		country_authority_add = 25
 		state_kmpmp_unincorporated_construction_mult = 0.02
-		# kmpmp: end
 	}
 }
 
@@ -316,29 +315,29 @@ INJECT:principle_colonial_offices_3 = {
 
 INJECT:principle_foreign_investment_1 = {
 	member_modifier = {
-		state_engineers_investment_pool_efficiency_mult = 0.25 # kmpmp
-		state_shopkeepers_investment_pool_efficiency_mult = 0.25 # kmpmp
+		state_engineers_investment_pool_efficiency_mult = 0.25
+		state_shopkeepers_investment_pool_efficiency_mult = 0.25
 	}
 }
 
 INJECT:principle_foreign_investment_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		state_engineers_investment_pool_efficiency_mult = 0.25 # kmpmp
-		state_shopkeepers_investment_pool_efficiency_mult = 0.25 # kmpmp
+		state_engineers_investment_pool_efficiency_mult = 0.25
+		state_shopkeepers_investment_pool_efficiency_mult = 0.25
 
-		country_influence_mult = 0.1 # kmpmp
+		country_influence_mult = 0.1
 	}
 }
 
 INJECT:principle_foreign_investment_3 = {
 	member_modifier = {
 		state_engineers_investment_pool_efficiency_mult = 0.25 # kmpmp: Apply the investment, influence, dividend and authority bonuses to members.
-		state_shopkeepers_investment_pool_efficiency_mult = 0.25 # kmpmp
-		country_influence_mult = 0.1 # kmpmp
+		state_shopkeepers_investment_pool_efficiency_mult = 0.25
+		country_influence_mult = 0.1
 		
-		country_government_dividends_efficiency_add = 0.05 # kmpmp
-		country_authority_mult = 0.05 # kmpmp
+		country_government_dividends_efficiency_add = 0.05
+		country_authority_mult = 0.05
 	}
 }
 
@@ -346,7 +345,7 @@ INJECT:principle_foreign_investment_3 = {
 
 INJECT:principle_creative_legislature_3 = {
 	member_modifier = {
-		country_law_enactment_success_add = 0.1 # kmpmp
+		country_law_enactment_success_add = 0.1
 	}
 }
 
@@ -373,7 +372,7 @@ INJECT:principle_freedom_of_movement_3 = {
 		state_migration_quota_mult = -0.05 # kmpmp: total = 0.2
 		country_mass_migration_attraction_mult = -0.2 # kmpmp: total = 0.3
 
-		state_education_access_add = 0.05 # kmpmp
+		state_education_access_add = 0.05
 	}
 }
 
@@ -391,24 +390,24 @@ INJECT:principle_exploit_members_3 = {
 
 INJECT:principle_sacred_civics_2 = {
 	member_modifier = {
-		state_radicalism_increases_full_acceptance_mult = -0.075 # kmpmp
-		state_radicalism_increases_second_rate_citizen_mult = -0.075 # kmpmp
-		state_radicalism_increases_open_prejudice_mult = -0.075 # kmpmp
-		state_radicalism_increases_cultural_erasure_mult = -0.075 # kmpmp
-		state_radicalism_increases_violent_hostility_mult = -0.075 # kmpmp
+		state_radicalism_increases_full_acceptance_mult = -0.075
+		state_radicalism_increases_second_rate_citizen_mult = -0.075
+		state_radicalism_increases_open_prejudice_mult = -0.075
+		state_radicalism_increases_cultural_erasure_mult = -0.075
+		state_radicalism_increases_violent_hostility_mult = -0.075
 	}
 }
 
 INJECT:principle_sacred_civics_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		state_radicalism_increases_full_acceptance_mult = -0.15 # kmpmp
-		state_radicalism_increases_second_rate_citizen_mult = -0.15 # kmpmp
-		state_radicalism_increases_open_prejudice_mult = -0.15 # kmpmp
-		state_radicalism_increases_cultural_erasure_mult = -0.15 # kmpmp
-		state_radicalism_increases_violent_hostility_mult = -0.15 # kmpmp
+		state_radicalism_increases_full_acceptance_mult = -0.15
+		state_radicalism_increases_second_rate_citizen_mult = -0.15
+		state_radicalism_increases_open_prejudice_mult = -0.15
+		state_radicalism_increases_cultural_erasure_mult = -0.15
+		state_radicalism_increases_violent_hostility_mult = -0.15
 
-		country_non_state_religion_wages_mult = -0.25 # kmpmp
+		country_non_state_religion_wages_mult = -0.25
 	}
 }
 
@@ -436,12 +435,12 @@ INJECT:principle_ideological_truth_3 = {
 		country_bolster_cost_mult = -0.25 # kmpmp: total = -0.5
 		country_suppression_cost_mult = -0.25 # kmpmp: total = -0.5
 
-		country_radicalism_increases_full_acceptance_mult = -0.15 # kmpmp
-		country_radicalism_increases_second_rate_citizen_mult = -0.15 # kmpmp
-		country_radicalism_increases_open_prejudice_mult = -0.15 # kmpmp
-		country_radicalism_increases_cultural_erasure_mult = -0.15 # kmpmp
-		country_radicalism_increases_violent_hostility_mult = -0.15 # kmpmp
-		political_movement_radicalism_add = -0.3 # kmpmp
+		country_radicalism_increases_full_acceptance_mult = -0.15
+		country_radicalism_increases_second_rate_citizen_mult = -0.15
+		country_radicalism_increases_open_prejudice_mult = -0.15
+		country_radicalism_increases_cultural_erasure_mult = -0.15
+		country_radicalism_increases_violent_hostility_mult = -0.15
+		political_movement_radicalism_add = -0.3
 	}
 }
 
@@ -450,16 +449,16 @@ INJECT:principle_ideological_truth_3 = {
 
 INJECT:principle_companies_1 = {
 	member_modifier = {
-		interest_group_ig_industrialists_pol_str_mult = 0.15 # kmpmp
+		interest_group_ig_industrialists_pol_str_mult = 0.15
 	}
 }
 
 INJECT:principle_companies_2 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
-		interest_group_ig_industrialists_pol_str_mult = 0.15 # kmpmp
+		interest_group_ig_industrialists_pol_str_mult = 0.15
 
-		state_capitalists_investment_pool_efficiency_mult = 0.1 # kmpmp
+		state_capitalists_investment_pool_efficiency_mult = 0.1
 	}
 }
 
@@ -467,7 +466,7 @@ INJECT:principle_companies_3 = {
 	member_modifier = {
 		# Modifiers from previous level(s)
 		country_free_charters_add = 1 # kmpmp: total = 2
-		interest_group_ig_industrialists_pol_str_mult = 0.15 # kmpmp
-		state_capitalists_investment_pool_efficiency_mult = 0.1 # kmpmp
+		interest_group_ig_industrialists_pol_str_mult = 0.15
+		state_capitalists_investment_pool_efficiency_mult = 0.1
 	}
 }

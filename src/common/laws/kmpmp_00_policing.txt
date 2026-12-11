@@ -1,12 +1,12 @@
 ﻿INJECT:law_local_police = {
 	institution_modifier = {
-		state_turmoil_effects_mult = -0.15 # kmpmp
+		state_turmoil_effects_mult = -0.15 # kmpmp: total = -0.2
 	}
 }
 
 INJECT:law_dedicated_police = {
 	institution_modifier = {
-		state_turmoil_effects_mult = -0.08 # kmpmp
+		state_turmoil_effects_mult = -0.08
 	}
 }
 

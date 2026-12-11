@@ -1,23 +1,23 @@
 ﻿# Société Mokta El Hadid
 INJECT:company_societe_mokta_el_hadid = {
 	extension_building_types = {
-		building_coal_mine # kmpmp
+		building_coal_mine
 	}
 
 	prosperity_modifier = {
-		building_unincorporated_throughput_add = 0.10 # kmpmp: total = 0.1
+		building_unincorporated_throughput_add = 0.10
 	}
 }
 
 # Dollfus-Mieg et Compagnie
 INJECT:company_dmc = {
 	extension_building_types = {
-		building_synthetics_plant # kmpmp
+		building_synthetics_plant
 	}
 
 	prosperity_modifier = {
-		building_silk_plantation_throughput_add = 0.1 # kmpmp
-		building_synthetics_plant_throughput_add = 0.1 # kmpmp
+		building_silk_plantation_throughput_add = 0.1
+		building_synthetics_plant_throughput_add = 0.1
 	}
 }
 
@@ -96,8 +96,8 @@ REPLACE:company_cgv = {
 # Société Nouvelle des Forges et Chantiers de la Méditerranée
 INJECT:company_fcm = {
 	prosperity_modifier = {
-		ship_armor_mult = 0.025 # kmpmp
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1 # kmpmp
+		ship_armor_mult = 0.025
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1
 	}
 }
 

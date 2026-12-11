@@ -1,23 +1,23 @@
 ﻿INJECT:law_state_religion = {
 	modifier = {
-		country_acceptance_state_religion_add = 5 # kmpmp
+		country_acceptance_state_religion_add = 5 # kmpmp: total = 30
 	}
 }
 
 INJECT:law_total_separation = {
 	modifier = {
-		country_acceptance_state_religion_add = 5 # kmpmp
-		country_acceptance_shared_religious_trait_add = 5 # kmpmp
-		country_acceptance_shared_religious_trait_group_add = 5 # kmpmp
-		country_acceptance_no_shared_religious_trait_add = 5 # kmpmp
+		country_acceptance_state_religion_add = 5 # kmpmp: total = 20
+		country_acceptance_shared_religious_trait_add = 5 # kmpmp: total = 20
+		country_acceptance_shared_religious_trait_group_add = 5 # kmpmp: total = 20
+		country_acceptance_no_shared_religious_trait_add = 5 # kmpmp: total = 20
 	}
 }
 
 INJECT:law_state_atheism = {
 	modifier = {
-		country_authority_add = 100 # kmpmp
+		country_authority_add = 100 # kmpmp: total = 300
 
-		country_acceptance_state_religion_add = 15 # kmpmp
-		country_acceptance_no_shared_religious_trait_add = -5 # kmpmp
+		country_acceptance_state_religion_add = 15 # kmpmp: total = 30
+		country_acceptance_no_shared_religious_trait_add = -5 # kmpmp: total = -15
 	}
 }

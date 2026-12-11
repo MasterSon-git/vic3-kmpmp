@@ -1,68 +1,62 @@
 ﻿# Fundidora de Fierro y Acero de Monterrey, S.A.
 INJECT:company_fundidora_monterrey = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_railway
 		building_motor_industry
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		building_coal_mine_throughput_add = 0.05 # kmpmp
+		building_coal_mine_throughput_add = 0.05
 	}
 }
 
 # Compañía Mexicana de Petróleo El Águila SA
 INJECT:company_el_aguila = {
 	extension_building_types = {
-		building_motor_industry # kmpmp
+		building_motor_industry
 	}
 
 	prosperity_modifier = {
-		interest_group_ig_industrialists_pol_str_mult = 0.1 # kmpmp
-		building_group_bg_mining_throughput_add = 0.05 # kmpmp
+		interest_group_ig_industrialists_pol_str_mult = 0.1
+		building_group_bg_mining_throughput_add = 0.05
 	}
 }
 
 # Compañía de Salitres y Ferrocarril de Antofagasta
 INJECT:company_csfa = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_coal_mine
 		building_explosives_factory
 		building_synthetics_plant
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		state_infrastructure_mult = 0.05 # kmpmp
+		state_infrastructure_mult = 0.05 # kmpmp: total = 0.1
 	}
 }
 
 # Caribbean Petroleum Company
 INJECT:company_caribbean_petroleum = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_motor_industry
 		building_railway
-		# kmpmp: end
 	}
 	
 	prosperity_modifier = {
-		interest_group_ig_industrialists_pol_str_mult = 0.15 # kmpmp
+		interest_group_ig_industrialists_pol_str_mult = 0.15
 	}
 }
 
 # Bunge & Born
 INJECT:company_bunge_born = {
 	extension_building_types = {
-		building_livestock_ranch # kmpmp
+		building_livestock_ranch
 	}
 
 	prosperity_modifier = {
-		building_tooling_workshop_throughput_add = 0.05 # kmpmp
-		building_livestock_ranch_throughput_add = 0.1 # kmpmp
-		state_birth_rate_mult = 0.02 # kmpmp
+		building_tooling_workshop_throughput_add = 0.05 # kmpmp: total = 0.15
+		building_livestock_ranch_throughput_add = 0.1
+		state_birth_rate_mult = 0.02
 	}
 }
 
@@ -157,22 +151,20 @@ REPLACE:company_la_rosada = {
 # Peruvian Amazon Company
 INJECT:company_peruvian_amazon = {
 	prosperity_modifier = {
-		building_rubber_plantation_throughput_add = 0.1 # kmpmp
-		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
+		building_rubber_plantation_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1
 	}
 }
 
 # Kablin Irmãos & Cia.
 INJECT:company_kablin = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_dye_plantation
 		building_synthetics_plant
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		building_art_academy_throughput_add = 0.2 # kmpmp
+		building_art_academy_throughput_add = 0.2
 	}
 }
 

@@ -1,11 +1,11 @@
 ﻿INJECT:basic_artillery_commander = {    
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.05 # kmpmp
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.05
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.05 # kmpmp
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.05 # kmpmp
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.05 # kmpmp
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.05 # kmpmp
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.05
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.05
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.05
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.05
 	}
 
 	# INJECT replaces the entire weight. Keep the Vanilla operations in order before the two KMPMP unit factors (#693).
@@ -137,12 +137,12 @@
 
 INJECT:experienced_artillery_commander = {
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.1 # kmpmp
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.1
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.1 # kmpmp
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.1 # kmpmp
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1 # kmpmp
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.1 # kmpmp
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.1
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.1
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.1
 	}
 
 	weight = {
@@ -256,12 +256,12 @@ INJECT:experienced_artillery_commander = {
 
 INJECT:expert_artillery_commander = {
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.15 # kmpmp
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.15
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.15 # kmpmp
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.15 # kmpmp
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.15 # kmpmp
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.15 # kmpmp
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.15
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.15
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.15
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.15
 	}
 
 	weight = {

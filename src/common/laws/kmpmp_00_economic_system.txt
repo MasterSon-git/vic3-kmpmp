@@ -1,55 +1,55 @@
 ﻿INJECT:law_traditionalism = {
 	modifier = {
-		state_market_access_price_impact = 0.05 # kmpmp
+		state_market_access_price_impact = 0.05 # kmpmp: total = -0.1
 	}
 }
 
 INJECT:law_interventionism = {
 	modifier = {
-		country_government_dividends_efficiency_add = 0.05 # kmpmp
+		country_government_dividends_efficiency_add = 0.05 # kmpmp: total = 0.3
 	}
 }
 
 INJECT:law_agrarianism = {
 	modifier = {
-		state_aristocrats_investment_pool_efficiency_mult = 0.3 # kmpmp
-		state_clergymen_investment_pool_efficiency_mult = 0.3 # kmpmp
-		state_capitalists_investment_pool_efficiency_mult = 0.05 # kmpmp
+		state_aristocrats_investment_pool_efficiency_mult = 0.3 # kmpmp: total = 0.8
+		state_clergymen_investment_pool_efficiency_mult = 0.3 # kmpmp: total = 0.8
+		state_capitalists_investment_pool_efficiency_mult = 0.05 # kmpmp: total = -0.2
 	}
 }
 
 INJECT:law_industry_banned = {
 	modifier = {
-		building_group_bg_agriculture_throughput_add = 0.1 # kmpmp
-		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
-		country_production_tech_research_speed_mult = 0.15 # kmpmp
-		country_production_tech_spread_mult = 0.15 # kmpmp
-		country_government_dividends_efficiency_add = 0.2 # kmpmp
-		state_peasants_education_access_add = 0.1 # kmpmp
+		building_group_bg_agriculture_throughput_add = 0.1 # kmpmp: total = 0.2
+		building_group_bg_plantations_throughput_add = 0.1 # kmpmp: total = 0.2
+		country_production_tech_research_speed_mult = 0.15 # kmpmp: total = -0.1
+		country_production_tech_spread_mult = 0.15 # kmpmp: total = -0.1
+		country_government_dividends_efficiency_add = 0.2 # kmpmp: total = 0.5
+		state_peasants_education_access_add = 0.1 # kmpmp: total = 0
 	}
 }
 
 INJECT:law_laissez_faire = {
 	modifier = {
-		country_loan_interest_rate_mult = 0.05 # kmpmp
-		building_throughput_add = 0.1 # kmpmp
+		country_loan_interest_rate_mult = 0.05 # kmpmp: total = -0.2
+		building_throughput_add = 0.1
 	}
 }
 
 INJECT:law_cooperative_ownership = {
 	modifier = {
 		# Boost manufacturing and mining throughput under Cooperative Ownership (#398, #545).
-		building_group_bg_manufacturing_throughput_add = 0.1 # kmpmp
-		building_group_bg_mining_throughput_add = 0.1 # kmpmp
+		building_group_bg_manufacturing_throughput_add = 0.1
+		building_group_bg_mining_throughput_add = 0.1
 	}
 }
 
 INJECT:law_command_economy = {
 	modifier = {
 		# Raise tax capacity while reducing dividends efficiency, throughput and bureaucracy (#398, #545).
-		country_government_dividends_efficiency_add = -0.05 # kmpmp
-		state_tax_capacity_mult = 0.25 # kmpmp
-		building_throughput_add = -0.25 # kmpmp
-		country_bureaucracy_mult = -0.1 # kmpmp
+		country_government_dividends_efficiency_add = -0.05 # kmpmp: total = 0.35
+		state_tax_capacity_mult = 0.25
+		building_throughput_add = -0.25
+		country_bureaucracy_mult = -0.1
 	}
 }

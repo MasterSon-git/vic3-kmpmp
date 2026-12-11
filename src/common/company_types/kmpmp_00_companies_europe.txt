@@ -1,44 +1,42 @@
 ﻿# Compagnie du Congo pour le Commerce et l'Industrie
 INJECT:company_ccci = {
 	prosperity_modifier = {
-		building_furniture_manufactory_throughput_add = -0.05 # kmpmp
-		building_group_bg_rubber_mortality_mult = -0.1 # kmpmp
-		building_textile_mill_throughput_add = 0.1 # kmpmp
+		building_furniture_manufactory_throughput_add = -0.05
+		building_group_bg_rubber_mortality_mult = -0.1 # kmpmp: total = 0.1
+		building_textile_mill_throughput_add = 0.1
 	}
 }
 
 # Société Franco-Belge
 INJECT:company_franco_belge = {
 	extension_building_types = {
-		building_coal_mine # kmpmp
+		building_coal_mine
 	}
 
 	prosperity_modifier = {
-		state_infrastructure_mult = 0.05 # kmpmp
-		building_iron_mine_throughput_add = 0.1 # kmpmp
+		state_infrastructure_mult = 0.05 # kmpmp: total = 0.1
+		building_iron_mine_throughput_add = 0.1
 	}
 }
 
 # Koninklijke Nederlandse Petroleum Maatschappij
 INJECT:company_nederlandse_petroleum = {
 	building_types = {
-		building_rubber_plantation # kmpmp
+		building_rubber_plantation
 	}
 
 	prosperity_modifier = {
-		state_colony_growth_speed_mult = 0.1 # kmpmp
-		# kmpmp: begin
+		state_colony_growth_speed_mult = 0.1 # kmpmp: total = 0.2
 		building_oil_rig_throughput_add = 0.1
 		building_railway_throughput_add = 0.1
 		building_sulfur_mine_throughput_add = 0.1
-		# kmpmp: end
 	}
 }
 
 # Koninklijke Philips N.V.
 INJECT:company_philips = {
 	prosperity_modifier = {
-		building_power_plant_throughput_add = 0.05 # kmpmp
+		building_power_plant_throughput_add = 0.05
 	}
 }
 
@@ -136,43 +134,43 @@ REPLACE:company_basileiades = {
 # Achilleas Kouppas Machine Manufacturing A.E.
 INJECT:company_kouppas = {
 	prosperity_modifier = {
-		building_steel_mill_throughput_add = 0.05 # kmpmp
+		building_steel_mill_throughput_add = 0.05 # kmpmp: total = 0.1
 	}
 }
 
 # Aktiebolaget L. M. Ericsson & Co
 INJECT:company_ericsson = {
 	prosperity_modifier = {
-		country_weekly_innovation_mult = 0.05 # kmpmp
-		state_education_access_wealth_add = 0.005 # kmpmp
+		country_weekly_innovation_mult = 0.05 # kmpmp: total = 0.15
+		state_education_access_wealth_add = 0.005 # kmpmp: total = 0.01
 	}
 }
 
 # LKAB
 INJECT:company_lkab = {
 	building_types = {
-		building_coal_mine # kmpmp
+		building_coal_mine
 	}
 }
 
 # Aker Mek
 INJECT:company_aker_mek = {
 	extension_building_types = {
-		building_explosives_factory # kmpmp
+		building_explosives_factory
 	}
 
 	prosperity_modifier = {
-		building_fishing_wharf_throughput_add = 0.1 # kmpmp
-		building_iron_mine_throughput_add = 0.1 # kmpmp
+		building_fishing_wharf_throughput_add = 0.1 # kmpmp: total = 0.15
+		building_iron_mine_throughput_add = 0.1
 	}
 }
 
 # Nokia AB
 INJECT:company_nokia = {
 	prosperity_modifier = {
-		building_synthetics_plant_throughput_add = -0.05 # kmpmp
-		building_furniture_manufactory_throughput_add = 0.05 # kmpmp
-		building_university_throughput_add = 0.05 # kmpmp
+		building_synthetics_plant_throughput_add = -0.05 # kmpmp: total = 0
+		building_furniture_manufactory_throughput_add = 0.05
+		building_university_throughput_add = 0.05
 	}
 }
 
@@ -624,12 +622,12 @@ REPLACE:company_espana_industrial = {
 # Fábrica de Armas de Trubia
 INJECT:company_trubia = {
 	extension_building_types = {
-		building_chemical_plant # kmpmp
+		building_chemical_plant
 	}
 
 	prosperity_modifier = {
-		unit_defense_mult = 0.05 # kmpmp
-		country_military_goods_cost_mult = -0.05 # kmpmp
+		unit_defense_mult = 0.05
+		country_military_goods_cost_mult = -0.05 # kmpmp: total = -0.1
 	}
 }
 
@@ -772,23 +770,21 @@ REPLACE:company_zastava = {
 # Chr. Hansens teknisk-kemiske Laboratorium A/S
 INJECT:company_chr_hansens = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_sulfur_mine
 		building_iron_mine
 		building_oil_rig
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		building_group_bg_agriculture_throughput_add = 0.15 # kmpmp
+		building_group_bg_agriculture_throughput_add = 0.15
 	}
 }
 
 # A.P. Møller (later Mærsk)
 INJECT:company_ap_moller = {
 	prosperity_modifier = {
-		ship_hull_damage_mult = 0.025 # kmpmp
-		ship_armor_mult = 0.025 # kmpmp
+		ship_hull_damage_mult = 0.025
+		ship_armor_mult = 0.025
 	}
 }
 

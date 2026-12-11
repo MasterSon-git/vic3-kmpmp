@@ -83,60 +83,53 @@ REPLACE:company_ilva = {
 # Ansaldo
 INJECT:company_ansaldo = {
 	extension_building_types = {
-		# kmpmp: begin
 		building_munition_plant
 		building_iron_mine
-		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		ship_hull_damage_mult = -0.025 # kmpmp
-		unit_army_offense_mult = -0.05 # kmpmp
-		unit_defense_mult = 0.1 # kmpmp
-		unit_offense_mult = 0.1 # kmpmp
+		ship_hull_damage_mult = -0.025 # kmpmp: total = 0
+		unit_army_offense_mult = -0.05 # kmpmp: total = 0
+		unit_defense_mult = 0.1
+		unit_offense_mult = 0.1
 	}
 }
 
 # Casa Ricordi
 INJECT:company_ricordi = {
-	# kmpmp
 	possible_prestige_goods = {
 		prestige_good_kmpmp_italian_art
 	}
 
 	prosperity_modifier = {
-		state_loyalists_from_political_movements_mult = 0.1 # kmpmp
-		# kmpmp: begin
+		state_loyalists_from_political_movements_mult = 0.1 # kmpmp: total = 0.15
 		country_loyalism_increases_full_acceptance_mult = 0.15
 		country_loyalism_increases_second_rate_citizen_mult = 0.15
 		country_loyalism_increases_open_prejudice_mult = 0.15
 		country_loyalism_increases_cultural_erasure_mult = 0.15
 		country_loyalism_increases_violent_hostility_mult = 0.15
-		# kmpmp: end
 
-		building_paper_mill_throughput_add = 0.1 # kmpmp
-		building_sulfur_mine_throughput_add = 0.1 # kmpmp
+		building_paper_mill_throughput_add = 0.1
+		building_sulfur_mine_throughput_add = 0.1
 	}
 }
 
 # FIAT
 INJECT:company_fiat = {
 	prosperity_modifier = {
-		# kmpmp: begin
 		unit_army_defense_mult = 0.05
 		unit_combat_unit_type_light_tanks_offense_mult = 0.1
 		unit_combat_unit_type_interwar_light_tanks_offense_mult = 0.1
-		# kmpmp: end
 	}
 }
 
 # Stabilimento Tecnico Triestino
 INJECT:company_stt = {
 	extension_building_types = {
-		building_port # kmpmp
+		building_port
 	}
 
 	prosperity_modifier = {
-		ship_hull_damage_mult = 0.025 # kmpmp
+		ship_hull_damage_mult = 0.025
 	}
 }

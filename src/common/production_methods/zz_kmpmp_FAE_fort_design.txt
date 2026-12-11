@@ -1,7 +1,7 @@
 ﻿INJECT:FAE_pm_bastion_forts = {
     building_modifiers = {
         workforce_scaled = {
-            unit_defense_add = -0.2 # kmpmp
+            unit_defense_add = -0.2 # kmpmp: total = 1.6
         }
     }
 }
@@ -9,7 +9,7 @@
 INJECT:FAE_pm_polygonal_forts = {
     building_modifiers = {
         workforce_scaled = {
-            unit_defense_add = -0.3 # kmpmp
+            unit_defense_add = -0.3 # kmpmp: total = 1.4
         }
     }
 }
@@ -17,7 +17,7 @@ INJECT:FAE_pm_polygonal_forts = {
 INJECT:FAE_pm_bunkers = {
     building_modifiers = {
         workforce_scaled = {
-            unit_defense_add = -0.4 # kmpmp
+            unit_defense_add = -0.4 # kmpmp: total = 3.2
         }
     }
 }

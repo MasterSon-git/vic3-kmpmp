@@ -2,8 +2,8 @@
 	building_modifiers = {
 
 		level_scaled = {
-			building_employment_laborers_add = 200 # kmpmp
-			building_employment_machinists_add = -200 # kmpmp
+			building_employment_laborers_add = 200 # kmpmp: total = 3950
+			building_employment_machinists_add = -200 # kmpmp: total = 50
 		}
 	}
 }
@@ -12,8 +12,8 @@ INJECT:pm_mechanized_slaughtering = {
 	building_modifiers = {
 
 		level_scaled = {
-			building_employment_laborers_add = 350 # kmpmp
-			building_employment_machinists_add = -350 # kmpmp
+			building_employment_laborers_add = 350 # kmpmp: total = 3850
+			building_employment_machinists_add = -350 # kmpmp: total = 150
 		}
 	}
 }

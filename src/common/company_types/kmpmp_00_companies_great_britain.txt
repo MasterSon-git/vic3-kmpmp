@@ -1,27 +1,25 @@
 ﻿# Sir W G Armstrong Whitworth & Co Ltd
 INJECT:company_armstrong_whitworth = {
 	prosperity_modifier = {
-		ship_hull_damage_mult = 0.05 # kmpmp
+		ship_hull_damage_mult = 0.05
 	}
 }
 
 # John Brown & Company
 INJECT:company_john_brown = {
 	prosperity_modifier = {
-		country_ship_group_supply_ships_construction_efficiency_add = 0.05 # kmpmp
-		building_port_throughput_add = 0.1 # kmpmp
+		country_ship_group_supply_ships_construction_efficiency_add = 0.05 # kmpmp: total = 0.15
+		building_port_throughput_add = 0.1
 	}
 }
 
 # Great Western Railway
 INJECT:company_gwr = {
 	prosperity_modifier = {
-		state_radicals_from_political_movements_mult = 0.05 # kmpmp
-		# kmpmp: begin
+		state_radicals_from_political_movements_mult = 0.05 # kmpmp: total = 0
 		building_iron_mine_throughput_add = 0.1
 		building_lead_mine_throughput_add = 0.1
 		building_motor_industry_throughput_add = 0.05
 		building_steel_mill_throughput_add = 0.05
-		# kmpmp: end
 	}
 }

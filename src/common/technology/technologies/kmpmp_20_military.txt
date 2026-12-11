@@ -10,7 +10,7 @@ INJECT:military_statistics = {
 	modifier = {
 		# Quiet on the Western Front contribution (original import, 5f030b1).
 		country_institution_qwf_conscription_max_investment_add = 1
-		country_radicals_from_conquest_mult = -0.05 # kmpmp
+		country_radicals_from_conquest_mult = -0.05
 	}
 }
 
