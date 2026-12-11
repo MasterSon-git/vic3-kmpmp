@@ -50,10 +50,19 @@ unresolved work, and comments to explain current behaviour or constraints.
   - **Existing definition or mixed block:** mark each changed or individually
     added field/list entry inline, e.g. `unit_recovery_rate_add = -0.1 # kmpmp`.
     Leave unchanged inherited content unmarked. Do not mark an entire inherited
-    block merely because some or all of its fields were changed. This applies
-    to both replacements and injections; the entry mode does not establish
-    provenance.
-  - **Entirely added block:** place one marker immediately above the opening
+    block merely because some or all of its fields were changed. Apply this
+    rule to replacements, including fields or nested blocks replaced through
+    an injection.
+  - **Additive injections:** where verified merge behavior makes the injected
+    content an addition to the upstream definition, omit bare ownership
+    markers on newly added fields, list entries and blocks. Their contribution
+    is already apparent from the injection. Do not wrap pure additions in
+    begin/end ranges. For injected numeric modifiers with an inherited
+    contribution, annotate each changed effective value with `total = X`
+    as described below. Keep meaningful explanations and source attribution.
+    Do not assume every field in an `INJECT` merges additively: a copied or
+    replaced block (such as a trait's `weight`) follows the replacement rules.
+  - **Entirely added block in a replacement:** place one marker immediately above the opening
     assignment. Its matching closing brace defines the end of the scope.
     Do not repeat the marker on the contained fields. An existing upstream
     block with altered contents is not an entirely added block.
@@ -64,6 +73,8 @@ unresolved work, and comments to explain current behaviour or constraints.
     must be at the same nesting level. Only new KMPMP entries belong inside
     the range; do not include unchanged upstream entries or hide individual
     changed upstream values in it. Blank lines never define marker scope.
+    Use ranges only where they distinguish additions from retained or replaced
+    upstream content; they are not required inside purely additive injections.
     Do not introduce a script block solely to group comments.
   - **Entirely new KMPMP definition:** place one marker immediately above the
     definition, even when it uses `REPLACE_OR_CREATE`. If adapted from a
@@ -86,19 +97,25 @@ unresolved work, and comments to explain current behaviour or constraints.
   When the source is a bundled third-party mod instead, use
   `# kmpmp: upstream = X` with a verified value from that mod, not `vanilla`.
   These reference annotations also apply to nonnumeric fields such as dates,
-  identifiers and booleans. For a numeric modifier added by an injection,
-  optionally record its verified effective contribution including applicable
-  inherited modifiers:
+  identifiers and booleans. For an additive numeric injection that changes
+  an existing upstream modifier, record the verified effective contribution
+  including applicable inherited modifiers:
   `building_example_mult = 0.05 # kmpmp: total = 0.15`.
+  This annotation is required when the total can be established reliably.
+  It is the effective contribution at the corresponding definition, modifier
+  path and recipient, not the combined in-game value from unrelated sources.
+  If a modifier is entirely new at that path, do not add a redundant total.
+  If the result varies by supported variant or condition, document the
+  verified scope or explain the uncertainty; never invent one universal total.
   The code before `#` is always the actual assigned value. These annotations
   describe the checked source version; they are not immutable balance targets.
 - For a non-obvious change use a short explanation, e.g.
   `# kmpmp: Keep this modifier when replacing the Vanilla weight formula.`
-  Add a relevant issue or PR reference when useful. Numeric annotations are
-  optional and must be supported by the actual source and proven merge behavior.
+  Add a relevant issue or PR reference when useful. All reference values and
+  totals must be supported by the actual source and proven merge behavior.
   Do not guess a Vanilla value or total, or present a context-dependent result
-  as unconditional. Prefer a qualitative comment or leave the number absent
-  when it cannot be verified.
+  as unconditional. For an existing modifier with an unverified total, retain
+  useful context and explain the uncertainty instead of supplying a number.
 - Preserve original upstream comments, technical explanations and verified
   reference values when normalizing. Keep unchanged third-party source files
   untouched where practical for later upstream diffs; annotate only actual
