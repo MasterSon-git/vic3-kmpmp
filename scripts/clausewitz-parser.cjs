@@ -6,7 +6,24 @@ function tokens(source) {
     return [...source.matchAll(pattern)].filter(match => !match[0].startsWith('#'))
         .map(match => ({ value: match[0], offset: match.index }));
 }
+// Source metadata must not participate in semantic tree equality (e.g. trait weights).
+const locations = new WeakMap();
+function location(node) { return locations.get(node); }
+
 function parse(source) {
+    const starts = [0, ...[...source.matchAll(/\r\n|\r|\n/g)].map(match => match.index + match[0].length)];
+    function locate(node, value) {
+        const end = value.offset + value.value.length;
+        let lo = 0, hi = starts.length;
+        while (lo + 1 < hi) {
+            const mid = (lo + hi) >>> 1;
+            if (starts[mid] <= end) lo = mid;
+            else hi = mid;
+        }
+        const tail = source.slice(end, starts[lo + 1] ?? source.length);
+        const comment = /^[ \t]*(#[^\r\n]*)[\r\n]*$/.exec(tail)?.[1];
+        locations.set(node, { line: lo + 1, comment });
+    }
     const input = tokens(source);
     let position = 0;
     function block(nested = false) {
@@ -28,6 +45,7 @@ function parse(source) {
                 assert(value, `Missing value for ${node.key}`);
                 node.value = value.value;
                 if (node.value === '{') node.children = block(true);
+                else locate(node, value);
             }
             entries.push(node);
         }
@@ -37,4 +55,4 @@ function parse(source) {
     return block();
 }
 
-module.exports = { tokens, parse };
+module.exports = { tokens, parse, location };

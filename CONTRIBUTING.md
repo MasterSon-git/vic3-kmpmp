@@ -109,6 +109,9 @@ unresolved work, and comments to explain current behaviour or constraints.
   verified scope or explain the uncertainty; never invent one universal total.
   The code before `#` is always the actual assigned value. These annotations
   describe the checked source version; they are not immutable balance targets.
+  Address or justify new/changed `DOC_MISMATCH` findings independently of
+  technical `ERROR` and balance `REVIEW` findings. The validator does not infer
+  design intent from historical numeric values.
 - For a non-obvious change use a short explanation, e.g.
   `# kmpmp: Keep this modifier when replacing the Vanilla weight formula.`
   Add a relevant issue or PR reference when useful. All reference values and

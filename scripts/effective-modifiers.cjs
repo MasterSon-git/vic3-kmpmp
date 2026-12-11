@@ -135,7 +135,7 @@ function project(entry, types) {
             }
             const summary = siblings.length > 1 ? '<repeated x' + siblings.length + '>' :
                 node.children ? '<block>' : String(node.value ?? '<item>').slice(0, 48);
-            fields.set(p, { kind, value, summary, file: entry.file, modifier: modifier || container });
+            fields.set(p, { kind, value, summary, file: entry.file, modifier: modifier || container, nodes: siblings });
         }
     }
     visit(entry.node.children, '');

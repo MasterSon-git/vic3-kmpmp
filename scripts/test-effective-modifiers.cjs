@@ -14,6 +14,8 @@ function one(db, game, mod) {
 }
 const field = (rows, path) => rows.find(row => row.path === path);
 const values = row => [row.vanilla, row.injected, row.effective, row.previous].map(display);
+const gameplay = rows => rows.filter(row => row.kind !== 'annotation');
+const docs = rows => rows.filter(row => row.kind === 'annotation');
 
 test('trait weight injections retain the starting value and ordered inherited conditions', () => {
     const first = 'if = { limit = { share >= 0.20 } multiply = 5 }';
@@ -71,20 +73,20 @@ test('trait weight checks follow active layers and compare scalar and implicit b
     assert.equal(newTarget.existing, false);
 });
 
-test('#666: duplicate socialist hostility; removing the injected 50 restores the required total', () => {
+test('#666: duplicate socialist hostility; removing the injected 50 restores the inherited total', () => {
     const p = 'modifier/hostility';
     const game = 'law = { modifier = { hostility = 50 } }';
     const correct = one('laws', game, 'INJECT:law = { modifier = { tax = 0.25 } }');
     const broken = one('laws', game, 'INJECT:law = { modifier = { tax = 0.25 hostility = 50 } }');
-    const intent = { ['laws/law/' + p]: { effective: 50, reason: 'Inherit the hostility contribution' } };
-    const suspect = field(compare(correct, broken), p);
+    const suspect = field(gameplay(compare(correct, broken)), p);
     assert.equal(suspect.kind, 'duplicate');
     assert.deepEqual(values(suspect), ['50', '50', '100', '50']);
-    assert.equal(field(compare(correct, broken, intent, intent), p).level, 'ERROR');
-    const fixed = field(compare(broken, correct, intent, intent), p);
-    assert.equal(fixed.level, 'ACCEPTED');
+    assert.equal(suspect.level, 'REVIEW');
+    assert.equal(field(docs(compare(correct, broken)), p).level, 'DOC_MISMATCH');
+    const fixed = field(gameplay(compare(broken, correct)), p);
+    assert.equal(fixed.level, 'REVIEW');
     assert.deepEqual(values(fixed), ['50', '0', '50', '100']);
-    assert.equal(field(compare(broken, broken), p).existing, true);
+    assert.equal(field(gameplay(compare(broken, broken)), p).existing, true);
 });
 
 test('#688: copying newly inherited law and technology fields, including a Boolean', () => {
@@ -101,7 +103,7 @@ test('#688: copying newly inherited law and technology fields, including a Boole
         const old = one(db, id + ' = {}', original);
         const bad = one(db, block, 'INJECT:' + block.replace('modifier = {', 'modifier = { local_bonus = 1'));
         const good = one(db, block, original);
-        const row = field(compare(old, bad), 'modifier/' + key);
+        const row = field(gameplay(compare(old, bad)), 'modifier/' + key);
         assert.equal(row.kind, value === 'yes' ? 'flag' : 'duplicate');
         assert.equal(row.cause, 'Vanilla+Mod');
         if (value === 'yes') assert.equal(row.effective, undefined);
@@ -148,12 +150,12 @@ test('#667: convert a full replacement to a delta; preserve the former total', (
     const state = (mode, n) => snapshot(game, { 'static_modifiers/zz_mod':
         mode + ':in_default = { building_throughput_add = ' + n + ' }' });
     const old = state('REPLACE', -0.4), bad = state('INJECT', -0.1), good = state('INJECT', 0.1);
-    const [row] = compare(old, bad);
+    const [row] = gameplay(compare(old, bad));
     assert.equal(row.kind, 'conversion');
     assert.equal(row.level, 'ERROR');
     assert.deepEqual(values(row), ['-0.5', '-0.1', '-0.6', '-0.4']);
     assert.equal(display(row.requiredDelta), '0.1');
-    assert.deepEqual(compare(old, good), []);
+    assert.deepEqual(gameplay(compare(old, good)), []);
 });
 
 test('#606: outdated Rayon baseline; keep recipients, scaling and changed upstream intent distinct', () => {
@@ -162,15 +164,13 @@ test('#606: outdated Rayon baseline; keep recipients, scaling and changed upstre
     const old = one('production_methods', pm('', 40), pm('REPLACE:', 20));
     const bad = one('production_methods', pm('', 10),
         'INJECT:pm_rayon = { building_modifiers = { workforce_scaled = { wood = -20 } } }');
-    const [row] = compare(old, bad);
+    const [row] = gameplay(compare(old, bad));
     assert.equal(row.kind, 'conversion');
     assert.equal(row.level, 'REVIEW');
     assert.equal(row.path, 'building_modifiers/workforce_scaled/wood');
     assert.deepEqual(values(row), ['10', '-20', '-10', '20']);
-    const approved = { ['production_methods/pm_rayon/' + row.path]: { effective: 10, reason: 'Inherit the reduced input' } };
-    assert.equal(compare(old, bad, {}, approved)[0].level, 'ERROR');
     const good = one('production_methods', pm('', 10), '');
-    assert.equal(compare(old, good, {}, approved)[0].level, 'ACCEPTED');
+    assert.equal(field(gameplay(compare(old, good)), row.path).level, 'REVIEW');
 });
 
 test('#606: distinguish a wrong Bloc delta from a retained inherited discount', () => {
@@ -179,30 +179,30 @@ test('#606: distinguish a wrong Bloc delta from a retained inherited discount', 
     const old = state('REPLACE:exploit = { power_bloc_modifier = { cohesion = -10 } } REPLACE:foreign = { member_modifier = { cost = -0.5 } }');
     const bad = state('INJECT:exploit = { power_bloc_modifier = { cohesion = -10 } } INJECT:foreign = { member_modifier = { cost = -0.5 } }');
     const good = state('INJECT:exploit = { power_bloc_modifier = { cohesion = 10 } } INJECT:foreign = {}');
-    const rows = compare(old, bad);
+    const rows = gameplay(compare(old, bad));
     assert.deepEqual(rows.map(row => [row.level, display(row.effective), display(row.requiredDelta)]),
         [['ERROR', '-30', '10'], ['ERROR', '-1', '0']]);
-    assert.deepEqual(compare(old, good), []);
+    assert.deepEqual(gameplay(compare(old, good)), []);
 });
 
-test('approved additive supply-ship capacity; detect subsequent drift and distinguish existing errors', () => {
-    const ship = bonus => one('ship_types', 'supply = { modifier = { capacity = 500 } }',
-        'INJECT:supply = { modifier = { capacity = ' + bonus + ' } }');
-    const intent = { 'ship_types/supply/modifier/capacity': { effective: 1000, reason: 'Double supply capacity' } };
-    const correct = ship(500), wrong = ship(400);
-    const [ok] = compare(correct, correct, intent, intent);
-    assert.equal(ok.level, 'ACCEPTED');
-    assert.deepEqual(values(ok), ['500', '500', '1000', '1000']);
-    const [regression] = compare(correct, wrong, intent, intent);
-    assert.equal(regression.level, 'ERROR');
-    assert.equal(regression.existing, false);
-    assert.equal(compare(wrong, wrong, intent, intent)[0].existing, true);
+test('supply capacity: deliberate balance change is REVIEW, stale annotation is separate', () => {
+    const ship = (bonus, total) => one('ship_types', 'supply = { modifier = { capacity = 500 } }',
+        'INJECT:supply = { modifier = { capacity = ' + bonus + ' # kmpmp: total = ' + total + '\n } }');
+    const correct = ship(500, 1000), wrong = ship(400, 1000);
+    assert.equal(gameplay(compare(correct, correct))[0].kind, 'duplicate');
+    assert.deepEqual(docs(compare(correct, correct)), []);
+    const [regression] = gameplay(compare(correct, wrong));
+    assert.equal(regression.level, 'REVIEW');
+    assert.deepEqual(values(regression), ['500', '400', '900', '1000']);
+    assert.equal(docs(compare(correct, wrong))[0].level, 'DOC_MISMATCH');
+    assert.equal(docs(compare(wrong, wrong))[0].existing, true);
+    assert.deepEqual(compare(wrong, ship(400, 900)), []);
 });
 
 test('unchanged injection with a Vanilla-only change, including a newly inherited key', () => {
     const mod = 'TRY_INJECT:option = { unit_modifier = { strength = 2 extra = 3 } upkeep_modifier = { strength = 5 } }';
     const state = body => one('mobilization_options', 'option = { unit_modifier = { ' + body + ' } }', mod);
-    const rows = compare(state('strength = 4'), state('strength = 8 extra = 3'));
+    const rows = gameplay(compare(state('strength = 4'), state('strength = 8 extra = 3')));
     assert.deepEqual(values(field(rows, 'unit_modifier/strength')), ['8', '2', '10', '6']);
     assert.equal(field(rows, 'unit_modifier/extra').kind, 'duplicate');
     assert.ok(rows.every(row => row.cause === 'Vanilla'));
@@ -214,15 +214,14 @@ test('all six modes obey their missing-target behavior; replacement resets earli
     const empty = one('laws', '', '');
     for (const mode of ['TRY_INJECT', 'TRY_REPLACE']) assert.deepEqual(compare(empty, state(mode)), []);
     for (const mode of ['INJECT', 'REPLACE']) assert.equal(compare(empty, state(mode))[0].kind, 'entry');
-    const target = { 'laws/law/modifier/x': { effective: 2, reason: 'Created entry' } };
     for (const mode of ['INJECT_OR_CREATE', 'REPLACE_OR_CREATE']) {
-        assert.equal(compare(empty, state(mode), {}, target)[0].level, 'ACCEPTED');
+        assert.equal(compare(empty, state(mode))[0].level, 'REVIEW');
     }
     const game = { 'laws/00_game': 'law = { modifier = { x = 10 } }' };
     for (const mode of ['REPLACE', 'TRY_REPLACE', 'REPLACE_OR_CREATE']) {
         const after = snapshot(game, { 'laws/aa_first': 'TRY_INJECT:law = { modifier = { x = 8 } }',
             'laws/bb_last': mode + ':law = { modifier = { x = 2 } }' });
-        assert.equal(compare(empty, after, {}, target).find(row => row.kind === 'requirement').level, 'ACCEPTED');
+        assert.equal(field(gameplay(compare(empty, after)), 'modifier/x').effective, 2000000n);
     }
 });
 
@@ -231,7 +230,7 @@ test('same-file shadow and bundled upstream bases, including a KMPMP-only path',
     const bundled = { 'power_bloc_principles/00_base': 'bloc = { member_modifier = { x = 4 } }' };
     const patched = { ...bundled, 'power_bloc_principles/zz_patch':
         'INJECT:bloc = { member_modifier = { x = 4 } leader_modifier = { x = 4 } institution_modifier = { x = 4 } }' };
-    const rows = compare(snapshot(game, bundled), snapshot(game, patched));
+    const rows = gameplay(compare(snapshot(game, bundled), snapshot(game, patched)));
     const duplicate = field(rows, 'member_modifier/x');
     assert.deepEqual(values(duplicate), ['0', '4', '8', '4']);
     assert.equal(display(duplicate.modBase), '4');
@@ -244,7 +243,7 @@ test('identify a copied contribution among several injections and respect defini
     const game = { 'laws/00_game': 'law = { modifier = { x = 50 } } other = { modifier = { y = 50 } }' };
     const original = { 'laws/aa_patch': 'INJECT:law = { modifier = { x = 2 } }' };
     const after = { ...original, 'laws/zz_patch': 'TRY_INJECT:law = { modifier = { x = 50 y = 50 } }' };
-    const rows = compare(snapshot(game, original), snapshot(game, after));
+    const rows = gameplay(compare(snapshot(game, original), snapshot(game, after)));
     assert.equal(field(rows, 'modifier/x').kind, 'duplicate');
     assert.deepEqual(values(field(rows, 'modifier/x')), ['50', '52', '102', '52']);
     assert.equal(field(rows, 'modifier/x').file, 'common/laws/zz_patch.txt');
@@ -281,4 +280,98 @@ test('unexpanded includes prevent claiming a total for the affected definition o
         assert.equal(row.kind, 'entry');
         assert.equal(row.effective, undefined);
     }
+});
+
+test('Vanilla drift, comment-only repair, and missing versus new-only totals', () => {
+    const state = (base, comment) => one('laws', 'law = { modifier = { x = ' + base + ' } }',
+        'INJECT:law = { modifier = { x = -0.5 ' + comment + '\n new_bonus = 2 } }');
+    const old = state(1, '# kmpmp: total = 0.5');
+    const stale = state(1.2, '# kmpmp: total = 0.5');
+    const good = state(1.2, '# kmpmp: total = 0.7. Explanation.');
+    const [change] = gameplay(compare(old, stale));
+    assert.equal(change.cause, 'Vanilla');
+    assert.deepEqual(values(change), ['1.2', '-0.5', '0.7', '0.5']);
+    assert.deepEqual([change.previousVanilla, change.sourceVanilla].map(display), ['1', '1.2']);
+    const [mismatch] = docs(compare(old, stale));
+    assert.equal(mismatch.level, 'DOC_MISMATCH');
+    assert.equal(mismatch.existing, false);
+    assert.equal(mismatch.line, 1);
+    assert.deepEqual(compare(stale, good), []);
+    const [missing] = docs(compare(good, state(1.2, '')));
+    assert.equal(missing.annotation, 'total');
+    assert.match(missing.reason, /missing required/);
+    const [changedComment] = docs(compare(stale, state(1.2, '# kmpmp: total = 0.6')));
+    assert.equal(changedComment.existing, false);
+    assert.equal(docs(compare(stale, stale))[0].existing, true);
+});
+
+test('full replacement changes and same-key Vanilla references', () => {
+    const state = (v, x, note) => one('laws', 'law = { modifier = { x = ' + v + ' } }',
+        'REPLACE:law = { modifier = { x = ' + x + ' # kmpmp: vanilla = ' + note + '\n } }');
+    const before = state(1, 0.5, '1'), after = state(1, 0.6, '1');
+    assert.deepEqual(compare(before, before), []);
+    const [change] = compare(before, after);
+    assert.equal(change.level, 'REVIEW');
+    assert.equal(change.cause, 'Mod');
+    assert.deepEqual([change.previous, change.effective].map(display), ['0.5', '0.6']);
+    const drift = compare(after, state(1.2, 0.6, '1'));
+    const [mismatch] = docs(drift);
+    assert.equal(mismatch.level, 'DOC_MISMATCH');
+    assert.equal(display(mismatch.observed), '1.2');
+    assert.equal(gameplay(drift)[0].kind, 'masked');
+    const template = one('laws', 'other = { modifier = { x = 1 } }',
+        'REPLACE_OR_CREATE:law = { modifier = { x = 0.5 # kmpmp: vanilla = 1\n } }');
+    assert.equal(docs(compare(template, template))[0].level, 'REVIEW');
+});
+
+test('source locations ignore quoted hashes, disabled code, BOM and multiline assignments', () => {
+    const { parse } = require('./clausewitz-parser.cjs');
+    assert.deepEqual(parse('x = 1 # note'), parse('\uFEFFx = 1'));
+    const game = 'law = { modifier = { x = 1 y = 2 } }';
+    const patch = '\uFEFFINJECT:law = {\n label = "hash # kmpmp: total = 99"\n modifier = {\n' +
+        '# x = 8 # kmpmp: total = 99\n x =\n 0.5 # kmpmp: total = 1.5. Explanation\n' +
+        ' y = 0.5 # kmpmp: total = 2.4\n } }';
+    const state = one('laws', game, patch);
+    const [row] = docs(compare(state, state));
+    assert.equal(row.path, 'modifier/y');
+    assert.equal(row.line, 7);
+    assert.equal(row.existing, true);
+    const moved = one('laws', game, '\n' + patch);
+    assert.equal(docs(compare(state, moved))[0].existing, true);
+    const repeated = one('laws', game, 'INJECT:law = { modifier = { x = 0.5 # kmpmp: total = 9\n x = 2 } }');
+    assert.equal(docs(compare(state, repeated))[0].level, 'REVIEW');
+});
+
+test('mixed layers and recipient paths use the active effective value; shadowed annotations are ignored', () => {
+    const game = { 'production_methods/00_game': 'pm = { building_modifiers = { workforce_scaled = { x = 90 } } }' };
+    const mod = {
+        'production_methods/00_game': 'pm = { building_modifiers = { workforce_scaled = { x = 1 } level_scaled = { x = 4 } } }',
+        'production_methods/aa_patch': 'INJECT:pm = { building_modifiers = { workforce_scaled = { x = 0.2 # kmpmp: total = 1.5\n } } }',
+        'production_methods/zz_patch': 'INJECT:pm = { building_modifiers = { workforce_scaled = { x = 0.3 # kmpmp: total = 1.5\n } level_scaled = { x = 1 # kmpmp: total = 5\n } } }',
+    };
+    const state = snapshot(game, mod);
+    assert.deepEqual(docs(compare(state, state)), []);
+    const replaced = snapshot(game, { ...mod, 'production_methods/zzz_reset': 'REPLACE:pm = {}' });
+    assert.deepEqual(docs(compare(state, replaced)), []);
+});
+
+test('upstream annotations require an explicitly identified original source', () => {
+    const file = 'common/laws/zz_patch.txt';
+    const state = one('laws', '', 'REPLACE_OR_CREATE:law = { modifier = { x = 3 # kmpmp: upstream = 2\n } }');
+    const [unavailable] = docs(compare(state, state));
+    assert.equal(unavailable.level, 'REVIEW');
+    const reference = n => new Map([[file, { index: snapshot({ 'laws/zz_patch': 'law = { modifier = { x = ' + n + ' } }' }, {}).vanilla, label: 'Original v1' }]]);
+    assert.deepEqual(docs(compare(state, state, undefined, { before: reference(2), after: reference(2) })), []);
+    const [stale] = docs(compare(state, state, undefined, { before: reference(2), after: reference(4) }));
+    assert.equal(stale.level, 'DOC_MISMATCH');
+    assert.equal(stale.existing, false);
+    assert.equal(display(stale.observed), '4');
+});
+
+test('trait weight comment edits preserve semantic equality', () => {
+    const a = one('character_traits', 'trait = { weight = { value = 2 } }',
+        'INJECT:trait = { weight = { value = 2 # explanation\n multiply = 3 } }');
+    const b = one('character_traits', 'trait = { weight = { value = 2 } }',
+        'INJECT:trait = { weight = { value = 2 # other explanation\n multiply = 3 } }');
+    assert.deepEqual(compare(a, b), []);
 });

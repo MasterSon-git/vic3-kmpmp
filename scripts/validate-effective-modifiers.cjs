@@ -1,24 +1,9 @@
 // Node.js 18.15+. See docs/DEVELOPMENT.md for snapshot inputs and exit codes.
 const path = require('node:path');
 const { isDeepStrictEqual, parseArgs } = require('node:util');
-const { build, databases, display, fixed, numericPath, rawFields, readEntries, union, view } = require('./effective-modifiers.cjs');
+const { build, databases, display, numericPath, rawFields, readEntries, union, view } = require('./effective-modifiers.cjs');
 const { snapshot } = require('./modifier-sources.cjs');
-
-function requirements(intents) {
-    if (!intents || typeof intents !== 'object' || Array.isArray(intents)) throw new Error('Expected an object of modifier requirements');
-    const byId = new Map();
-    for (const [key, intent] of Object.entries(intents)) {
-        const db = databases.find(name => key.startsWith(name + '/'));
-        const end = db && key.indexOf('/', db.length + 1);
-        if (!db || end < 0 || !key.slice(end + 1) || !intent?.reason?.trim() || fixed(intent.effective) === undefined) {
-            throw new Error('Invalid effective-value requirement: ' + key);
-        }
-        const id = key.slice(0, end);
-        if (!byId.has(id)) byId.set(id, new Map());
-        byId.get(id).set(key.slice(end + 1), intent);
-    }
-    return byId;
-}
+const { annotationFindings } = require('./modifier-annotations.cjs');
 
 // Masked fields are structural differences. Equal subtrees can be skipped
 // without evaluating arbitrary trigger or effect logic.
@@ -83,8 +68,8 @@ function traitWeightFindings(layers) {
     return findings;
 }
 
-function inspectPath(p, context, oldTarget, target) {
-    const { id, old, now, oldGame, game, shadowChanged, types } = context;
+function inspectPath(p, context) {
+    const { old, now, oldGame, game, shadowChanged } = context;
     const was = old.at(p), cur = now.at(p);
     const vanillaChanged = oldGame.at(p).vanillaParts !== game.at(p).vanillaParts;
     const modChanged = was.modParts !== cur.modParts || shadowChanged;
@@ -92,31 +77,25 @@ function inspectPath(p, context, oldTarget, target) {
     const cause = vanillaChanged ? (modChanged ? 'Vanilla+Mod' : 'Vanilla') : (modChanged ? 'Mod' : 'unresolved');
     const converted = old.full?.mod && (!now.full?.mod || old.full.file !== now.full.file) &&
         now.injections.some(layer => layer.file === old.full.file || !old.injections.some(prior => prior.file === layer.file));
-    const sameTarget = target && fixed(oldTarget?.effective) === fixed(target.effective);
     const result = { path: p, level: 'REVIEW', existing: !changed, cause: changed ? cause : undefined,
         file: cur.added.at(-1)?.file || now.injections.at(-1)?.file || now.full?.file || old.full?.file,
         baseFile: now.full?.file };
     const fields = [...was.added, ...was.inherited, ...cur.added, ...cur.inherited];
     const removedOpaque = was.total === undefined && !cur.added.length && !cur.inherited.length;
-    const unresolvedTarget = target && (!numericPath(id, p, types) || !now.layers.length);
-    if (cur.total === undefined || removedOpaque || unresolvedTarget) {
-        if (!target && !cur.added.length && fields.every(f => f.kind === 'flag')) return;
+    if (cur.total === undefined || removedOpaque) {
+        if (!cur.added.length && fields.every(f => f.kind === 'flag')) return;
         const relevant = cur.added.length || (changed && (was.added.length || fields.some(f => f.modifier)));
-        if (!target && !relevant) return;
+        if (!relevant) return;
         const flag = cur.added.length && cur.inherited.length &&
             [...cur.added, ...cur.inherited].every(f => f.kind === 'flag' && f.value === cur.added[0].value);
         const raw = fields => fields.map(f => f.kind === 'opaque' ? f.summary : display(f.value)).join('+') || 'absent';
-        return { ...result, kind: flag ? 'flag' : 'unsupported', existing: !changed && (!target || sameTarget),
+        return { ...result, kind: flag ? 'flag' : 'unsupported', existing: !changed,
             reason: flag ? 'redundant inherited Boolean flag' : 'unresolved field; inspect merge',
             rawBase: raw(cur.inherited), rawInjection: raw(cur.added) };
     }
     Object.assign(result, { vanilla: cur.vanilla, modBase: now.full?.mod ? cur.base : undefined,
-        injected: cur.delta, effective: cur.total, previous: was.total });
-    if (target) {
-        const expected = fixed(target.effective);
-        return { ...result, kind: 'requirement', level: cur.total === expected ? 'ACCEPTED' : 'ERROR',
-            existing: sameTarget && was.total === cur.total, reason: 'expected ' + display(expected) + ' (' + target.reason + ')' };
-    }
+        injected: cur.delta, effective: cur.total, previous: was.total,
+        previousVanilla: oldGame.at(p).total, sourceVanilla: game.at(p).total });
     const base = cur.vanilla + cur.base;
     if (converted && was.total !== undefined && cur.total !== was.total) {
         // Concurrent upstream balance changes require an intent decision.
@@ -124,15 +103,18 @@ function inspectPath(p, context, oldTarget, target) {
             requiredDelta: was.total - base, reason: 'full-to-injection conversion changed total' };
     }
     const duplicate = cur.added.find(field => base !== 0n && field.value === base);
-    if (duplicate) return { ...result, existing: !changed && !oldTarget, file: duplicate.file,
+    if (duplicate) return { ...result, existing: !changed, file: duplicate.file,
         kind: 'duplicate', reason: 'injection duplicates inherited contribution' };
     if (was.total !== cur.total) {
         return { ...result, kind: 'change', reason: 'effective contribution changed' };
     }
+    if (vanillaChanged && oldGame.at(p).total !== game.at(p).total &&
+        !now.full?.mod && fields.some(f => f.kind === 'number')) {
+        return { ...result, kind: 'change', reason: 'Vanilla contribution changed' };
+    }
 }
 
-function compare(before, after, oldIntents = {}, newIntents = {}, only) {
-    const previous = requirements(oldIntents), proposed = requirements(newIntents);
+function compare(before, after, only, references = {}) {
     const findings = [];
     const uncertain = union(before.loaded.databaseIssues.keys(), after.loaded.databaseIssues.keys(),
         before.vanilla.databaseIssues.keys(), after.vanilla.databaseIssues.keys());
@@ -143,9 +125,9 @@ function compare(before, after, oldIntents = {}, newIntents = {}, only) {
             existing: was.has(issue) && now.has(issue), reason: 'database comparison unavailable: ' + issue });
     }
     if (uncertain.has('modifier_type_definitions')) return findings;
-    const ids = [...union(before.modIds, after.modIds, previous.keys(), proposed.keys())].filter(id =>
+    const ids = [...union(before.modIds, after.modIds)].filter(id =>
         !id.startsWith('modifier_type_definitions/') && (!only || id.endsWith('/' + only) || id === only));
-    if (only && !ids.length) throw new Error('No matching scoped Mod definition or requirement: ' + only);
+    if (only && !ids.length) throw new Error('No matching scoped Mod definition: ' + only);
     for (const id of ids) {
         if (uncertain.has(id.slice(0, id.lastIndexOf('/')))) continue;
         const [old, now, oldGame, game] = [before.loaded, after.loaded, before.vanilla, after.vanilla]
@@ -162,27 +144,31 @@ function compare(before, after, oldIntents = {}, newIntents = {}, only) {
         }
         if (now.issues.length) continue;
         for (const row of maskedFields(oldGame, game, now.full)) {
-            findings.push({ ...row, id, level: 'REVIEW', existing: false, file: now.full.file });
+            const was = old.at(row.path), cur = now.at(row.path);
+            const numeric = numericPath(id, row.path, after.loaded.types) && cur.total !== undefined;
+            findings.push({ ...row, id, level: 'REVIEW', existing: false, file: now.full.file,
+                ...(numeric ? { effective: cur.total, previous: was.total, vanilla: cur.vanilla,
+                    modBase: cur.base, injected: cur.delta, previousVanilla: oldGame.at(row.path).total,
+                    sourceVanilla: game.at(row.path).total,
+                    cause: was.modParts === cur.modParts ? 'Vanilla' : 'Vanilla+Mod' } : {}) });
         }
-        const targets = proposed.get(id) || new Map();
-        for (const p of previous.get(id)?.keys() || []) {
-            if (!targets.has(p)) findings.push({ id, path: p, kind: 'requirement', level: 'REVIEW', existing: false,
-                file: 'scripts/modifier-intent.json', reason: 'review removal of effective-value requirement' });
+        const priorAnnotations = annotationFindings(id, old, oldGame, before.loaded.types, references.before);
+        for (const [signature, row] of annotationFindings(id, now, game, after.loaded.types, references.after)) {
+            findings.push({ ...row, id, existing: priorAnnotations.has(signature) });
         }
-        if (!old.injections.length && !now.injections.length && !targets.size) continue;
         const shadowChanged = [...oldGame.layers, ...game.layers].some(layer =>
             before.modFiles.has(layer.file) !== after.modFiles.has(layer.file));
-        const context = { id, old, now, oldGame, game, shadowChanged, types: after.loaded.types };
-        for (const p of union(now.paths, old.paths, targets.keys())) {
-            if (now.invalidBooleans.has(p) && !targets.has(p)) continue;
+        const context = { old, now, oldGame, game, shadowChanged };
+        for (const p of union(now.paths, old.paths)) {
+            if (now.invalidBooleans.has(p)) continue;
             if (id.startsWith('character_traits/') && p === 'weight') {
                 const prior = traitWeightFindings(old.layers);
                 for (const [signature, row] of traitWeightFindings(now.layers)) {
                     findings.push({ ...row, id, path: p, kind: 'trait-weight', existing: prior.has(signature) });
                 }
-                if (!targets.has(p)) continue;
+                continue;
             }
-            const row = inspectPath(p, context, previous.get(id)?.get(p), targets.get(p));
+            const row = inspectPath(p, context);
             if (row) findings.push({ ...row, id });
         }
     }
@@ -192,13 +178,14 @@ function compare(before, after, oldIntents = {}, newIntents = {}, only) {
 function details(row) {
     const parts = [];
     if (row.effective !== undefined) {
-        parts.push('Vanilla=' + display(row.vanilla));
+        parts.push('Vanilla=' + display(row.vanilla), 'Vanilla-source=' + display(row.previousVanilla) + ' -> ' + display(row.sourceVanilla));
         if (row.modBase !== undefined) parts.push('mod-base=' + display(row.modBase));
         parts.push('injected=' + display(row.injected), 'effective=' + display(row.effective), 'previous=' + display(row.previous));
         if (row.requiredDelta !== undefined) parts.push('delta-to-preserve=' + display(row.requiredDelta));
     } else if (row.rawBase !== undefined) {
         parts.push('base=' + row.rawBase, 'injected=' + row.rawInjection, 'effective=?');
     }
+    if (row.annotation) parts.push('annotation=' + row.annotation, 'documented=' + display(row.documented), 'observed=' + display(row.observed));
     if (row.cause) parts.push('change=' + row.cause);
     if (row.baseFile) parts.push('base-file=' + row.baseFile);
     return parts.join(' ');
@@ -208,8 +195,8 @@ const ascii = value => String(value).replace(/[^\x20-\x7e]/g, c => '\\u' + c.cha
 function print(findings, all) {
     console.log('Scope: shared src/common, supported modifier paths and injected character trait weights (see docs/DEVELOPMENT.md).');
     // Put actionable arithmetic ahead of opaque fields in the bounded preview.
-    const priority = ['entry', 'invalid-boolean', 'trait-weight', 'conversion', 'duplicate', 'flag', 'requirement', 'change', 'masked', 'unsupported'];
-    for (const existing of [false, true]) for (const level of ['ERROR', 'REVIEW', 'ACCEPTED']) {
+    const priority = ['entry', 'invalid-boolean', 'trait-weight', 'conversion', 'duplicate', 'flag', 'annotation', 'change', 'masked', 'unsupported'];
+    for (const existing of [false, true]) for (const level of ['ERROR', 'REVIEW', 'DOC_MISMATCH']) {
         const rows = findings.filter(row => row.existing === existing && row.level === level)
             .sort((a, b) => priority.indexOf(a.kind) - priority.indexOf(b.kind));
         const kinds = new Map();
@@ -217,7 +204,7 @@ function print(findings, all) {
         const counts = [...kinds].map(([kind, count]) => count + ' ' + kind).join(', ');
         console.log((existing ? 'Existing ' : 'New/changed ') + level + ': ' + rows.length + (counts ? ' (' + counts + ')' : ''));
         for (const row of rows.slice(0, all ? Infinity : 5)) {
-            console.log(ascii('  ' + row.id + (row.path ? '/' + row.path : '') + ' [' + (row.file || 'no active file') +
+            console.log(ascii('  ' + row.id + (row.path ? '/' + row.path : '') + ' [' + (row.file || 'no active file') + (row.line ? ':' + row.line : '') +
                 '] ' + row.reason + ' | ' + details(row)));
         }
         if (!all && rows.length > 5) console.log('  ... use --definition ID or --all');
@@ -226,7 +213,7 @@ function print(findings, all) {
 
 function main() {
     const options = Object.fromEntries(['vanilla', 'vanilla-ref', 'old-vanilla', 'old-vanilla-ref', 'mod-base',
-        'mod-head', 'definition'].map(key => [key, { type: 'string' }]));
+        'mod-head', 'definition', 'upstream', 'upstream-ref', 'old-upstream-ref', 'upstream-file'].map(key => [key, { type: 'string' }]));
     options.all = options['legacy-base'] = { type: 'boolean' };
     const { values: args } = parseArgs({ options });
     if (!args.vanilla || !args['mod-base']) throw new Error('Required: --vanilla PATH --mod-base REF (see docs/DEVELOPMENT.md)');
@@ -235,8 +222,8 @@ function main() {
     function load(dir, ref, mod = false) {
         const key = JSON.stringify([path.resolve(dir), ref, mod]);
         if (!cache.has(key)) {
-            const { files, intents } = snapshot(dir, ref, databases, mod);
-            cache.set(key, { entries: readEntries(files, mod), intents });
+            const { files } = snapshot(dir, ref, databases, mod);
+            cache.set(key, { entries: readEntries(files, mod) });
         }
         return cache.get(key);
     }
@@ -245,8 +232,26 @@ function main() {
         load(args['old-vanilla'] || args.vanilla, args['old-vanilla-ref'] || 'WORKTREE') : game;
     const oldMod = load(repo, args['mod-base'], true);
     const mod = load(repo, args['mod-head'] || 'WORKTREE', true);
+    // An upstream reference must be explicitly identified by the maintainer.
+    // The selected source revision must contain the original same-path file.
+    const upstreamOptions = ['upstream', 'upstream-ref', 'old-upstream-ref', 'upstream-file'];
+    let references = {};
+    if (upstreamOptions.some(key => args[key])) {
+        if (!args['upstream-ref'] || !args['upstream-file']) {
+            throw new Error('Upstream verification requires --upstream-ref REF and --upstream-file common/...txt');
+        }
+        function reference(ref) {
+            const file = args['upstream-file'];
+            const entries = load(args.upstream || repo, ref, !args.upstream).entries;
+            if (!entries.has(file)) throw new Error('Missing selected upstream file: ' + file + ' at ' + ref);
+            return new Map([[file, { index: build(new Map([[file, entries.get(file)]]), new Map()).vanilla,
+                label: (args.upstream || 'mod Git history') + '@' + ref }]]);
+        }
+        references = { before: reference(args['old-upstream-ref'] || args['upstream-ref']),
+            after: reference(args['upstream-ref']) };
+    }
     const findings = compare(build(oldGame.entries, oldMod.entries, args['legacy-base']), build(game.entries, mod.entries),
-        oldMod.intents, mod.intents, args.definition);
+        args.definition, references);
     print(findings, args.all);
     return findings.some(row => !row.existing && row.level === 'ERROR') ? 1 : 0;
 }
