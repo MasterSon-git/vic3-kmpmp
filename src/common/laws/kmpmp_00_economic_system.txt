@@ -50,7 +50,7 @@ INJECT:law_command_economy = {
 		# Raise tax capacity while reducing dividends efficiency, throughput and bureaucracy (#398, #545).
 		country_government_dividends_efficiency_add = -0.05 # kmpmp: total = 0.35
 		state_tax_capacity_mult = 0.25
-		building_throughput_add = -0.25
+		building_throughput_add = -0.10 # Ease the global throughput penalty (#670).
 		country_bureaucracy_mult = -0.1
 	}
 }

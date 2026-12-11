@@ -323,7 +323,7 @@ Each value is the contribution of the enacted law in vanilla → KMPMP. Institut
 | Industry Banned | Agriculture Throughput +10% → +20%, Plantations Throughput +10% → +20%, Production Research Speed -25% → -10%, Technology Spread for Production -25% → -10%, Government Dividends Efficiency +30% → +50%, Education Access for Peasants -10% → 0%. |
 | Laissez-Faire | Loan interest rate -25% → +20%, Throughput 0% → +10%. |
 | Cooperative Ownership | Manufacturing Industries Throughput 0% → +10%, Mines Throughput 0% → +10%. |
-| Command Economy | Government Dividends Efficiency +40% → +35%, Taxation Capacity 0% → +25%, Throughput 0% → -25%,  Bureaucracy 0% → -10%. |
+| Command Economy | Government Dividends Efficiency +40% → +35%, Taxation Capacity 0% → +25%, Throughput 0% → -10%,  Bureaucracy 0% → -10%. |
 | Private Schools | Per institution level — Education Access (Wealth-based) +0.5% → +0.8%, Assimilation 0% → +10%. |
 | Monarchy | Political Strength of  Aristocrats +25% → +15%, Armed Forces Political Strength 0% → +10%. |
 | Presidential Republic | Legitimacy from including the Head of State In Government +10 → +15, Legitimacy penalty from Ideological Incompatibility +20% → +15%,  Authority +100 → +150, Migration Attraction 0% → +5%. |
