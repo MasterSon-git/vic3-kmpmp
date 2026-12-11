@@ -308,6 +308,19 @@ REPLACE:pm_assembly_lines_building_automotive_industry = {
 	# required_input_goods = electricity
 }
 
+# Reduce Steamer supply and ordinary inputs together so shipyards retain their naval role (#662).
+INJECT:pm_metal_shipbuilding = {
+	building_modifiers = {
+		workforce_scaled = {
+			goods_input_steel_add = -6 # kmpmp: total = 24
+			goods_input_coal_add = -2 # kmpmp: total = 8
+			goods_input_engines_add = -2 # kmpmp: total = 8
+			goods_output_steamers_add = -13 # kmpmp: total = 52
+		}
+	}
+}
+
+# kmpmp: Apply the same Steamer and input reduction to Arc-Welding Shipbuilding (#662).
 REPLACE:pm_arc_welding_shipbuilding = {
 	texture = "gfx/interface/icons/production_method_icons/arc_welded_steam_ships.dds"
 	
@@ -330,12 +343,12 @@ REPLACE:pm_arc_welding_shipbuilding = {
 	building_modifiers = {
 		workforce_scaled = {
 			# input goods
-			goods_input_steel_add = 30
-			goods_input_electricity_add = 30
-			goods_input_engines_add = 10
+			goods_input_steel_add = 24 # kmpmp: vanilla = 30
+			goods_input_electricity_add = 24 # kmpmp: vanilla = 30
+			goods_input_engines_add = 8 # kmpmp: vanilla = 10
 			
 			# output goods
-			goods_output_steamers_add = 80
+			goods_output_steamers_add = 64 # kmpmp: vanilla = 80
 		}
 
 		level_scaled = {
