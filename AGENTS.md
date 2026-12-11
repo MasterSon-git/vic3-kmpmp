@@ -45,9 +45,9 @@ policy. These safeguards apply to automated work:
 - Run the [effective-modifier validator](docs/DEVELOPMENT.md#effective-modifier-validation)
   for changes to modifier contributions, injected character trait weights,
   entry-mode conversions and vanilla updates.
-  Investigate every new or changed `ERROR` and `REVIEW`. Correct the cause or
-  document in the PR why the result is acceptable. Exit code 0 can still leave
-  `REVIEW` findings open. Unchanged, pre-existing findings do not block independent work.
+  Investigate every new or changed `ERROR`, `REVIEW` and `DOC_MISMATCH`.
+  Correct the cause or document in the PR why the result is acceptable.
+  Exit code 0 can still leave `REVIEW` or `DOC_MISMATCH` findings open. Unchanged, pre-existing findings do not block independent work.
 - **Country documentation is part of implementation.** Before completing any
   change (including a Vanilla compatibility update) that affects player-facing
   content described in `docs/COUNTRY_CHANGES_BY_COUNTRY.md` or
