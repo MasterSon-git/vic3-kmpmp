@@ -1,10 +1,17 @@
 ﻿# vtm - remove negative state_construction_mult modifiers
-# The additive offsets reproduce the construction-penalty removals from Victoria Tweaks Mod.
+# Victoria Tweaks Mod uses the shared Difficult Terrain traits for construction penalties.
+# kmpmp: The mountain replacements omit Vanilla 1.15.3's Dynamite bonus. Dynamite already
+# removes the shared terrain penalties. Offset the other traits' static penalties by injection.
 
 # british_isles
-INJECT:state_trait_scottish_highlands = {
+REPLACE:state_trait_scottish_highlands = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_infrastructure_mult = -0.1
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		building_group_bg_agriculture_throughput_add = -0.1
+		building_group_bg_ranching_throughput_add = 0.1
 	}
 }
 
@@ -15,9 +22,11 @@ INJECT:state_trait_northern_canadian_terrain = {
 	}
 }
 
-INJECT:state_trait_cascades = {
+REPLACE:state_trait_cascades = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 
@@ -39,27 +48,35 @@ INJECT:state_trait_floridian_wetlands = {
 	}
 }
 
-INJECT:state_trait_rocky_mountains = {
+REPLACE:state_trait_rocky_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.2 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.2
+		state_infrastructure_mult = -0.2
 	}
 }
 
-INJECT:state_trait_sierra_madre_occidental = {
+REPLACE:state_trait_sierra_madre_occidental = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.10
 	}
 }
 
-INJECT:state_trait_sierra_madre_oriental = {
+REPLACE:state_trait_sierra_madre_oriental = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 
-INJECT:state_trait_central_american_cordilleras = {
+REPLACE:state_trait_central_american_cordilleras = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 
@@ -70,23 +87,31 @@ INJECT:state_trait_atacama_desert = {
 	}
 }
 
-INJECT:state_trait_andes = {
+REPLACE:state_trait_andes = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 
 # western_europe
-INJECT:state_trait_alps_mountains = {
+REPLACE:state_trait_alps_mountains = {
+    icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.15 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.15
+		state_infrastructure_mult = -0.15
 	}
 }
 
 # eastern_europe
-INJECT:state_trait_caucasus_mountains = {
+REPLACE:state_trait_caucasus_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.2 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.2
+		state_infrastructure_mult = -0.2
 	}
 }
 
@@ -103,28 +128,40 @@ INJECT:state_trait_sahara_desert = {
     }
 }
 
-INJECT:state_trait_atlas_mountains = {
+REPLACE:state_trait_atlas_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.15 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.15
+		state_infrastructure_mult = -0.15
 	}
 }
 
 # near_east
-INJECT:state_trait_zagros_mountains = {
+REPLACE:state_trait_zagros_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 
-INJECT:state_trait_alborz_mountains = {
+REPLACE:state_trait_alborz_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.2
 	}
 }
 
-INJECT:state_trait_baluchistan_mountains = {
+REPLACE:state_trait_baluchistan_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.2 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.2
+		state_infrastructure_mult = -0.2
 	}
 }
 
@@ -134,16 +171,22 @@ INJECT:state_trait_arabian_desert = {
     }
 }
 
-INJECT:state_trait_mount_lebanon = {
+REPLACE:state_trait_mount_lebanon = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
 	modifier = {
-		state_construction_mult = 0.05 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.05
+		state_infrastructure_mult = -0.05
+		building_silk_plantation_throughput_add = 0.15
 	}
 }
 
 # india
-INJECT:state_trait_himalayas_mountains = {
+REPLACE:state_trait_himalayas_mountains = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.25 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.25
+		state_infrastructure_mult = -0.25
 	}
 }
 
@@ -187,9 +230,12 @@ INJECT:state_trait_siberian_terrain = {
 }
 
 # oceania
-INJECT:state_trait_great_dividing_range = {
+REPLACE:state_trait_great_dividing_range = {
+	icon = "gfx/interface/icons/state_trait_icons/mountain.dds"
+
 	modifier = {
-		state_construction_mult = 0.1 # kmpmp: total = 0
+		state_construction_mult = 0 # kmpmp: vanilla = -0.1
+		state_infrastructure_mult = -0.1
 	}
 }
 

@@ -1,6 +1,6 @@
 # KMPMP changes by country
 
-This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.2. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
+This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.3. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
 
 ## How to read this guide
 
@@ -15,7 +15,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 ### Austria
 
 - **Start and balance:** Receives the 15-year Habsburg Legacy modifier (−15% radicals from political movements, +5 base legitimacy, +10% authority) and the medium-nation tier. The shared tier’s complete effects are in [country balance](COUNTRY_CONTENT.md#country-balance).
-- **Buildings and fleet:** Starts with 15 government administrations in Bohemia using horizontal drawer cabinets, two subsidized basic ports in Istria, and five added frigates.
+- **Buildings and fleet:** Starts with 15 government administrations in Bohemia using horizontal drawer cabinets, two subsidized basic ports in Istria, and five added frigates. Vanilla 1.15.3 raises Austria’s Naval Administration from two to four levels.
 - **Empire of the Three Crowns:** The entry requires Pan-Nationalism, full control of Croatia, Slovenia, Bosnia, Wallachia, Moldavia, and Dobrudja, plus one state in each Serbian region. Completion adds Serbian, Bosniak, Croat, and Romanian primary cultures, creates loyalists among them, and gives claims on unowned parts of Serbia, Kosovo, Montenegro, Volhynia, Kiev, and Cherson.
 - **Three Crowns presentation:** The flag and map color require Hungarian alongside the four cultures awarded by the journal. The name also requires a Habsburg monarchy and the script’s geographic exclusion. [Name, flag and color conditions](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities) The separate Kingdom of the Three Crowns modifier gives +2% birth rate, +5% authority, and +5% state construction efficiency.
 - **Interest Group trait:** Austrian Landowners receive Wiener Walzer: +15% prestige and +15% aristocrat investment-pool efficiency. Germany formed from Austria keeps this Landowner trait.
@@ -88,7 +88,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 
 - **Start and balance:** Receives the small-nation modifier. Seven days after the start, a player can opt into Japan’s bonuses. Accepting grants a 12-year modifier with +15 percentage points to law-enactment success, +15% law-enactment speed, +30% university throughput, +30,000 minting, and +2 Power Bloc mandate progress, plus a 50-year decaying modifier that gives +50% prestige. The Meiji success event sets the global completion flag. The next monthly check removes Japan’s small- and medium-nation modifiers. The medium tier requires a local completion flag with the global flag absent.
 - **Claims and later choice:** The opt-in adds claims on Korea and Shengjing and Formosa, and changes the Shogunate leader to the Jingoist ideology. Meiji schedules the opted-in follow-up seven days later. Japan chooses claims on Siam and Java or on Borneo and Dai Nam. A [decision](COUNTRY_CONTENT.md#player-facing-country-decisions) can reopen the choice.
-- **Meiji:** KMPMP changes the Meiji Restoration entry. For an opted-in Japan the follow-up adds Battotai and Banzai traits to the Armed Forces and, if completed before 1885, grants a 15-year modifier with +15% technology spread, −10% infamy generation, +15% infamy decay, +20% offense and defense, and +30% battle occupation.
+- **Meiji:** KMPMP changes the Meiji Restoration entry and carries over the 1.15.3 fix that makes the completion flag available to the Sonnō Jōi disband trigger even if the Edo system is already gone. For an opted-in Japan the follow-up adds Battotai and Banzai traits to the Armed Forces and, if completed before 1885, grants a 15-year modifier with +15% technology spread, −10% infamy generation, +15% infamy decay, +20% offense and defense, and +30% battle occupation.
 - **Other Interest Group traits:** Japan’s Shinto Devout receive Secular Shrine Theory, whose conversion bonus rises from +15% to +20% and which gains +2.5% birth rate. Industrialists receive Zaibatsu Cooperation: manufacturing-building tax changes from +10% to 0%, with +10% tax dividends, +5% construction, and +5% authority. The Japan-only Meiji traits are described above.
 - **Question of Honor:** From 1860, Japan receives “Grow some Balls” while it is a junior in a customs union. While active, it adds 10% tax waste, raises radicalism growth by 10% and lowers loyalist growth by 10% under every discrimination level, lowers legitimacy by 15, and reduces Interest Group approval by 2. The modifier is removed once Japan is no longer a junior.
 - **Buildings:** Adds ports, shipyards, mines, plantations, government administrations, paper mills, a construction sector, logging camps, fishing wharves, and universities across Hokkaido, Tohoku, Kanto, Tokai, Kansai, Chugoku, and Shikoku. The [starting-building table](COUNTRY_CONTENT.md#added-starting-buildings) names each building, level, and selected production method.
@@ -155,7 +155,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 - **Diplomacy:** The Great Britain–Portugal Quadruple Alliance changes from 10 years to 1 year. The French and Spanish Quadruple Alliance treaties with Portugal are removed. Portugal starts with a five-year truce with Spain and a seven-year truce with Brazil.
 - **National content.** Portugal can start Reino Unido and claim Minas Gerais, Rio de Janeiro and Bahia. A player-controlled Portugal can also receive a truce from Spain’s postwar rebuild choice. [Union and Spanish entries](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Iberia formation.** Nationalism and 90% of the culture homelands are required. Iberian subjects may also have to be below 75 liberty desire. Winning Reino Unido blocks that country’s Iberia route. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Cape Verde and Alentejo have changed resource values. Portuguese and Mozambique-headquartered companies are listed in the company index and full prosperity table.
+- **Regions and companies:** Cape Verde has 6 arable land and inherits 1.15.3 banana cultivation. Alentejo has changed resource values. Portuguese and Mozambique-headquartered companies are listed in the company index and full prosperity table.
 
 ### Prussia and the German states
 
@@ -437,6 +437,8 @@ The following named companies have no fixed headquarters preference. Their found
 Bunge & Born, Centro Vitivinícola Nacional, Compagnie du Congo, Căile Ferate Române, Egyptian State Railways, El Águila, Great Western Railway, Imperial Dye Corporation of Persia, Imperial Ethiopian Railway Company, John Holt and Company, Klabin Irmãos & Cia., Nederlandse Petroleum Maatschappij, Ottoman Consumer Company, Preußische Staatseisenbahnen, Russian-American Company, San Miguel, Standard Oil, Sunhwaguk, United Construction Conglomerate.
 
 ## Shared changes that apply to countries
+
+Native formations keep the former country’s primary cultures alongside the destination tag’s cultures in 1.15.3. Those cultures can count for homeland rewards. KMPMP retains its ten-year base incorporation time for unrelated homelands and applies the same cap when the only match is a shared tradition or trait group. [Formation and claims](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Incorporation](COUNTRY_CONTENT.md#incorporation)
 
 These systems are described once in the complete reference because they are not exclusive to a single country:
 

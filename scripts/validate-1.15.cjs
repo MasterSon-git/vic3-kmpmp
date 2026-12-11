@@ -41,9 +41,9 @@ function check(name, action) {
     }
 }
 assert(fs.existsSync(path.join(game, 'common')), `Game directory does not exist: ${game}`);
-check('all variants target 1.15.2', () => {
+check('all variants target 1.15.3', () => {
     for (const name of ['metadata_kmpmp', 'metadata_kmpmp_test', 'metadata_kspmp']) {
-        assert.equal(JSON.parse(read(path.join(root, 'src/.metadata', name + '.json'))).supported_game_version, '1.15.2');
+        assert.equal(JSON.parse(read(path.join(root, 'src/.metadata', name + '.json'))).supported_game_version, '1.15.3');
     }
 });
 const scriptFiles = ['src', 'src_test'].flatMap(variant => ['common', 'events', 'map_data'].flatMap(directory =>
@@ -54,7 +54,7 @@ check(`script structure (${scriptFiles.length} files)`, () => {
     }
 });
 check('no active removed 1.15 script identifiers', () => {
-    const removed = /\b(?:add_war_exhaustion|additional_war_exhaustion|has_war_exhaustion|enemy_contested_wargoals|war_exhaustion_from_acceptance_of_dead|country_war_exhaustion_casualties_mult|WAR_EXHAUSTION_KIA_FACTOR|STATE_KAUNAS|STATE_TARTARIA|STATE_GALICH|ideology_social_democrat|on_journal_entry_completed|on_journal_entry_failed)\b/;
+    const removed = /\b(?:add_war_exhaustion|additional_war_exhaustion|has_war_exhaustion|enemy_contested_wargoals|war_exhaustion_from_acceptance_of_dead|country_war_exhaustion_casualties_mult|WAR_EXHAUSTION_KIA_FACTOR|INTEREST_CAPITAL_NEIGHBOR_TARGET_INVOLVEMENT|STATE_KAUNAS|STATE_TARTARIA|STATE_GALICH|ideology_social_democrat|on_journal_entry_completed|on_journal_entry_failed)\b/;
     for (const file of scriptFiles) for (const token of tokens(read(file))) {
         assert(!removed.test(token.value), `${file}: ${token.value}`);
     }
