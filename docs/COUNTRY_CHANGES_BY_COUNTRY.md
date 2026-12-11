@@ -73,6 +73,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 - **Buildings:** Adds 3 government administrations in Languedoc using vertical filing cabinets.
 - **Diplomacy:** Removes the France–Spain and France–Portugal Quadruple Alliance treaties and France’s guarantee of Belgium. Adds a 12-month truce with Sardinia-Piedmont and a 24-month truce with Spain.
 - **Algeria and natural borders.** French Algerian events use Misri in the merged-culture checks. Completing Natural Borders offers a defense, birth-rate and legitimacy bonus tied to the Rhine, a loyalist and influence reward, or five primary cultures including Alemannic. [Event choices](COUNTRY_CONTENT.md#player-facing-country-events)
+- **Humiliated by the Germans:** France gets the recovery journal when a country with North German or South German primary culture owns part of Alsace-Lorraine. [Journal outcomes](COUNTRY_CONTENT.md#complete-national-journal-entry-inventory)
 - **Interest Group trait:** French Armed Forces receive Élan Vital: the existing +15% army offense now also gives +5% army defense. The same assignment follows any country with French as a primary culture.
 - **Regions and companies:** Changes resources in Auvergne-Limousin, Burgundy, Lorraine, and Normandy, plus French-held slices of the West Indies; its Caribbean states gain the Caribbean Sea trait. French and Algerian-headquartered firms are in the [company index](#named-companies-by-1836-headquarters) and full table.
 
