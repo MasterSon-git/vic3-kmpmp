@@ -73,6 +73,10 @@ ase_check_trigger_for_any_market_goods = {
         $trigger$ = {
             goods = lead
         }
+        # kmpmp: Stockpile copper using the existing lead settings (#658).
+        $trigger$ = {
+            goods = copper
+        }
         $trigger$ = {
             goods = liquor
         }
@@ -220,6 +224,10 @@ ase_check_trigger_for_all_market_goods = {
     }
     $trigger$ = {
         goods = lead
+    }
+    # kmpmp: Stockpile copper using the existing lead settings (#658).
+    $trigger$ = {
+        goods = copper
     }
     $trigger$ = {
         goods = liquor

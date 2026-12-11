@@ -23,6 +23,7 @@ ase_stockpile_goods_priority_hardwood = 6
 ase_stockpile_goods_priority_iron = 9
 ase_stockpile_goods_priority_ironclads = 11
 ase_stockpile_goods_priority_lead = 8
+ase_stockpile_goods_priority_copper = 8 # kmpmp: Stockpile copper using the existing lead settings (#658).
 ase_stockpile_goods_priority_liquor = 3
 ase_stockpile_goods_priority_luxury_clothes = 1
 ase_stockpile_goods_priority_luxury_furniture = 1
@@ -82,6 +83,7 @@ ase_stockpile_goods_reserve_max_factor_hardwood = 1
 ase_stockpile_goods_reserve_max_factor_iron = 1
 ase_stockpile_goods_reserve_max_factor_ironclads = 1
 ase_stockpile_goods_reserve_max_factor_lead = 1
+ase_stockpile_goods_reserve_max_factor_copper = 1 # kmpmp: Stockpile copper using the existing lead settings (#658).
 ase_stockpile_goods_reserve_max_factor_liquor = 1
 ase_stockpile_goods_reserve_max_factor_luxury_clothes = 1
 ase_stockpile_goods_reserve_max_factor_luxury_furniture = 1
@@ -1398,6 +1400,61 @@ ase_stockpile_market_volume_average_lead = {
         multiply = ase_stockpile_reserve_target_sell_factor
         add = {
             value = market.mg:lead.market_goods_buy_orders
+            multiply = ase_stockpile_reserve_target_buy_factor
+        }
+    }
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_market_volume_records_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_market_volume_copper
+        }
+        value = var:ase_stockpile_market_volume_copper
+        if = {
+            limit = {
+                var:ase_stockpile_market_volume_copper >= 0.10
+            }
+            modulo = {
+                value = var:ase_stockpile_market_volume_copper
+                multiply = 10
+                floor = yes
+                divide = 10
+            }
+        }
+        multiply = 100
+        add = 1
+    }
+    else = {
+        value = 0
+    }
+}
+
+ase_stockpile_market_volume_average_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_market_volume_copper
+        }
+        value = var:ase_stockpile_market_volume_copper
+        if = {
+            limit = {
+                has_local_variable = ase_stockpile_market_volume_records
+            }
+            divide = local_var:ase_stockpile_market_volume_records
+        }
+        else = {
+            divide = ase_stockpile_market_volume_records_copper
+        }
+        multiply = 10
+        round = yes
+        divide = 10
+    }
+    else = {
+        value = market.mg:copper.market_goods_sell_orders
+        multiply = ase_stockpile_reserve_target_sell_factor
+        add = {
+            value = market.mg:copper.market_goods_buy_orders
             multiply = ase_stockpile_reserve_target_buy_factor
         }
     }
@@ -3790,6 +3847,53 @@ ase_stockpile_country_price_target_spending_lead = {
                 has_variable = ase_stockpile_country_price_target_spending_lead
             }
             value = var:ase_stockpile_country_price_target_spending_lead
+        }
+        else = {
+            value = ase_stockpile_price_target_spending_default
+        }
+    }
+    else = {
+        value = 0.15
+    }
+
+    min = ase_stockpile_country_price_target_spending_min
+    max = ase_stockpile_country_price_target_spending_max
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_country_price_target_saving_copper = {
+    if = {
+        limit = {
+            is_player = yes
+        }
+        if = {
+            limit = {
+                has_variable = ase_stockpile_country_price_target_saving_copper
+            }
+            value = var:ase_stockpile_country_price_target_saving_copper
+        }
+        else = {
+            value = ase_stockpile_price_target_saving_default
+        }
+    }
+    else = {
+        value = -0.2
+    }
+
+    min = ase_stockpile_country_price_target_saving_min
+    max = ase_stockpile_country_price_target_saving_max
+}
+
+ase_stockpile_country_price_target_spending_copper = {
+    if = {
+        limit = {
+            is_player = yes
+        }
+        if = {
+            limit = {
+                has_variable = ase_stockpile_country_price_target_spending_copper
+            }
+            value = var:ase_stockpile_country_price_target_spending_copper
         }
         else = {
             value = ase_stockpile_price_target_spending_default
@@ -6222,6 +6326,60 @@ ase_stockpile_market_reserve_limit_lead = {
     min = 20
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_market_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_market_reserve_copper
+        }
+        value = var:ase_stockpile_market_reserve_copper
+    }
+    else_if = {
+        limit = {
+            this = market.owner
+        }
+        value = ase_stockpile_country_reserve_copper
+    }
+    else = {
+        value = 0
+    }
+}
+
+ase_stockpile_market_reserve_target_copper = {
+    value = ase_stockpile_market_volume_average_copper
+    divide = 10
+    multiply = ase_stockpile_country_reserve_weeks_target_copper
+}
+
+ase_stockpile_market_to_max_reserve_copper = {
+    if = {
+        limit = {
+            ase_stockpile_market_reserve_copper = 0
+        }
+        value = 0
+    }
+    else_if = {
+        limit = {
+            ase_stockpile_market_reserve_target_copper = 0
+        }
+        value = 1
+    }
+    else = {
+        value = ase_stockpile_market_reserve_copper
+        divide = ase_stockpile_market_reserve_target_copper
+        min = 0
+    }
+}
+
+ase_stockpile_market_reserve_limit_copper = {
+    value = ase_stockpile_market_volume_average_copper
+    divide = 10
+    multiply = 52
+    multiply = ase_stockpile_country_reserve_weeks_max_factor_copper
+    multiply = 2.00
+    min = 20
+}
+
 ase_stockpile_market_reserve_liquor = {
     if = {
         limit = {
@@ -7926,6 +8084,25 @@ ase_stockpile_market_transfer_lead = {
     }
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_market_transfer_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_market_transfer_copper
+        }
+        value = var:ase_stockpile_market_transfer_copper
+    }
+    else_if = {
+        limit = {
+            this = market.owner
+        }
+        value = ase_stockpile_country_transfer_copper
+    }
+    else = {
+        value = 0
+    }
+}
+
 ase_stockpile_market_transfer_liquor = {
     if = {
         limit = {
@@ -9030,6 +9207,35 @@ ase_stockpile_country_to_market_reserve_lead = {
     }
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_country_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_country_reserve_copper
+        }
+        value = var:ase_stockpile_country_reserve_copper
+    }
+    else = {
+        value = 0
+    }
+}
+
+ase_stockpile_country_to_market_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_country_reserve_copper
+            market.owner.ase_stockpile_market_reserve_copper > 0
+        }
+        value = var:ase_stockpile_country_reserve_copper
+        divide = market.owner.ase_stockpile_market_reserve_copper
+        min = 0
+        max = 1
+    }
+    else = {
+        value = 0
+    }
+}
+
 ase_stockpile_country_reserve_liquor = {
     if = {
         limit = {
@@ -9984,6 +10190,19 @@ ase_stockpile_country_transfer_lead = {
             has_variable = ase_stockpile_country_transfer_lead
         }
         value = var:ase_stockpile_country_transfer_lead
+    }
+    else = {
+        value = 0
+    }
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_country_transfer_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_country_transfer_copper
+        }
+        value = var:ase_stockpile_country_transfer_copper
     }
     else = {
         value = 0
@@ -11326,6 +11545,51 @@ ase_stockpile_state_to_market_reserve_lead = {
         }
         value = var:ase_stockpile_state_reserve_lead
         divide = owner.market.owner.ase_stockpile_market_reserve_lead
+        min = 0
+        max = 1
+    }
+    else = {
+        value = 0
+    }
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_state_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_state_reserve_copper
+        }
+        value = var:ase_stockpile_state_reserve_copper
+    }
+    else = {
+        value = 0
+    }
+}
+
+ase_stockpile_state_to_country_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_state_reserve_copper
+            owner.ase_stockpile_country_reserve_copper > 0
+        }
+        value = var:ase_stockpile_state_reserve_copper
+        divide =  owner.ase_stockpile_country_reserve_copper
+        min = 0
+        max = 1
+    }
+    else = {
+        value = 0
+    }
+}
+
+ase_stockpile_state_to_market_reserve_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_state_reserve_copper
+            owner.market.owner.ase_stockpile_market_reserve_copper > 0
+        }
+        value = var:ase_stockpile_state_reserve_copper
+        divide = owner.market.owner.ase_stockpile_market_reserve_copper
         min = 0
         max = 1
     }
@@ -12678,6 +12942,19 @@ ase_stockpile_state_transfer_lead = {
     }
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_state_transfer_copper = {
+    if = {
+        limit = {
+            has_variable = ase_stockpile_state_transfer_copper
+        }
+        value = var:ase_stockpile_state_transfer_copper
+    }
+    else = {
+        value = 0
+    }
+}
+
 ase_stockpile_state_transfer_liquor = {
     if = {
         limit = {
@@ -13317,6 +13594,22 @@ ase_will_country_stockpile_lead = {
             ase_is_country_allowed_to_stockpile = yes
             ase_should_country_stockpile_goods = {
                 goods = lead
+            }
+        }
+        value = 1
+    }
+    else = {
+        value = 0
+    }
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_will_country_stockpile_copper = {
+    if = {
+        limit = {
+            ase_is_country_allowed_to_stockpile = yes
+            ase_should_country_stockpile_goods = {
+                goods = copper
             }
         }
         value = 1
@@ -14971,6 +15264,61 @@ ase_stockpile_country_reserve_weeks_max_factor_lead = {
     }
     else = {
         value = ase_stockpile_goods_reserve_max_factor_lead
+        multiply = ase_stockpile_goods_reserve_weeks_max_factor
+
+        multiply = 4
+        round = yes
+        divide = 4
+
+        min = 0.25
+        max = 2.00
+    }
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_country_reserve_weeks_target_copper = {
+    value = 52
+    multiply = ase_stockpile_country_reserve_weeks_target_factor_copper
+}
+
+ase_stockpile_country_reserve_weeks_target_factor_copper = {
+    if = {
+        limit = {
+            is_player = yes
+        }
+        if = {
+            limit = {
+                has_variable = ase_stockpile_country_reserve_weeks_target_factor_copper
+            }
+            value = var:ase_stockpile_country_reserve_weeks_target_factor_copper
+        }
+        else = {
+            value = ase_stockpile_goods_reserve_max_factor_copper
+            multiply = ase_stockpile_reserve_weeks_target_factor_default
+        }
+    }
+    else = {
+        value = 0.5
+        multiply = ase_stockpile_goods_reserve_weeks_max_factor
+    }
+
+    multiply = 4
+    round = yes
+    divide = 4
+
+    min = 0.25
+    max = ase_stockpile_country_reserve_weeks_max_factor_copper
+}
+
+ase_stockpile_country_reserve_weeks_max_factor_copper = {
+    if = {
+        limit = {
+            ase_stockpile_goods_reserve_max_factor_copper = 1
+        }
+        value = ase_stockpile_goods_reserve_weeks_max_factor
+    }
+    else = {
+        value = ase_stockpile_goods_reserve_max_factor_copper
         multiply = ase_stockpile_goods_reserve_weeks_max_factor
 
         multiply = 4

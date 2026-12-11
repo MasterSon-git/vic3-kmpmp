@@ -47,7 +47,7 @@
 	# case 3: investment in foreign countries (manufacture, agro, resource, infrastructure)
 	trigger_if = {
 		limit = {
-			scope:investor_country = {
+			scope:investor_country ?= { # kmpmp: Keep the optional investor scope in the Addons replacement (56837aa).
 				has_variable = zw_var_no_foreign_private_investment_manufacture
 			}
 		}
@@ -104,7 +104,7 @@ REPLACE:zw_trigger_autonom_investment_agro = {
 	# case 3: investment in foreign countries (manufacture, agro, resource, infrastructure)
 	trigger_if = {
 		limit = {
-			scope:investor_country = {
+			scope:investor_country ?= { # kmpmp: Keep the optional investor scope in the Addons replacement (56837aa).
 				has_variable = zw_var_no_foreign_private_investment_agro
 			}
 		}
@@ -161,7 +161,7 @@ REPLACE:zw_trigger_autonom_investment_resource = {
 	# case 3: investment in foreign countries (manufacture, agro, resource, infrastructure)
 	trigger_if = {
 		limit = {
-			scope:investor_country = {
+			scope:investor_country ?= { # kmpmp: Keep the optional investor scope in the Addons replacement (56837aa).
 				has_variable = zw_var_no_foreign_private_investment_resource
 			}
 		}
@@ -218,7 +218,7 @@ REPLACE:zw_trigger_autonom_investment_infrastructure = {
 	# case 3: investment in foreign countries (manufacture, agro, resource, infrastructure)
 	trigger_if = {
 		limit = { 
-			scope:investor_country = {
+			scope:investor_country ?= { # kmpmp: Keep the optional investor scope in the Addons replacement (56837aa).
 				has_variable = zw_var_no_foreign_private_investment_infrastructure
 			}
 		}
@@ -275,7 +275,7 @@ REPLACE:zw_trigger_autonom_investment_infrastructure_railway = {
 	# case 3: investment in foreign countries (manufacture, agro, resource, infrastructure)
 	trigger_if = {
 		limit = {
-			scope:investor_country = {
+			scope:investor_country ?= { # kmpmp: Keep the optional investor scope in the Addons replacement (56837aa).
 				has_variable = zw_var_no_foreign_private_investment_infrastructure
 			}
 		}

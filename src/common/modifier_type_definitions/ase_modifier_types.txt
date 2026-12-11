@@ -255,6 +255,16 @@ REPLACE_OR_CREATE:goods_input_lead_mult = {
 	}
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+REPLACE_OR_CREATE:goods_input_copper_mult = {
+    decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
 REPLACE_OR_CREATE:goods_input_liquor_mult = {
     decimals=0
 	color=bad
@@ -553,6 +563,16 @@ REPLACE_OR_CREATE:goods_output_iron_mult = {
 }
 
 REPLACE_OR_CREATE:goods_output_lead_mult = {
+    decimals=1
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+REPLACE_OR_CREATE:goods_output_copper_mult = {
     decimals=1
 	color=good
 	percent=yes

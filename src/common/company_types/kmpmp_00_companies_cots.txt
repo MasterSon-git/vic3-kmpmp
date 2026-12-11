@@ -240,7 +240,7 @@ REPLACE:company_argentinian_wine = {
 	}
 
 	possible = {
-		has_technology_researched = mutual_funds # kmpmp: vanilla = central_planning
+		has_technology_researched = mutual_funds # kmpmp: vanilla = joint_stock_companies
 		any_scope_state = {
 			region = sr:region_la_plata
 			is_incorporated = yes
@@ -258,7 +258,7 @@ REPLACE:company_argentinian_wine = {
 	}
 
 	ai_will_do = {
-		has_technology_researched = central_planning
+		has_technology_researched = joint_stock_companies
 		any_scope_state = {
 			region = sr:region_la_plata
 			is_incorporated = yes

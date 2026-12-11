@@ -14351,6 +14351,605 @@ ase_stockpile_state_reset_priority_and_direction_lead = {
     }
 }
 
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_country_change_direction_to_both_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_change_direction_specific_to_both = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_country_change_direction_specific_to_both_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_change_direction_to_saving_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_change_direction_specific_to_saving = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_country_change_direction_specific_to_saving_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_change_direction_to_spending_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_change_direction_specific_to_spending = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_country_change_direction_specific_to_spending_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_change_direction_to_none_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_change_direction_specific_to_none = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_country_change_direction_specific_to_none_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_saving_decrease_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_saving_decrease = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_saving_decrease_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_saving_increase_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_saving_increase = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_saving_increase_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_spending_decrease_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_spending_decrease = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_spending_decrease_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_spending_increase_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_spending_increase = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_spending_increase_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_reserve_weeks_target_decrease_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_reserve_weeks_target_decrease = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_reserve_weeks_target_decrease_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_reserve_weeks_target_increase_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_reserve_weeks_target_increase = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_reserve_weeks_target_increase_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_create_list_of_states_in_market_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_create_list_of_states_in_market = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_clear_list_of_states_in_market_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_clear_list_of_states_in_market = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_create_list_of_states_in_country_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_create_list_of_states_in_country = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_clear_list_of_states_in_country_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_clear_list_of_states_in_country = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_create_list_of_countries_in_market_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_create_list_of_countries_in_market = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_clear_list_of_countries_in_market_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_clear_list_of_countries_in_market = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        always = yes
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_toggle_is_prioritized_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_toggle_is_prioritized_specific = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_state_toggle_is_prioritized_specific_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        ase_stockpile_state_toggle_is_prioritized_specific_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_reserve_weeks_target_reset_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_country_reserve_weeks_target_reset_specific = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_reserve_weeks_target_reset_specific_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_saving_reset_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_saving_reset_specific = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_saving_reset_specific_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_country_price_target_spending_reset_copper = {
+    scope = country
+
+    effect = {
+        ase_stockpile_country_price_target_spending_reset_specific = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_country_price_target_spending_reset_specific_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_change_direction_to_both_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_change_direction_specific_to_both = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_state_change_direction_specific_to_both_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        ase_stockpile_state_change_direction_specific_to_both_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_change_direction_to_saving_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_change_direction_specific_to_saving = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_state_change_direction_specific_to_saving_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        ase_stockpile_state_change_direction_specific_to_saving_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_change_direction_to_spending_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_change_direction_specific_to_spending = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_state_change_direction_specific_to_spending_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        ase_stockpile_state_change_direction_specific_to_spending_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_change_direction_to_none_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_change_direction_specific_to_none = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        ase_stockpile_state_change_direction_specific_to_none_is_shown = {
+            goods = copper
+        }
+    }
+
+    is_valid = {
+        ase_stockpile_state_change_direction_specific_to_none_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
+ase_stockpile_state_reset_priority_and_direction_copper = {
+    scope = state
+
+    effect = {
+        ase_stockpile_state_reset_priority_and_direction_specific = {
+            goods = copper
+        }
+    }
+
+    is_shown = {
+        always = yes
+    }
+
+    is_valid = {
+        ase_stockpile_state_reset_priority_and_direction_specific_is_valid = {
+            goods = copper
+        }
+    }
+
+    ai_is_valid = {
+        always = no
+    }
+}
+
 ase_stockpile_country_change_direction_to_both_liquor = {
     scope = country
 

@@ -64,6 +64,7 @@ INJECT:company_bunge_born = {
 REPLACE:company_la_rosada = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/paraguay_la_rosada.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
+	category = bureaucrat_owned
 
 	flavored_company = yes
 

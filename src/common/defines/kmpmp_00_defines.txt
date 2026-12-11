@@ -40,6 +40,9 @@ NMilitary = {
 }
 
 NCountry = {
+	# kmpmp: Keep cultural matches within the ten-year unrelated-homeland time (#173).
+	INCORPORATION_TIME_SAME_TRAIT_GROUP = 10 # kmpmp: vanilla = 15
+	INCORPORATION_TIME_SAME_TRADITION = 10 # kmpmp: vanilla = 15
 	INCORPORATION_TIME_NO_MATCH = 10 # kmpmp: vanilla = 25 # Years if the state's Homeland cultures have nothing in common with the country's primary cultures
 }
 

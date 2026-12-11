@@ -1,6 +1,6 @@
 # KMPMP changes by country
 
-This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.2. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
+This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.3. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
 
 ## How to read this guide
 
@@ -155,7 +155,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 - **Diplomacy:** The Great Britain–Portugal Quadruple Alliance changes from 10 years to 1 year. The French and Spanish Quadruple Alliance treaties with Portugal are removed. Portugal starts with a five-year truce with Spain and a seven-year truce with Brazil.
 - **National content.** Portugal can start Reino Unido and claim Minas Gerais, Rio de Janeiro and Bahia. A player-controlled Portugal can also receive a truce from Spain’s postwar rebuild choice. [Union and Spanish entries](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Iberia formation.** Nationalism and 90% of the culture homelands are required. Iberian subjects may also have to be below 75 liberty desire. Winning Reino Unido blocks that country’s Iberia route. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Cape Verde and Alentejo have changed resource values. Portuguese and Mozambique-headquartered companies are listed in the company index and full prosperity table.
+- **Regions and companies:** Cape Verde has 6 arable land, up from 4 in Vanilla. Alentejo has changed resource values. Portuguese and Mozambique-headquartered companies are listed in the company index and full prosperity table.
 
 ### Prussia and the German states
 
@@ -447,5 +447,7 @@ These systems are described once in the complete reference because they are not 
 - **Companies:** the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects) names each affected company, its allowed buildings, and its bonus while prosperous. The bonus belongs to the country that owns the company at that point in the campaign.
 - **Diplomacy:** KMPMP revises shared diplomatic actions, subject actions, treaty articles, and diplomatic plays. The exact differences are in the [country-to-country diplomatic action table](COUNTRY_CONTENT.md#country-to-country-diplomatic-actions) and [historical diplomacy table](COUNTRY_CONTENT.md#historical-diplomacy-differences).
 - **Technology, buildings, and production:** shared additions and replacements are listed in [shared technology, building, and production-method changes](COUNTRY_CONTENT.md#shared-technology-building-and-production-method-changes).
+- **Incorporation:** KMPMP uses a ten-year base for unrelated homelands and for shared-tradition or shared-trait-group matches. [Incorporation](COUNTRY_CONTENT.md#incorporation)
+- **Private construction:** the resource filters and Mines toggle cover copper mines. The reset clears their ban alongside other building restrictions. [Private construction controls](COUNTRY_CONTENT.md#private-construction-controls)
 - **Other dynamic country systems:** culture integration, country formation checks, military shortages, war-end updates, and monthly updates are listed under [country systems that update during play](COUNTRY_CONTENT.md#country-systems-that-update-during-play).
 - **Global start effects:** a day-one event applies the selected game options to every country, all railways start subsidized, Central American states receive a one-time −100% adjustment to each pop’s radical share, Gotland starts unincorporated, and Kuban loses the Ukrainian homeland. Brazil’s player-only start event, Bolivia’s start adjustment, Persia’s territorial setup, and Egypt’s Ottoman claims are listed in the [additional start and diplomacy table](COUNTRY_CONTENT.md#additional-start-and-diplomacy-changes).

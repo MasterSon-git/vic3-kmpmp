@@ -259,9 +259,10 @@ formation.10 = {
 	option = {
 		name = formation.10.a
 		trigger = {
-			# kmpmp: Replace the Vanilla state-ownership checks with a Finland subject check.
+			# kmpmp: Use a Finland subject check. The immediate effect already adds Finnish on both routes.
 			# owns_entire_state_region = STATE_OSTROBOTHNIA
 			# owns_entire_state_region = STATE_UUSIMAA
+			# NOT = { country_has_primary_culture = cu:finnish }
 			exists = c:SCA # kmpmp
 			# kmpmp
 			c:FIN = {
