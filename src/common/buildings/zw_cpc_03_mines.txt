@@ -42,3 +42,12 @@ INJECT_OR_CREATE:building_gold_mine = {
 		}
 	}
 }
+
+INJECT_OR_CREATE:building_copper_mine = {
+
+	can_build_private = {
+		zw_trigger_autonom_investment_resource = {
+			building_1 = building_copper_mine
+		}
+	}
+}
