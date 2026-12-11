@@ -7,10 +7,9 @@ INJECT:company_standard_oil = {
 
 # United Fruit Company
 INJECT:company_united_fruit = {
-	# kmpmp
 	prosperity_modifier = {
 		country_infamy_decay_mult = 0.25 # kmpmp: total = 0
-		building_cotton_plantation_throughput_add = 0.1
+		building_cotton_plantation_throughput_add = 0.1 # kmpmp
 	}
 }
 

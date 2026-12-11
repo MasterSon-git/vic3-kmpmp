@@ -1,4 +1,5 @@
-﻿kmpmp_spain_a_mutually_beneficial_deal_decision = {
+﻿# kmpmp
+kmpmp_spain_a_mutually_beneficial_deal_decision = {
     is_shown = {
         exists = c:MEX
         OR = {

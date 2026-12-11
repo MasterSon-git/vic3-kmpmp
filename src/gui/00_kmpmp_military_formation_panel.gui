@@ -832,7 +832,7 @@ types military_formation_panel_types
 						datamodel = "[GetMobilizationOptionGroups]"
 						datamodel_wrap = 3
 						flipdirection = yes
-						parentanchor = hcenter
+						parentanchor = hcenter # kmpmp
 
 						item = {
 							flowcontainer = {
@@ -855,13 +855,11 @@ types military_formation_panel_types
 										widget = {
 											alpha = "[TransparentIfFalse(Or(MobilizationOption.IsActivatedForSelected,IsValid(MobilizationOption.ToggleForSelected)))]"
 											# size = { 50 50 }
-											# kmpmp
-											size = { 36 36 }
+											size = { 36 36 } # kmpmp
 
 											widget = {
 												# size = { 50 50 }
-												# kmpmp
-												size = { 36 36 }
+												size = { 36 36 } # kmpmp
 
 												# Activate
 												widget = {
@@ -922,8 +920,7 @@ types military_formation_panel_types
 
 											icon = {
 												# size = { 38 38 }
-												# kmpmp
-												size = { 24 24 }
+												size = { 24 24 } # kmpmp
 												texture = "[MobilizationOption.GetTexture]"
 												parentanchor = center
 											}

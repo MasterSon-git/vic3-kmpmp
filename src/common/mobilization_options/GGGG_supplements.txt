@@ -1,4 +1,5 @@
 ﻿# By request: tea & coffee supplements
+# kmpmp: Disable the GGGG tea supplement to free its slot in the mobilization panel.
 # GGGG_mo_tea = {
 # 	texture = "gfx/interface/icons/production_method_icons/GGGG_tea.dds"
 
@@ -22,6 +23,7 @@
 # 	group = supplements
 # }
 
+# kmpmp: Disable the GGGG coffee supplement to free its slot in the mobilization panel.
 # GGGG_mo_coffee = {
 # 	texture = "gfx/interface/icons/production_method_icons/GGGG_coffee.dds"
 

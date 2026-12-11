@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_regional_je
 
+# kmpmp
 kmpmp_ev_regional_je.1 = {
     type = country_event
     placement = ROOT

@@ -63,6 +63,7 @@ REPLACE:building_trade_center = {
 		}
 	}
 
+	# kmpmp: Carry the Vanilla trade center auto-expansion rule into the CPC override (#678).
 	should_auto_expand = {
 		default_auto_expand_rule = yes
 	}

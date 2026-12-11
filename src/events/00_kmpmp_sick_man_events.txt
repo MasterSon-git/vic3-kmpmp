@@ -81,7 +81,6 @@ sick_man.1 = {
 }
 
 # Success event
-# kmpmp: Use sick_man.4 in place of sick_man.2 for the Tanzimat success outcome.
 sick_man.2 = {
 	type = country_event
 	placement = root
@@ -266,6 +265,7 @@ sick_man.3 = {
 				make_independent = yes
 			}
 		}
+		# kmpmp: Preserve recognition when Tanzimat fails.
 		# set_country_type = unrecognized
 		ruler = {
 			kill_character = yes
@@ -362,7 +362,7 @@ sick_man.3 = {
 	}
 }
 
-# kmpmp: Use sick_man.4 in place of sick_man.2 for the Tanzimat success outcome.
+# kmpmp: Adapted from Vanilla sick_man.2 for the Tanzimat success outcome. Adds the KMPMP reform options.
 sick_man.4 = {
 	type = country_event
 	placement = root

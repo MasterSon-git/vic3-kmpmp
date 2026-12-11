@@ -20,9 +20,10 @@ REPLACE:SCA = {
 			country_has_primary_culture = cu:swedish
 			country_has_primary_culture = cu:danish
 			country_has_primary_culture = cu:norwegian
+			# kmpmp: Exclude Icelandic primary culture from the formation eligibility check.
 			# country_has_primary_culture = cu:icelandic
 		}
-		# kmpmp
+		# kmpmp: Require Zealand, the listed Finnish states, or Finland as a direct subject.
 		OR = {
 			owns_entire_state_region = STATE_ZEALAND
 

@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_reino_unido = {
+﻿# kmpmp: Add the Reino Unido route for unifying Iberia.
+REPLACE_OR_CREATE:je_reino_unido = {
 	activation_description = { always = yes }
 
 	icon = "gfx/interface/icons/event_icons/event_map.dds"
@@ -178,6 +179,7 @@
 	}
 }
 
+# kmpmp: Follow the shared Iberian setup in je_reino_unido. This entry handles the protectorate route (#81).
 REPLACE_OR_CREATE:je_reino_unido_protectorate = {
 	activation_description = { always = yes }
 

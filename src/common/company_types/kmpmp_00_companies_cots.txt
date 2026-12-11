@@ -1,13 +1,12 @@
 ﻿# Estaleiro Mauá
-# kmpmp
 INJECT:company_estaleiro_maua = {
 	extension_building_types = {
-		building_port
+		building_port # kmpmp
 	}
 
 	prosperity_modifier = {
-		building_iron_mine_throughput_add = 0.05
-		state_infrastructure_mult = 0.2
+		building_iron_mine_throughput_add = 0.05 # kmpmp
+		state_infrastructure_mult = 0.2 # kmpmp
 	}
 }
 
@@ -20,20 +19,24 @@ REPLACE:company_pernambuco_textiles = {
 
 	preferred_headquarters = { STATE_PERNAMBUCO }
 
-	# kmpmp: Exclude textile mill from the company’s core industries.
 	building_types = {
+		# kmpmp: begin
 		building_cotton_plantation
 		building_sugar_plantation
+		# kmpmp: end
+		# kmpmp: Exclude textile mill from the company’s core industries.
 		# building_textile_mill
 	}
 
-	# kmpmp: Exclude cotton plantation from the expansion list.
 	extension_building_types = {
+		# kmpmp: Exclude cotton plantation from the expansion list.
 		# building_cotton_plantation
-		building_textile_mill
+		building_textile_mill # kmpmp
 		building_livestock_ranch
+		# kmpmp: begin
 		building_dye_plantation
 		building_rubber_plantation
+		# kmpmp: end
 	}
 
 	#possible_prestige_goods = {
@@ -64,8 +67,8 @@ REPLACE:company_pernambuco_textiles = {
 		any_scope_state = {
 			state_region = s:STATE_PERNAMBUCO
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
-				# kmpmp
 				OR = {
 					is_building_type = building_sugar_plantation
 					is_building_type = building_cotton_plantation
@@ -87,14 +90,15 @@ REPLACE:company_pernambuco_textiles = {
 		}
 	}
 
-	# kmpmp
 	ai_construction_targets = {
+		# kmpmp
 		building_sugar_plantation = {
 			level = 5
 			state_trigger = {
 				state_region = s:STATE_PERNAMBUCO
 			}
 		}
+		# kmpmp
 		building_cotton_plantation = {
 			level = 5
 			state_trigger = {
@@ -131,8 +135,8 @@ REPLACE:company_estanifera_llallagua = {
 		building_copper_mine
 	}
 
-	# kmpmp: Exclude iron mine from the expansion list.
 	extension_building_types = {
+		# kmpmp: Exclude iron mine from the expansion list.
 		# building_iron_mine
 		building_sulfur_mine
 		building_glassworks # kmpmp
@@ -161,6 +165,7 @@ REPLACE:company_estanifera_llallagua = {
 		any_scope_state = {
 			state_region = s:STATE_POTOSI
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_lead_mine
 				level >= 5
@@ -205,13 +210,14 @@ REPLACE:company_argentinian_wine = {
 		building_vineyard
 	}
 
-	# kmpmp
 	extension_building_types = {
 		building_livestock_ranch
+		# kmpmp: begin
 		building_coffee_plantation
 		building_tea_plantation
 		building_tobacco_plantation
 		building_motor_industry
+		# kmpmp: end
 	}
 
 	# kmpmp
@@ -227,9 +233,9 @@ REPLACE:company_argentinian_wine = {
 		}
 	}
 
-	# kmpmp: Allow other countries in La Plata to establish the company.
 	potential = {
 		has_dlc_feature = rp1_content
+		# kmpmp: Allow other countries in La Plata to establish the company.
 		# c:ARG ?= this
 	}
 
@@ -276,18 +282,16 @@ REPLACE:company_argentinian_wine = {
 
 # Córdoba Central Railway
 INJECT:company_cordoba_railway = {
-	# kmpmp
 	prosperity_modifier = {
-		building_livestock_ranch_throughput_add = 0.05
-		building_motor_industry_throughput_add = 0.1
+		building_livestock_ranch_throughput_add = 0.05 # kmpmp
+		building_motor_industry_throughput_add = 0.1 # kmpmp
 	}
 }
 
 # Empresas Eléctricas Asociadas
 INJECT:company_eea = {
-	# kmpmp
 	prosperity_modifier = {
-		state_infrastructure_from_population_mult = 0.05
-		state_infrastructure_mult = 0.05
+		state_infrastructure_from_population_mult = 0.05 # kmpmp
+		state_infrastructure_mult = 0.05 # kmpmp
 	}
 }

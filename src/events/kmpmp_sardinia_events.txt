@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_ev_sardinia
 
 # annex Parma, Lucca, Modena
+# kmpmp
 kmpmp_ev_sardinia.1 = {
     type = country_event
 	hidden = yes

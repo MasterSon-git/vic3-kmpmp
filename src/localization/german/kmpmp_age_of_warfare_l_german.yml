@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  rule_kmpmp_age_of_warfare: "Zeitalter der Kriege"
 
  setting_kmpmp_age_of_warfare_none: "Deaktiviert"
@@ -12,3 +13,4 @@
 
  kmpmp_age_of_warfare_modifier: "Age of Warfare"
  kmpmp_age_of_warfare_modifier_rule_desc: "+ 60% [GetGoods('ammunition').GetTextIcon] [GetGoods('artillery').GetTextIcon] [GetGoods('small_arms').GetTextIcon] Durchsatz auf Kriegsindustrien\n- 30% $building_mobilization_cost_mult$\n- 15% [GetGoods('ammunition').GetTextIcon] [GetGoods('artillery').GetTextIcon] [GetGoods('small_arms').GetTextIcon] Warenzufuhr"
+ # kmpmp: end

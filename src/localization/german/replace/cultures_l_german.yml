@@ -1,24 +1,24 @@
 ﻿l_german:
- # kmpmp: Use the merged culture names.
- bambara: "West Afrikanisch"
- fang: "Zentral Afrikanisch"
- beja: "Ost Afrikanisch"
- chewa: "Süd Afrikanisch"
- misri: "Arabisch"
- persian: "Iranisch-Turanisch"
+ # Use the merged culture names.
+ bambara: "West Afrikanisch" # kmpmp
+ fang: "Zentral Afrikanisch" # kmpmp
+ beja: "Ost Afrikanisch" # kmpmp
+ chewa: "Süd Afrikanisch" # kmpmp
+ misri: "Arabisch" # kmpmp
+ persian: "Iranisch-Turanisch" # kmpmp
  # afro_american: ""
  # yankee: "Amerikanisch"
- mayan: "Mesoamerikanisch"
- comanche: "Nordamerikanische Ureinwohner"
+ mayan: "Mesoamerikanisch" # kmpmp
+ comanche: "Nordamerikanische Ureinwohner" # kmpmp
  # brazilian: "Südamerikanisch"
- amazonian: "Südamerikanisch Ureinwohner"
+ amazonian: "Südamerikanisch Ureinwohner" # kmpmp
  # tajik: "Zentral Asiaten"
- hazara: "Zentral Asiaten"
+ hazara: "Zentral Asiaten" # kmpmp
  # mongol: ""
- javan: "Indonesier"
+ javan: "Indonesier" # kmpmp
  # thai: ""
  # burmese: ""
- polynesian: "Ozeanische Eingeborene"
+ polynesian: "Ozeanische Eingeborene" # kmpmp
  # north_german: ""
  # dutch: ""
  # danish: ""
@@ -29,4 +29,4 @@
  # south_italian: ""
  # serb: "Jugoslaven"
  # hungarian: ""
- georgian: "Kaukasier"
+ georgian: "Kaukasier" # kmpmp

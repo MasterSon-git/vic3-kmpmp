@@ -1,19 +1,19 @@
 ﻿# Misr Spinning and Weaving Company
 INJECT:company_misr = {
-	# kmpmp
 	prosperity_modifier = {
+		# kmpmp: begin
 		country_loyalism_increases_full_acceptance_mult = 0.1
 		country_loyalism_increases_second_rate_citizen_mult = 0.1
 		country_loyalism_increases_open_prejudice_mult = 0.1
 		country_loyalism_increases_cultural_erasure_mult = 0.1
 		country_loyalism_increases_violent_hostility_mult = 0.1
+		# kmpmp: end
 
-		building_dye_plantation_throughput_add = 0.1
+		building_dye_plantation_throughput_add = 0.1 # kmpmp
 	}
 }
 
 # Egyptian National Railways
-# kmpmp: Allow the company outside Egypt when its establishment conditions are met.
 REPLACE:company_egyptian_rail = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/egyptian_rail.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_railways.dds"
@@ -24,19 +24,21 @@ REPLACE:company_egyptian_rail = {
 
 	building_types = {
 		building_railway
-		building_opium_plantation
+		building_opium_plantation # kmpmp
 	}
 
 	extension_building_types = {
 		building_motor_industry
 	}
 
+	# kmpmp: Allow the company outside Egypt when its establishment conditions are met.
 	#potential = {
 	#	country_has_primary_culture = cu:misri
 	#}
 
 	possible = {
 		has_technology_researched = corporate_charters
+		# kmpmp
 		any_primary_culture = {
 			has_culture_graphics = arabic
 		}
@@ -55,7 +57,7 @@ REPLACE:company_egyptian_rail = {
 		state_infrastructure_from_population_max_add = 20
 		state_trade_capacity_mult = 0.1
 		# market_land_trade_capacity_add = 150 # no longer supported - use state_trade_capacity_add ?
-		building_group_bg_plantations_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
 	}
 
 	ai_will_do = {

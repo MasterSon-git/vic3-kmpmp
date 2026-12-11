@@ -1,71 +1,64 @@
 ﻿INJECT:mobilization_option_basic_supplies = {
-	# kmpmp: total = 0.1 for each listed input multiplier.
 	upkeep_modifier_unscaled = {
-        goods_input_small_arms_mult = -0.4
-        goods_input_artillery_mult = -0.4
-		goods_input_ammunition_mult = -0.4
-        goods_input_oil_mult = -0.4
-        goods_input_radios_mult = -0.4
-        goods_input_tanks_mult = -0.4
+        goods_input_small_arms_mult = -0.4 # kmpmp: total = 0.1
+        goods_input_artillery_mult = -0.4 # kmpmp: total = 0.1
+		goods_input_ammunition_mult = -0.4 # kmpmp: total = 0.1
+        goods_input_oil_mult = -0.4 # kmpmp: total = 0.1
+        goods_input_radios_mult = -0.4 # kmpmp: total = 0.1
+        goods_input_tanks_mult = -0.4 # kmpmp: total = 0.1
 	}
 }
 
 INJECT:mobilization_option_extra_supplies = {
-	# kmpmp: total = 0.15 for each listed input multiplier.
 	upkeep_modifier_unscaled = {
-        goods_input_small_arms_mult = -0.1
-        goods_input_artillery_mult = -0.1
-		goods_input_ammunition_mult = -0.1
-        goods_input_oil_mult = -0.1
-        goods_input_radios_mult = -0.1
-        goods_input_tanks_mult = -0.1
+        goods_input_small_arms_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_artillery_mult = -0.1 # kmpmp: total = 0.15
+		goods_input_ammunition_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_oil_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_radios_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_tanks_mult = -0.1 # kmpmp: total = 0.15
 	}
 }
 
 INJECT:mobilization_option_luxurious_supplies = {
-	# kmpmp: total = 0.15 for each listed input multiplier.
 	upkeep_modifier_unscaled = {
-        goods_input_small_arms_mult = -0.1
-        goods_input_artillery_mult = -0.1
-		goods_input_ammunition_mult = -0.1
-        goods_input_oil_mult = -0.1
-        goods_input_radios_mult = -0.1
-        goods_input_tanks_mult = -0.1
+        goods_input_small_arms_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_artillery_mult = -0.1 # kmpmp: total = 0.15
+		goods_input_ammunition_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_oil_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_radios_mult = -0.1 # kmpmp: total = 0.15
+        goods_input_tanks_mult = -0.1 # kmpmp: total = 0.15
 	}	
 }
 
 INJECT:mobilization_option_chocolate = {
-	# kmpmp
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05
-		unit_recovery_rate_add = 0.05
+		unit_morale_damage_mult = 0.05 # kmpmp
+		unit_recovery_rate_add = 0.05 # kmpmp
 	}
 }
 
 INJECT:mobilization_option_tobacco = {
-	# kmpmp
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05
-		unit_morale_loss_mult = -0.05
+		unit_morale_damage_mult = 0.05 # kmpmp
+		unit_morale_loss_mult = -0.05 # kmpmp
 	}
 }
 
-# kmpmp
 INJECT:mobilization_option_liquor = {
 	upkeep_modifier = {
 		goods_input_liquor_add = 0.5 # kmpmp: total = 1. Restore the original KMPMP price for the supplement bonuses (#61).
 	}
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05
-		unit_recovery_rate_add = 0.05
+		unit_morale_damage_mult = 0.05 # kmpmp
+		unit_recovery_rate_add = 0.05 # kmpmp
 	}
 }
 
 INJECT:mobilization_option_opium = {
-	# kmpmp
 	unit_modifier = {
-		unit_morale_damage_mult = 0.05
-		unit_recovery_rate_add = 0.05
+		unit_morale_damage_mult = 0.05 # kmpmp
+		unit_recovery_rate_add = 0.05 # kmpmp
 	}
 }
 
@@ -168,10 +161,9 @@ REPLACE:mobilization_option_flamethrowers = {
 	unlocking_technologies = {
 		flamethrowers
 	}
-	# kmpmp
 	upkeep_modifier = {
 		goods_input_oil_add = 0.5 # kmpmp: vanilla = 1
-		goods_input_fertilizer_add = 1
+		goods_input_fertilizer_add = 1 # kmpmp
 	}
 	unit_modifier = {
 		unit_offense_add = 15

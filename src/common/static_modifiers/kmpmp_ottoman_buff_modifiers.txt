@@ -1,14 +1,17 @@
-﻿kmpmp_sick_man_of_europe_buff_1 = {
+﻿# kmpmp
+kmpmp_sick_man_of_europe_buff_1 = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_authority_add = 150
     state_decree_cost_mult = -0.1
 }
 
+# kmpmp
 kmpmp_sick_man_of_europe_buff_2 = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     unit_defense_mult = 0.2
 }
 
+# kmpmp
 kmpmp_sick_man_of_europe_restored_fame = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     # +5% OFF / DEF Army + Navy
@@ -31,6 +34,7 @@ kmpmp_sick_man_of_europe_restored_fame = {
 
 # same buffs as kmpmp_sick_man_of_europe_restored_fame 
 # but just 1/4 this will multiplied by count of completed tazimates which is a maximum of 3
+# kmpmp
 kmpmp_sick_man_of_europe_failed = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     # +1.25% OFF / DEF Army + Navy
@@ -52,6 +56,7 @@ kmpmp_sick_man_of_europe_failed = {
 }
 
 # add Buff "Westernization" for 20 years
+# kmpmp
 kmpmp_ottoman_path_to_westernization = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -71,6 +76,7 @@ kmpmp_ottoman_path_to_westernization = {
 }
 
 # add Leader of Islam Buff for 25 years
+# kmpmp
 kmpmp_ottoman_leader_of_islam = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -94,6 +100,7 @@ kmpmp_ottoman_leader_of_islam = {
 }
 
 # add "the Reform goes on" Buff for 15 years
+# kmpmp
 kmpmp_ottoman_reform_goes_on = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     

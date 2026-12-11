@@ -1,9 +1,10 @@
 ﻿# REGARDING BRAZIL: There are several varying estimates for Brazil's population overall in the 1830s. There's no good censuses for 1836 specifically, and provincial censuses are all over the place in terms of quality and distance in time from 1836. Everything will be drawn from estimates of estimates and probably have some issues with accuracy. I can do nothing but apologize, and encourage students of history to go forth and write a book I can steal data from in the future.
 
 POPS = {
-	# kmpmp: Add nine times each Vanilla starting pop for a tenfold population.
+	# Add nine times each Vanilla starting pop for a tenfold population.
 	s:STATE_ANTOFAGASTA = {
 		region_state:BOL = {
+			# kmpmp: begin
 			create_pop = {
 				culture = south_andean
 				size = 395964 # Vanilla starting pop: 43996
@@ -20,11 +21,13 @@ POPS = {
 				culture = quechua
 				size = 30600 # Vanilla starting pop: 3400
 			}
+			# kmpmp: end
 		}
 	}
-	# kmpmp: Add half of each Vanilla starting pop for a 50% increase.
+	# Add half of each Vanilla starting pop for a 50% increase.
 	s:STATE_LA_PAZ = {
 		region_state:BOL = {
+			# kmpmp: begin
 			create_pop = {
 				culture = south_andean
 				size = 110396 # Vanilla starting pop: 220792
@@ -45,11 +48,13 @@ POPS = {
 				culture = afro_caribeno	# Yungas Afro-Bolivians
 				size = 1600 # Vanilla starting pop: 3200
 			}
+			# kmpmp: end
 		}
 	}
-	# kmpmp: Add 10% of each listed Vanilla starting pop in Lima.
+	# Add 10% of each listed Vanilla starting pop in Lima.
 	s:STATE_LIMA = {
 		region_state:NPU = {
+			# kmpmp: begin
 			create_pop = {
 				culture = south_andean
 				size = 24800 # Vanilla starting pop: 248000
@@ -71,6 +76,7 @@ POPS = {
 				culture = amazonian
 				size = 1600 # Vanilla starting pop: 16000
 			}
+			# kmpmp: end
 		}
 	}
 }

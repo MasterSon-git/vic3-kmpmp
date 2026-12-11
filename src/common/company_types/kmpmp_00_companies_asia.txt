@@ -1,14 +1,13 @@
 ﻿# Imperial Arsenal
-# kmpmp
 INJECT:company_imperial_arsenal = {
 	building_types = {
-		building_iron_mine
+		building_iron_mine # kmpmp
 	}
 
 	prosperity_modifier = {
-		building_motor_industry_throughput_add = 0.1
-		ship_armor_mult = -0.0125
-		ship_hull_damage_mult = 0.0375
+		building_motor_industry_throughput_add = 0.1 # kmpmp
+		ship_armor_mult = -0.0125 # kmpmp
+		ship_hull_damage_mult = 0.0375 # kmpmp
 	}
 }
 
@@ -70,8 +69,8 @@ REPLACE:company_allatini_mills = {
 		any_scope_state = {
 			state_region = s:STATE_MACEDONIA
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
-				# kmpmp
 				OR = {
 					is_building_type = building_wheat_farm
 					# is_building_type = building_rye_farm
@@ -83,17 +82,18 @@ REPLACE:company_allatini_mills = {
 		}
 	}
 
-	# kmpmp
 	prosperity_modifier = {
 		building_food_industry_throughput_add = 0.1
 		state_radicalism_increases_violent_hostility_mult = -0.1 # kmpmp: vanilla = -0.05
 		state_radicalism_increases_cultural_erasure_mult = -0.1 # kmpmp: vanilla = -0.05
 		state_radicalism_increases_open_prejudice_mult = -0.1 # kmpmp: vanilla = -0.05
+		# kmpmp: begin
 		country_loyalism_increases_full_acceptance_mult = 0.1
 		country_loyalism_increases_second_rate_citizen_mult = 0.1
 		country_loyalism_increases_open_prejudice_mult = 0.1
 		country_loyalism_increases_cultural_erasure_mult = 0.1
 		country_loyalism_increases_violent_hostility_mult = 0.1
+		# kmpmp: end
 		state_birth_rate_mult = 0.02 # kmpmp: KMPMP used 0.018 before #545.
 	}
 
@@ -124,10 +124,9 @@ REPLACE:company_allatini_mills = {
 
 # Chemins de fer Orientaux
 INJECT:company_orient_express = {
-	# kmpmp
 	prosperity_modifier = {
-		building_sulfur_mine_throughput_add = 0.1
-		building_lead_mine_throughput_add = 0.1
+		building_sulfur_mine_throughput_add = 0.1 # kmpmp
+		building_lead_mine_throughput_add = 0.1 # kmpmp
 	}
 }
 
@@ -143,15 +142,16 @@ REPLACE:company_sunhwaguk = {
 		building_rice_farm
 	}
 
-	# kmpmp
 	extension_building_types = {
 		building_food_industry
 		building_chemical_plant
+		# kmpmp: begin
 		building_vineyard
 		building_opium_plantation
 		building_coffee_plantation
 		building_tea_plantation
 		building_cotton_plantation
+		# kmpmp: end
 	}
 
 	possible_prestige_goods = {
@@ -191,10 +191,9 @@ REPLACE:company_sunhwaguk = {
 		}
 	}
 
-	# kmpmp
 	prosperity_modifier = {
 		country_tech_spread_mult = 0.2 # kmpmp: vanilla = 0.1
-		building_group_bg_plantations_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
 	}
 
 	ai_will_do = {
@@ -237,11 +236,13 @@ REPLACE:company_imperial_tobacco = {
 
 	flavored_company = yes
 
-	# kmpmp: Exclude tobacco plantation from the company’s core industries.
 	building_types = {
+		# kmpmp: Exclude tobacco plantation from the company’s core industries.
 		# building_tobacco_plantation
+		# kmpmp: begin
 		building_dye_plantation
 		building_sulfur_mine
+		# kmpmp: end
 	}
 
 	extension_building_types = {
@@ -274,11 +275,10 @@ REPLACE:company_imperial_tobacco = {
 		}
 	}
 
-	# kmpmp
 	prosperity_modifier = {
 		country_tech_spread_mult = 0.1 # kmpmp: vanilla = 0.2
 		# interest_group_ig_rural_folk_approval_add = -2
-		state_infrastructure_mult = 0.15
+		state_infrastructure_mult = 0.15 # kmpmp
 	}
 
 	ai_will_do = {
@@ -355,11 +355,13 @@ REPLACE:company_san_miguel = {
 		}
 	}
 
-	# kmpmp
 	possible = {
 		has_technology_researched = mutual_funds # kmpmp: vanilla = corporate_charters
+		# kmpmp
 		owns_or_has_subject_entire_state_region_and_is_incorporated = { STATE_REGION = s:STATE_LUZON }
+		# kmpmp
 		owns_or_has_subject_entire_state_region_and_is_incorporated = { STATE_REGION = s:STATE_VISAYAS }
+		# kmpmp
 		owns_or_has_subject_entire_state_region_and_is_incorporated = { STATE_REGION = s:STATE_MINDANAO }	
 	}
 
@@ -408,12 +410,13 @@ REPLACE:company_b_grimm = {
 		building_logging_camp # kmpmp
 	}
 
-	# kmpmp
 	extension_building_types = {
 		building_chemical_plant
+		# kmpmp: begin
 		building_wheat_farm
 		building_rye_farm
 		building_millet_farm
+		# kmpmp: end
 	}
 
 	possible_prestige_goods = {
@@ -443,8 +446,8 @@ REPLACE:company_b_grimm = {
 		any_scope_state = {
 			state_region = s:STATE_BANGKOK
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
-				# kmpmp
 				OR = {
 					is_building_type = building_rice_farm
 					is_building_type = building_opium_plantation

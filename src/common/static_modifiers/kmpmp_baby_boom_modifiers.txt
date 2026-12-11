@@ -1,5 +1,6 @@
-﻿kmpmp_baby_boom_modifier = {
+﻿# kmpmp
+kmpmp_baby_boom_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
-    state_birth_rate_mult = 0.05 # kmpmp: Previously 0.1 (#489).
+    state_birth_rate_mult = 0.05 # Previously 0.1 (#489).
 }

@@ -1,28 +1,25 @@
 ﻿INJECT:law_frontier_colonization = {
-	# kmpmp
 	institution_modifier = {
-		state_migration_pull_unincorporated_mult = 0.05
-		state_colony_growth_creation_factor = 0.1
+		state_migration_pull_unincorporated_mult = 0.05 # kmpmp
+		state_colony_growth_creation_factor = 0.1 # kmpmp
 	}
 }
 
 INJECT:law_colonial_resettlement = {
-	# kmpmp
 	institution_modifier = {
-		state_kmpmp_unincorporated_education_access_add = 0.04
-		building_group_bg_manufacturing_unincorporated_throughput_add = 0.02
-		state_infrastructure_mult = 0.03
+		state_kmpmp_unincorporated_education_access_add = 0.04 # kmpmp
+		building_group_bg_manufacturing_unincorporated_throughput_add = 0.02 # kmpmp
+		state_infrastructure_mult = 0.03 # kmpmp
 	}
 }
 
 INJECT:law_colonial_exploitation = {
-	# kmpmp
 	institution_modifier = {
-		building_group_bg_agriculture_unincorporated_throughput_add = 0.03
-		building_group_bg_plantations_unincorporated_throughput_add = 0.03
-		building_group_bg_rubber_unincorporated_throughput_add = 0.03
-		building_group_bg_mining_unincorporated_throughput_add = 0.03
-		building_group_bg_oil_extraction_unincorporated_throughput_add = 0.03
-		building_group_bg_logging_unincorporated_throughput_add = 0.03
+		building_group_bg_agriculture_unincorporated_throughput_add = 0.03 # kmpmp
+		building_group_bg_plantations_unincorporated_throughput_add = 0.03 # kmpmp
+		building_group_bg_rubber_unincorporated_throughput_add = 0.03 # kmpmp
+		building_group_bg_mining_unincorporated_throughput_add = 0.03 # kmpmp
+		building_group_bg_oil_extraction_unincorporated_throughput_add = 0.03 # kmpmp
+		building_group_bg_logging_unincorporated_throughput_add = 0.03 # kmpmp
 	}
 }

@@ -1,4 +1,5 @@
-﻿kmpmp_opium_wars_lost_effect = {
+﻿# kmpmp
+kmpmp_opium_wars_lost_effect = {
     every_subject_or_below = {
         add_liberty_desire = 60
     }

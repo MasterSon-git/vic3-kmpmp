@@ -19,26 +19,27 @@ FAE_se_calculate_siege = {
         }
         
         # Add siege from combat engineers
-        # kmpmp: Add siege from kmpmp_mobilization_option_rocket_artillery
         if = {
             limit = {
                 owner = {
                     any_military_formation = {
                         OR = {
                             has_mobilization_option = mobilization_option:FAE_mo_combat_engineers
-                            has_mobilization_option = mobilization_option:kmpmp_mobilization_option_rocket_artillery
+                            has_mobilization_option = mobilization_option:kmpmp_mobilization_option_rocket_artillery # kmpmp
                         }
                         any_combat_unit = {
                             this = scope:current_unit
                         }
-                        save_temporary_scope_as = current_military_formation
+                        save_temporary_scope_as = current_military_formation # kmpmp
                     }
                 }
             }
             change_local_variable = {
                 name = total_siege
                 add = {
+                    # Apply the inherited engineer and Dynamite contributions only to the engineer formation.
                     if = {
+                        # kmpmp: Check the formation saved for this unit before applying the engineer bonuses.
                         limit = {
                             scope:current_military_formation = {
                                 has_mobilization_option = mobilization_option:FAE_mo_combat_engineers
@@ -56,6 +57,7 @@ FAE_se_calculate_siege = {
                         }
                     }
 
+                    # kmpmp: Add rocket-artillery siege for this formation, including its researched technology bonus.
                     if = {
                         limit = {
                             scope:current_military_formation = {
@@ -64,7 +66,6 @@ FAE_se_calculate_siege = {
                         }
                         add  = kmpmp_FAE_siege_rocket_artillery
 
-                        # kmpmp: Include siege strength from researched technology.
                         if = {
                             limit = {
                                 owner = {
@@ -145,6 +146,7 @@ FAE_se_calculate_siege = {
                 add  = kmpmp_FAE_siege_fort_arty
             }
         }
+        # kmpmp
         else_if = {
             limit = {
                 has_unit_type = unit_type:combat_unit_type_interwar_heavy_tank
@@ -154,6 +156,7 @@ FAE_se_calculate_siege = {
                 add  = kmpmp_FAE_siege_interwar_heavy_tank
             }
         }
+        # kmpmp
         else_if = {
             limit = {
                 has_unit_type = unit_type:combat_unit_type_interwar_light_tanks

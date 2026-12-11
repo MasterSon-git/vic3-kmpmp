@@ -7,11 +7,10 @@ INJECT:electric_telegraph = {
 }
 
 INJECT:military_statistics = {
-	# kmpmp
 	modifier = {
-		# qwf
+		# Quiet on the Western Front contribution (original import, 5f030b1).
 		country_institution_qwf_conscription_max_investment_add = 1
-		country_radicals_from_conquest_mult = -0.05
+		country_radicals_from_conquest_mult = -0.05 # kmpmp
 	}
 }
 
@@ -25,7 +24,7 @@ INJECT:war_propaganda = {
 
 INJECT:wargaming = {
 	modifier = {
-		# qwf
-		country_institution_qwf_conscription_max_investment_add = 1 # kmpmp
+		# Quiet on the Western Front contribution (original import, 5f030b1).
+		country_institution_qwf_conscription_max_investment_add = 1
     }
 }

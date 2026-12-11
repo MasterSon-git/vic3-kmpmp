@@ -1,7 +1,7 @@
 ﻿namespace = algeria_events
 
 # Conquest of Algeira - Success event
-# kmpmp: Use the merged cultures in the affected event scopes.
+# Use the merged cultures in the affected event scopes.
 algeria_events.1 = {
 	type = country_event
 	placement = scope:algeria_algiers_state_scope
@@ -183,7 +183,7 @@ algeria_events.1 = {
 				state_region = s:STATE_ALGIERS
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -196,7 +196,7 @@ algeria_events.1 = {
 				state_region = s:STATE_ORAN
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -209,7 +209,7 @@ algeria_events.1 = {
 				state_region = s:STATE_CONSTANTINE
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -373,15 +373,14 @@ algeria_events.2 = {
 					value = 0.20
 				}
 			}
-			# kmpmp
 			if = {
 				limit = {
 					any_scope_pop = {
-						culture = cu:misri #cu:maghrebi
+						culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					}
 				}
 				add_radicals_in_state = {
-					culture = cu:misri #cu:maghrebi
+					culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					value = 0.05
 				}
 			}
@@ -420,15 +419,14 @@ algeria_events.2 = {
 					value = 0.05
 				}
 			}
-			# kmpmp
 			if = {
 				limit = {
 					any_scope_pop = {
-						culture = cu:misri #cu:maghrebi
+						culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					}
 				}
 				add_loyalists_in_state = {
-					culture = cu:misri #cu:maghrebi
+					culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					value = 0.02
 				}
 			}
@@ -663,10 +661,9 @@ algeria_events.8 = {
 				days = long_modifier_time
 			}
 		}
-		# kmpmp
 		add_loyalists = {
 			value = 0.1
-			culture = cu:misri #cu:berber
+			culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 		}
 		# add_loyalists = {
 		# 	value = 0.1

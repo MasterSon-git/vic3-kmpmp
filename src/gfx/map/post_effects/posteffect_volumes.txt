@@ -77,8 +77,8 @@ posteffect_values = {
 
 #old (before 1.5)
 	# Settings
-	fog_begin = 50 #100
-	fog_end = 4500
+	fog_begin = 50 # Paper Map import retained 100 as a historical comparison.
+	fog_end = 4500 # kmpmp: Retain the Paper Map import’s original fog distance. Paper Map upstream = 4000.
 #	value_scale = 0.92
 #	fog_max = 0							# Disable fog
 

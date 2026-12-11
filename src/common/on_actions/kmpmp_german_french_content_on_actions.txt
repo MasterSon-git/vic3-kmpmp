@@ -1,12 +1,12 @@
 ﻿# Root = Country
 on_monthly_pulse_country = {
-    # kmpmp
     on_actions = {
-        kmpmp_check_state_alsace_lorraine
-        kmpmp_check_states_rhine
+        kmpmp_check_state_alsace_lorraine # kmpmp
+        kmpmp_check_states_rhine # kmpmp
     }
 }
 
+# kmpmp
 kmpmp_check_state_alsace_lorraine = {
     effect = {
         if = {
@@ -44,6 +44,7 @@ kmpmp_check_state_alsace_lorraine = {
     }
 }
 
+# kmpmp
 kmpmp_check_states_rhine = {
     effect = {
         if = {

@@ -27,7 +27,7 @@
 				}
 			}
 		}
-		# kmpmp
+		# kmpmp: Prevent formation after the Reino Unido path succeeds.
 		NOT = {
 			has_variable = reino_unido_won
 		}
@@ -81,7 +81,7 @@ REPLACE:UNL = {
 
 	ai_will_do = { always = yes }
 
-	# kmpmp
+	# kmpmp: Require Nationalism before the United Netherlands can form.
 	possible = {
 		has_technology_researched = nationalism
 	}

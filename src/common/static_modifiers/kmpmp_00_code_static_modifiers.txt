@@ -3,11 +3,11 @@ INJECT:base_values = {
 	state_market_access_price_impact = -0.1 # kmpmp: total = 0.65
 }
 
-# kmpmp
+
 INJECT:in_default = {
 	building_throughput_add = 0.1 # kmpmp: total = -0.4 at full Default strength, eased from Vanilla’s -50% (#387).
 	# -200% training rate
-	building_training_rate_mult = -2.0
+	building_training_rate_mult = -2.0 # kmpmp
 }
 
 INJECT:declared_bankruptcy = {
@@ -19,59 +19,59 @@ INJECT:unincorporated_state = {
 }
 
 # Excess AUT reduces enactment time by -25% at 2x production to usage
-# kmpmp
+
 INJECT:legislative_efficiency = {
-	building_training_rate_mult = 0.35
-	country_military_goods_cost_mult = -0.1
+	building_training_rate_mult = 0.35 # kmpmp
+	country_military_goods_cost_mult = -0.1 # kmpmp
 }
 
 # Insufficent AUT reduces opposition Interest Groups' Approval by -10 at 2x usage to production
-# kmpmp
+
 INJECT:political_dysfunction = {
 	country_opposition_ig_approval_add = 10 # kmpmp: total = 0
 	state_radicals_from_political_movements_mult = -0.20 # kmpmp: total = 0
-	building_training_rate_mult = -0.4
-	country_military_goods_cost_mult = 0.2
-	state_tax_waste_add = 0.1
+	building_training_rate_mult = -0.4 # kmpmp
+	country_military_goods_cost_mult = 0.2 # kmpmp
+	state_tax_waste_add = 0.1 # kmpmp
 }
 
 # Insufficient DIP reduces prestige by up to 50% at 2x usage to production
-# kmpmp
+
 INJECT:diplomatic_overreach = {
-	country_infamy_decay_mult = -0.5
-	country_weekly_innovation_mult = -0.3
-	country_kmpmp_power_bloc_mandate_progress_mult = -0.3
+	country_infamy_decay_mult = -0.5 # kmpmp
+	country_weekly_innovation_mult = -0.3 # kmpmp
+	country_kmpmp_power_bloc_mandate_progress_mult = -0.3 # kmpmp
 }
 
 # Infamy modifiers, applied from current infamy level
-# kmpmp
+
 INJECT:infamy_reputable = {
-	country_authority_mult = 0.1
-	country_influence_add = 100
-	country_radicals_from_conquest_mult = -0.15
+	country_authority_mult = 0.1 # kmpmp
+	country_influence_add = 100 # kmpmp
+	country_radicals_from_conquest_mult = -0.15 # kmpmp
 }
 
-# kmpmp
+
 INJECT:infamy_notorious = {
 	country_authority_mult = -0.1 # kmpmp: total = -0.1
 	country_influence_add = -100 # kmpmp: total = -100
-	state_trade_advantage_mult = -0.15
-	country_weekly_innovation_mult = -0.05
-	country_government_dividends_efficiency_add = -0.05
-	country_military_goods_cost_mult = 0.05
-	country_tech_spread_mult = -0.1
+	state_trade_advantage_mult = -0.15 # kmpmp
+	country_weekly_innovation_mult = -0.05 # kmpmp
+	country_government_dividends_efficiency_add = -0.05 # kmpmp
+	country_military_goods_cost_mult = 0.05 # kmpmp
+	country_tech_spread_mult = -0.1 # kmpmp
 }
 
 
-# kmpmp
+
 INJECT:infamy_pariah = {
-	state_trade_advantage_mult = -0.5
-	country_tech_spread_mult = -0.25
-	country_influence_add = -100
+	state_trade_advantage_mult = -0.5 # kmpmp
+	country_tech_spread_mult = -0.25 # kmpmp
+	country_influence_add = -100 # kmpmp
 	country_authority_mult = -0.2 # kmpmp: total = -0.2
-	country_weekly_innovation_mult = -0.15
-	country_government_dividends_efficiency_add = -0.10
-	country_military_goods_cost_mult = 0.10
+	country_weekly_innovation_mult = -0.15 # kmpmp
+	country_government_dividends_efficiency_add = -0.10 # kmpmp
+	country_military_goods_cost_mult = 0.10 # kmpmp
 }
 
 # Scales by the amount of debt owed to government owned buildings (ie; government self owned debt)

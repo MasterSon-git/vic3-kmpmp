@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_ig_trait_made_in_germany = {
+﻿# kmpmp: Adapted from Vanilla ig_trait_job_creators. Keeps its investment-pool bonus and adds manufacturing tax and dividend modifiers.
+REPLACE_OR_CREATE:kmpmp_ig_trait_made_in_germany = {
     icon = "gfx/interface/icons/ig_trait_icons/job_creators.dds"
     min_approval = loyal
 

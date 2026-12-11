@@ -8,10 +8,9 @@
     wood = "x4969E4"
     arable_land = 75
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 54 # kmpmp: vanilla = 24
-        building_iron_mine = 30
+        building_iron_mine = 30 # kmpmp
         building_logging_camp = 20 # kmpmp: vanilla = 8
     }
 
@@ -166,7 +165,6 @@ STATE_POSEN = {
     wood = "xE513C0"
     arable_land = 115 # kmpmp: vanilla = 90
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_iron_mine = 36 # kmpmp: vanilla = 24
         building_logging_camp = 15 # kmpmp: vanilla = 9

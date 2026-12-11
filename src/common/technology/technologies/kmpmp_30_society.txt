@@ -1,10 +1,11 @@
 ﻿### ERA 2
 
 INJECT:organized_sports = {
-	# kmpmp
 	modifier = {
+		# kmpmp: begin
 		country_radicals_from_conquest_mult = -0.05
 		country_infamy_decay_mult = 0.1
+		# kmpmp: end
 	}
 }
 
@@ -35,10 +36,11 @@ INJECT:postal_savings = {
 ### ERA 3
 
 INJECT:civilizing_mission = {
-	# kmpmp
 	modifier = {
+		# kmpmp: begin
 		country_radicals_from_conquest_mult = -0.05
 		country_infamy_generation_mult = -0.05
+		# kmpmp: end
 	}
 }
 
@@ -56,11 +58,12 @@ INJECT:socialism = {
 }
 
 INJECT:corporatism = {
-	# kmpmp
 	modifier = {
+		# kmpmp: begin
 		country_radicalism_increases_full_acceptance_mult = -0.1
 		country_radicalism_increases_second_rate_citizen_mult = -0.05
 		state_market_access_price_impact = 0.05
+		# kmpmp: end
 	}
 }
 
@@ -71,10 +74,11 @@ INJECT:pan-nationalism = {
 }
 
 INJECT:camera = {
-	# kmpmp
 	modifier = {
+		# kmpmp: begin
 		country_infamy_generation_mult = -0.05
 		country_leverage_resistance_mult = -0.25
+		# kmpmp: end
 	}
 }
 
@@ -99,26 +103,27 @@ INJECT:zeppelins = {
 }
 
 INJECT:central_planning = {
-	# kmpmp
 	modifier = {
 		country_government_dividends_efficiency_add = -0.05 # kmpmp: total = 0
-		country_max_companies_add = 1
+		country_max_companies_add = 1 # kmpmp
 	}
 }
 
 INJECT:psychoanalysis = {
-	# kmpmp
 	modifier = {
-        country_infamy_decay_mult = 0.05 # kmpmp: Increases infamy decay (#400) and reduces radicalism from conquest (#233).
+        # kmpmp: begin Increases infamy decay (#400) and reduces radicalism from conquest (#233).
+        country_infamy_decay_mult = 0.05
 		country_radicals_from_conquest_mult = -0.05
+        # kmpmp: end
 	}
 }
 
 INJECT:film = {
-	# kmpmp
 	modifier = {
+		# kmpmp: begin
 		country_infamy_generation_mult = -0.05
 		country_leverage_resistance_mult = -0.25
+		# kmpmp: end
 	}
 }
 
@@ -131,11 +136,10 @@ INJECT:multilateral_alliances = {
 ### ERA 5
 
 INJECT:macroeconomics = {
-	# kmpmp
 	modifier = {
 		country_max_companies_add = -1 # kmpmp: total = 0
 		state_market_access_price_impact = -0.05 # kmpmp: total = 0
-		building_cash_reserves_mult = 0.25
+		building_cash_reserves_mult = 0.25 # kmpmp
 	}
 }
 
@@ -146,9 +150,8 @@ INJECT:behaviorism = {
 }
 
 INJECT:paved_roads = {
-	# kmpmp
 	modifier = {
-		state_trade_capacity_add = 20
-		state_market_access_price_impact = 0.05
+		state_trade_capacity_add = 20 # kmpmp
+		state_market_access_price_impact = 0.05 # kmpmp: Keep the market-access bonus documented in #265.
 	}
 }

@@ -10,7 +10,7 @@
 		entered_into_force_on = 1815.10.26
 		# kmpmp: Leave about seven years of the Holy Alliance commitment at game start.
 		# binding_period = { years = 35 } # 14 years to cover the Revolutions of 1848
-		binding_period = { years = 28 }
+		binding_period = { years = 28 } # kmpmp
 
 		articles_to_create = {
 			{ # Defensive Pact
@@ -28,7 +28,7 @@
 		entered_into_force_on = 1815.10.26
 		# kmpmp: Leave about seven years of the Holy Alliance commitment at game start.
 		# binding_period = { years = 35 } # 14 years to cover the Revolutions of 1848
-		binding_period = { years = 28 }
+		binding_period = { years = 28 } # kmpmp
 
 		articles_to_create = {
 			{ # Defensive Pact
@@ -46,7 +46,7 @@
 		entered_into_force_on = 1815.10.26
 		# kmpmp: Leave about seven years of the Holy Alliance commitment at game start.
 		# binding_period = { years = 35 } # 14 years to cover the Revolutions of 1848
-		binding_period = { years = 28 }
+		binding_period = { years = 28 } # kmpmp
 
 		articles_to_create = {
 			{ # Defensive Pact
@@ -72,7 +72,7 @@
 			entered_into_force_on = 1834.4.22
 			# kmpmp: Allow the treaty to end at game start.
 			# binding_period = { years = 10 } # 8 years
-			binding_period = { years = 1 }
+			binding_period = { years = 1 } # kmpmp
 
 			articles_to_create = {
 				{ # Anglo-Portuguese Alliance
@@ -120,7 +120,7 @@
 			entered_into_force_on = 1834.4.22
 			# kmpmp: Allow the treaty to end at game start.
 			# binding_period = { years = 10 } # 8 years
-			binding_period = { years = 1 }
+			binding_period = { years = 1 } # kmpmp
 
 			articles_to_create = {
 				{ # Anglo-Portuguese Alliance

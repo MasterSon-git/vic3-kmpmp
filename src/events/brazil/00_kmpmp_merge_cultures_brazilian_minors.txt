@@ -1,7 +1,7 @@
 ﻿namespace = brazilian_minors
 
 # Cabanagem Defeat Event
-# kmpmp: Use the merged cultures in the affected event scopes.
+# Use the merged cultures in the affected event scopes.
 brazilian_minors.2 = {
 	type = country_event
 	placement = scope:para_state_scope
@@ -32,7 +32,7 @@ brazilian_minors.2 = {
 		cu:amazonian = {
 			save_scope_as = amazonian_culture_scope
 		}
-		cu:afro_american = { #cu:afro_brazilian = {
+		cu:afro_american = { # kmpmp: Merge cu:afro_brazilian into cu:afro_american.
 			save_scope_as = afro_brazilian_culture_scope
 		}
 	}
@@ -52,7 +52,7 @@ brazilian_minors.2 = {
 				add_devastation = 90
 			}
 			kill_population_percent_in_state = {
-				culture = cu:afro_american #cu:afro_brazilian
+				culture = cu:afro_american # kmpmp: Use merged culture in place of cu:afro_brazilian.
 				percent = 0.2
 			}
 			kill_population_percent_in_state = {

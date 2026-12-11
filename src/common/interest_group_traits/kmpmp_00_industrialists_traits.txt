@@ -1,10 +1,9 @@
 ﻿INJECT:ig_trait_zaibatsu_cooperation = {
-	# kmpmp
 	modifier = {
-		building_group_bg_manufacturing_tax_mult = -0.1
-		tax_dividends_add = 0.1
-		state_construction_mult = 0.05
-		country_authority_mult = 0.05
+		building_group_bg_manufacturing_tax_mult = -0.1 # kmpmp: total = 0
+		tax_dividends_add = 0.1 # kmpmp
+		state_construction_mult = 0.05 # kmpmp
+		country_authority_mult = 0.05 # kmpmp
 	}
 }
 

@@ -24,22 +24,23 @@ natural_borders.2 = {
 		# triggered by je_french_natural_borders
 	}
 
-	# kmpmp
 	option = { # assimilate the new states
 		name = natural_borders.2.a
 		default_option = yes
 		add_modifier = {
-			name = kmpmp_natural_borders_buff #natural_borders_assimilation
+			name = kmpmp_natural_borders_buff # kmpmp: vanilla = natural_borders_assimilation.
+			# kmpmp: Let the scripted modifier rules control when the replacement bonus applies.
 			# days = very_long_modifier_time
 			# state_assimilation_mult
 		}
-		custom_tooltip = kmpmp_natural_borders_buff_tt
+		custom_tooltip = kmpmp_natural_borders_buff_tt # kmpmp
 		# used to de-/activate the buff
-		set_variable = natural_borders_2_a_taken
+		set_variable = natural_borders_2_a_taken # kmpmp
 	}
 
 	option = { # empower imperialist IG's
 		name = natural_borders.2.b
+		# kmpmp: Disable the Vanilla eligibility and interest-group effects for the alternative reward.
 		# trigger = {
 		# 	any_interest_group = {
 		# 		ig_counts_as_marginal = no

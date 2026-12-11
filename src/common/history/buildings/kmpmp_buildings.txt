@@ -1,7 +1,8 @@
-﻿# kmpmp: Set up the additional starting buildings and ownership levels for these states.
+﻿# Set up the additional starting buildings and ownership levels for these states.
 BUILDINGS = {
     s:STATE_WEST_PRUSSIA = {
 		region_state:PRU = {
+			# kmpmp: begin
 			create_building = {
 				building = "building_port"
 				add_ownership = {
@@ -24,10 +25,12 @@ BUILDINGS = {
 				reserves=1
 				activate_production_methods = { "pm_basic_shipbuilding"  }
 			}
+			# kmpmp: end
 		}
 	}
 	s:STATE_EAST_PRUSSIA = {
 		region_state:PRU = {
+            # kmpmp
             create_building = {
 				building = "building_port"
 				add_ownership = {
@@ -43,6 +46,7 @@ BUILDINGS = {
 	}
     s:STATE_LOWER_SILESIA = {
         region_state:PRU = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -58,6 +62,7 @@ BUILDINGS = {
     }
     s:STATE_BOHEMIA = {
         region_state:AUS = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -73,6 +78,7 @@ BUILDINGS = {
     }
     s:STATE_ISTRIA = {
 		region_state:AUS = {
+			# kmpmp
 			create_building = {
 				building = "building_port"
 				add_ownership = {
@@ -89,6 +95,7 @@ BUILDINGS = {
     }
     s:STATE_LANGUEDOC = {
         region_state:FRA = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -104,6 +111,7 @@ BUILDINGS = {
     }
     s:STATE_MIDLANDS = {
         region_state:GBR = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -119,6 +127,7 @@ BUILDINGS = {
     }
     s:STATE_PIEDMONT = {
         region_state:SAR = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -134,6 +143,7 @@ BUILDINGS = {
     }
     s:STATE_CAMPANIA = {
         region_state:SIC = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -149,6 +159,7 @@ BUILDINGS = {
     }
     s:STATE_ANKARA = {
         region_state:TUR = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -164,6 +175,7 @@ BUILDINGS = {
     }
     s:STATE_KONYA = {
         region_state:TUR = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -179,6 +191,7 @@ BUILDINGS = {
     }
     s:STATE_AYDIN={
         region_state:TUR={
+            # kmpmp: begin
             create_building={
                 building="building_construction_sector"
                 add_ownership={
@@ -211,10 +224,12 @@ BUILDINGS = {
                 }
                 reserves = 1
             }
+            # kmpmp: end
         }
     }
     s:STATE_EASTERN_THRACE={
         region_state:TUR={
+            # kmpmp: begin
             create_building = {
                 building = "building_iron_mine"
                 add_ownership = {
@@ -247,10 +262,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_muskets" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_JALISCO = {
         region_state:MEX = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -266,6 +283,7 @@ BUILDINGS = {
     }
     s:STATE_LA_PAZ = {
         region_state:BOL = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -281,6 +299,7 @@ BUILDINGS = {
     }
     s:STATE_LOWER_EGYPT = {
         region_state:EGY = {
+            # kmpmp: begin
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -332,10 +351,12 @@ BUILDINGS = {
                 }
                 reserves = 1
             }
+            # kmpmp: end
         }
     }
     s:STATE_PALESTINE = {
         region_state:EGY = {
+            # kmpmp
             create_building = {
                 building = "building_tooling_workshop"
                 add_ownership = {
@@ -350,6 +371,7 @@ BUILDINGS = {
     }
     s:STATE_IRAKAJEMI = {
 		region_state:PER = {
+            # kmpmp: begin
             create_building = {
                 building = "building_logging_camp"
                 add_ownership = {
@@ -372,10 +394,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled"  }
             }
+            # kmpmp: end
         }
     }
     s:STATE_TABRIZ = {
         region_state:PER = {
+            # kmpmp: begin
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -446,10 +470,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods={ "pm_pulp_pressing" "pm_automation_disabled"  }
             }
+            # kmpmp: end
         }
     }
     s:STATE_BANGKOK = {
         region_state:SIA = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -465,6 +491,7 @@ BUILDINGS = {
     }
     s:STATE_HOKKAIDO = {
         region_state:JAP = {
+            # kmpmp
             create_building= {
                 building = "building_port"
                 add_ownership = {
@@ -480,6 +507,7 @@ BUILDINGS = {
     }
     s:STATE_TOHOKU = {
         region_state:JAP = {
+            # kmpmp: begin
             create_building = {
                 building = "building_port"
                 add_ownership = {
@@ -546,10 +574,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_wooden_buildings" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_KANTO = {
         region_state:JAP = {
+            # kmpmp: begin
             create_building = {
                 building = "building_shipyard"
                 add_ownership = {
@@ -627,10 +657,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_horizontal_drawer_cabinets" }       
             }
+            # kmpmp: end
         }    
     }
     s:STATE_TOKAI = {
         region_state:JAP = {
+            # kmpmp: begin
             create_building = {
                 building = "building_fishing_wharf"
                 add_ownership = {
@@ -653,10 +685,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_basic_port" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_KANSAI = {
         region_state:JAP = {
+            # kmpmp: begin
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -711,10 +745,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_basic_port" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_CHUGOKU = {
         region_state:JAP = {
+            # kmpmp: begin
             create_building = {
                 building = "building_cotton_plantation"
                 add_ownership = {
@@ -737,10 +773,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_basic_port" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_SHIKOKU = {
         region_state:JAP = {
+            # kmpmp
             create_building = {
                 building = "building_port"
                 add_ownership = {
@@ -756,6 +794,7 @@ BUILDINGS = {
     }
     s:STATE_VALENCIA = {
         region_state:SPA = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -771,6 +810,7 @@ BUILDINGS = {
     }
     s:STATE_ALENTEJO = {
         region_state:POR = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -786,6 +826,7 @@ BUILDINGS = {
     }
     s:STATE_HOLLAND = {
         region_state:NET = {
+            # kmpmp
             create_building = {
                 building = "building_government_administration"
                 add_ownership = {
@@ -801,6 +842,7 @@ BUILDINGS = {
     }
     s:STATE_MEXICO = {
         region_state:MEX = {
+            # kmpmp: begin
             create_building = {
                 building = "building_tooling_workshop"
                 add_ownership = {
@@ -834,10 +876,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_picks_and_shovels_building_iron_mine" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_BAJIO = {
         region_state:MEX = {
+            # kmpmp
             create_building = {
                 building = "building_gold_mine"
                 add_ownership = {
@@ -853,6 +897,7 @@ BUILDINGS = {
     }
     s:STATE_JALISCO = {
         region_state:MEX = {
+            # kmpmp: begin
             create_building = {
                 building = "building_tooling_workshop"
                 add_ownership = {
@@ -875,10 +920,12 @@ BUILDINGS = {
                 reserves = 1
                 activate_production_methods = { "pm_muskets" }
             }
+            # kmpmp: end
         }
     }
     s:STATE_BASQUE_COUNTRY={
 		region_state:SPC={
+            # kmpmp
             create_building={
             	building="building_arms_industry"
 			    add_ownership={

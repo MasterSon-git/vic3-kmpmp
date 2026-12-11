@@ -81,6 +81,7 @@ REPLACE:building_opium_plantation = {
 
 	background = "gfx/interface/icons/building_icons/backgrounds/building_panel_bg_plantations.dds"
 
+	# This CPC import predates the additional Japanese colonization preference for Korea in Vanilla 1.15.2 and current CPC.
 	ai_value = {
 		value = 1000
 

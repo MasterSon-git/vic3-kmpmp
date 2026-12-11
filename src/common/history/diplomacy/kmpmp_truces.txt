@@ -1,5 +1,6 @@
 ﻿DIPLOMACY = {
 	c:RUS = {
+		# kmpmp
 		create_bidirectional_truce = {
 			country = c:PER
 			months = 12
@@ -9,6 +10,7 @@
 
 DIPLOMACY = {
 	c:FRA = {
+		# kmpmp: begin
 		create_bidirectional_truce = {
 			country = c:SAR
 			months = 12
@@ -17,11 +19,13 @@ DIPLOMACY = {
 			country = c:SPA
 			months = 24
 		}
+		# kmpmp: end
 	}	
 }
 
 DIPLOMACY = {
 	c:POR = {
+		# kmpmp: begin
 		create_bidirectional_truce = {
 			country = c:SPA
 			months = 60
@@ -30,5 +34,6 @@ DIPLOMACY = {
 			country = c:BRZ
 			months = 84
 		}
+		# kmpmp: end
 	}
 }

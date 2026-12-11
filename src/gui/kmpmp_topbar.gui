@@ -8,7 +8,7 @@
 types topbar_components
 {
 	### SECONDARY ICONS
-	# kmpmp: Use the compact secondary row for the alternate topbar.
+	# kmpmp: Based on Improved Topbar Info’s topbar_secondary_icons. Use the compact secondary row for the alternate topbar.
 	type kmpmp_topbar_secondary_icons = container {
 		position = { 120 40 }
 		
@@ -544,7 +544,7 @@ types topbar_components
 	}
 		
 
-	# kmpmp
+	# kmpmp: Based on Improved Topbar Info’s topbar.
 	type kmpmp_topbar = widget {
 		widget = {
 			name = "topbar"
@@ -579,7 +579,7 @@ types topbar_components
 			onmousehierarchyleave = "[PdxGuiInterruptThenTriggerAllAnimations('show_topbar_secondary_stats','hide_topbar_secondary_stats')]"
 
 			widget = {
-				# kmpmp: Can be used to move the situation and alert icons if topbar grows
+				# Can be used to move the situation and alert icons if topbar grows
 				# resizeparent = yes
 
 				### background

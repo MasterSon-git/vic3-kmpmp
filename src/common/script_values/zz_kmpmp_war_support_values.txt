@@ -1,5 +1,6 @@
 ﻿# root = country; scope:war is supplied by the engine. No randomness.
 # Retain KMPMP's incorporated-state occupation tiers as signed support loss.
+# kmpmp
 kmpmp_war_support_from_occupation = {
     value = kmpmp_enemy_occupation_incorporated_states
     save_temporary_value_as = kmpmp_occupied_fraction

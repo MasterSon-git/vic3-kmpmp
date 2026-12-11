@@ -132,6 +132,6 @@ prussia_form_ngf = {
 	}
 
 	ai_chance = {
-		value = 10
+		value = 10 # kmpmp: upstream = base = 10
 	}
 }

@@ -1,4 +1,5 @@
-﻿kmpmp_schooling_heir_ig = {
+﻿# kmpmp
+kmpmp_schooling_heir_ig = {
     icon = "gfx/interface/character_panel/schooling.dds"
     clicksound = "event:/SFX/UI/Military/commander_promote"
 

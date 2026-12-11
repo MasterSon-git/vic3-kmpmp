@@ -1,9 +1,8 @@
 ﻿INJECT:law_ethnostate = {
-	# kmpmp
 	modifier = {
-		state_birth_rate_mult = 0.08
-		state_migration_pull_mult = -0.1
-		country_migration_restrictiveness_add = -10
+		state_birth_rate_mult = 0.08 # kmpmp
+		state_migration_pull_mult = -0.1 # kmpmp
+		country_migration_restrictiveness_add = -10 # kmpmp
 	}
 }
 

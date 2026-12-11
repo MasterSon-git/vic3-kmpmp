@@ -1,6 +1,7 @@
-﻿# kmpmp: Add frigates to each country’s largest starting fleet.
+﻿# Add frigates to each country’s largest starting fleet.
 MILITARY_FORMATIONS = {
 	c:PRU ?= { # 10 ships across the starting fleets (1 in Vanilla 1.15.2 + 9 frigates).
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -13,8 +14,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:AUS ?= { # 10 ships across the starting fleets (5 in Vanilla 1.15.2 + 5 frigates).
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -27,8 +30,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:SWE ?= { # 23 ships across the starting fleets (18 in Vanilla 1.15.2 + 5 frigates). Earlier note: 20.
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -41,8 +46,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:SIC ?= { # 13 ships across the starting fleets (11 in Vanilla 1.15.2 + 2 frigates). Earlier note: 10.
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -55,8 +62,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:SAR ?= { # 10 ships across the starting fleets (5 in Vanilla 1.15.2 + 5 frigates).
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -69,8 +78,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:POR ?= { # 13 ships across the starting fleets (9 in Vanilla 1.15.2 + 4 frigates). Earlier note: 10.
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -83,8 +94,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:SPA ?= { # 23 ships across the starting fleets (9 in Vanilla 1.15.2 + 14 frigates). Earlier note: 20.
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -97,8 +110,10 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 	c:USA ?= { # 27 ships across the starting fleets (21 in Vanilla 1.15.2 + 6 frigates). Earlier note: 21.
+		# kmpmp: begin
 		ordered_military_formation = {
 			order_by = num_ships
 			max = 1
@@ -111,5 +126,6 @@ MILITARY_FORMATIONS = {
 				fleet = scope:fleet_greatest
 			}
 		}
+		# kmpmp: end
 	}
 }

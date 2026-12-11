@@ -32,7 +32,7 @@
 	possible = {
 		is_diplomatic_play_committed_participant = no
 		scope:target_country = { is_diplomatic_play_committed_participant = no }
-		# kmpmp
+		# kmpmp: Allow the poor-relations requirement to be disabled by game rule.
 		trigger_if = {
 			limit = {
 				NOT = {
@@ -92,12 +92,12 @@
 		}
 	}
 
-	# kmpmp
 	accept_effect = {
 		if = {
 			limit = { exists = scope:first_state }
 			scope:first_state = { 
 				set_state_owner = scope:target_country
+				# kmpmp
 				every_neighbouring_state = {
 					limit = {
 						owner != root
@@ -128,6 +128,7 @@
 			limit = { exists = scope:second_state }
 			scope:second_state = {
 				set_state_owner = root
+				# kmpmp
 				every_neighbouring_state = {
 					limit = {
 						owner != root
@@ -154,11 +155,13 @@
 			}
 		}
 
+		# kmpmp
 		add_modifier = {
 			name = kmpmp_trade_states_influcence_cost
 			years = 3
 		}
 
+		# kmpmp
 		scope:target_country = {
 			add_modifier = {
 				name = kmpmp_trade_states_influcence_cost

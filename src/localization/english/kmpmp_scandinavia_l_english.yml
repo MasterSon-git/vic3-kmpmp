@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  je_united_scandinavia: "United $SCA$"
  je_united_scandinavia_reason: "After we formed $SCA$ we should extend our influence in the nordic states."
  je_united_scandinavia_possible_tt: "$SCA$ is formed by [ROOT.GetCountry.GetName]."
@@ -8,3 +9,4 @@
  je_baltic_empire_possible_tt: "[concept_journal_entry] $je_united_scandinavia$ completed."
  je_baltic_empire_maintain: "Preserving the Baltic Empire"
  je_baltic_empire_maintain_reason: "Preserving the Baltic Empire"
+ # kmpmp: end

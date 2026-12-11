@@ -1,11 +1,12 @@
-﻿REPLACE_OR_CREATE:kmpmp_annex_any_subject = {
+﻿# kmpmp: This disabled annexation action uses an event to start the play. Its potential conditions were adapted from Vanilla dp_annex_subject (#103).
+REPLACE_OR_CREATE:kmpmp_annex_any_subject = {
     groups = {
         overlord
     }
     is_hostile = yes
     show_effect_in_tooltip = yes
 
-    potential = { # copy from dp_annex_subject
+    potential = {
         # currently deactivated - maybe activate this by a game rule?
         always = no
 

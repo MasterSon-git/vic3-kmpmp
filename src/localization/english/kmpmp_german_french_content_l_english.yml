@@ -1,6 +1,7 @@
 ﻿l_english:
  # PRUSSIA / NGF / GERMANY
   
+ # kmpmp: begin
  je_the_matter_of_the_reichsland: "The Matter of the Reichsland"
  je_the_matter_of_the_reichsland_reason: ""
  kmpmp_the_reichsland_buff: "The Reichsland"
@@ -24,4 +25,5 @@
  kmpmp_natural_borders_buff_tt: "Hold the states $STATE_RHINELAND$ and $STATE_NORTH_RHINE$ to maintain the buff."
 
  kmpmp_victory_for_the_masses_buff: "A Victory for the Masses"
+ # kmpmp: end
  

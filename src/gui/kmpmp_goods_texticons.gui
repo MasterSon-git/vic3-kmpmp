@@ -1,5 +1,6 @@
+# kmpmp
 texticon = {
-	icon = prestige_good_kmpmp_calais_coal # kmpmp
+	icon = prestige_good_kmpmp_calais_coal
 	iconsize = {
 		texture = "gfx/interface/icons/goods_icons/coal.dds"
 		size = { 25 25 }
@@ -8,8 +9,9 @@ texticon = {
 	}
 }
 
+# kmpmp
 texticon = {
-	icon = prestige_good_generic_kmpmp_premium_engines # kmpmp
+	icon = prestige_good_generic_kmpmp_premium_engines
 	iconsize = {
 		texture = "gfx/interface/icons/goods_icons/prestige_goods/schichau_engines_prestige.dds"
 		size = { 25 25 }
@@ -18,8 +20,9 @@ texticon = {
 	}
 }
 
+# kmpmp
 texticon = {
-	icon = prestige_good_generic_kmpmp_premium_silk # kmpmp
+	icon = prestige_good_generic_kmpmp_premium_silk
 	iconsize = {
 		texture = "gfx/interface/icons/goods_icons/silk.dds"
 		size = { 25 25 }
@@ -28,8 +31,9 @@ texticon = {
 	}
 }
 
+# kmpmp
 texticon = {
-	icon = prestige_good_generic_kmpmp_premium_oil # kmpmp
+	icon = prestige_good_generic_kmpmp_premium_oil
 	iconsize = {
 		texture = "gfx/interface/icons/goods_icons/prestige_goods/baku_oil_prestige.dds"
 		size = { 25 25 }
@@ -38,8 +42,9 @@ texticon = {
 	}
 }
 
+# kmpmp
 texticon = {
-	icon = prestige_good_generic_kmpmp_premium_wine # kmpmp
+	icon = prestige_good_generic_kmpmp_premium_wine
 	iconsize = {
 		texture = "gfx/interface/icons/goods_icons/wine.dds"
 		size = { 25 25 }

@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_money_transfer_events
 
 # remove country from money tranfered list
+# kmpmp
 kmpmp_money_transfer_events.1 = {
     type = country_event
 	hidden = yes

@@ -1,23 +1,33 @@
 ﻿l_german:
+ # kmpmp: begin
  KMPMP_PRESTIGE_HEADER: "[concept_prestige]"
  KMPMP_ZERO_BASED: "Basis Null"
  KMPMP_WAR_SUPPORT_FROM_POWER_BLOC_PRINCIPLES:0 "Unterstützung von [Concept('concept_power_bloc_principle', '$concept_power_bloc_principles|q$')]"
  KMPMP_WAR_SUPPORT_FROM_TEC:0 "Support from [Concept('concept_technology', '$concept_technologies|q$')]"
+ # kmpmp: end
 
+ # kmpmp: begin
  combat_unit_type_interwar_mechanized_infantry: "Panzergrenadiere"
  combat_unit_type_interwar_mechanized_infantry_desc: "Infanterie, die in leicht gepanzerten Fahrzeugen transportiert wird und Mobilität mit koordiniertem Panzereinsatz verbindet."
+ # kmpmp: end
 
+ # kmpmp: begin
  combat_unit_type_fort_buster_artillery: "Bunkerbrecher Artillerie"
  combat_unit_type_fort_buster_artillery_desc: "Spezialisiert auf die Zerstörung feindlicher Befestigungen durch konzentrierten Beschuss mit großkalibriger Artillerie."
+ # kmpmp: end
 
+ # kmpmp: begin
  combat_unit_type_interwar_heavy_tank: "Durchbruchswagen"
  combat_unit_type_interwar_heavy_tank_desc: "Frühe schwere Panzer mit starker Panzerung und Bewaffnung, entwickelt zum Durchbruch befestigter Stellungen."
+ # kmpmp: end
 
+ # kmpmp: begin
  combat_unit_type_interwar_light_tanks: "Spähpanzer"
  combat_unit_type_interwar_light_tanks_desc: "Schnelle, leicht gepanzerte Fahrzeuge zur Aufklärung und für Flankenoperationen."
+ # kmpmp: end
 
- kmpmp_treaty_adjust_binding_days_tt:0 "Passt die Bindungsdauer des Vertrags an, jedoch nicht unter #v 3 Jahre#! und nicht über #v 99 Jahre#!.\n\n• Klick (#white 1 Jahr#!)\n• $SHORTCUT_KEY_MOD_shift$Klick (#white 5 Jahre#!)\n• $SHORTCUT_KEY_MOD_ctrl$Klick (#white 10 Jahre#!)\n• $SHORTCUT_KEY_MOD_alt$Klick (#white 20 Jahre#!)"
+ kmpmp_treaty_adjust_binding_days_tt:0 "Passt die Bindungsdauer des Vertrags an, jedoch nicht unter #v 3 Jahre#! und nicht über #v 99 Jahre#!.\n\n• Klick (#white 1 Jahr#!)\n• $SHORTCUT_KEY_MOD_shift$Klick (#white 5 Jahre#!)\n• $SHORTCUT_KEY_MOD_ctrl$Klick (#white 10 Jahre#!)\n• $SHORTCUT_KEY_MOD_alt$Klick (#white 20 Jahre#!)" # kmpmp
 
- KMPMP_SGUI_DIPLOMATIC_PLAY_DECLARE_NEUTRALITY_WARNING: "$WARNING$[ROOT.GetCountry.GetNameNoFlag] hat [SCOPE.sTreatyArticle('treaty_article').GetNameNoIcon] mit [SCOPE.sCountry('other').GetNameNoFlag]"
+ KMPMP_SGUI_DIPLOMATIC_PLAY_DECLARE_NEUTRALITY_WARNING: "$WARNING$[ROOT.GetCountry.GetNameNoFlag] hat [SCOPE.sTreatyArticle('treaty_article').GetNameNoIcon] mit [SCOPE.sCountry('other').GetNameNoFlag]" # kmpmp
 
- kmpmp_redeem_obligation_possbile_tt: "Hat keinen $redeem_obligation$ Cooldown mit [SCOPE.sCountry('target_country').GetName]"
+ kmpmp_redeem_obligation_possbile_tt: "Hat keinen $redeem_obligation$ Cooldown mit [SCOPE.sCountry('target_country').GetName]" # kmpmp

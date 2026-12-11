@@ -1,5 +1,4 @@
-﻿# kmpmp: Electricity can be supplied through the national market.
-REPLACE:pm_arc_welded_buildings = {
+﻿REPLACE:pm_arc_welded_buildings = {
 	texture = "gfx/interface/icons/production_method_icons/arc_welded_buildings.dds"
 
 	unlocking_technologies = {
@@ -40,5 +39,6 @@ REPLACE:pm_arc_welded_buildings = {
 		}	
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

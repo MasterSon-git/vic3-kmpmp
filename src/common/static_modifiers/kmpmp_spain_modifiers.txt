@@ -1,4 +1,5 @@
-﻿kmpmp_spain_rebuild = {
+﻿# kmpmp
+kmpmp_spain_rebuild = {
     state_construction_mult = 0.5
     country_minting_add = 5000
     unit_army_defense_mult = 0.1

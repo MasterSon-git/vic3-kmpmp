@@ -1,5 +1,4 @@
-﻿# kmpmp: Electricity can be supplied through the national market.
-REPLACE:electric_rollers = {
+﻿REPLACE:electric_rollers = {
 	texture = "gfx/interface/icons/production_method_icons/electric_rollers.dds"
 
 	unlocking_technologies = {
@@ -18,5 +17,6 @@ REPLACE:electric_rollers = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

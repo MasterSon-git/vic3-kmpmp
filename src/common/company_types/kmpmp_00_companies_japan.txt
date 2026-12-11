@@ -1,26 +1,30 @@
 ﻿# Mitsubishi
-# kmpmp
 INJECT:company_mitsubishi = {
 	extension_building_types = {
+		# kmpmp: begin
 		building_logging_camp
 		building_synthetics_plant
+		# kmpmp: end
 	}
 
 	prosperity_modifier = {
+		# kmpmp: begin
 		ship_hull_damage_mult = 0.05
 		ship_armor_mult = 0.05
 		ship_ship_type_aircraft_carrier_hull_damage_mult = 0.05
+		# kmpmp: end
 	}
 }
 
 # South Manchuria Railway
 INJECT:company_mantetsu = {
-	# kmpmp
 	prosperity_modifier = {
+		# kmpmp: begin
 		country_loyalism_increases_full_acceptance_mult = 0.15
 		country_loyalism_increases_second_rate_citizen_mult = 0.15
 		country_loyalism_increases_open_prejudice_mult = 0.15
 		country_loyalism_increases_cultural_erasure_mult = 0.15
 		country_loyalism_increases_violent_hostility_mult = 0.15
+		# kmpmp: end
 	}
 }

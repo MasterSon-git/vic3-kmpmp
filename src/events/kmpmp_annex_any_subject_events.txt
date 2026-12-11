@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_annex_any_subject
 
+# kmpmp
 kmpmp_ev_annex_any_subject.1 = {
     type = country_event
     placement = ROOT

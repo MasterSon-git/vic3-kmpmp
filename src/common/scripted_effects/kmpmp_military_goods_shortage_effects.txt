@@ -1,5 +1,6 @@
 ﻿# root - country
 # TARGET - scope to apply the modifiers
+# kmpmp
 kmpmp_apply_military_goods_shortage_modifiers = {
 	kmpmp_apply_goods_shortage_modifier_low_medium_high = {
 		TARGET = $TARGET$
@@ -37,6 +38,7 @@ kmpmp_apply_military_goods_shortage_modifiers = {
 # MARKET_GOOD - market good to check
 # MODIFIER - modifier prefix to apply on low, medium, high shortage
 # TARGET - scope to apply the modifier
+# kmpmp
 kmpmp_apply_goods_shortage_modifier_low_medium_high = {
 	kmpmp_apply_goods_shortage_modifier = {
 		MARKET_GOOD = $MARKET_GOOD$
@@ -55,6 +57,7 @@ kmpmp_apply_goods_shortage_modifier_low_medium_high = {
 # MARKET_GOOD - market good to check
 # MODIFIER - modifier prefix to apply on low, medium, high shortage
 # TARGET - scope to apply the modifier
+# kmpmp
 kmpmp_apply_goods_shortage_modifier_medium_high = {
 	kmpmp_apply_goods_shortage_modifier = {
 		MARKET_GOOD = $MARKET_GOOD$
@@ -75,6 +78,7 @@ kmpmp_apply_goods_shortage_modifier_medium_high = {
 # MODIFIER - modifier prefix to apply on low, medium, high shortage
 # TARGET - scope to apply the modifier
 # SHORTAGE_TYPE - low, medium, high
+# kmpmp
 kmpmp_apply_goods_shortage_modifier = {
 	if = {
 		limit = {
@@ -99,6 +103,7 @@ kmpmp_apply_goods_shortage_modifier = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_add_goods_shortage_modifier_low = {
 	if = {
 		limit = {
@@ -114,6 +119,7 @@ kmpmp_add_goods_shortage_modifier_low = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_remove_goods_shortage_modifier_low = {
 	if = {
 		limit = {
@@ -125,6 +131,7 @@ kmpmp_remove_goods_shortage_modifier_low = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_add_goods_shortage_modifier_medium = {
 	if = {
 		limit = {
@@ -140,6 +147,7 @@ kmpmp_add_goods_shortage_modifier_medium = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_remove_goods_shortage_modifier_medium = {
 	if = {
 		limit = {
@@ -151,6 +159,7 @@ kmpmp_remove_goods_shortage_modifier_medium = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_add_goods_shortage_modifier_high = {
 	if = {
 		limit = {
@@ -166,6 +175,7 @@ kmpmp_add_goods_shortage_modifier_high = {
 
 # ROOT - target
 # MODIFIER - modifier name without suffix
+# kmpmp
 kmpmp_remove_goods_shortage_modifier_high = {
 	if = {
 		limit = {

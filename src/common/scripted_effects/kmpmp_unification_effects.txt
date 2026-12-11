@@ -1,4 +1,5 @@
-﻿kmpmp_arabia_unification_modifier = {
+﻿# kmpmp
+kmpmp_arabia_unification_modifier = {
 	if = {
 		limit = {
 			has_modifier = kmpmp_ottoman_leader_of_islam
@@ -20,6 +21,7 @@
 	}
 }
 
+# kmpmp
 kmpmp_arabia_unification_effect = {
 	# claims
 	every_state = {
@@ -38,6 +40,7 @@ kmpmp_arabia_unification_effect = {
 	}
 }
 
+# kmpmp
 kmpmp_iberia_unification_effect = {
 	if = {
 		limit = { NOT = { has_modifier = kmpmp_united_iberia } }
@@ -65,6 +68,7 @@ kmpmp_iberia_unification_effect = {
 	}
 }
 
+# kmpmp
 kmpmp_italy_unification_effect = {
 	if = {
 		limit = { NOT = { has_modifier = kmpmp_risorgimento } }
@@ -97,6 +101,7 @@ kmpmp_italy_unification_effect = {
 	}
 }
 
+# kmpmp
 kmpmp_netherlands_unification_effect = {
 	if = {
 		limit = { NOT = { has_modifier = kmpmp_united_netherlands } }
@@ -132,6 +137,7 @@ kmpmp_netherlands_unification_effect = {
 	}
 }
 
+# kmpmp
 kmpmp_scandinavia_unification_effect = {
 	if = {
 		limit = { NOT = { has_modifier = kmpmp_lion_of_the_north } }
@@ -156,6 +162,7 @@ kmpmp_scandinavia_unification_effect = {
 	}
 }
 
+# kmpmp
 kmpmp_unification_claims_effect_ltn = {
 	if = {
 		limit = {

@@ -550,7 +550,6 @@ STATE_CATALONIA = {
     wood = "x906040"
     arable_land = 56
     arable_resources = { "building_wheat_farm" "building_silk_plantation" "building_livestock_ranch" "building_cotton_plantation" "building_tobacco_plantation" "building_vineyard" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 24 # kmpmp: vanilla = 14
         building_lead_mine = 37 # kmpmp: vanilla = 6. Vanilla 1.11.1 used 24.
@@ -672,12 +671,11 @@ STATE_VALENCIA = {
     wood = "x721583"
     arable_land = 56
     arable_resources = { "building_rice_farm" "building_livestock_ranch" "building_cotton_plantation" "building_silk_plantation" "building_tobacco_plantation" "building_vineyard" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 22 # kmpmp: vanilla = 12
         building_iron_mine = 8
         building_lead_mine = 5
-        building_sulfur_mine = 20
+        building_sulfur_mine = 20 # kmpmp
         building_logging_camp = 10 # kmpmp: vanilla = 5
         building_fishing_wharf = 10
     }
@@ -746,13 +744,12 @@ STATE_ALENTEJO = {
     wood = "xC3BFC4"
     arable_land = 25
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_banana_plantation" "building_vineyard" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 30 # kmpmp: vanilla = 4. Vanilla 1.11.1 used 28.
         building_iron_mine = 30 # kmpmp: vanilla = 16. Vanilla 1.11.1 used 24.
         building_sulfur_mine = 22
         building_logging_camp = 10 # kmpmp: vanilla = 2
-        building_fishing_wharf = 4
+        building_fishing_wharf = 4 # kmpmp
 
         building_copper_mine = 6
     }

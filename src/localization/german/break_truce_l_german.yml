@@ -1,5 +1,6 @@
 ﻿l_german:
     
+    # kmpmp: begin German localization for Break Truce.
     break_truce.tt:0 "Waffenstillstand mit [SCOPE.sCountry('target_country_scope').GetName] brechen"
     break_truce:0 "Waffenstillstand brechen"
     break_truce_action_name:0 "Waffenstillstand brechen"
@@ -9,7 +10,9 @@
     break_truce_action_notification_third_party_name:0 "[INITIATOR_COUNTRY.GetAdjective] bricht den Waffenstillstand"
     break_truce_action_notification_third_party_desc:0 "[INITIATOR_COUNTRY.GetName] hat den Waffenstillstand mit [TARGET_COUNTRY.GetName] gebrochen."
     break_truce_custom_tooltip:0 "[SCOPE.sCountry('actor').GetName] bricht den Waffenstillstand mit [SCOPE.sCountry('target_country').GetName]."
+    # kmpmp: end
 
+ # kmpmp: begin KMPMP truce-breaking penalties and cooldowns.
  kmpmp_break_truce_penalties_modifier:0 "Waffenstillstand gebrochen"
  kmpmp_break_truce_penalties_decaying_modifier:0 "$kmpmp_break_truce_penalties_modifier$"
 
@@ -22,3 +25,4 @@
 
  TRIGGER_KMPMP_HAS_BROKEN_TRUCE_WITH_COUNTRY_GLOBAL:0 "[COUNTRY.GetNameNoFlag] hat den letzten Waffenstillstand mit [TARGET_COUNTRY.GetNameNoFlag] gebrochen."
  TRIGGER_KMPMP_HAS_BROKEN_TRUCE_WITH_COUNTRY_GLOBAL_NOT:0 "[COUNTRY.GetNameNoFlag] hat #bold nicht #!den letzten Waffenstillstand mit [TARGET_COUNTRY.GetNameNoFlag] gebrochen."
+ # kmpmp: end

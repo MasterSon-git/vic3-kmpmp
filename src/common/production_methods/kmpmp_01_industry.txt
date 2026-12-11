@@ -7,7 +7,6 @@
 	}
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_electric_sewing_machines = {
 	texture = "gfx/interface/icons/production_method_icons/electric_sewing_machines.dds"
 	
@@ -37,10 +36,10 @@ REPLACE:pm_electric_sewing_machines = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_automatic_power_looms = {
 	texture = "gfx/interface/icons/production_method_icons/automatic_power_looms.dds"
 	
@@ -66,10 +65,10 @@ REPLACE:pm_automatic_power_looms = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_furniture_manufactory = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	
@@ -101,10 +100,10 @@ REPLACE:pm_assembly_lines_building_furniture_manufactory = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_tooling_workshop = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	
@@ -134,10 +133,10 @@ REPLACE:pm_assembly_lines_building_tooling_workshop = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_brine_electrolysis = {
 	texture = "gfx/interface/icons/production_method_icons/vaccum_brine_electrolysis.dds"
 	state_modifiers = {
@@ -171,10 +170,10 @@ REPLACE:pm_brine_electrolysis = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_electric_arc_process = {
 	texture = "gfx/interface/icons/production_method_icons/electric_arc_process.dds"
 	
@@ -208,10 +207,10 @@ REPLACE:pm_electric_arc_process = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_electric_engines = {
 	texture = "gfx/interface/icons/production_method_icons/electric_engines.dds"
 	
@@ -244,10 +243,10 @@ REPLACE:pm_electric_engines = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_motor_industry = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	state_modifiers = {
@@ -275,10 +274,10 @@ REPLACE:pm_assembly_lines_building_motor_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_automotive_industry = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	state_modifiers = {
@@ -305,10 +304,10 @@ REPLACE:pm_assembly_lines_building_automotive_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_arc_welding_shipbuilding = {
 	texture = "gfx/interface/icons/production_method_icons/arc_welded_steam_ships.dds"
 	
@@ -348,10 +347,10 @@ REPLACE:pm_arc_welding_shipbuilding = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_radios = {
 	texture = "gfx/interface/icons/production_method_icons/radios.dds"
 	unlocking_technologies = {
@@ -369,23 +368,23 @@ REPLACE:pm_radios = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
 INJECT:pm_bolt_action_rifles = {	
 	building_modifiers = {
-		# kmpmp
+
 		workforce_scaled = {
 			# input goods
-			goods_input_oil_add = -5
+			goods_input_oil_add = -5 # kmpmp
 			
 			# output goods
-			goods_output_small_arms_add = -5
+			goods_output_small_arms_add = -5 # kmpmp
 		}
 	}
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_arms_industry = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	
@@ -412,10 +411,10 @@ REPLACE:pm_assembly_lines_building_arms_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_assembly_lines_building_munition_plant = {
 	texture = "gfx/interface/icons/production_method_icons/assembly_lines.dds"
 	
@@ -442,5 +441,6 @@ REPLACE:pm_assembly_lines_building_munition_plant = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

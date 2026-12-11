@@ -1,5 +1,4 @@
-﻿# kmpmp: Electricity can be supplied through the national market.
-REPLACE:pm_arcades = {
+﻿REPLACE:pm_arcades = {
 	texture = "gfx/interface/icons/production_method_icons/arcades.dds"
 	unlocking_technologies = {
 		elevator
@@ -21,10 +20,10 @@ REPLACE:pm_arcades = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_electric_streetlights = {
 	texture = "gfx/interface/icons/production_method_icons/electric_streetlights.dds"
 
@@ -52,10 +51,10 @@ REPLACE:pm_electric_streetlights = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
-# kmpmp: Electricity can be supplied through the national market.
 REPLACE:pm_film_art = {
 	texture = "gfx/interface/icons/production_method_icons/film_art.dds"
 
@@ -74,6 +73,7 @@ REPLACE:pm_film_art = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 

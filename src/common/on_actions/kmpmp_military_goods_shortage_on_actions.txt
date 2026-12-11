@@ -16,6 +16,7 @@ on_diplo_play_join_side = {
 	}
 }
 
+# kmpmp
 kmpmp_add_je_military_goods_shortage = {
     effect = {
         every_scope_play_involved = {

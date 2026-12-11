@@ -3,9 +3,9 @@
 
 	speed = 1.5
 	min_caravan_distance = 35.0
-	max_count = 0 #50
+	max_count = 0 # Paper Map All the Way cap. Vanilla = 50.
 	max_path_length = 10
-	side_offset = 1
+	side_offset = 1 # kmpmp: Restore the Vanilla offset. Paper Map upstream = 0.3.
 	path_generation_mode = naval
 
 	tags = {
@@ -30,7 +30,7 @@
 			position = 0
 			entity_length = 3.0
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {

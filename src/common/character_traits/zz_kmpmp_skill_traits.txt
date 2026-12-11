@@ -1,15 +1,14 @@
 ﻿INJECT:basic_artillery_commander = {    
-	# kmpmp
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.05
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.05 # kmpmp
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.05
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.05
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.05
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.05
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.05 # kmpmp
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.05 # kmpmp
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.05 # kmpmp
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.05 # kmpmp
 	}
 
-	# kmpmp: INJECT replaces the entire weight. Keep the Vanilla operations in order before the two KMPMP unit factors (#693).
+	# INJECT replaces the entire weight. Keep the Vanilla operations in order before the two KMPMP unit factors (#693).
 	weight = {
 		value = 2
 		if = {
@@ -97,7 +96,7 @@
 			}
 			multiply = 50
 		}
-		# kmpmp: Include fort busters and interwar heavy tanks when weighting artillery commanders.
+		# kmpmp: Include fort busters when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {
@@ -115,6 +114,7 @@
 			}
 			multiply = 20
 		}
+		# kmpmp: Include interwar heavy tanks when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {
@@ -136,14 +136,13 @@
 }
 
 INJECT:experienced_artillery_commander = {
-	# kmpmp
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.1
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.1 # kmpmp
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.1
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.1
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.1
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.1 # kmpmp
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.1 # kmpmp
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1 # kmpmp
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.1 # kmpmp
 	}
 
 	weight = {
@@ -216,7 +215,7 @@ INJECT:experienced_artillery_commander = {
 			}
 			multiply = 50
 		}
-		# kmpmp: Include fort busters and interwar heavy tanks when weighting artillery commanders.
+		# kmpmp: Include fort busters when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {
@@ -234,6 +233,7 @@ INJECT:experienced_artillery_commander = {
 			}
 			multiply = 20
 		}
+		# kmpmp: Include interwar heavy tanks when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {
@@ -255,14 +255,13 @@ INJECT:experienced_artillery_commander = {
 }
 
 INJECT:expert_artillery_commander = {
-	# kmpmp
 	command_modifier = {
-		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.15
+		unit_combat_unit_type_fort_buster_artillery_offense_mult = 0.15 # kmpmp
 
-        unit_combat_unit_type_heavy_tank_offense_mult = 0.15
-        unit_combat_unit_type_heavy_tank_defense_mult = 0.15
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.15
-        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.15
+        unit_combat_unit_type_heavy_tank_offense_mult = 0.15 # kmpmp
+        unit_combat_unit_type_heavy_tank_defense_mult = 0.15 # kmpmp
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.15 # kmpmp
+        unit_combat_unit_type_interwar_heavy_tank_defense_mult = 0.15 # kmpmp
 	}
 
 	weight = {
@@ -318,7 +317,7 @@ INJECT:expert_artillery_commander = {
 			}
 			multiply = 50
 		}
-		# kmpmp: Include fort busters and interwar heavy tanks when weighting artillery commanders.
+		# kmpmp: Include fort busters when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {
@@ -336,6 +335,7 @@ INJECT:expert_artillery_commander = {
 			}
 			multiply = 20
 		}
+		# kmpmp: Include interwar heavy tanks when weighting artillery commanders.
 		if = {
 			limit = {
 				owner = {

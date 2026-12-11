@@ -1,3 +1,4 @@
-﻿REPLACE_OR_CREATE:era_kmpmp_6 = {
+﻿# kmpmp
+REPLACE_OR_CREATE:era_kmpmp_6 = {
     technology_cost = 20000
 }

@@ -1,5 +1,4 @@
-﻿# kmpmp
-INJECT:electricity = {
+﻿INJECT:electricity = {
 	local = no # kmpmp: vanilla = yes
 	tradeable = no
 }

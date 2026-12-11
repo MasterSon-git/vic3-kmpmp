@@ -7,34 +7,33 @@ INJECT:company_da_afghan_nassaji_sherkat = {
 
 # MM. Nicolas Portalis et Cie.
 INJECT:company_nicolas_portalis = {
-	# kmpmp
 	prosperity_modifier = {
-		building_oil_rig_throughput_add = 0.1
-		country_legitimacy_base_add = 10
+		building_oil_rig_throughput_add = 0.1 # kmpmp
+		country_legitimacy_base_add = 10 # kmpmp
 	}
 }
 
 # Hanseong Jeongi Hoesa
-# kmpmp
 INJECT:company_hanseong_jeongi_hoesa = {
 	extension_building_types = {
+		# kmpmp: begin
 		building_oil_rig
 		building_coal_mine
 		building_motor_industry
+		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		building_art_academy_throughput_add = 0.05
-		building_railway_throughput_add = 0.1
+		building_art_academy_throughput_add = 0.05 # kmpmp
+		building_railway_throughput_add = 0.1 # kmpmp
 	}
 }
 
 # Kirgizian Mining Joint Stock Company
 INJECT:company_kirgizian_mining_company= {
-	# kmpmp
 	prosperity_modifier = {
-		building_steel_mill_throughput_add = 0.1
-		building_tooling_workshop_throughput_add = 0.1
+		building_steel_mill_throughput_add = 0.1 # kmpmp
+		building_tooling_workshop_throughput_add = 0.1 # kmpmp
 	}
 }
 
@@ -46,9 +45,9 @@ INJECT:company_guinness = {
 }
 
 # Oriental Development Company
-# kmpmp
 INJECT:company_oriental_development_company = {
 	extension_building_types = {
+		# kmpmp: begin
 		building_rye_farm
 		building_coffee_plantation
 		building_tea_plantation
@@ -56,19 +55,19 @@ INJECT:company_oriental_development_company = {
 		building_tobacco_plantation
 		building_opium_plantation
 		building_cotton_plantation
+		# kmpmp: end
 	}
 
 	prosperity_modifier = {
-		state_migration_pull_mult = 0.15
-		state_mortality_mult = -0.01
+		state_migration_pull_mult = 0.15 # kmpmp
+		state_mortality_mult = -0.01 # kmpmp
 	}
 }
 
 # Turkish Petroleum Company
 INJECT:company_turkish_petroleum = {
-	# kmpmp
 	prosperity_modifier = {
-		state_trade_capacity_mult = 0.2
-		building_railway_throughput_add = 0.1
+		state_trade_capacity_mult = 0.2 # kmpmp
+		building_railway_throughput_add = 0.1 # kmpmp
 	}
 }

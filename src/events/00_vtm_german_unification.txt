@@ -634,7 +634,7 @@ german_unification.100 = {
 		set_global_variable = aggressive_austria_var
 		add_modifier = {
 			name = partial_german_unification_influence_prestige
-			days = normal_modifier_time
+			days = normal_modifier_time # kmpmp: Use days for the modifier duration. Victoria Tweaks Mod used months.
 		}
 		change_infamy = 40
 		every_country = {
@@ -665,7 +665,7 @@ german_unification.100 = {
 		}
 		add_modifier = {
 			name = partial_german_unification_influence_prestige
-			days = normal_modifier_time
+			days = normal_modifier_time # kmpmp: Use days for the modifier duration. Victoria Tweaks Mod used months.
 		}
 		every_country = {
 			limit = {

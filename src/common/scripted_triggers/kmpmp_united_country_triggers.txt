@@ -1,4 +1,5 @@
-﻿kmpmp_owns_all_ibe_states = {
+﻿# kmpmp
+kmpmp_owns_all_ibe_states = {
     trigger_if = {
         limit = {
             has_global_variable_list = states_ibe
@@ -17,6 +18,7 @@
     }
 }
 
+# kmpmp
 kmpmp_owns_all_unl_states = {
     trigger_if = {
         limit = {
@@ -36,6 +38,7 @@ kmpmp_owns_all_unl_states = {
     }
 }
 
+# kmpmp
 kmpmp_owns_all_p01_states = {
     trigger_if = {
         limit = {
@@ -55,6 +58,7 @@ kmpmp_owns_all_p01_states = {
     }
 }
 
+# kmpmp
 kmpmp_owns_all_sca_states = {
     trigger_if = {
         limit = {
@@ -120,6 +124,7 @@ kmpmp_owns_all_sca_states = {
     }
 }
 
+# kmpmp
 kmpmp_owns_70percent_sca_states = {
     trigger_if = {
         limit = {
@@ -139,6 +144,7 @@ kmpmp_owns_70percent_sca_states = {
     }
 }
 
+# kmpmp
 kmpmp_owns_all_ltn_states = {
     trigger_if = {
         limit = {
@@ -158,6 +164,7 @@ kmpmp_owns_all_ltn_states = {
     }
 }
 
+# kmpmp
 kmpmp_owns_and_incorporated_32_ltn_states = {
     trigger_if = {
         limit = {

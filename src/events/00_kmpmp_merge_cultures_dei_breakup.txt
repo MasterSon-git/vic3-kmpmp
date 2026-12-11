@@ -1,7 +1,7 @@
 ﻿namespace = dei_breakup
 
 # Independent Dutch East Indies
-# kmpmp: Use the merged cultures in the affected event scopes.
+# Use the merged cultures in the affected event scopes.
 dei_breakup.1 = {
 	type = country_event
 	placement = root
@@ -56,7 +56,7 @@ dei_breakup.1 = {
 		ai_chance = {
 			factor = 1
 		}
-		kmpmp_dei_become_indonesia_effect = yes
+		kmpmp_dei_become_indonesia_effect = yes # kmpmp
 		hidden_effect = {
 			trigger_event = { id = independence.2 days = 1 }
 		}

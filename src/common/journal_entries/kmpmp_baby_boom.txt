@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_baby_boom = {
+﻿# kmpmp: Add the Baby Boom entry. The completion modifier lasted 10 years before #489.
+REPLACE_OR_CREATE:kmpmp_je_baby_boom = {
     activation_description = { always = yes }
 
     # Sweden, Portugal, Netherlands, Bolivia, Brazil, Mexico add babyboom JE
@@ -51,7 +52,7 @@
 
             add_modifier = {
                 name = kmpmp_baby_boom_modifier
-                years = 5 # kmpmp: Previously 10 years (#489).
+                years = 5
             }
         }
     }

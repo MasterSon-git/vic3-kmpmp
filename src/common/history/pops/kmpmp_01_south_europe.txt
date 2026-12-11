@@ -1,7 +1,8 @@
-﻿# kmpmp: Create additional starting pops in the listed states.
+﻿# Create additional starting pops in the listed states.
 POPS = {
     s:STATE_ALENTEJO = {
 		region_state:POR = {
+			# kmpmp
 			create_pop = {
 				culture = portuguese
 				size = 372508
@@ -11,6 +12,7 @@ POPS = {
 
 	s:STATE_ESTREMADURA = {
 		region_state:POR = {
+			# kmpmp
 			create_pop = {
 				culture = portuguese
 				size = 860796

@@ -1,7 +1,10 @@
-﻿kmpmp_FAE_siege_rocket_artillery = 2 # kmpmp: Keep the unit checks in FAE_se_calculate_siege ordered by siege value.
+﻿# kmpmp: begin
+# Keep the unit checks in FAE_se_calculate_siege ordered by siege value.
+kmpmp_FAE_siege_rocket_artillery = 2
 kmpmp_FAE_siege_interwar_light_tank = 10
 
 kmpmp_FAE_siege_interwar_heavy_tank = 12
 kmpmp_FAE_siege_fort_arty     = 18
 
 kmpmp_FAE_siege_rocket_technology = 1
+# kmpmp: end

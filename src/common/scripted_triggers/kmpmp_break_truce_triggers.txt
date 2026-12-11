@@ -1,4 +1,5 @@
-﻿kmpmp_has_broken_truce_with_country = {
+﻿# kmpmp
+kmpmp_has_broken_truce_with_country = {
     $COUNTRY_SCOPE$ = {
         save_temporary_scope_as = TARGET_COUNTRY
     }

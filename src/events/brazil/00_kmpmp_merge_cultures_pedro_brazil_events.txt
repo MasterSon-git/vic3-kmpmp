@@ -1,7 +1,7 @@
 ﻿namespace = pedro
 
 # The Monarchy survives, ending event
-# kmpmp: Use the merged cultures in the affected event scopes.
+# Use the merged cultures in the affected event scopes.
 pedro.7 = {
 	type = country_event
 	placement = ROOT
@@ -73,14 +73,15 @@ pedro.7 = {
 		}
 		if = {
 			limit = {
+				# kmpmp: Use cultural_acceptance_base for the merged Afro-American culture. Vanilla checks country_average_culture_pop_acceptance for cu:afro_brazilian.
 				cultural_acceptance_base = { 
-					target = cu:afro_american #cu:afro_brazilian 
+					target = cu:afro_american
 					value >= acceptance_status_4 
 				}
 			}
 			add_loyalists = {
 				value = large_radicals
-				culture = cu:afro_american #cu:afro_brazilian
+				culture = cu:afro_american # kmpmp: Use merged culture in place of cu:afro_brazilian.
 			}
 		}
 	}

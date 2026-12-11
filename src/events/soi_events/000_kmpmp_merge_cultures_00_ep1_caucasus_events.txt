@@ -1,6 +1,6 @@
 ﻿namespace = caucasuswar
 
-# kmpmp: Use the merged cultures in the affected event scopes.
+# Use the merged cultures in the affected event scopes.
 caucasuswar.6 = {
 	type = country_event
 	placement = scope:invasion_base_state
@@ -63,7 +63,7 @@ caucasuswar.6 = {
 				pop_type = soldiers
 			}
 			add_culture_standard_of_living_modifier = {
-				culture = cu:georgian #cu:north_caucasian
+				culture = cu:georgian # kmpmp: vanilla = cu:ossetian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				multiplier = -2
 				days = short_modifier_time
 			}
@@ -159,14 +159,13 @@ caucasuswar.7 = { #Parliament of Independence
 			}
 			activate_law = law_type:law_professional_army
 		}
-		# kmpmp
 		if = {
 			limit = {
 				NOT = {
-					country_has_primary_culture = cu:georgian #cu:north_caucasian
+					country_has_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				}
 			}
-			add_primary_culture = cu:georgian #cu:north_caucasian
+			add_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 		}
 		add_modifier = {
 			name = modifier_circassian_last_stand
@@ -179,14 +178,13 @@ caucasuswar.7 = { #Parliament of Independence
 
 	option = {
 		name = caucasuswar.7.b
-		# kmpmp
 		if = {
 			limit = {
 				NOT = {
-					country_has_primary_culture = cu:georgian #cu:north_caucasian
+					country_has_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				}
 			}
-			add_primary_culture = cu:georgian #cu:north_caucasian
+			add_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 		}
 		create_character = {
 			template = CIR_qerandiqo_berzeg

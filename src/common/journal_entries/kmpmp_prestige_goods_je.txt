@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_engines = {
+﻿# kmpmp: Follow Vanilla je_prestige_goods_clothes for the prosperity check, production ranking, and timer. Supply the good and unlock variables for premium engines.
+REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_engines = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/goods_icons/prestige_goods/schichau_engines_prestige.dds"
@@ -134,6 +135,7 @@
     should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
+# kmpmp: Follow Vanilla je_prestige_goods_clothes for the prosperity check, production ranking, and timer. Supply the good and unlock variables for premium silk.
 REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_silk = {
     activation_description = { always = yes }
 
@@ -270,6 +272,7 @@ REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_silk = {
     should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
+# kmpmp: Follow Vanilla je_prestige_goods_clothes for the prosperity check, production ranking, and timer. Supply the good and unlock variables for premium oil.
 REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_oil = {
     activation_description = { always = yes }
 
@@ -406,6 +409,7 @@ REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_oil = {
     should_be_pinned_by_default_uninvolved_or_context = yes
 }
 
+# kmpmp: Follow Vanilla je_prestige_goods_clothes for the prosperity check, production ranking, and timer. Supply the good and unlock variables for premium wine.
 REPLACE_OR_CREATE:je_prestige_good_generic_kmpmp_premium_wine = {
     activation_description = { always = yes }
 

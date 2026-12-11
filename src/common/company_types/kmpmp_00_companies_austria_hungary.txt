@@ -1,11 +1,12 @@
 ﻿# Škoda Works
 INJECT:company_skoda = {
-	# kmpmp
 	prosperity_modifier = {
-		building_sulfur_mine_throughput_add = 0.1
+		building_sulfur_mine_throughput_add = 0.1 # kmpmp
+		# kmpmp: begin
 		unit_combat_unit_type_shrapnel_artillery_offense_mult = 0.05
 		unit_combat_unit_type_heavy_tank_offense_mult = 0.1
 		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1
+		# kmpmp: end
 	}
 }
 
@@ -18,10 +19,9 @@ INJECT:company_mav = {
 
 # Weiss Manfréd Acél- és Fémművek
 INJECT:company_manfred_weiss = {
-	# kmpmp
 	prosperity_modifier = {
-		unit_defense_mult = 0.05
-		building_coal_mine_throughput_add = 0.1
+		unit_defense_mult = 0.05 # kmpmp
+		building_coal_mine_throughput_add = 0.1 # kmpmp
 	}
 }
 
@@ -33,13 +33,12 @@ INJECT:company_galician_carpathian_oil = {
 }
 
 # Oesterreichische Waffenfabriks-Gesellschaft
-# kmpmp
 INJECT:company_oevg = {
 	building_types = {
-		building_explosives_factory
+		building_explosives_factory # kmpmp
 	}
 
 	prosperity_modifier = {
-		unit_offense_mult = 0.05
+		unit_offense_mult = 0.05 # kmpmp
 	}
 }

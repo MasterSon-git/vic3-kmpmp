@@ -1,8 +1,9 @@
-﻿# kmpmp: Keep the KMPMP education-building bonuses through the upgrade.
-INJECT:decree_promote_social_mobility_tsarpoints = {
+﻿INJECT:decree_promote_social_mobility_tsarpoints = {
 	modifier = {
+		# kmpmp: begin Keep the KMPMP education-building bonuses through the upgrade.
 		building_university_throughput_add = 0.1
 		building_art_academy_throughput_add = 0.1
+		# kmpmp: end
 	}
 }
 
@@ -36,8 +37,10 @@ REPLACE:decree_promote_national_values_tsarpoints = {
 		state_radicalism_increases_violent_hostility_mult = 0.65
 		state_radicalism_increases_cultural_erasure_mult = 0.5
 		state_radicalism_increases_open_prejudice_mult = 0.375
-		state_loyalism_increases_full_acceptance_mult = 0.25 # kmpmp: Retain the base decree's loyalism bonuses when it is upgraded.
-		state_loyalism_increases_second_rate_citizen_mult = 0.25 # kmpmp
+		# kmpmp: begin Retain the base decree’s loyalism bonuses through the upgrade.
+		state_loyalism_increases_full_acceptance_mult = 0.25
+		state_loyalism_increases_second_rate_citizen_mult = 0.25
+		# kmpmp: end
 	}
 	cost = 125
 
@@ -399,10 +402,9 @@ REPLACE:decree_promote_national_values_tsarpoints = {
 	}
 }
 
-# kmpmp: Keep the KMPMP construction bonus through the upgrade.
 INJECT:decree_encourage_manufacturing_industry_tsarpoints = {
 	modifier = {
-		state_construction_mult = 0.05
+		state_construction_mult = 0.05 # kmpmp: Keep the KMPMP construction bonus through the upgrade.
 	}
 }
 
@@ -520,9 +522,8 @@ REPLACE:decree_greener_grass_campaign_tsarpoints = {
 	}
 }
 
-# kmpmp: Keep the KMPMP training bonus alongside the higher vanilla training rate.
 INJECT:decree_enlistment_efforts_tsarpoints = {
 	modifier = {
-		building_training_rate_mult = 0.1
+		building_training_rate_mult = 0.1 # kmpmp: total = 0.4. Keep the training bonus alongside the higher Vanilla rate.
 	}
 }

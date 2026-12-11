@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:break_truce = {
+﻿# kmpmp
+REPLACE_OR_CREATE:break_truce = {
 	groups = {
 		general
 	}
@@ -11,7 +12,7 @@
 		aggressive_diplomatic_plays_permitted = yes		
 	}
 
-	# kmpmp
+
 	possible = {
 		NOT = {
 			kmpmp_has_broken_truce_with_country = {
@@ -21,7 +22,7 @@
 	}
 	
 	accept_effect = {
-		# kmpmp
+
 		if = {
 			limit = {
 				any_scope_diplomatic_pact = {
@@ -45,7 +46,7 @@
 			create_incident = {
 				country = scope:target_country
 				# value = break_truce_cost
-				# kmpmp
+
 				value = {
 					add = break_truce_cost
 					multiply = kmpmp_break_truce_penalties_multiplier
@@ -53,7 +54,7 @@
 			}
 		}
 
-		# kmpmp
+
 		custom_tooltip = {
 			text = kmpmp_next_break_truce_not_possible_tooltip
 			add_journal_entry = {
@@ -69,7 +70,7 @@
 			}
 		}
 
-		# kmpmp: Apply the five-year truce-breaking penalty at fixed strength.
+		# Apply the five-year truce-breaking penalty at fixed strength.
 		add_modifier = {
 			name = kmpmp_break_truce_penalties_modifier
 			years = 5

@@ -6,71 +6,66 @@
 	}
 }
 
-# kmpmp
 INJECT:pm_power_bloc_statue_sovereign_empire = {
 	country_modifiers = {
 		workforce_scaled = {
-			country_prestige_add = 2
+			country_prestige_add = 2 # kmpmp: total = 5
 		}
 	}
 	
 	state_modifiers = {
 		workforce_scaled = {
-			state_decree_cost_mult = 0.05
+			state_decree_cost_mult = 0.05 # kmpmp: total = -0.2
 		}
 	}
 }
 
-# kmpmp
 INJECT:pm_power_bloc_statue_ideological_union = {
 	country_modifiers = {
 		workforce_scaled = {
-			country_influence_add = 2
+			country_influence_add = 2 # kmpmp: total = 7
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_pop_pol_str_mult = -0.25
-			state_tax_capacity_mult = 0.15
-			state_tax_collection_mult = 0.05
-			building_government_administration_throughput_add = 0.1
+			state_pop_pol_str_mult = -0.25 # kmpmp: total = 0
+			state_tax_capacity_mult = 0.15 # kmpmp
+			state_tax_collection_mult = 0.05 # kmpmp
+			building_government_administration_throughput_add = 0.1 # kmpmp
 		}
 	}
 }
 
-# kmpmp
 INJECT:pm_power_bloc_statue_military_treaty = {
 	state_modifiers = {
 		workforce_scaled = {
-			state_birth_rate_mult = 0.01
+			state_birth_rate_mult = 0.01 # kmpmp
 		}
 	}
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_prestige_add = -3
-			country_diplomatic_play_maneuvers_add = 3
+			country_prestige_add = -3 # kmpmp: total = 0
+			country_diplomatic_play_maneuvers_add = 3 # kmpmp
 		}
 	}
 }
 
 INJECT:pm_power_bloc_statue_trade_league = {
 	state_modifiers = {
-		# kmpmp
 		workforce_scaled = {
-			state_infrastructure_from_population_mult = -0.1
-			state_infrastructure_mult = 0.1
+			state_infrastructure_from_population_mult = -0.1 # kmpmp: total = 0
+			state_infrastructure_mult = 0.1 # kmpmp: total = 0.1
 		}
 	}
 }
 
 INJECT:pm_power_bloc_statue_religious = {
 	state_modifiers = {
-		# kmpmp
 		workforce_scaled = {
-			state_conversion_mult = 0.75
-			state_education_access_add = 0.01
+			state_conversion_mult = 0.75 # kmpmp: total = 1
+			state_education_access_add = 0.01 # kmpmp: total = 0.01
 		}
 	}
 }

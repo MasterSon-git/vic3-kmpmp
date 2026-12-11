@@ -178,9 +178,11 @@ send_money_to_target = {
 			name = money_sent_to_list
 			target = var:money_transfer_target_country
 		}
+		# kmpmp
 		var:money_transfer_target_country = {
 			save_scope_as = target_country
 		}
+		# kmpmp
 		trigger_event = {
 			id = kmpmp_money_transfer_events.1
 			years = 2

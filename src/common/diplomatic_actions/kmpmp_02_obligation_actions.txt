@@ -38,15 +38,16 @@
 		}
 	}
 
-	# kmpmp
 	accept_effect = {
 		# so they can't redeem obligations from each other to improve relations quickly
 		# kmpmp: Add countries in cooldown list on both sides
+		# kmpmp
 		add_to_variable_list = {
 			name = kmpmp_redeem_obligation_cooldown_list
 			target = scope:target_country
 		}
 		scope:target_country = {
+			# kmpmp
 			add_to_variable_list = {
 				name = kmpmp_redeem_obligation_cooldown_list
 				target = ROOT

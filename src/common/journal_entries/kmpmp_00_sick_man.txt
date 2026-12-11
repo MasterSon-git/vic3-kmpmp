@@ -17,15 +17,16 @@
 				is_goal_complete = yes
 			}
 		}
-		# kmpmp
 		effect = {
 			remove_modifier = sick_man_of_europe
 			trigger_event = {
-				id = sick_man.4 #sick_man.2
+				id = sick_man.4 # kmpmp: vanilla = sick_man.2
 			}
+			# kmpmp: Award Loyalists on completion.
 			add_loyalists = {
 				value = 0.07
 			}
+			# kmpmp: Grant Restored Fame on completion.
 			add_modifier = {
 				name = kmpmp_sick_man_of_europe_restored_fame
 			}

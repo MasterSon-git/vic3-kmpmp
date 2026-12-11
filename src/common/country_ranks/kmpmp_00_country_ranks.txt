@@ -13,30 +13,27 @@
 ## RECOGNIZED ##
 ################
 
-# kmpmp
 INJECT:great_power = {
 	prestige_relative_threshold = 0.65 # kmpmp: vanilla = 0.75
 
 	modifier = {
-		country_kmpmp_power_bloc_mandate_progress_mult = 0.15
+		country_kmpmp_power_bloc_mandate_progress_mult = 0.15 # kmpmp
 	}
 }
 
-# kmpmp
 INJECT:major_power = {
 	prestige_relative_threshold = 0.4 # kmpmp: vanilla = 0.5
 
 	modifier = {
-		country_influence_mult = -0.15
+		country_influence_mult = -0.15 # kmpmp
 	}
 }
 
-# kmpmp
 INJECT:minor_power = {
 	prestige_relative_threshold = 0.14 # kmpmp: vanilla = 0.15
 
 	modifier = {
-		country_influence_mult = -0.25
+		country_influence_mult = -0.25 # kmpmp
 	}
 }
 

@@ -5,6 +5,7 @@ on_country_formed = {
     }
 }
 
+# kmpmp
 kmpmp_new_formables = {
     effect = {
         if = {
@@ -86,20 +87,21 @@ kmpmp_new_formables = {
 
 # Root = Country
 on_monthly_pulse_country = {
-    # kmpmp
     on_actions = {
-        kmpmp_update_nation_buffs_action
-        kmpmp_update_united_country_buff_action
-        kmpmp_update_global_lists_action
+        kmpmp_update_nation_buffs_action # kmpmp
+        kmpmp_update_united_country_buff_action # kmpmp
+        kmpmp_update_global_lists_action # kmpmp
     }
 }
 
+# kmpmp
 kmpmp_update_nation_buffs_action = {
     effect = {
         kmpmp_update_nation_buffs = yes
     }
 }
 
+# kmpmp
 kmpmp_update_united_country_buff_action = {
     effect = {
         kmpmp_update_united_country_buff = yes
@@ -107,6 +109,7 @@ kmpmp_update_united_country_buff_action = {
 }
 
 # used to update global lists for save games where history is not executed again
+# kmpmp
 kmpmp_update_global_lists_action = {
     effect = {
         if = { # only one country should update the lists, so we take gbr
@@ -127,6 +130,7 @@ on_war_end = {
     }
 }
 
+# kmpmp
 kmpmp_remove_war_modifiers = {
     effect = {
         if = {

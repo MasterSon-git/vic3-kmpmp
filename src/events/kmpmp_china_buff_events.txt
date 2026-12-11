@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_china_buff
 
+# kmpmp
 kmpmp_ev_china_buff.1 = {
     type = country_event
 	hidden = yes

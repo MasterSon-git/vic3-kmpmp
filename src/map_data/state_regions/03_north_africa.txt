@@ -10,7 +10,6 @@
     wood = "x5011E0"
     arable_land = 80
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_cotton_plantation" "building_opium_plantation" "building_tobacco_plantation" "building_sugar_plantation" "building_banana_plantation" "building_vineyard" }
-    # kmpmp
     capped_resources = {
         building_sulfur_mine = 30 # kmpmp: vanilla = 20
         building_logging_camp = 7 # kmpmp: vanilla = 2

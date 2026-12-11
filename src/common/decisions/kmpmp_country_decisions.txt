@@ -1,4 +1,5 @@
-﻿kmpmp_emser_depeche = {
+﻿# kmpmp
+kmpmp_emser_depeche = {
 	is_shown = {
 		NOT = { has_variable = took_decision_emser_depeche }
 		OR = {
@@ -34,6 +35,7 @@
 	}
 }
 
+# kmpmp
 kmpmp_turn_your_eye_on_the_south = {
 	is_shown = {
 		NOT = { has_variable = took_decision_turn_eye_on_the_south }
@@ -95,6 +97,7 @@ kmpmp_turn_your_eye_on_the_south = {
 	}
 }
 
+# kmpmp
 kmpmp_austrian_hungarian_agreement = {
 	is_shown = {
 		NOT = { 
@@ -131,6 +134,7 @@ kmpmp_austrian_hungarian_agreement = {
 	}
 }
 
+# kmpmp
 kmpmp_mexico_integrate_the_mesoamericans = {
 	is_shown = {
 		NOT = { 
@@ -161,7 +165,7 @@ kmpmp_mexico_integrate_the_mesoamericans = {
 			value = 0.05
 		}
 
-		# kmpmp: Apply the loyalist bonus once after merging Nahua and Tarascan into mayan.
+		# Apply the loyalist bonus once after merging Nahua and Tarascan into mayan.
 		add_loyalists = {
 			value = 0.05
 			culture = cu:mayan
@@ -171,6 +175,7 @@ kmpmp_mexico_integrate_the_mesoamericans = {
 	}
 }
 
+# kmpmp
 kmpmp_integrate_the_mesoamericans = {
 	is_shown = {
 		NOT = { 
@@ -207,7 +212,7 @@ kmpmp_integrate_the_mesoamericans = {
 			culture = cu:south_andean
 		}
 
-		# kmpmp: Apply the loyalist bonus once after merging Quechua and Aimara into amazonian.
+		# Apply the loyalist bonus once after merging Quechua and Aimara into amazonian.
 		add_loyalists = {
 			value = 0.05
 			culture = cu:amazonian
@@ -218,6 +223,7 @@ kmpmp_integrate_the_mesoamericans = {
 	}
 }
 
+# kmpmp
 kmpmp_reino_unido_begin = {
 	is_shown = {
 		NOT = {

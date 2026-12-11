@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_mog_doctrines = {
+﻿# kmpmp
+REPLACE_OR_CREATE:kmpmp_mog_doctrines = {
     background = "gfx/interface/illustrations/mobilization_options/mobilisation_reconaissance.dds"
     weight = 200
 }

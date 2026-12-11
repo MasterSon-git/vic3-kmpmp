@@ -1,7 +1,8 @@
-﻿# kmpmp: Double the listed starting pops in Palestine by adding their Vanilla sizes.
+﻿# Double the listed starting pops in Palestine by adding their Vanilla sizes.
 POPS = {
     s:STATE_PALESTINE = {
         region_state:EGY = {
+            # kmpmp: begin
             create_pop = {
                 culture = mashriqi
                 religion = sunni
@@ -46,6 +47,7 @@ POPS = {
                 culture = lacustrine_bantu
                 size = 2300 # Vanilla starting pop: 2300
             }
+            # kmpmp: end
         }
     }
 }

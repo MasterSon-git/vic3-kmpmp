@@ -1,4 +1,5 @@
-﻿template kmpmp_prestige_tooltip_with_graph
+﻿# kmpmp: Based on GDP Plotline Plus’s GDP_tooltip_with_graph.
+template kmpmp_prestige_tooltip_with_graph
 {
 	tooltip = "COUNTRY_PRESTIGE_BREAKDOWN"
 	tooltipwidget = {

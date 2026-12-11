@@ -1,5 +1,6 @@
 ﻿# root - country
 # STATE_REGION - <s:STATE_***>
+# kmpmp
 owns_or_has_subject_entire_state_region = {
     $STATE_REGION$ = {
         custom_tooltip = {
@@ -19,6 +20,7 @@ owns_or_has_subject_entire_state_region = {
 
 # root - country
 # STATE_REGION - <s:STATE_***>
+# kmpmp
 owns_or_has_subject_entire_state_region_and_is_incorporated = {
     $STATE_REGION$ = {
         custom_tooltip = {
@@ -39,6 +41,7 @@ owns_or_has_subject_entire_state_region_and_is_incorporated = {
 
 # root - country
 # this - STATE_REGION
+# kmpmp
 state_region_owned = {
     custom_tooltip = {
         text = state_region_owned_tooltip
@@ -51,6 +54,7 @@ state_region_owned = {
 
 # root - country
 # STATE_REGION - <STATE_***>
+# kmpmp
 state_region_owned_and_incorporated = {
     s:$STATE_REGION$ = {
         save_temporary_scope_as = state_region_to_check
@@ -71,6 +75,7 @@ state_region_owned_and_incorporated = {
 # we suggest this is an island if:
 # adjacent land state regions < 2
 # adjacent sea state region > 0
+# kmpmp
 is_island = {
     is_state_region_land = yes
     any_scope_state = {
@@ -90,6 +95,7 @@ is_island = {
 }
 
 # root - country
+# kmpmp
 kmpmp_is_chinese_country = {
     OR = {
         any_primary_culture = {
@@ -110,6 +116,7 @@ kmpmp_is_chinese_country = {
 # root - war to check war exhaustion against scope:target_country
 # scope:target_country - comparison country
 # TARGET_VALUE - comparison value
+# kmpmp
 kmpmp_war_support_lower_or_equal_than = {
     save_temporary_scope_value_as = {
         name = target_value

@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_empire_of_the_three_crowns = {
+﻿# kmpmp: Add the Empire of the Three Crowns objective (#538).
+REPLACE_OR_CREATE:je_empire_of_the_three_crowns = {
 	activation_description = { always = yes }
 
 	icon = "gfx/interface/icons/event_icons/event_map.dds"

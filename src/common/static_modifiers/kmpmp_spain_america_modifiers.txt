@@ -1,4 +1,5 @@
-﻿kmpmp_mexico_spain_cooperation = {
+﻿# kmpmp
+kmpmp_mexico_spain_cooperation = {
     icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 
     # +5% construction eff
@@ -9,6 +10,7 @@
     country_military_goods_cost_mult = -0.1
 }
 
+# kmpmp
 kmpmp_mexico_part_of_the_spanish_empire = {
     icon = "gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds"
 

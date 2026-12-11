@@ -5,21 +5,19 @@
 }
 
 INJECT:law_slave_trade = {
-	# kmpmp
 	modifier = {
-		state_birth_rate_mult = 0.01
-		building_group_bg_plantations_throughput_add = 0.05
-		state_aristocrats_investment_pool_efficiency_mult = 0.25
-		country_tech_spread_mult = 0.1
+		state_birth_rate_mult = 0.01 # kmpmp
+		building_group_bg_plantations_throughput_add = 0.05 # kmpmp
+		state_aristocrats_investment_pool_efficiency_mult = 0.25 # kmpmp
+		country_tech_spread_mult = 0.1 # kmpmp
 	}
 }
 
 INJECT:law_legacy_slavery = {
-	# kmpmp
 	modifier = {
-		state_birth_rate_mult = 0.02
-		building_group_bg_plantations_throughput_add = 0.1
-		state_aristocrats_investment_pool_efficiency_mult = 0.1
-		country_tech_spread_mult = 0.05
+		state_birth_rate_mult = 0.02 # kmpmp
+		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
+		state_aristocrats_investment_pool_efficiency_mult = 0.1 # kmpmp
+		country_tech_spread_mult = 0.05 # kmpmp
 	}
 }

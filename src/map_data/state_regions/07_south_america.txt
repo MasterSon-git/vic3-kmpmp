@@ -304,12 +304,11 @@ STATE_ANTOFAGASTA = {
     wood = "x8F918A"
     arable_land = 60 # kmpmp: vanilla = 10
     arable_resources = { "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_iron_mine = 30
-        building_coal_mine = 30
+        building_coal_mine = 30 # kmpmp
         building_sulfur_mine = 48
-        building_logging_camp = 9
+        building_logging_camp = 9 # kmpmp
         building_fishing_wharf = 10 # kmpmp: vanilla = 5
 
         building_copper_mine = 36
@@ -718,8 +717,8 @@ STATE_CORRIENTES = {
     id = 379
     subsistence_building = "building_subsistence_farm"
     provinces = { "x06F100" "x092C5E" "x0EF9D4" "x238A1A" "x4AC29E" "x55BC51" "x64BE0D" "x759354" "x778AFC" "x7D7684" "x7EB6F0" "x84FBF5" "x910C5C" "x92BEE9" "x988988" "x9A6092" "x9C2131" "xA5787E" "xAAAE72" "xAAE517" "xB196C3" "xBCA186" "xCD9FE6" "xD099E7" "xDDA329" "xE6CEFA" "xF07AA3" "xF3F73C" "xFB9D5C" }
-    # kmpmp: Apply only one river bonus in this state.
     traits = {
+        # kmpmp: Apply only one river bonus in this state.
         #"state_trait_parana_river"
         "state_trait_paraguay_river"
         "state_trait_pampas"

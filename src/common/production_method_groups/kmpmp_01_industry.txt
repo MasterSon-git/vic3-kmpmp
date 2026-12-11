@@ -1,7 +1,6 @@
 ﻿INJECT:pmg_tanks = {
-	# kmpmp
 	production_methods = {
 
-		# kmpmp: Leave the tank production group without additional methods.
+		# This injection adds no tank production methods.
 	}
 }

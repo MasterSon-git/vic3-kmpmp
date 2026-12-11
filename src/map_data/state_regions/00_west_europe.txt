@@ -207,7 +207,6 @@ STATE_NORTHERN_NORWAY = {
     wood = "x042C26"
     arable_land = 30 # kmpmp: vanilla = 20
     arable_resources = { "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_iron_mine = 25 # kmpmp: vanilla = 18
         building_sulfur_mine = 30 # kmpmp: vanilla = 20
@@ -1286,7 +1285,6 @@ STATE_ELBE = {
     wood = "xA5E2E8"
     arable_land = 65 # kmpmp: vanilla = 30
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_logging_camp = 15 # kmpmp: vanilla = 9
         building_fishing_wharf = 10 # kmpmp: vanilla = 5
@@ -1423,7 +1421,6 @@ STATE_NORTH_RHINE = {
     wood = "x486F6A"
     arable_land = 90 # kmpmp: vanilla = 77
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" "building_vineyard" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 35 # kmpmp: vanilla = 25
         building_iron_mine = 30 # kmpmp: vanilla = 20
@@ -1464,10 +1461,9 @@ STATE_SCHLESWIG_HOLSTEIN = {
     wood = "x804160"
     arable_land = 55 # kmpmp: vanilla = 40
     arable_resources = { "building_rye_farm" "building_livestock_ranch" }
-    # kmpmp: vanilla = 6 for each listed modifier.
     capped_resources = {
-        building_logging_camp = 10
-        building_fishing_wharf = 10
+        building_logging_camp = 10 # kmpmp: vanilla = 6
+        building_fishing_wharf = 10 # kmpmp: vanilla = 6
     }
     naval_exit_id = 3074
 

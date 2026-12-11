@@ -1,4 +1,5 @@
 ﻿GLOBAL = {
+    # kmpmp
     every_country = {
         limit = {
             OR = {
@@ -29,6 +30,7 @@
     }
 
     # medium nation
+    # kmpmp
     every_country = {
         limit = {
             OR = {
@@ -42,6 +44,7 @@
     }
 
     # debuff gp
+    # kmpmp
     every_country = {
         limit = {
             OR = {
@@ -60,6 +63,7 @@
 
     # debuff global empire
     c:GBR ?= {
+        # kmpmp
         add_modifier = {
             name = kmpmp_debuff_global_empire_decaying
             years = 50

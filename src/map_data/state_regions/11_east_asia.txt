@@ -1073,7 +1073,6 @@ STATE_HOKKAIDO = {
     wood = "x9E56C2"
     arable_land = 25
     arable_resources = { "building_wheat_farm" "building_livestock_ranch" }
-    # kmpmp
     capped_resources = {
         building_coal_mine = 56 # kmpmp: vanilla = 59
         building_iron_mine = 43 # kmpmp: vanilla = 4

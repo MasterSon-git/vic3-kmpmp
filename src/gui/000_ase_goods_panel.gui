@@ -190,11 +190,11 @@ types goods_panel_types
 						}
 					}
 					
-					widget = { size = { 5 5 }}
+					widget = { size = { 5 5 }} # kmpmp
 
 					stockpile_panel_market = {}
 					
-					widget = { size = { 5 5 }}
+					widget = { size = { 5 5 }} # kmpmp
 					
 					widget = {
 						size = { @panel_width 110 }

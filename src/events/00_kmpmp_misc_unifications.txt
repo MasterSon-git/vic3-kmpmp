@@ -114,7 +114,6 @@ formation.8 = {
 		kmpmp_arabia_unification_modifier = yes # kmpmp
 	}
 
-	# kmpmp
 	option = {
 		name = formation.5.a
 		default_option = yes
@@ -123,16 +122,19 @@ formation.8 = {
 			days = very_long_modifier_time
 		}
 
+		# kmpmp: begin Add primary cultures for the Ottoman Leader of Islam option.
 		add_primary_culture = cu:persian
 		add_primary_culture = cu:turkish
 		add_primary_culture = cu:kurdish
 		add_primary_culture = cu:maghrebi
+		# kmpmp: end
 
 		unification_claims_effect = yes
 		ai_chance = {
 			factor = 1
 		}
 
+		# kmpmp: Extend the North African claims from Vanilla option formation.8.b to the Leader of Islam option.
 		every_state_region = {
 			limit = {
 				region = sr:region_north_africa
@@ -143,7 +145,8 @@ formation.8 = {
 			}
 			add_claim = ROOT
 		}
-		kmpmp_arabia_unification_effect = yes
+		kmpmp_arabia_unification_effect = yes # kmpmp
+		# kmpmp
 		trigger = {
 			ROOT = {
 				has_modifier = kmpmp_ottoman_leader_of_islam
@@ -206,21 +209,21 @@ formation.10 = {
 		NOT = { has_global_variable = has_formed_sca }
 	}
 
-	# kmpmp
 	immediate = {
 		set_global_variable = has_formed_sca
 		save_scope_as = formation_country
 		cu:norwegian = {
 			save_scope_as = unification_culture
 		}
+		# kmpmp: Skip the Icelandic notification scope.
 		# cu:icelandic = {
 		# 	save_scope_as = unification_culture_2
 		# }
 		cu:danish = {
-			save_scope_as = unification_culture_2 #unification_culture_3
+			save_scope_as = unification_culture_2 # kmpmp: vanilla = unification_culture_3.
 		}
 		cu:swedish = {
-			save_scope_as = unification_culture_3 #unification_culture_4
+			save_scope_as = unification_culture_3 # kmpmp: vanilla = unification_culture_4.
 		}
 		cu:finnish = {
 			save_scope_as = finns_scope
@@ -229,12 +232,14 @@ formation.10 = {
 			limit = {
 				has_diplomatic_relevance = ROOT
 			}
-			post_notification = unification_notification_three_culture #unification_notification_four_culture
+			post_notification = unification_notification_three_culture # kmpmp: vanilla = unification_notification_four_culture. Notify with three culture scopes after removing Icelandic.
 		}
+		# kmpmp: begin Add the Baltic and Finnish primary cultures.
 		add_primary_culture = cu:estonian
 		add_primary_culture = cu:finnish
 		add_primary_culture = cu:latvian
 		add_primary_culture = cu:lithuanian
+		# kmpmp: end
 	}
 
 	option = {
@@ -251,13 +256,14 @@ formation.10 = {
 		kmpmp_scandinavia_unification_effect = yes # kmpmp
 	}
 
-	# kmpmp
 	option = {
 		name = formation.10.a
 		trigger = {
+			# kmpmp: Replace the Vanilla state-ownership checks with a Finland subject check.
 			# owns_entire_state_region = STATE_OSTROBOTHNIA
 			# owns_entire_state_region = STATE_UUSIMAA
-			exists = c:SCA
+			exists = c:SCA # kmpmp
+			# kmpmp
 			c:FIN = {
 				is_direct_subject_of = c:SCA
 			}
@@ -267,13 +273,14 @@ formation.10 = {
 			name = unification_prestige
 			days = very_long_modifier_time
 		}
+		# kmpmp: Add Finnish as a primary culture in the shared event setup.
 		# add_primary_culture = cu:finnish
 		ai_chance = {
 			factor = 1
 		}
-		annex = c:FIN
-		unification_claims_effect = yes
-		kmpmp_scandinavia_unification_effect = yes
+		annex = c:FIN # kmpmp
+		unification_claims_effect = yes # kmpmp
+		kmpmp_scandinavia_unification_effect = yes # kmpmp
 	}
 }
 

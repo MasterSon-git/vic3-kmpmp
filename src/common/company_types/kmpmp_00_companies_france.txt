@@ -1,8 +1,7 @@
 ﻿# Société Mokta El Hadid
-# kmpmp
 INJECT:company_societe_mokta_el_hadid = {
 	extension_building_types = {
-		building_coal_mine
+		building_coal_mine # kmpmp
 	}
 
 	prosperity_modifier = {
@@ -11,15 +10,14 @@ INJECT:company_societe_mokta_el_hadid = {
 }
 
 # Dollfus-Mieg et Compagnie
-# kmpmp
 INJECT:company_dmc = {
 	extension_building_types = {
-		building_synthetics_plant
+		building_synthetics_plant # kmpmp
 	}
 
 	prosperity_modifier = {
-		building_silk_plantation_throughput_add = 0.1
-		building_synthetics_plant_throughput_add = 0.1
+		building_silk_plantation_throughput_add = 0.1 # kmpmp
+		building_synthetics_plant_throughput_add = 0.1 # kmpmp
 	}
 }
 
@@ -59,6 +57,7 @@ REPLACE:company_cgv = {
 		any_scope_state = {
 			state_region = s:STATE_CHAMPAGNE
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_vineyard
 				level >= 5
@@ -96,10 +95,9 @@ REPLACE:company_cgv = {
 
 # Société Nouvelle des Forges et Chantiers de la Méditerranée
 INJECT:company_fcm = {
-	# kmpmp
 	prosperity_modifier = {
-		ship_armor_mult = 0.025
-		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1
+		ship_armor_mult = 0.025 # kmpmp
+		unit_combat_unit_type_interwar_heavy_tank_offense_mult = 0.1 # kmpmp
 	}
 }
 
@@ -144,9 +142,10 @@ REPLACE:company_mines_anzin = {
 		any_scope_state = {
 			state_region = s:STATE_FRENCH_LOW_COUNTRIES
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_coal_mine
-				level >= 10 # kmpmp: Vanilla 1.13.11 used 5.
+				level >= 10 # Vanilla 1.13.11 used 5.
 			}
 		}
 	}

@@ -1,4 +1,5 @@
-﻿kmpmp_update_nation_buffs = {
+﻿# kmpmp
+kmpmp_update_nation_buffs = {
     # update small nations
     if = {
         limit = {

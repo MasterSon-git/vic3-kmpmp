@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_mo_utility_gear = {
+﻿# kmpmp: Utility Gear for the Gas, Guns, Garb, and Grub uniform group. Reuses GGGG_mo_full_dress’s mobilized activation penalty.
+REPLACE_OR_CREATE:kmpmp_mo_utility_gear = {
     texture = "gfx/interface/icons/production_method_icons/FAE_pm_engineers.dds"
     group   = GGGG_mog_uniforms
     
