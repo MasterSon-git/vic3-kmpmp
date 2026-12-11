@@ -118,7 +118,8 @@ function project(entry, types) {
             const single = siblings.length === 1 && node.operator === '=';
             const container = paths.some(c => c === p || c.startsWith(p + '/'));
             // A scripted block inside a modifier list may supply other keys.
-            const scripted = paths.includes(p) && node.children?.some(child => child.children || !child.operator);
+            const scripted = container && node.children?.some(child => child.key === 'inline_script' ||
+                (paths.includes(p) && (child.children || !child.operator)));
             if (single && node.children && container && !scripted) {
                 visit(node.children, p);
                 continue;
@@ -233,7 +234,10 @@ function rawFields(nodes, parent = '', result = new Map()) {
 function build(vanillaFiles, modFiles, legacy = false) {
     const vanilla = resolve(vanillaFiles, legacy);
     const loaded = resolve(new Map([...vanillaFiles, ...modFiles]), legacy);
-    return { vanilla, loaded, modFiles, modIds: new Set([...modFiles.values()].flat().map(entry => entry.id).filter(Boolean)) };
+    // A mod file may remove an entire Vanilla entry by shadowing its file.
+    const shadowed = [...vanillaFiles].filter(([file]) => modFiles.has(file)).flatMap(([, entries]) => entries);
+    const modIds = new Set([...modFiles.values()].flat().concat(shadowed).map(entry => entry.id).filter(Boolean));
+    return { vanilla, loaded, modFiles, modIds };
 }
 
 module.exports = { build, databases, display, fixed, numericPath, rawFields, readEntries, union, view };

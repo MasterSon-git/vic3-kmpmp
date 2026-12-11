@@ -134,7 +134,8 @@ Arithmetic covers direct numeric literals up to six decimal places in these
 containers and registered keys at the root of static modifiers. Boolean flags,
 expressions, repeated blocks and ordinary fields require source review.
 Numeric annotations are checked on active assignments at supported modifier
-paths only. Inline `# kmpmp: total = X` describes the final effective value;
+paths, plus unique direct numeric root-field source references in single-layer
+definitions of supported databases. Inline `# kmpmp: total = X` describes the final effective value;
 `vanilla = X` refers to a unique matching current Vanilla field. Repeated or
 opaque paths and explicitly historical/template references are not treated as
 verified numeric values. Comment metadata does not affect script equality.

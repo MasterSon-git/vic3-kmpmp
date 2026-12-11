@@ -375,3 +375,36 @@ test('trait weight comment edits preserve semantic equality', () => {
         'INJECT:trait = { weight = { value = 2 # other explanation\n multiply = 3 } }');
     assert.deepEqual(compare(a, b), []);
 });
+
+test('removed Vanilla fields under replacements and whole-file shadowing remain visible', () => {
+    const patch = 'REPLACE:law = { modifier = { x = 1 } }';
+    const old = one('laws', 'law = { modifier = { x = 2 } }', patch);
+    const now = one('laws', 'law = {}', patch);
+    const [masked] = compare(old, now);
+    assert.equal(masked.kind, 'masked');
+    assert.match(masked.reason, /removed/);
+    assert.deepEqual([masked.previousVanilla, masked.sourceVanilla, masked.effective].map(display), ['2', '0', '1']);
+    const game = { 'laws/00_game': 'law = { modifier = { x = 2 } }' };
+    const [shadowed] = compare(snapshot(game, {}), snapshot(game, { 'laws/00_game': '' }));
+    assert.equal(shadowed.cause, 'Mod');
+    assert.deepEqual(values(shadowed), ['0', '0', '0', '2']);
+});
+
+test('inline scripts inside modifier containers and unsupported precision are not guessed', () => {
+    const state = one('laws', 'law = { modifier = { x = 1 inline_script = bonus } }',
+        'INJECT:law = { modifier = { x = 2 # kmpmp: total = 3\n } }');
+    assert.equal(docs(compare(state, state))[0].level, 'REVIEW');
+    assert.equal(gameplay(compare(state, state))[0].effective, undefined);
+    const precision = one('laws', 'law = { modifier = { x = 1 } }',
+        'INJECT:law = { modifier = { x = 2 # kmpmp: total = 3.0000001\n } }');
+    assert.equal(docs(compare(precision, precision))[0].level, 'REVIEW');
+});
+
+test('unambiguous ordinary root source references do not imply additive semantics', () => {
+    const state = one('treaty_articles', 'treaty = { cost = 100 }',
+        'REPLACE:treaty = { cost = 50 # kmpmp: vanilla = 90\n }');
+    const [row] = compare(state, state);
+    assert.equal(row.level, 'DOC_MISMATCH');
+    assert.equal(row.path, 'cost');
+    assert.equal(display(row.observed), '100');
+});

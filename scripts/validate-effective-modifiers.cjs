@@ -8,20 +8,22 @@ const { annotationFindings } = require('./modifier-annotations.cjs');
 // Masked fields are structural differences. Equal subtrees can be skipped
 // without evaluating arbitrary trigger or effect logic.
 function maskedFields(oldGame, game, full) {
-    if (!full?.mod || !game.layers.length) return [];
+    if (!full?.mod || (!game.layers.length && !oldGame.layers.length)) return [];
     if (oldGame.layers.length > 1 || game.layers.length > 1 || oldGame.issues.length || game.issues.length) {
         const script = view => JSON.stringify(view.layers.map(layer => [layer.file, layer.node]));
         if (script(oldGame) === script(game) && String(oldGame.issues) === String(game.issues)) return [];
         return [{ kind: 'masked', path: '', reason: 'inspect layered Vanilla definition under full replacement' }];
     }
     const was = rawFields(oldGame.layers[0]?.node.children || []);
-    const current = rawFields(game.layers[0].node.children);
+    const current = rawFields(game.layers[0]?.node.children || []);
     const replacement = rawFields(full.node.children);
     const result = [];
-    for (const [path, value] of current) {
+    for (const path of union(was.keys(), current.keys())) {
+        const value = current.get(path);
         if (was.get(path) !== value && replacement.get(path) !== value) {
             result.push({ kind: 'masked', path, reason: 'full replacement may mask ' +
-                (was.has(path) ? 'modified' : 'added') + ' Vanilla field', baseFile: game.layers[0].file });
+                (!current.has(path) ? 'removed' : was.has(path) ? 'modified' : 'added') +
+                ' Vanilla field', baseFile: game.layers[0]?.file || oldGame.layers[0]?.file });
         }
     }
     return result;
@@ -109,7 +111,7 @@ function inspectPath(p, context) {
         return { ...result, kind: 'change', reason: 'effective contribution changed' };
     }
     if (vanillaChanged && oldGame.at(p).total !== game.at(p).total &&
-        !now.full?.mod && fields.some(f => f.kind === 'number')) {
+        !context.maskedPaths.has(p) && context.numeric) {
         return { ...result, kind: 'change', reason: 'Vanilla contribution changed' };
     }
 }
@@ -143,7 +145,8 @@ function compare(before, after, only, references = {}) {
             }
         }
         if (now.issues.length) continue;
-        for (const row of maskedFields(oldGame, game, now.full)) {
+        const masked = maskedFields(oldGame, game, now.full);
+        for (const row of masked) {
             const was = old.at(row.path), cur = now.at(row.path);
             const numeric = numericPath(id, row.path, after.loaded.types) && cur.total !== undefined;
             findings.push({ ...row, id, level: 'REVIEW', existing: false, file: now.full.file,
@@ -158,8 +161,10 @@ function compare(before, after, only, references = {}) {
         }
         const shadowChanged = [...oldGame.layers, ...game.layers].some(layer =>
             before.modFiles.has(layer.file) !== after.modFiles.has(layer.file));
-        const context = { old, now, oldGame, game, shadowChanged };
-        for (const p of union(now.paths, old.paths)) {
+        const maskedPaths = new Set(masked.map(row => row.path));
+        const context = { old, now, oldGame, game, shadowChanged, maskedPaths };
+        const sourcePaths = [...union(oldGame.paths, game.paths)].filter(p => numericPath(id, p, after.loaded.types));
+        for (const p of union(now.paths, old.paths, sourcePaths)) {
             if (now.invalidBooleans.has(p)) continue;
             if (id.startsWith('character_traits/') && p === 'weight') {
                 const prior = traitWeightFindings(old.layers);
@@ -168,7 +173,7 @@ function compare(before, after, only, references = {}) {
                 }
                 continue;
             }
-            const row = inspectPath(p, context);
+            const row = inspectPath(p, { ...context, numeric: numericPath(id, p, after.loaded.types) });
             if (row) findings.push({ ...row, id });
         }
     }
@@ -237,8 +242,9 @@ function main() {
     const upstreamOptions = ['upstream', 'upstream-ref', 'old-upstream-ref', 'upstream-file'];
     let references = {};
     if (upstreamOptions.some(key => args[key])) {
-        if (!args['upstream-ref'] || !args['upstream-file']) {
-            throw new Error('Upstream verification requires --upstream-ref REF and --upstream-file common/...txt');
+        if (!args['upstream-ref'] || !args['upstream-file'] ||
+            [args['upstream-ref'], args['old-upstream-ref']].includes('WORKTREE')) {
+            throw new Error('Upstream verification requires a Git --upstream-ref REF and --upstream-file common/...txt');
         }
         function reference(ref) {
             const file = args['upstream-file'];
