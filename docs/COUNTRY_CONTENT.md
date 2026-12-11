@@ -321,7 +321,7 @@ Each value is the contribution of the enacted law in vanilla → KMPMP. Institut
 | Interventionism | Government Dividends Efficiency +25% → +30%. |
 | Agrarianism | Aristocrats Investment Pool contribution efficiency +50% → +80%, Clergymen Investment Pool contribution efficiency +50% → +80%,  Capitalists Investment Pool contribution efficiency -25% → -20%. |
 | Industry Banned | Agriculture Throughput +10% → +20%, Plantations Throughput +10% → +20%, Production Research Speed -25% → -10%, Technology Spread for Production -25% → -10%, Government Dividends Efficiency +30% → +50%, Education Access for Peasants -10% → 0%. |
-| Laissez-Faire | Loan interest rate -25% → -20%, Throughput 0% → +10%. |
+| Laissez-Faire | Loan interest rate -25% → +20%, Throughput 0% → +10%. |
 | Cooperative Ownership | Manufacturing Industries Throughput 0% → +10%, Mines Throughput 0% → +10%. |
 | Command Economy | Government Dividends Efficiency +40% → +35%, Taxation Capacity 0% → +25%, Throughput 0% → -25%,  Bureaucracy 0% → -10%. |
 | Private Schools | Per institution level — Education Access (Wealth-based) +0.5% → +0.8%, Assimilation 0% → +10%. |
