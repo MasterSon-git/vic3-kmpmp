@@ -487,7 +487,7 @@ german_unification.5 = {
 				type = je_north_german_unification
 			}
 
-			# kmpmp give claims on north germany
+			# kmpmp: Give claims on north germany
 			if = {
 				limit = {
 					c:PRU ?= ROOT
@@ -513,7 +513,7 @@ german_unification.5 = {
 				type = je_south_german_unification
 			}
 
-			# kmpmp give claims on south germany
+			# kmpmp: Give claims on south germany
 			if = {
 				limit = {
 					c:AUS ?= ROOT
@@ -634,7 +634,7 @@ german_unification.100 = {
 		set_global_variable = aggressive_austria_var
 		add_modifier = {
 			name = partial_german_unification_influence_prestige
-			days = normal_modifier_time
+			days = normal_modifier_time # kmpmp: Use days for the modifier duration. Victoria Tweaks Mod used months.
 		}
 		change_infamy = 40
 		every_country = {
@@ -665,7 +665,7 @@ german_unification.100 = {
 		}
 		add_modifier = {
 			name = partial_german_unification_influence_prestige
-			days = normal_modifier_time
+			days = normal_modifier_time # kmpmp: Use days for the modifier duration. Victoria Tweaks Mod used months.
 		}
 		every_country = {
 			limit = {
@@ -761,7 +761,7 @@ german_unification.101 = {
 		scope:sgf_unifier_god = {
 			create_diplomatic_pact = {
 				country = ROOT
-				type = puppet
+				type = puppet # kmpmp
 			}
 			trigger_event = { id = sgf_aus.6 days = 7 popup = yes }
 		}

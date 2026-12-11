@@ -1,5 +1,6 @@
 ﻿# If you add religions, and use those tags, do not change them without changing everywhere they are used.
 
+# kmpmp: Add Zoroastrianism for the Persia content (#147).
 zoroastrian = {
 	icon = "gfx/interface/icons/religion_icons/zoroastrian.dds"
 	heritage = heritage_dharmic

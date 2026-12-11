@@ -39,5 +39,6 @@
 		}	
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

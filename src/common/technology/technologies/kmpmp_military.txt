@@ -1,5 +1,6 @@
 ﻿### ERA 5
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_international_tradehubs = {
     era = era_5
     texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -21,6 +22,7 @@ REPLACE_OR_CREATE:kmpmp_international_tradehubs = {
 
 ### ERA 6
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_lessons_from_the_great_war = {
     # -50% battlesize
 
@@ -50,6 +52,7 @@ REPLACE_OR_CREATE:kmpmp_lessons_from_the_great_war = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_anti_tank_defences = {
     era = era_kmpmp_6
     texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -72,6 +75,7 @@ REPLACE_OR_CREATE:kmpmp_anti_tank_defences = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_combined_arms_strategy = {
     # unlocks mobilization options
     # Close Air Support
@@ -95,6 +99,7 @@ REPLACE_OR_CREATE:kmpmp_combined_arms_strategy = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_interwar_tanks = {
     # unlock units
     # Interwar Heavy Tank (Unit)
@@ -117,6 +122,7 @@ REPLACE_OR_CREATE:kmpmp_interwar_tanks = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_rocket_technology = {
     era = era_kmpmp_6
     texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -136,6 +142,7 @@ REPLACE_OR_CREATE:kmpmp_rocket_technology = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_rocket_artillery = {
     # unlocks mobilizations option
     # Rocket Artillery
@@ -156,6 +163,7 @@ REPLACE_OR_CREATE:kmpmp_rocket_artillery = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_interwar_mechanized_infantry = {
     # unlocks unit
     # Interwar Infantry (Unit)
@@ -177,6 +185,7 @@ REPLACE_OR_CREATE:kmpmp_interwar_mechanized_infantry = {
     }
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_blitzkrieg = {
     era = era_kmpmp_6
     texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"

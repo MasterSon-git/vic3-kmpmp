@@ -5,4 +5,4 @@
 "ColormapTree" = "colormap_tree.dds"
 "WindmapTree" = "windmap_tree.dds"
 "SolLowTexture" = "bronze_diff.dds"
-"PapermapCubemap" = "tavern.dds"
+"PapermapCubemap" = "tavern.dds" # kmpmp: Use the Vanilla papermap cubemap for this theme (#604).

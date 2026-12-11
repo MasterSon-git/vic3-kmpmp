@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_spain_aragons_legacy = {
+﻿# kmpmp: Track Spain’s territorial objective in Italy (#357).
+REPLACE_OR_CREATE:je_spain_aragons_legacy = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/event_map.dds"

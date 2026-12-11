@@ -1,19 +1,23 @@
-﻿kmpmp_the_reichsland_buff = {
+﻿# kmpmp
+kmpmp_the_reichsland_buff = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_loan_interest_rate_mult = -0.15
 }
 
+# kmpmp
 kmpmp_the_reichsland_training_buff = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     building_training_rate_mult = 0.2
 }
 
+# kmpmp
 kmpmp_industrial_heartland_lost = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_company_construction_efficiency_bonus_add = -0.10
 	country_company_throughput_bonus_add = -0.05
 }
 
+# kmpmp
 kmpmp_historical_border_buff = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_legitimacy_base_add = 5
@@ -21,6 +25,7 @@ kmpmp_historical_border_buff = {
     state_birth_rate_mult = 0.006
 }
 
+# kmpmp
 kmpmp_humiliated_by_the_germans = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     state_tax_waste_add = 0.03
@@ -28,6 +33,7 @@ kmpmp_humiliated_by_the_germans = {
     interest_group_ig_armed_forces_approval_add = -1
 }
 
+# kmpmp
 kmpmp_natural_borders_buff = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     unit_army_defense_mult = 0.10
@@ -35,12 +41,12 @@ kmpmp_natural_borders_buff = {
     country_legitimacy_base_add = 5
 }
 
+# kmpmp
 kmpmp_victory_for_the_masses_buff = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_influence_mult = 0.25
     country_loan_interest_rate_mult = -0.20
     power_bloc_mandate_progress_mult = 0.20
-    # kmpmp
     country_loyalism_increases_full_acceptance_mult = 0.2
     country_loyalism_increases_second_rate_citizen_mult = 0.2
     country_loyalism_increases_open_prejudice_mult = 0.2

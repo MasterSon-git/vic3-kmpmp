@@ -1,6 +1,6 @@
 ﻿REPLACE:money_transfer = {
 	kind = directed
-	cost = 100 #25
+	cost = 100 # kmpmp: vanilla = 25
 
 	icon = "gfx/interface/icons/diplomatic_treaties_articles_icons/bankroll_treaties.dds"
 
@@ -432,22 +432,22 @@
 		infamy = {
 			value = 0
 
-			# kmpmp - change infamy scale to quantity by target income
+			# Scale infamy by the requested amount relative to the target’s income.
 			if = {
 				limit = {
 					exists = scope:quantity
 				}
 				add = {
-					desc = "INFAMY_QUANTITY_FACTOR"
+					desc = "INFAMY_QUANTITY_FACTOR" # kmpmp
 					value = scope:quantity
 					# divide = 1000
-					# kmpmp
 					divide = {
 						value = scope:target_country.fixed_income
-						divide = 4
+						divide = 4 # kmpmp
 					}
-					save_temporary_value_as = relative_quantity_to_income_factor
+					save_temporary_value_as = relative_quantity_to_income_factor # kmpmp
 
+					# kmpmp
 					if = { # first 50% give only 30% of max infamy
 						limit = {
 							scope:relative_quantity_to_income_factor <= 0.5
@@ -455,6 +455,7 @@
 						divide = 0.5
 						multiply = 15
 					}
+					# kmpmp
 					else = { # next 50%
 						subtract = 0.5
 						divide = 0.5
@@ -462,12 +463,14 @@
 						add = 15
 					}
 
-					min = 5
-					max = 50
+					min = 5 # kmpmp
+					max = 50 # kmpmp
 				}
 			}
 
+			# Calculate infamy from existing money-transfer articles separately from the requested transfer.
 			if = {
+				# kmpmp: Run this calculation only when an existing money-transfer article applies.
 				limit = {
 					any_scope_treaty = {
 						any_scope_article = {
@@ -477,7 +480,7 @@
 					}
 				}
 				add = {
-					value = 0
+					value = 0 # kmpmp: Start at zero because the requested transfer is accounted for separately.
 
 					every_scope_treaty = {
 						limit = {
@@ -492,16 +495,17 @@
 								target_country = root
 							}
 
-							desc = "INFAMY_MONEY_TRANSFER_QUANTITY_ROOT_HAS_ALREADY_ESTABLISHED_FACTOR"
+							desc = "INFAMY_MONEY_TRANSFER_QUANTITY_ROOT_HAS_ALREADY_ESTABLISHED_FACTOR" # kmpmp
 							add = input_quantity
 							# divide = 2000
-							# kmpmp
+							# kmpmp: Scale each prior transfer by the target’s fixed income.
 							divide = {
 								value = target_country.fixed_income
 								divide = 4
 							}
-							save_temporary_value_as = relative_quantity_to_income_factor
+							save_temporary_value_as = relative_quantity_to_income_factor # kmpmp
 
+							# kmpmp
 							if = { # first 50% give only 30% of max infamy
 								limit = {
 									scope:relative_quantity_to_income_factor <= 0.5
@@ -509,6 +513,7 @@
 								divide = 0.5
 								multiply = 7.5
 							}
+							# kmpmp
 							else = { # next 50%
 								subtract = 0.5
 								divide = 0.5
@@ -517,7 +522,7 @@
 							}
 						}
 					}
-					max = 50
+					max = 50 # kmpmp
 				}
 			}
 
@@ -527,8 +532,9 @@
 						initiator = scope:target_country
 						target = root
 					}
-					exists = scope:quantity
+					exists = scope:quantity # kmpmp
 				}
+				# kmpmp
 				subtract = {
 					add = scope:quantity
 					value = {
@@ -539,7 +545,7 @@
 					}
 					divide = 1000
 				}
-				min = 0
+				min = 0 # kmpmp
 			}
 		}
 	}

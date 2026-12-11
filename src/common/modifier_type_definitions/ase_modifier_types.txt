@@ -1,4 +1,6 @@
-﻿
+﻿# Anbeeld's Stockpile Economy modifier definitions use REPLACE_OR_CREATE: keys
+# to adapt the imported definitions to the current script mode (#606).
+
 REPLACE_OR_CREATE:goods_input_coffee_add = {
     decimals=1
 	color=bad

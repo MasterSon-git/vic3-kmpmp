@@ -1,13 +1,12 @@
 ﻿INJECT:law_no_migration_controls = {
 	modifier = {
-		country_leverage_resistance_mult = 0.25
-		# kmpmp
+		country_leverage_resistance_mult = 0.25 # kmpmp: total = 0
 		country_migration_restrictiveness_add = 20
 	}
 }
 
 INJECT:law_migration_controls = {
 	modifier = {
-		country_migration_restrictiveness_add = -10
+		country_migration_restrictiveness_add = -10 # kmpmp: total = 50
 	}
 }

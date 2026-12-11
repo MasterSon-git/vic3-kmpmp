@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  je_adriatic_empire: "Adriatic Empire"
  je_adriatic_empire_reason: "Control over the Adriatic region would give us advantages over other countries."
 
@@ -6,3 +7,4 @@
  je_adriatic_empire_maintain_reason: "We should maintain control of the Adriatic region."
 
  kmpmp_adriatic_empire_modifier: "Adriatic Empire"
+ # kmpmp: end

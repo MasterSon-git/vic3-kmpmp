@@ -1,5 +1,6 @@
 ﻿###ERA 6
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_highways = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -23,6 +24,7 @@ REPLACE_OR_CREATE:kmpmp_highways = {
 	}
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_filmworks = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -45,6 +47,7 @@ REPLACE_OR_CREATE:kmpmp_filmworks = {
 	}
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_vaccination_campagns = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -65,6 +68,7 @@ REPLACE_OR_CREATE:kmpmp_vaccination_campagns = {
 	}
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_abolish_the_gold_standard = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -84,6 +88,7 @@ REPLACE_OR_CREATE:kmpmp_abolish_the_gold_standard = {
 	}
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_public_flights = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"
@@ -105,6 +110,7 @@ REPLACE_OR_CREATE:kmpmp_public_flights = {
 	}
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_globalism = {
 	era = era_kmpmp_6
 	texture = "gfx/interface/icons/invention_icons/unused/invention_placeholder.dds"

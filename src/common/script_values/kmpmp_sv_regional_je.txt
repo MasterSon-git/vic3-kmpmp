@@ -1,4 +1,5 @@
-﻿kmpmp_sv_count_states_master_of_mediterranean_sea = {
+﻿# kmpmp
+kmpmp_sv_count_states_master_of_mediterranean_sea = {
     value = 0
     every_in_global_list = {
         variable = states_je_master_of_mediterranean_sea
@@ -20,6 +21,7 @@
     }
 }
 
+# kmpmp
 kmpmp_sv_count_states_leader_of_latin_america = {
     value = 0
     every_in_global_list = {
@@ -34,6 +36,7 @@ kmpmp_sv_count_states_leader_of_latin_america = {
     }
 }
 
+# kmpmp
 kmpmp_sv_count_states_ruler_of_the_east = {
     value = 0
     every_in_global_list = {
@@ -48,6 +51,7 @@ kmpmp_sv_count_states_ruler_of_the_east = {
     }
 }
 
+# kmpmp
 kmpmp_sv_count_states_the_sugar_monopoly = {
     value = 0
     every_in_global_list = {

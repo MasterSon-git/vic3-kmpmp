@@ -1,4 +1,5 @@
-﻿papermap_cleanmap = {
+﻿# kmpmp: Based on vanilla papermap_base. Register the Clean Map textures as a selectable theme.
+papermap_cleanmap = {
 	category = papermap_theme
 
 	papermap_textures_file = "gfx/map/textures/maptextures_cleanmap.settings"
@@ -30,6 +31,7 @@ papermap_navy = {
 	}
 }
 
+# kmpmp: Based on vanilla papermap_base. Register the shaded relief map Ver 2 textures as a selectable theme.
 papermap_shadedreliefv2_mod_linwajun = {
 	category = papermap_theme
 
@@ -46,6 +48,7 @@ papermap_shadedreliefv2_mod_linwajun = {
 	}
 }
 
+# kmpmp: Based on vanilla papermap_base. Register the Victoria 2 style map textures as a selectable theme.
 papermap_vic2stylemap = {
 	category = papermap_theme
 

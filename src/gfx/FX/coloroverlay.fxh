@@ -308,9 +308,8 @@ PixelShader = {
 				// Apply impassable terrain color
 				float4 ImpassableDiffuse = float4( PdxTex2D( ImpassableTerrainTexture, float2( ParallaxCoord.x * 2.0f, 1.0f - ParallaxCoord.z ) * _ImpassableTerrainTiling ).rgb,  AlternateColor.r );
 				ImpassableDiffuse.rgb = Lighten( ImpassableDiffuse.rgb, _ImpassableTerrainColor.rgb );
-				// kmpmp remove _FlatmapLerp to always show impassible terrain
 				//float ImpassableMask = ImpassableDiffuse.a * _ImpassableTerrainColor.a * ( 1.0f - _FlatmapLerp );
-				float ImpassableMask = ImpassableDiffuse.a * _ImpassableTerrainColor.a;
+				float ImpassableMask = ImpassableDiffuse.a * _ImpassableTerrainColor.a; // # kmpmp: Keep impassable terrain visible on the paper map by omitting the _FlatmapLerp factor (#260).
 
 				// Fade impassable close
 				ImpassableMask = FadeCloseAlpha( ImpassableMask );

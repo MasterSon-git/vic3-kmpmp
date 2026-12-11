@@ -1,10 +1,10 @@
 ﻿INJECT:FAE_pm_parapets = {
     building_modifiers = {
         workforce_scaled = {
-            goods_input_artillery_add = 0.1
-            goods_input_tools_add     = 0.1
+            goods_input_artillery_add = 0.1 # kmpmp: total = 1.2
+            goods_input_tools_add     = 0.1 # kmpmp: total = 1.2
             
-            unit_defense_add   = -0.1
+            unit_defense_add   = -0.1 # kmpmp: total = 0.8
         }
     }
 }
@@ -12,11 +12,11 @@
 INJECT:FAE_pm_casemates = {
     building_modifiers = {
         workforce_scaled = {
-            goods_input_artillery_add  = 0.1
-            goods_input_ammunition_add = 0.1
-            goods_input_tools_add      = 0.1
+            goods_input_artillery_add  = 0.1 # kmpmp: total = 1.2
+            goods_input_ammunition_add = 0.1 # kmpmp: total = 1.2
+            goods_input_tools_add      = 0.1 # kmpmp: total = 1.2
             
-            unit_defense_add   = -0.2
+            unit_defense_add   = -0.2 # kmpmp: total = 1.6
         }
     }
 }
@@ -24,12 +24,12 @@ INJECT:FAE_pm_casemates = {
 INJECT:FAE_pm_turrets = {
     building_modifiers = {
         workforce_scaled = {
-            goods_input_artillery_add  = 0.2
-            goods_input_ammunition_add = 0.2
-            goods_input_tools_add      = 0.2
-            goods_input_engines_add    = 0.1
+            goods_input_artillery_add  = 0.2 # kmpmp: total = 2.4
+            goods_input_ammunition_add = 0.2 # kmpmp: total = 2.4
+            goods_input_tools_add      = 0.2 # kmpmp: total = 2.4
+            goods_input_engines_add    = 0.1 # kmpmp: total = 1.2
             
-            unit_defense_add   = -0.3
+            unit_defense_add   = -0.3 # kmpmp: total = 2.4
         }
     }
 }

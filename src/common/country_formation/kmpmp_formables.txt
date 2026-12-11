@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:P01 = {
+﻿# kmpmp: Add Parthia’s formation requirements (#147).
+REPLACE_OR_CREATE:P01 = {
 	states = {
 		STATE_IRAKAJEMI
 		STATE_ISFAHAN
@@ -39,6 +40,8 @@
 	}
 }
 
+# The 0.604 fraction represents 32 of 53 states. The earlier KMPMP fraction was 0.63.
+# kmpmp: Add the Latin Empire (#357). Its Byzantine state list follows Vanilla BYZ.
 REPLACE_OR_CREATE:LTN = {
 	# use_culture_states = yes
 	
@@ -111,9 +114,7 @@ REPLACE_OR_CREATE:LTN = {
 		STATE_CRETE
 	}
 
-	# kmpmp - total states 53 - 32 needed to form
-	# required_num_states = 32 # didn't work in formables
-	required_states_fraction = 0.604 #0.63 # 32 total states
+	required_states_fraction = 0.604
 	
 
 	ai_will_do = { has_technology_researched = pan-nationalism }

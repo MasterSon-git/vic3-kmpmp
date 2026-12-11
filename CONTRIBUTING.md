@@ -29,10 +29,106 @@ Keep changes focused and practical for a community-maintained multiplayer modpac
   Provide English and German localization for new player-facing text, or note
   any missing translations.
 
-**Commented-out code is not a historical archive.** Remove obsolete implementations.
-Use Git history for old code, PRs for completed migration decisions, issues for
-unresolved work, and comments to explain current behaviour or technical constraints.
-Explain any necessary disabled workaround briefly.
+**Commented-out code is not a historical archive.** Remove obsolete KMPMP
+implementations; Git history preserves them. However, a deliberately disabled
+Vanilla or bundled upstream block may remain commented out in a `REPLACE`
+definition to make the current deviation and upstream diff understandable.
+First verify the block's origin and relevant upstream version; never classify
+an old local implementation as upstream merely because it resembles one.
+Keep such a block faithful to its source, explain its deliberate suppression
+with `# kmpmp`, and treat it as a maintained reference: compare and update it
+when upstream changes, or remove it when that upstream behavior disappears.
+Do not comment out every omitted upstream line by default. Use Git history for
+old implementations, PRs for completed migration decisions, issues for
+unresolved work, and comments to explain current behaviour or constraints.
+
+## Source annotations for KMPMP changes
+
+- Use the exact, searchable marker `# kmpmp` (lowercase, one space after `#`)
+  for intentional KMPMP deviations from the applicable Vanilla or bundled-mod
+  source. Every marker must have an unambiguous scope:
+  - **Existing definition or mixed block:** mark each changed or individually
+    added field/list entry inline, e.g. `unit_recovery_rate_add = -0.1 # kmpmp`.
+    Leave unchanged inherited content unmarked. Do not mark an entire inherited
+    block merely because some or all of its fields were changed. Apply this
+    rule to replacements, including fields or nested blocks replaced through
+    an injection.
+  - **Additive injections:** where verified merge behavior makes the injected
+    content an addition to the upstream definition, omit bare ownership
+    markers on newly added fields, list entries and blocks. Their contribution
+    is already apparent from the injection. Do not wrap pure additions in
+    begin/end ranges. For injected numeric modifiers with an inherited
+    contribution, annotate each changed effective value with `total = X`
+    as described below. Keep meaningful explanations and source attribution.
+    Do not assume every field in an `INJECT` merges additively: a copied or
+    replaced block (such as a trait's `weight`) follows the replacement rules.
+  - **Entirely added block in a replacement:** place one marker immediately above the opening
+    assignment. Its matching closing brace defines the end of the scope.
+    Do not repeat the marker on the contained fields. An existing upstream
+    block with altered contents is not an entirely added block.
+  - **Consecutive additions without their own enclosing block:** prefer inline
+    markers for isolated additions. Where a group of related additions benefits
+    from one annotation, use paired standalone `# kmpmp: begin` and
+    `# kmpmp: end` comments (the begin marker may explain the group). Both
+    must be at the same nesting level. Only new KMPMP entries belong inside
+    the range; do not include unchanged upstream entries or hide individual
+    changed upstream values in it. Blank lines never define marker scope.
+    Use ranges only where they distinguish additions from retained or replaced
+    upstream content; they are not required inside purely additive injections.
+    Do not introduce a script block solely to group comments.
+  - **Entirely new KMPMP definition:** place one marker immediately above the
+    definition, even when it uses `REPLACE_OR_CREATE`. If adapted from a
+    verified existing definition, identify the template by its source and
+    exact key, with an issue/PR reference where useful. A template is not
+    the same-key Vanilla baseline. Consolidate useful verified template
+    comparisons in the header comment rather than labeling individual
+    fields as deviations from that template. Do not repeat ownership
+    markers within the definition; retain useful technical explanations
+    and third-party attribution. Do not mark unchanged imported third-party
+    definitions as new KMPMP content.
+- A deliberately disabled, verified upstream field or block is visibly removed
+  by commenting it out; no additional marker is needed on each commented line.
+  Preserve its original scope/content and explain non-obvious suppression
+  as described above. Do not turn every omitted upstream field into a
+  commented reference, and never invent one to make the annotations look
+  complete.
+- For a value changed in a full replacement, optionally record the verified
+  Vanilla reference value: `building_example_mult = 0.15 # kmpmp: vanilla = 0.10`.
+  When the source is a bundled third-party mod instead, use
+  `# kmpmp: upstream = X` with a verified value from that mod, not `vanilla`.
+  These reference annotations also apply to nonnumeric fields such as dates,
+  identifiers and booleans. For an additive numeric injection that changes
+  an existing upstream modifier, record the verified effective contribution
+  including applicable inherited modifiers:
+  `building_example_mult = 0.05 # kmpmp: total = 0.15`.
+  This annotation is required when the total can be established reliably.
+  It is the effective contribution at the corresponding definition, modifier
+  path and recipient, not the combined in-game value from unrelated sources.
+  If a modifier is entirely new at that path, do not add a redundant total.
+  If the result varies by supported variant or condition, document the
+  verified scope or explain the uncertainty; never invent one universal total.
+  The code before `#` is always the actual assigned value. These annotations
+  describe the checked source version; they are not immutable balance targets.
+- For a non-obvious change use a short explanation, e.g.
+  `# kmpmp: Keep this modifier when replacing the Vanilla weight formula.`
+  Add a relevant issue or PR reference when useful. All reference values and
+  totals must be supported by the actual source and proven merge behavior.
+  Do not guess a Vanilla value or total, or present a context-dependent result
+  as unconditional. For an existing modifier with an unverified total, retain
+  useful context and explain the uncertainty instead of supplying a number.
+- Preserve original upstream comments, technical explanations and verified
+  reference values when normalizing. Keep unchanged third-party source files
+  untouched where practical for later upstream diffs; annotate only actual
+  KMPMP deviations in adapted files. Do not replace meaningful comments with
+  bare `# kmpmp`, rewrite them merely for style, or silently delete disabled
+  upstream reference code in a comment-only cleanup.
+- During Vanilla or bundled-mod updates, reassess whether the intended balance
+  change remains useful and refresh or remove stale reference comments. Do not
+  preserve a historical total merely to satisfy a comment. When editing existing
+  code, normalize legacy markers such as `#kmpmp`, `# 0.10` and `# = 0.15`
+  only after verifying the actual meaning and provenance of each comment.
+  If provenance cannot be established, preserve the existing information and
+  report the uncertainty instead of inventing or deleting context.
 
 ## Database entry modes and modifiers
 

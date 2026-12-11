@@ -12,6 +12,7 @@ template hud_visibility {
 types topbar_components
 {
 	### SECONDARY ICONS
+	# Rearrange the two Improved Topbar Info rows to fit the extra population and navy statistics (#327).
 	type topbar_secondary_icons = container {
 		position = { 120 40 }
 		
@@ -52,9 +53,9 @@ types topbar_components
 				flowcontainer = {
 					name = "tutorial_highlight_gdp"
 					# minimumsize = { 88 30 }
-					minimumsize = { 85 30 }
+					minimumsize = { 85 30 } # kmpmp
 					# maximumsize = { 88 30 }
-					maximumsize = { 85 30 }
+					maximumsize = { 85 30 } # kmpmp
 					spacing = 2
 					using = GDP_tooltip_with_graph
 					using = tooltip_below
@@ -81,9 +82,9 @@ types topbar_components
 				# Literacy
 				flowcontainer = {
 					# minimumsize = { 84 30 }
-					minimumsize = { 73 30 }
+					minimumsize = { 73 30 } # kmpmp
 					# maximumsize = { 84 30 }
-					maximumsize = { 73 30 }
+					maximumsize = { 73 30 } # kmpmp
 					spacing = 2
 					using = literacy_tooltip_with_graph
 					using = tooltip_below
@@ -109,9 +110,9 @@ types topbar_components
 				# Total Population
 				flowcontainer = {
 					# minimumsize = { 78 30 }
-					minimumsize = { 80 30 }
+					minimumsize = { 80 30 } # kmpmp
 					# maximumsize = { 78 30 }
-					maximumsize = { 80 30 }
+					maximumsize = { 80 30 } # kmpmp
 					spacing = 2	
 					using = population_tooltip_with_graph
 					using = tooltip_below
@@ -138,9 +139,9 @@ types topbar_components
 				# Loyalists
 				flowcontainer = {
 					# minimumsize = { 76 30 }
-					minimumsize = { 80 30 }
+					minimumsize = { 80 30 } # kmpmp
 					# maximumsize = { 76 30 }
-					maximumsize = { 80 30 }
+					maximumsize = { 80 30 } # kmpmp
 					spacing = 2	
 					using = loyalists_tooltip_with_graph
 					using = tooltip_below
@@ -165,6 +166,7 @@ types topbar_components
 				}
 
 				# Peasants
+				# kmpmp: Show subsistence workers in the first secondary row.
 				flowcontainer = {
 					name = "peasants"
 					# minimumsize = { 85 28 }
@@ -195,19 +197,19 @@ types topbar_components
 				}
 
 				# Legitimacy
-				button = {
-					name = "legitimacy_button"
+				button = { # kmpmp: The outer button handles the click for the whole statistic.
+					name = "legitimacy_button" # kmpmp
 					# size = { 68 30 }
-					size = { 64 30 }
+					size = { 64 30 } # kmpmp
 					using = glow_button
 					onclick = "[InformationPanelBar.OpenPanelTab('politics', 'interest_groups')]"
 
 					flowcontainer = {
 						name = "legitimacy"
 						# minimumsize = { 68 30 }
-						minimumsize = { 64 30 }
+						minimumsize = { 64 30 } # kmpmp
 						# maximumsize = { 68 30 }
-						maximumsize = { 64 30 }
+						maximumsize = { 64 30 } # kmpmp
 						spacing = 2
 						datacontext = "[Country.GetGovernmentLegitimacyLevel]"
 						tooltip = "SULIUS_LEGITIMACY_LEVEL_ACTIVE_TOOLTIP"
@@ -225,9 +227,11 @@ types topbar_components
 							text = "[Country.GetGovernmentLegitimacy|1v]"
 							autoresize = yes
 							align = left|nobaseline
+							# kmpmp: begin
 							elide = right
 							fontsize_min = 12
 							margin_right = 3
+							# kmpmp: end
 						}
 					}
 				}
@@ -236,16 +240,16 @@ types topbar_components
 				button = {
 					name = "battalions_button"
 					# size = { 76 30 }
-					size = { 95 30 }
-					using = glow_button
+					size = { 95 30 } # kmpmp
+					using = glow_button # kmpmp
 					onclick = "[InformationPanelBar.OpenPanelTab('military', 'army')]"
 
 					flowcontainer = {
 						name = "battalions"
 						# minimumsize = { 76 30 }
-						minimumsize = { 95 30 }
+						minimumsize = { 95 30 } # kmpmp
 						# maximumsize = { 76 30 }
-						maximumsize = { 95 30 }
+						maximumsize = { 95 30 } # kmpmp
 						spacing = 2
 						tooltip = "PANEL_MILITARY_ARMY_OVERVIEW_TOOLTIP"
 						using = tooltip_below
@@ -259,12 +263,14 @@ types topbar_components
 
 						textbox = {
 							parentanchor = vcenter
-							text = "[Country.GetRegularBattalions|v]+[Country.CalcConscriptableBattalions|v]"
+							text = "[Country.GetRegularBattalions|v]+[Country.CalcConscriptableBattalions|v]" # kmpmp
 							alpha = "[TransparentIfZero_int32(Country.GetBattalions)]"
 							autoresize = yes
 							align = left|nobaseline
+							# kmpmp: begin
 							elide = right
 							fontsize_min = 12
+							# kmpmp: end
 						}
 					}
 				}
@@ -306,26 +312,26 @@ types topbar_components
 					using = dark_area_rounded
 					margin = { 0 -5 }
 					margin_left = 5
-					margin_right = 10
+					margin_right = 10 # kmpmp
 				}
 
 				# Prestige
 				button = {
 					name = "prestige_button"
 					# size = { 88 30 }
-					size = { 85 30 }
-					using = glow_button
+					size = { 85 30 } # kmpmp
+					using = glow_button # kmpmp
 					onclick = "[InformationPanelBar.OpenCountryPanel(Country.Self)]"
 					
 					flowcontainer = {
 						name = "prestige"
 						# minimumsize = { 88 30 }
-						minimumsize = { 85 30 }
+						minimumsize = { 85 30 } # kmpmp
 						# maximumsize = { 88 30 }
-						maximumsize = { 85 30 }
+						maximumsize = { 85 30 } # kmpmp
 						spacing = 2
 						# tooltip = "COUNTRY_PRESTIGE_BREAKDOWN"
-						using = kmpmp_prestige_tooltip_with_graph
+						using = kmpmp_prestige_tooltip_with_graph # kmpmp
 						using = tooltip_below
 	
 						icon = {
@@ -341,26 +347,28 @@ types topbar_components
 							alpha = "[TransparentIfZero_int32(Country.GetPrestige)]"
 							autoresize = yes
 							align = left|nobaseline
+							# kmpmp: begin
 							elide = right
 							fontsize_min = 12
+							# kmpmp: end
 						}
 					}
 				}
 
 				# Innovation
-				button = {
-					name = "innovation_button"
+				button = { # kmpmp: The outer button handles the click for the whole statistic.
+					name = "innovation_button" # kmpmp
 					# size = { 78 30 }
-					size = { 73 30 }
+					size = { 73 30 } # kmpmp
 					using = glow_button
 					onclick = "[InformationPanelBar.OpenPanelCycleTabs('tech_tree', 'production|military|society')]"
 
 					flowcontainer = {
 						name = "innovation"
 						# minimumsize = { 78 30 }
-						minimumsize = { 73 30 }
+						minimumsize = { 73 30 } # kmpmp
 						# maximumsize = { 78 30 }
-						maximumsize = { 73 30 }
+						maximumsize = { 73 30 } # kmpmp
 						spacing = 2
 						tooltip = "SULIUS_RESEARCH"
 						using = tooltip_below
@@ -378,9 +386,11 @@ types topbar_components
 							alpha = "[TransparentIfZero(Country.GetWeeklyInnovation)]"
 							autoresize = yes
 							align = left|nobaseline
+							# kmpmp: begin
 							elide = right
 							fontsize_min = 12
 							margin_right = 3
+							# kmpmp: end
 						}
 					}
 				}
@@ -388,9 +398,9 @@ types topbar_components
 				# SoL
 				flowcontainer = {
 					# minimumsize = { 68 30 }
-					minimumsize = { 80 30 }
+					minimumsize = { 80 30 } # kmpmp
 					# maximumsize = { 68 30 }
-					maximumsize = { 80 30 }
+					maximumsize = { 80 30 } # kmpmp
 					spacing = 2
 					using = average_standard_of_living_tooltip_with_graph
 					using = tooltip_below
@@ -420,9 +430,9 @@ types topbar_components
 				# Radicals
 				flowcontainer = {
 					# minimumsize = { 76 30 }
-					minimumsize = { 80 30 }
+					minimumsize = { 80 30 } # kmpmp
 					# maximumsize = { 76 30 }
-					maximumsize = { 80 30 }
+					maximumsize = { 80 30 } # kmpmp
 					spacing = 2	
 					using = radicals_tooltip_with_graph
 					using = tooltip_below
@@ -447,6 +457,7 @@ types topbar_components
 				}
 
 				# Unemployed
+				# kmpmp: Show unemployed workers in the second secondary row.
 				flowcontainer = {
 					name = "unemployed"
 					# minimumsize = { 85 28 }
@@ -479,9 +490,9 @@ types topbar_components
 				# Infamy
 				flowcontainer = {
 					# minimumsize = { 84 30 }
-					minimumsize = { 64 30 }
+					minimumsize = { 64 30 } # kmpmp
 					# maximumsize = { 84 30 }
-					maximumsize = { 64 30 }
+					maximumsize = { 64 30 } # kmpmp
 					spacing = 2
 					tooltip = "[Country.GetInfamyDesc]"
 					using = tooltip_below
@@ -509,18 +520,18 @@ types topbar_components
 				button = {
 					name = "flotillas_button"
 					# size = { 76 30 }
-					size = { 95 30 }
-					using = glow_button
+					size = { 95 30 } # kmpmp
+					using = glow_button # kmpmp
 					onclick = "[InformationPanelBar.OpenPanelTab('military', 'navy')]"
 
 					flowcontainer = {
 						name = "Flotillas"
 						# minimumsize = { 76 30 }
-						minimumsize = { 95 30 }
+						minimumsize = { 95 30 } # kmpmp
 						# maximumsize = { 76 30 }
-						maximumsize = { 95 30 }
+						maximumsize = { 95 30 } # kmpmp
 						spacing = 2
-						tooltip = "PANEL_MILITARY_NAVY_CURRENT_SHIPS_TOOLTIP"
+						tooltip = "PANEL_MILITARY_NAVY_CURRENT_SHIPS_TOOLTIP" # kmpmp
 						using = tooltip_below
 	
 						icon = {
@@ -532,12 +543,14 @@ types topbar_components
 	
 						textbox = {
 							parentanchor = vcenter
-							raw_text = "#variable [Country.GetNumShips|0]#!"
-							alpha = "[TransparentIfZero_int32(Country.GetNumShips)]"
+							raw_text = "#variable [Country.GetNumShips|0]#!" # kmpmp
+							alpha = "[TransparentIfZero_int32(Country.GetNumShips)]" # kmpmp
 							autoresize = yes
 							align = left|nobaseline
+							# kmpmp: begin
 							elide = right
 							fontsize_min = 12
+							# kmpmp: end
 						}
 					}
 				}

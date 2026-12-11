@@ -1,5 +1,4 @@
-﻿# kmpmp - merge cultures fixes
-REPLACE:je_peru_bolivia = {
+﻿REPLACE:je_peru_bolivia = {
 	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
 	group = je_group_global_international_situations
@@ -21,7 +20,7 @@ REPLACE:je_peru_bolivia = {
 	}
 
 	immediate = {
-		cu:amazonian = { #cu:quechua = {
+		cu:amazonian = { # kmpmp: Use merged culture in place of cu:quechua.
 			save_scope_as = quechua_culture
 		}
 		cu:south_andean = {
@@ -99,7 +98,7 @@ REPLACE:je_peru_bolivia = {
 						any_subject_or_below = {
 							OR = {
 								country_has_primary_culture = cu:south_andean
-								country_has_primary_culture = cu:amazonian #cu:quechua
+								country_has_primary_culture = cu:amazonian # kmpmp: Use merged culture in place of cu:quechua.
 								country_has_primary_culture = cu:peruvian
 							}
 							has_revolution = yes
@@ -329,7 +328,7 @@ REPLACE:je_peru_bolivia = {
 				any_subject_or_below = {
 					OR = {
 						country_has_primary_culture = cu:south_andean
-						country_has_primary_culture = cu:amazonian #cu:quechua
+						country_has_primary_culture = cu:amazonian # kmpmp: Use merged culture in place of cu:quechua.
 						country_has_primary_culture = cu:peruvian
 					}
 					has_revolution = yes

@@ -3,36 +3,36 @@
     GGGG_txt_GGGG_feature: "#italic This is a feature of the #blue Gas, Guns, Garb, and Grub#! mod.#!"
 
     # Mobilization option groups
-    GGGG_mog_guns:     "Infanterie Waffen"
-    GGGG_mog_rations:  "Rationen"
-    GGGG_mog_uniforms: "Uniformen"
+    GGGG_mog_guns:     "Infanterie Waffen" # kmpmp
+    GGGG_mog_rations:  "Rationen" # kmpmp
+    GGGG_mog_uniforms: "Uniformen" # kmpmp
 
-    GGGG_mog_guns_desc:     "Das Waffendesign welche die $concept_army$ benutzt.\n\n$GGGG_txt_GGGG_feature$"
-    GGGG_mog_rations_desc:  "Wie die Soldate in der $concept_army$ versorgt werden.\n\n$GGGG_txt_GGGG_feature$"
-    GGGG_mog_uniforms_desc: "Die art der Uniform die diese $concept_army$ benutzt.\n\n$GGGG_txt_GGGG_feature$"
+    GGGG_mog_guns_desc:     "Das Waffendesign welche die $concept_army$ benutzt.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
+    GGGG_mog_rations_desc:  "Wie die Soldate in der $concept_army$ versorgt werden.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
+    GGGG_mog_uniforms_desc: "Die art der Uniform die diese $concept_army$ benutzt.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
 
     # Supplements MOs
     GGGG_mo_wine:      "$wine$"
-    GGGG_mo_wine_desc: "Hilft beim Entspannen."
+    GGGG_mo_wine_desc: "Hilft beim Entspannen." # kmpmp
 
     GGGG_mo_tea:      "$tea$"
-    GGGG_mo_tea_desc: "Hilft, sich zu beruhigen."
+    GGGG_mo_tea_desc: "Hilft, sich zu beruhigen." # kmpmp
 
     GGGG_mo_coffee:      "$coffee$"
-    GGGG_mo_coffee_desc: "Hilft dabei, wachsam zu bleiben."
+    GGGG_mo_coffee_desc: "Hilft dabei, wachsam zu bleiben." # kmpmp
 
     # Gun MOs
     # The descriptions for the MOs that have input multipliers have a double newline affixed to the front to resolve
     # weird vanilla issue where auto separation of the modifiers list and the description text doesn't happen with the
     # multipliers modifier types.
-    GGGG_mo_melee_weapons:   "Nahkampfwaffen"
-    GGGG_mo_firearms:        "Handfeuerwaffen"
+    GGGG_mo_melee_weapons:   "Nahkampfwaffen" # kmpmp
+    GGGG_mo_firearms:        "Handfeuerwaffen" # kmpmp
     GGGG_mo_percussion_caps: "$percussion_caps$"
     GGGG_mo_rifling:         "$rifling$"
     GGGG_mo_breechblocks:    "Breechblocks"
-    GGGG_mo_bolt_actions:    "Hinterlader"
+    GGGG_mo_bolt_actions:    "Hinterlader" # kmpmp
 
-    GGGG_mo_melee_weapons_desc:   "Simple or primitive melee weapons, affording our troops the bare minimums in fighting capabilities.\n\n#bold $GGGG_mo_melee_weapons$#! #n cannot#! be removed, but its negative effects may be canceled out with [GetMobilizationOption('GGGG_mo_firearms').GetName].\n\n$GGGG_txt_GGGG_feature$"
+    GGGG_mo_melee_weapons_desc:   "Simple or primitive melee weapons, affording our troops the bare minimums in fighting capabilities.\n\n#bold $GGGG_mo_melee_weapons$#! #n cannot#! be removed, but its negative effects may be canceled out with [GetMobilizationOption('GGGG_mo_firearms').GetName].\n\n$GGGG_txt_GGGG_feature$" # kmpmp
 
     GGGG_mo_firearms_desc:        "The mainstay of any modern military's arsenal. Initially primitive, they can be upgraded to become more sophisticated and deadly over time.\n\n$GGGG_txt_GGGG_feature$"
 
@@ -40,15 +40,15 @@
 
     GGGG_mo_rifling_desc:         "\n\nEtched grooves in our gun barrels imparting a spin on the projectile will make our guns more accurate and lethal at farther ranges.\n\n$GGGG_txt_GGGG_feature$"
 
-    GGGG_mo_breechblocks_desc:    "\n\nReliable breechblocks keep the breech tightly sealed for firing while also allowing our soldiers to load the gun much more quickly through the breech.\n\n$GGGG_txt_GGGG_feature$"
+    GGGG_mo_breechblocks_desc:    "\n\nReliable breechblocks keep the breech tightly sealed for firing while also allowing our soldiers to load the gun much more quickly through the breech.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
 
     GGGG_mo_bolt_actions_desc:    "\n\nWell-designed firearm actions allow a soldier to extract a discharged round and load a new one in a single swift movement by means of a bolt handle.\n\n$GGGG_txt_GGGG_feature$"
 
     # Rations MOs
-    GGGG_mo_foraged_rations:      "Lokale Nahrungsbeschaffung"
-    GGGG_mo_bread_meat_rations:   "Militärbiskuit und gesalzenes Fleisch"
-    GGGG_mo_canned_rations:       "Konserven"
-    GGGG_mo_refrigerated_rations: "Gekühlte Produkte"
+    GGGG_mo_foraged_rations:      "Lokale Nahrungsbeschaffung" # kmpmp
+    GGGG_mo_bread_meat_rations:   "Militärbiskuit und gesalzenes Fleisch" # kmpmp
+    GGGG_mo_canned_rations:       "Konserven" # kmpmp
+    GGGG_mo_refrigerated_rations: "Gekühlte Produkte" # kmpmp
 
     GGGG_mo_foraged_rations_desc:      "In times of emergency, we can force the troops to forage the land for supplies, but it will be costly for the local region and the effectiveness of the $concept_army$.\n\n$GGGG_txt_GGGG_feature$"
 
@@ -59,19 +59,21 @@
     GGGG_mo_refrigerated_rations_desc: "New food storage technologies allow us to keep fresh produce from perishing for longer durations and transport them further. We can take advantage of this to vastly improve the quality of meals for our soldiers.\n\n$GGGG_txt_GGGG_feature$"
 
     # Uniforms MOs
-    GGGG_mo_traditional_uniforms: "Traditionelle Uniformen"
-    GGGG_mo_full_dress:           "Paradeuniformen"
-    GGGG_mo_modern_uniform:       "Helme & eintönige Uniformen"
+    GGGG_mo_traditional_uniforms: "Traditionelle Uniformen" # kmpmp
+    GGGG_mo_full_dress:           "Paradeuniformen" # kmpmp
+    GGGG_mo_modern_uniform:       "Helme & eintönige Uniformen" # kmpmp
 
-    GGGG_mo_traditional_uniforms_desc: "Soldiers will be issued plain uniforms or uniforms of more traditional designs. More sophisticated uniform features may be added on top of them.\n\n$GGGG_txt_GGGG_feature$"
+    GGGG_mo_traditional_uniforms_desc: "Soldiers will be issued plain uniforms or uniforms of more traditional designs. More sophisticated uniform features may be added on top of them.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
 
-    GGGG_mo_full_dress_desc:           "Colorful dress uniforms make our military more prestigious and serve to help troops identify their allies and act as a cohesive unit more easily.\n\n$GGGG_txt_GGGG_feature$"
+    GGGG_mo_full_dress_desc:           "Colorful dress uniforms make our military more prestigious and serve to help troops identify their allies and act as a cohesive unit more easily.\n\n$GGGG_txt_GGGG_feature$" # kmpmp
 
     GGGG_mo_modern_uniform_desc:       "Steel helmets combined with uniforms which blend better into the environment help reduce casualties in battle.\n\n$GGGG_txt_GGGG_feature$"
 
     # Input good modifier types
+    # kmpmp: begin Luxury Clothes inputs for the Full Dress uniform option.
     goods_input_luxury_clothes_add:      "@luxury_clothes! Luxuskleidung-Zufuhr"
     goods_input_luxury_clothes_add_desc: "The amount of @luxury_clothes! Luxury Clothes consumed by buildings"
+    # kmpmp: end
     goods_input_grain_mult:          "$goods_input_grain_add$"
     goods_input_grain_mult_desc:     "$goods_input_grain_add_desc$"
     goods_input_meat_mult:           "$goods_input_meat_add$"
@@ -100,10 +102,10 @@
     GGGG_je_helmets_drab_reason:         "Battle analyses conclude that the colorful dress of the past has now become obsolete and is actively getting our soldiers wounded and killed. Military leaders are now pushing to adopt more pragmatic uniforms."
 
     # Tooltips
-    GGGG_tt_canned_goods_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_canned_rations').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_CANNED_GOODS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_canned_rations'), '(CFixedPoint)100' )|0]%#!)#!"
-    GGGG_tt_refrigerated_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_refrigerated_rations').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_REFRIGERATED_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_refrigerated_rations'), '(CFixedPoint)100' )|0]%#!)#!"
-    GGGG_tt_full_dress_je:   "Current combined usage of [GetMobilizationOption('GGGG_mo_full_dress').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_FULL_DRESS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_full_dress'), '(CFixedPoint)100' )|0]%#!)#!"
-    GGGG_tt_helmets_drab_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_modern_uniform').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_HELMETS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_helmets_drab'), '(CFixedPoint)100' )|0]%#!)#!"
+    GGGG_tt_canned_goods_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_canned_rations').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_CANNED_GOODS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_canned_rations'), '(CFixedPoint)100' )|0]%#!)#!" # kmpmp
+    GGGG_tt_refrigerated_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_refrigerated_rations').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_REFRIGERATED_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_refrigerated_rations'), '(CFixedPoint)100' )|0]%#!)#!" # kmpmp
+    GGGG_tt_full_dress_je:   "Current combined usage of [GetMobilizationOption('GGGG_mo_full_dress').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_FULL_DRESS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_full_dress'), '(CFixedPoint)100' )|0]%#!)#!" # kmpmp
+    GGGG_tt_helmets_drab_je: "Current combined usage of [GetMobilizationOption('GGGG_mo_modern_uniform').GetName] across all [Concept('concept_battalion', '$concept_battalions|q$')] is at least #v [Multiply_CFixedPoint( SCOPE.ScriptValue('GGGG_HELMETS_ADOPTION_THRESHOLD') , '(CFixedPoint)100' )]%#!. #EMP (Currently #v [Multiply_CFixedPoint( SCOPE.sCountry('target_country').MakeScope.ScriptValue('GGGG_sv_mo_usage_helmets_drab'), '(CFixedPoint)100' )|0]%#!)#!" # kmpmp
 
     GGGG_tt_no_can_opener_ev: "The #v $technology_events.50.t$#! event will not fire for [SCOPE.sCountry('target_country').GetName]."
 

@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  je_german_fate_in_the_east: "Schicksal im Osten"
  je_german_fate_in_the_east_reason: "Die Kontrolle der Staaten im Osten sichern uns Zugang zu Resourcen und Raum."
 
@@ -9,3 +10,4 @@
  je_german_fate_in_the_east_maintain_reason: "Die Staaten im Osten müssen in unserer Hand bleiben."
 
  kmpmp_german_fate_in_the_east_modifier: "Pax Germanica Ostensis"
+ # kmpmp: end

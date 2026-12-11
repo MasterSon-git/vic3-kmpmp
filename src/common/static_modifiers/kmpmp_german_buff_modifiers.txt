@@ -1,4 +1,5 @@
-﻿kmpmp_ger_buff_rising_great_power_modifier = {
+﻿# kmpmp
+kmpmp_ger_buff_rising_great_power_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
     # +3% Pop growth
@@ -10,6 +11,7 @@
     country_military_tech_spread_mult = 0.05
 }
 
+# kmpmp
 kmpmp_ger_buff_ngf_formed_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 

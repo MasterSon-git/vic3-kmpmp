@@ -1,4 +1,5 @@
-﻿diorama_battle_interwar_mechanized_01 = {
+﻿# kmpmp: Based on vanilla diorama_battle_mechanized_01.
+diorama_battle_interwar_mechanized_01 = {
 
 	# Unit composition is checked when picking a diorama for a certain province
 	# The closer the composition of the army in the province corresponds to the percentage, the higher the chance of choosing this diorama

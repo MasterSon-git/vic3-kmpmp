@@ -1,6 +1,6 @@
 ﻿can_send_money_to_recipient_trigger = {
 	has_send_money_cooldown = no
-	can_send_money_to_recipient_in_war = yes
+	can_send_money_to_recipient_in_war = yes # kmpmp
 	var:imperia_money_transfer_amount >= 1000
 	var:imperia_money_transfer_amount <= imperia_current_transferable_money_value
 	OR = {
@@ -15,6 +15,7 @@
 	}
 }
 
+# kmpmp
 has_send_money_cooldown = {
 	has_variable_list = money_sent_to_list
 	OR = {
@@ -35,7 +36,7 @@ has_send_money_cooldown = {
 	}
 }
 
-# kmpmp - can't send money to target at war
+# kmpmp: Can't send money to target at war
 can_send_money_to_recipient_in_war = {
 	OR = {
 		AND = {

@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_way_to_greater_germany = {
+﻿# kmpmp: Add the opening Greater Germany objective (#362).
+REPLACE_OR_CREATE:je_way_to_greater_germany = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/waving_flag.dds"
@@ -70,6 +71,7 @@
 
 }
 
+# kmpmp: Continue the Greater Germany chain from je_way_to_greater_germany (#362).
 REPLACE_OR_CREATE:je_super_germany = {
     activation_description = { always = yes }
 

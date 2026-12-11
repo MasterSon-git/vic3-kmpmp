@@ -5,6 +5,7 @@ types pinnable_outliner_types {
 
 	# market outliner from mod "Visible Shortage Fix"
 
+	# kmpmp: Adapted from the market outliner in Visible Shortage Fix (#330).
 	type kmpmp_market_item = outliner_entry {
 		datacontext = "[OutlinerEntry.AccessScope.AccessMarket]"
 

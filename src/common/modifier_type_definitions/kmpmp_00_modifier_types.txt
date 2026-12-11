@@ -1,15 +1,16 @@
 ﻿INJECT:state_birth_rate_mult={
-	decimals=2 #0
+	decimals=2 # kmpmp: vanilla = 0
 }
 
 INJECT:state_mortality_wealth_mult = {
-	decimals = 2 #1
+	decimals = 2 # kmpmp: vanilla = 1
 }
 
 INJECT:state_pollution_reduction_health_mult = {
-	decimals = 1 #0
+	decimals = 1 # kmpmp: vanilla = 0
 }
 
+# kmpmp
 unit_combat_unit_type_squad_infantry_offense_mult = {
 	decimals = 0
 	color = good
@@ -19,6 +20,7 @@ unit_combat_unit_type_squad_infantry_offense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_mechanized_infantry_defense_mult = {
 	decimals = 0
 	color = good
@@ -28,6 +30,7 @@ unit_combat_unit_type_mechanized_infantry_defense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_mechanized_infantry_offense_mult = {
 	decimals = 0
 	color = good
@@ -77,6 +80,7 @@ unit_combat_unit_type_fort_buster_artillery_offense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_heavy_tank_defense_mult = {
 	decimals = 0
 	color = good
@@ -106,6 +110,7 @@ unit_combat_unit_type_interwar_heavy_tank_offense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_light_tanks_defense_mult = {
 	color = good
 	percent = yes
@@ -115,6 +120,7 @@ unit_combat_unit_type_light_tanks_defense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_light_tanks_offense_mult = {
 	color = good
 	percent = yes
@@ -144,6 +150,7 @@ unit_combat_unit_type_interwar_light_tanks_offense_mult = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_squad_infantry_defense_add = {
 	decimals = 0
 	color = good
@@ -152,6 +159,7 @@ unit_combat_unit_type_squad_infantry_defense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_mechanized_infantry_defense_add = {
 	decimals = 0
 	color = good
@@ -178,6 +186,7 @@ unit_combat_unit_type_interwar_mechanized_infantry_defense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_siege_artillery_offense_add = {
 	decimals = 0
 	color = good
@@ -186,6 +195,7 @@ unit_combat_unit_type_siege_artillery_offense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_siege_artillery_defense_add = {
 	decimals = 0
 	color = good
@@ -212,6 +222,7 @@ unit_combat_unit_type_fort_buster_artillery_defense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_heavy_tank_offense_add = {
 	decimals = 0
 	color = good
@@ -220,6 +231,7 @@ unit_combat_unit_type_heavy_tank_offense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_heavy_tank_defense_add = {
 	decimals = 0
 	color = good
@@ -246,6 +258,7 @@ unit_combat_unit_type_interwar_heavy_tank_defense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_light_tanks_offense_add = {
 	decimals = 0
 	color = good
@@ -254,6 +267,7 @@ unit_combat_unit_type_light_tanks_offense_add = {
 	}
 }
 
+# kmpmp
 unit_combat_unit_type_light_tanks_defense_add = {
 	decimals = 0
 	color = good

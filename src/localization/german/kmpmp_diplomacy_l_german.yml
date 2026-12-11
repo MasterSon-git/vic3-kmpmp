@@ -1,3 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  DIPLO_ACTION_RELATIONS_COLD_OR_GREATER: "$DIPLO_ACTION_RELATIONS$ sind mindestens $relations_cold$"
  DIPLO_ACTION_RELATIONS_COLD_OR_GREATER_NOT: "$DIPLO_ACTION_RELATIONS$ sind weniger als $relations_cold$"
+ # kmpmp: end

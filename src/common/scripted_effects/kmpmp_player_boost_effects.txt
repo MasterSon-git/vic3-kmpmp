@@ -1,4 +1,5 @@
-﻿remove_player_boost_modifiers = {
+﻿# kmpmp
+remove_player_boost_modifiers = {
     if = {
         limit = {
             has_modifier = kmpmp_player_boost_art_of_deal

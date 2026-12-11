@@ -1,11 +1,12 @@
 ﻿# Root = Country
 on_monthly_pulse_country = {
     on_actions = {
-        kmpmp_player_protectorate_own_market
+        kmpmp_player_protectorate_own_market # kmpmp
     }
 }
 
 # player protectorates should have their own market, unless power_bloc is trade league or principle market unification is picked
+# kmpmp
 kmpmp_player_protectorate_own_market = {
     effect = {
         if = {
@@ -42,6 +43,7 @@ kmpmp_player_protectorate_own_market = {
 
 # Root = Diplomatic Play
 on_diplo_play_war_start = {
+	# kmpmp
 	on_actions = {
         # Disabled: the existing subject-demobilization flow is not working.
         # Re-enable only after lifecycle and mobilization-block cleanup tests (#646).
@@ -49,6 +51,7 @@ on_diplo_play_war_start = {
 	}
 }
 
+# kmpmp
 kmpmp_add_je_subject_demobilization = {
     effect = {
         every_scope_play_involved = {

@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_apply_game_rules
 
+# kmpmp
 kmpmp_ev_apply_game_rules.1 = {
     type = country_event
     hidden = yes

@@ -2,7 +2,7 @@
 	# UNIFICATION_AGGRESSION_MULT_HIGHER_TIER = 1 # 40 # AI aggression is multiplied by this for calculating whether they should try to start a unification/leadership play, if the country would end up forming a nation of a higher tier
 	
 	DIPLO_PLAY_SWAY_THRESHOLD = 1.5 # 2.0 # If AI has this much military strength compared to enemy, don't bother trying to sway anyone
-	DIPLO_PLAY_NEUTRALITY_IN_SUBJECT_CONFLICT = -70 #-50 # If either side in the play is a subject, subtract this amount of neutrality score
+	DIPLO_PLAY_NEUTRALITY_IN_SUBJECT_CONFLICT = -70 # kmpmp: upstream = -75 (Victoria Tweaks Mod). Vanilla = -50. # If either side in the play is a subject, subtract this amount of neutrality score
 	# DIPLO_PLAY_WEAK_ABANDON_SUPPORT_THRESHOLD = -25 # If support for the side an AI country is backing drops below this, consider abandoning it
 	# DIPLO_PLAY_STRONG_ABANDON_SUPPORT_THRESHOLD = -50 # If support for the side an AI country is backing drops below this, abandon it immediately
 
@@ -23,7 +23,7 @@
 	# CHANGE_LAW_POLITICAL_MOVEMENT_SUPPORT_FACTOR = 4 #2 # Scales with movement support for movement that wants to enact the law
 	# CHANGE_LAW_POLITICAL_MOVEMENT_RADICALISM_FACTOR = 8 #6 # Scales with movement radicalism for movement that wants to enact the law
 
-	DIPLO_PLAY_REVERSE_SWAY_BECOME_SUBJECT_VALUE_FACTOR = 0.000001 # kmpmp must be greater than 0.000000 -1.0 #1.0 # Multiplied by how much the AI wants to become a subject of the sway target
+	DIPLO_PLAY_REVERSE_SWAY_BECOME_SUBJECT_VALUE_FACTOR = 0.000001 # kmpmp: vanilla = 1.0. Keep the factor positive. The VTM import in #57 recorded -1.0. # Multiplied by how much the AI wants to become a subject of the sway target
 	DIPLO_PLAY_REVERSE_SWAY_TRANSFER_SUBJECT_VALUE_FACTOR = -1.5 #-1.0 # Multiplied by how much the AI values the subject they're offering to transfer to the sway target
 	# CONSTRUCTION_RESERVES_NEW_CONSTRUCTIONS = 0.05 #0.2 # If gold reserves are less than this after adding the cost of a new construction, don't queue it
 

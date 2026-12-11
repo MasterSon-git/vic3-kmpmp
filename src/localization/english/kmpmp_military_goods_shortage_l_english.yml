@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  kmpmp_je_military_goods_shortage: "$concept_military_goods$ $concept_shortages$"
 # in testing phase... it's not working as expected actually
 #  kmpmp_je_military_goods_shortage_reason: "If our military goods become scarce, it will severely affect us on the battlefield.\n\nMilitary goods shortage occurs for:\n[GetScriptedGui('kmpmp_military_goods_shortage_desc_gui').IsShownTooltip(GuiScope.SetRoot(Country.MakeScope).AddScope('journal_entry', JournalEntry.MakeScope).End)]"
@@ -42,3 +43,4 @@
  kmpmp_shortage_of_airplanes: "$aeroplanes$ [Concept('concept_shortage', '$concept_input_goods_shortage|q$')]"
  kmpmp_shortage_of_airplanes_medium: "#orange Medium#! $kmpmp_shortage_of_airplanes$"
  kmpmp_shortage_of_airplanes_high:  "#red High#! $kmpmp_shortage_of_airplanes$"
+ # kmpmp: end

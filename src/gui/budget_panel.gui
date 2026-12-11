@@ -1946,7 +1946,7 @@ types budget
 									textbox = {
 										autoresize = yes
 										#text = "[Scope.AccessStrategicRegion.GetName]"
-										text = "[Scope.GetStrategicRegion.GetName]"
+										text = "[Scope.GetStrategicRegion.GetName]" # kmpmp
 										align = center|nobaseline
 										using = fontsize_large
 										parentanchor = center
@@ -1958,7 +1958,7 @@ types budget
 					# Countries in selected strategic region listing
 					flowcontainer = {
 						parentanchor = hcenter
-						visible = "[And(Not(IsDataModelEmpty(AccessPlayer.MakeScope.GetList('countries_in_selected_strategic_region_money_transfer'))), Not(GetVariableSystem.Exists('money_transfer_send_money_confirmation')))]"
+						visible = "[And(Not(IsDataModelEmpty(AccessPlayer.MakeScope.GetList('countries_in_selected_strategic_region_money_transfer'))), Not(GetVariableSystem.Exists('money_transfer_send_money_confirmation')))]" # kmpmp
 						dynamicgridbox = {
 							datamodel = "[AccessPlayer.MakeScope.GetList('countries_in_selected_strategic_region_money_transfer')]"
 							# datacontext = "[Scope.AccessCountry]"
@@ -1973,7 +1973,7 @@ types budget
 									textbox = {
 										autoresize = yes
 										# raw_text = "[Scope.AccessCountry.GetName]"
-										raw_text = "[Scope.GetCountry.GetName]"
+										raw_text = "[Scope.GetCountry.GetName]" # kmpmp
 										align = center|nobaseline
 										parentanchor = center
 									}

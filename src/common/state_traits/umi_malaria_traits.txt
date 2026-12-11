@@ -1,3 +1,4 @@
-﻿INJECT:state_trait_malaria = {
+﻿# Only the Useful Malaria Icons artwork is injected. Vanilla supplies the penalty and its disabling technology (#606).
+INJECT:state_trait_malaria = {
     icon = "gfx/interface/icons/state_trait_icons/umi_malaria.dds"
 }

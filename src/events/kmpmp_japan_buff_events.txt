@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_ev_japan_buff
 
 # The path of Westernization
+# kmpmp
 kmpmp_ev_japan_buff.1 = {
     type = country_event
     placement = root
@@ -86,6 +87,7 @@ kmpmp_ev_japan_buff.1 = {
 }
 
 # Empire of the rising Sun
+# kmpmp
 kmpmp_ev_japan_buff.2 = {
     type = country_event
     placement = root

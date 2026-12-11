@@ -1,4 +1,5 @@
-﻿state_kmpmp_unincorporated_education_access_add = {
+﻿# kmpmp
+state_kmpmp_unincorporated_education_access_add = {
     color = good
 	percent = yes
 	decimals = 0
@@ -8,6 +9,7 @@
 	}
 }
 
+# kmpmp
 state_kmpmp_unincorporated_construction_mult = {
 	color = good
 	percent = yes

@@ -11,7 +11,7 @@ passenger_train = {
 	speed = 1.0
 	min_caravan_distance = 15.0
 	routes_to_caravans_ratio = 0.2
-	max_count = 0 #30
+	max_count = 0 # Paper Map All the Way cap. Vanilla = 30.
 	max_path_length = 5
 
 	possible = {
@@ -97,7 +97,7 @@ passenger_train = {
 			
 			entity_length = 1.74
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	scope:state = {
 			# 		market = {
@@ -117,7 +117,7 @@ passenger_train = {
 			
 			entity_length = 1.74
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	scope:state = {
 			# 		market = {
@@ -137,7 +137,7 @@ passenger_train = {
 			
 			entity_length = 1.74
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	scope:state = {
 			# 		market = {
@@ -164,7 +164,7 @@ mining_train = {
 	speed = 1.0
 	min_caravan_distance = 15.0
 	routes_to_caravans_ratio = 0.2
-	max_count = 0 #30
+	max_count = 0 # Paper Map All the Way cap. Vanilla = 30.
 	max_path_length = 5
 
 	possible = {
@@ -279,7 +279,7 @@ mining_train = {
 			position = 1
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -300,7 +300,7 @@ mining_train = {
 			position = 1
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -321,7 +321,7 @@ mining_train = {
 			position = 1
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -345,7 +345,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -366,7 +366,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -387,7 +387,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -411,7 +411,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -432,7 +432,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -453,7 +453,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -474,7 +474,7 @@ mining_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -498,7 +498,7 @@ mining_train = {
 			position = 3
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -519,7 +519,7 @@ mining_train = {
 			position = 3
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -540,7 +540,7 @@ mining_train = {
 			position = 3
 			entity_length = 1.05
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -572,7 +572,7 @@ forestry_train = {
 	speed = 1.0
 	min_caravan_distance = 15.0
 	routes_to_caravans_ratio = 0.2
-	max_count = 0 #30
+	max_count = 0 # Paper Map All the Way cap. Vanilla = 30.
 	max_path_length = 5
 
 	possible = {
@@ -681,7 +681,7 @@ forestry_train = {
 			position = 1
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -702,7 +702,7 @@ forestry_train = {
 			position = 1
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -723,7 +723,7 @@ forestry_train = {
 			position = 1
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -744,7 +744,7 @@ forestry_train = {
 			position = 1
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -768,7 +768,7 @@ forestry_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -789,7 +789,7 @@ forestry_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -810,7 +810,7 @@ forestry_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -831,7 +831,7 @@ forestry_train = {
 			position = 2
 			entity_length = 1.6
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	value = 0
 			# 	scope:state = {
@@ -867,7 +867,7 @@ military_mobilization_railroad = {
 	speed = 1.0
 	min_caravan_distance = 15.0
 	routes_to_caravans_ratio = 0.2
-	max_count = 0 #30
+	max_count = 0 # Paper Map All the Way cap. Vanilla = 30.
 	max_path_length = 5
 
 	possible = {
@@ -905,7 +905,7 @@ military_mobilization_railroad = {
 			position = 0
 			entity_length = 1.4
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	integer_range = {
 			# 		min = 0
@@ -925,7 +925,7 @@ military_mobilization_railroad = {
 			position = 2
 			entity_length = 1.4
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	market = {
 			# 		mg:small_arms = {
@@ -944,7 +944,7 @@ military_mobilization_railroad = {
 			position = 3
 			entity_length = 1.4
 			
-			count = 0
+			count = 0 # kmpmp: Disable spawning from the Paper Map count formula below.
 			# count = {
 			# 	market = {
 			# 		mg:artillery = {

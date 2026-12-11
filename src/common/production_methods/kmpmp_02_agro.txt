@@ -1,17 +1,19 @@
 ﻿INJECT:pm_slaughterhouses = {
 	building_modifiers = {
+
 		level_scaled = {
-			building_employment_laborers_add = 200
-			building_employment_machinists_add = -200
+			building_employment_laborers_add = 200 # kmpmp: total = 3950
+			building_employment_machinists_add = -200 # kmpmp: total = 50
 		}
 	}
 }
 
 INJECT:pm_mechanized_slaughtering = {
 	building_modifiers = {
+
 		level_scaled = {
-			building_employment_laborers_add = 350
-			building_employment_machinists_add = -350
+			building_employment_laborers_add = 350 # kmpmp: total = 3850
+			building_employment_machinists_add = -350 # kmpmp: total = 150
 		}
 	}
 }
@@ -32,6 +34,7 @@ REPLACE:pm_electric_fencing = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -52,6 +55,7 @@ REPLACE:pm_refrigerated_storage_building_livestock_ranch = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -73,5 +77,6 @@ REPLACE:pm_refrigerated_rail_cars_building_livestock_ranch = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

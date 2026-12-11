@@ -1,4 +1,5 @@
-﻿kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision = {
+﻿# kmpmp
+kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision = {
     is_shown = {
         has_variable = kmpmp_enable_japan_buffs
         has_global_variable = meiji_restoration_complete

@@ -12,7 +12,7 @@ formation.5 = {
 			triggered_desc = {
 				desc = formation.5.f
 				trigger = {
-					country_has_monarchy_law = yes
+					country_has_monarchy_law = yes # kmpmp
 				}
 			}
 			triggered_desc = {
@@ -62,8 +62,7 @@ formation.5 = {
 		ai_chance = {
 			factor = 1
 		}
-		# kmpmp
-		kmpmp_iberia_unification_effect = yes
+		kmpmp_iberia_unification_effect = yes # kmpmp
 	}
 }
 
@@ -112,8 +111,7 @@ formation.8 = {
 			}
 			post_notification = unification_notification_four_culture
 		}
-		# kmpmp
-		kmpmp_arabia_unification_modifier = yes
+		kmpmp_arabia_unification_modifier = yes # kmpmp
 	}
 
 	option = {
@@ -124,18 +122,19 @@ formation.8 = {
 			days = very_long_modifier_time
 		}
 
-		# kmpmp
+		# kmpmp: begin Add primary cultures for the Ottoman Leader of Islam option.
 		add_primary_culture = cu:persian
 		add_primary_culture = cu:turkish
 		add_primary_culture = cu:kurdish
 		add_primary_culture = cu:maghrebi
+		# kmpmp: end
 
 		unification_claims_effect = yes
 		ai_chance = {
 			factor = 1
 		}
 
-		# kmpmp
+		# kmpmp: Extend the North African claims from Vanilla option formation.8.b to the Leader of Islam option.
 		every_state_region = {
 			limit = {
 				region = sr:region_north_africa
@@ -146,7 +145,8 @@ formation.8 = {
 			}
 			add_claim = ROOT
 		}
-		kmpmp_arabia_unification_effect = yes
+		kmpmp_arabia_unification_effect = yes # kmpmp
+		# kmpmp
 		trigger = {
 			ROOT = {
 				has_modifier = kmpmp_ottoman_leader_of_islam
@@ -175,8 +175,8 @@ formation.8 = {
 		ai_chance = {
 			factor = 1
 		}
+		kmpmp_arabia_unification_effect = yes # kmpmp
 		# kmpmp
-		kmpmp_arabia_unification_effect = yes
 		trigger = {
 			ROOT = {
 				NOT = { has_modifier = kmpmp_ottoman_leader_of_islam }
@@ -215,14 +215,15 @@ formation.10 = {
 		cu:norwegian = {
 			save_scope_as = unification_culture
 		}
+		# kmpmp: Skip the Icelandic notification scope.
 		# cu:icelandic = {
 		# 	save_scope_as = unification_culture_2
 		# }
 		cu:danish = {
-			save_scope_as = unification_culture_2 #unification_culture_3
+			save_scope_as = unification_culture_2 # kmpmp: vanilla = unification_culture_3.
 		}
 		cu:swedish = {
-			save_scope_as = unification_culture_3 #unification_culture_4
+			save_scope_as = unification_culture_3 # kmpmp: vanilla = unification_culture_4.
 		}
 		cu:finnish = {
 			save_scope_as = finns_scope
@@ -231,13 +232,14 @@ formation.10 = {
 			limit = {
 				has_diplomatic_relevance = ROOT
 			}
-			post_notification = unification_notification_three_culture #unification_notification_four_culture
+			post_notification = unification_notification_three_culture # kmpmp: vanilla = unification_notification_four_culture. Notify with three culture scopes after removing Icelandic.
 		}
-		# kmpmp
+		# kmpmp: begin Add the Baltic and Finnish primary cultures.
 		add_primary_culture = cu:estonian
 		add_primary_culture = cu:finnish
 		add_primary_culture = cu:latvian
 		add_primary_culture = cu:lithuanian
+		# kmpmp: end
 	}
 
 	option = {
@@ -251,17 +253,17 @@ formation.10 = {
 		ai_chance = {
 			factor = 1
 		}
-		# kmpmp
-		kmpmp_scandinavia_unification_effect = yes
+		kmpmp_scandinavia_unification_effect = yes # kmpmp
 	}
 
 	option = {
 		name = formation.10.a
 		trigger = {
+			# kmpmp: Replace the Vanilla state-ownership checks with a Finland subject check.
 			# owns_entire_state_region = STATE_OSTROBOTHNIA
 			# owns_entire_state_region = STATE_UUSIMAA
+			exists = c:SCA # kmpmp
 			# kmpmp
-			exists = c:SCA
 			c:FIN = {
 				is_direct_subject_of = c:SCA
 			}
@@ -271,14 +273,14 @@ formation.10 = {
 			name = unification_prestige
 			days = very_long_modifier_time
 		}
+		# kmpmp: Add Finnish as a primary culture in the shared event setup.
 		# add_primary_culture = cu:finnish
 		ai_chance = {
 			factor = 1
 		}
-		# kmpmp
-		annex = c:FIN
-		unification_claims_effect = yes
-		kmpmp_scandinavia_unification_effect = yes
+		annex = c:FIN # kmpmp
+		unification_claims_effect = yes # kmpmp
+		kmpmp_scandinavia_unification_effect = yes # kmpmp
 	}
 }
 
@@ -329,8 +331,8 @@ formation.17 = {
 			c:GCO ?= THIS
 			c:PBC ?= THIS
 			c:FND ?= THIS
-			c:P01 ?= THIS #kmpmp
-			c:LTN ?= THIS #kmpmp
+			c:P01 ?= THIS # kmpmp
+			c:LTN ?= THIS # kmpmp
 
 			c:USA ?= THIS
 			c:SAF ?= THIS
@@ -425,7 +427,6 @@ formation.19 = {
 		ai_chance = {
 			factor = 1
 		}
-		# kmpmp
-		kmpmp_netherlands_unification_effect = yes
+		kmpmp_netherlands_unification_effect = yes # kmpmp
 	}
 }

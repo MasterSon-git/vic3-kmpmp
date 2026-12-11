@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  kmpmp_schooling_heir_ig:0 "$concept_interest_group$ ändern"
  kmpmp_schooling_heir_ig_info:0 "Beginnt die Ausbildung des Erben um die [Concept('concept_interest_group', '$concept_interest_group|q$')] zu ändern"
 
@@ -19,3 +20,4 @@
  kmpmp_character_schooling_heir_ig_approval_positive:0 "$concept_interest_group$ des Erben geändert"
  kmpmp_character_schooling_heir_ig_in_progress:0 "Ausbildung im Gange"
  kmpmp_character_schooling_heir_ig_expenses:0 "Ausbildungskosten"
+ # kmpmp: end

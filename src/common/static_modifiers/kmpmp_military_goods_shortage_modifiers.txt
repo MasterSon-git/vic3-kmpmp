@@ -1,16 +1,19 @@
 ﻿# Small Arms
+# kmpmp
 kmpmp_shortage_of_small_arms_low = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
     building_training_rate_mult = -0.1
 }
 
+# kmpmp
 kmpmp_shortage_of_small_arms_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
     building_training_rate_mult = -0.15
 }
 
+# kmpmp
 kmpmp_shortage_of_small_arms_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -19,18 +22,21 @@ kmpmp_shortage_of_small_arms_high = {
 
 # Ammo
 # Only the highest shortage tier exceeds the Field Hospitals bonus (#677).
+# kmpmp
 kmpmp_shortage_of_ammo_low = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
     unit_recovery_rate_add = -0.05
 }
 
+# kmpmp
 kmpmp_shortage_of_ammo_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
     unit_recovery_rate_add = -0.15
 }
 
+# kmpmp
 kmpmp_shortage_of_ammo_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -38,6 +44,7 @@ kmpmp_shortage_of_ammo_high = {
 }
 
 # Cannons
+# kmpmp
 kmpmp_shortage_of_artillery_low = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
     
@@ -48,6 +55,7 @@ kmpmp_shortage_of_artillery_low = {
     unit_combat_unit_type_fort_buster_artillery_offense_mult = -0.05
 }
 
+# kmpmp
 kmpmp_shortage_of_artillery_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
     
@@ -58,6 +66,7 @@ kmpmp_shortage_of_artillery_medium = {
     unit_combat_unit_type_fort_buster_artillery_offense_mult = -0.1
 }
 
+# kmpmp
 kmpmp_shortage_of_artillery_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
     
@@ -69,6 +78,7 @@ kmpmp_shortage_of_artillery_high = {
 }
 
 # Radios
+# kmpmp
 kmpmp_shortage_of_radios_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -101,6 +111,7 @@ kmpmp_shortage_of_radios_medium = {
     # unit_combat_unit_type_interwar_carrier_defense_mult = -0.1
 }
 
+# kmpmp
 kmpmp_shortage_of_radios_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -133,6 +144,7 @@ kmpmp_shortage_of_radios_high = {
     # unit_combat_unit_type_interwar_carrier_defense_mult = -0.25
 }
 
+# kmpmp
 kmpmp_shortage_of_radios_cheese = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -175,6 +187,7 @@ kmpmp_shortage_of_radios_cheese = {
 }
 
 # Tanks
+# kmpmp
 kmpmp_shortage_of_tanks_low = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -193,6 +206,7 @@ kmpmp_shortage_of_tanks_low = {
     unit_combat_unit_type_interwar_light_tanks_defense_add = -5
 }
 
+# kmpmp
 kmpmp_shortage_of_tanks_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -211,6 +225,7 @@ kmpmp_shortage_of_tanks_medium = {
     unit_combat_unit_type_interwar_light_tanks_defense_add = -10
 }
 
+# kmpmp
 kmpmp_shortage_of_tanks_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -230,6 +245,7 @@ kmpmp_shortage_of_tanks_high = {
 }
 
 # Airplanes
+# kmpmp
 kmpmp_shortage_of_airplanes_medium = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 
@@ -238,6 +254,7 @@ kmpmp_shortage_of_airplanes_medium = {
     # unit_combat_unit_type_interwar_carrier_offense_add = -5
 }
 
+# kmpmp
 kmpmp_shortage_of_airplanes_high = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_rifle_negative.dds
 

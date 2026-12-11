@@ -1,5 +1,4 @@
 ﻿INJECT:AUS = { # Austria
-	# kmpmp
 	flag_definition = {
 		coa = AUS_three-crowns
 		subject_canton = AUS_three-crowns

@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_military_goods_shortage = {
+﻿# kmpmp: Track shortage penalties in the military goods journal entry.
+REPLACE_OR_CREATE:kmpmp_je_military_goods_shortage = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/event_military.dds"

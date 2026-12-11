@@ -1,8 +1,10 @@
-﻿kmpmp_average_sol_add_one = {
+﻿# kmpmp
+kmpmp_average_sol_add_one = {
     value = average_sol
     add = 1
 }
 
+# kmpmp
 kmpmp_enemy_occupation_incorporated_states = {
     value = 0
     add = {
@@ -20,6 +22,7 @@ kmpmp_enemy_occupation_incorporated_states = {
     }
 }
 
+# kmpmp
 kmpmp_turmoil_incorporated_states = {
     value = 0
 
@@ -36,6 +39,7 @@ kmpmp_turmoil_incorporated_states = {
     }
 }
 
+# kmpmp
 kmpmp_gdp_per_capita = {
     value = gdp
     divide = total_population

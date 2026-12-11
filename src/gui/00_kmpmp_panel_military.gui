@@ -14,11 +14,11 @@ types mobilization_options {
 		alpha = "[TransparentIfFalse(Or(MobilizationOption.IsActivated(MilitaryFormation.AccessSelf),IsValid(MobilizationOption.Toggle(MilitaryFormation.AccessSelf))))]"
 		#visible = "[Or(MobilizationOption.IsActivated(MilitaryFormation.AccessSelf),IsValid(MobilizationOption.Toggle(MilitaryFormation.AccessSelf)))]"
 		# size = { 50 50 }
-		size = { 36 36 }
+		size = { 36 36 } # kmpmp
 
 		widget = {
 			#size = { 50 50 }
-			size = { 36 36 }
+			size = { 36 36 } # kmpmp
 
 			# Activate
 			widget = {
@@ -79,7 +79,7 @@ types mobilization_options {
 
 		icon = {
 			# size = { 38 38 }
-			size = { 24 24 }
+			size = { 24 24 } # kmpmp
 			texture = "[MobilizationOption.GetTexture]"
 			parentanchor = center
 		}
@@ -125,7 +125,7 @@ types mobilization_options {
 			
 			flowcontainer = {
 				# position = { 12 0 }
-				position = { 24 0 }
+				position = { 24 0 } # kmpmp
 				parentanchor = vcenter
 				spacing = 2
 
@@ -173,17 +173,17 @@ types mobilization_options {
 
 		dynamicgridbox = {
 			datamodel = "[GetMobilizationOptionGroups]"
-			datamodel_wrap = 3
+			datamodel_wrap = 3 # kmpmp
 			flipdirection = yes
 			parentanchor = hcenter
 
-			# kmpmp
-			visible = "[Not(GetVariableSystem.Exists( Concatenate('panel_military_mobilization_', MilitaryFormation.GetIDString) ))]"
+			visible = "[Not(GetVariableSystem.Exists( Concatenate('panel_military_mobilization_', MilitaryFormation.GetIDString) ))]" # kmpmp
 
 			item = {
 				flowcontainer = {
-					direction = vertical
+					direction = vertical # kmpmp
 
+					# kmpmp
 					textbox = {
 						text = "[MobilizationOptionGroup.GetNameNoFormatting]"
 						autoresize = yes
@@ -201,6 +201,7 @@ types mobilization_options {
 					# 		mobilization_option_small = {}
 					# 	}
 					# }
+					# kmpmp
 					dynamicgridbox = {
 						datamodel = "[MobilizationOptionGroup.GetMobilizationOptions]"
 						# margin_right = 5

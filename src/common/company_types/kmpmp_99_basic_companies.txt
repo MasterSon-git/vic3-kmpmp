@@ -1,24 +1,23 @@
 ﻿INJECT:company_basic_agriculture_1 = {
 	prosperity_modifier = {
-		building_livestock_ranch_throughput_add = 0.1
+		building_livestock_ranch_throughput_add = 0.1 # kmpmp: total = 0.2
 	}
 }
 
 INJECT:company_basic_agriculture_2 = {
 	extension_building_types = {
-		building_livestock_ranch #kmpmp
+		building_livestock_ranch
 	}
 
 	prosperity_modifier = {
-		building_livestock_ranch_throughput_add = -0.1
-		building_food_industry_throughput_add = -0.1
-		building_millet_farm_throughput_add = 0.15 #kmpmp
+		building_livestock_ranch_throughput_add = -0.1 # kmpmp: total = 0
+		building_food_industry_throughput_add = -0.1 # kmpmp: total = 0
+		building_millet_farm_throughput_add = 0.15
 	}
 }
 
 INJECT:company_basic_colonial_plantations_1 = {
 	extension_building_types = {
-		#kmpmp
 		building_coffee_plantation
 		building_cotton_plantation
 		building_sugar_plantation
@@ -26,7 +25,6 @@ INJECT:company_basic_colonial_plantations_1 = {
 	}
 
 	prosperity_modifier = {
-		# kmpmp
 		country_radicalism_increases_full_acceptance_mult = -0.05
 		country_radicalism_increases_second_rate_citizen_mult = -0.05
 		country_radicalism_increases_open_prejudice_mult = -0.05
@@ -56,19 +54,22 @@ REPLACE:company_basic_colonial_plantations_2 = {
 
 	building_types = {
 		building_coffee_plantation
+		# kmpmp: Exclude sugar plantation and tobacco plantation from the company’s core industries.
 		#building_sugar_plantation
 		#building_tobacco_plantation
 		building_tea_plantation # kmpmp
 	}
 
 	extension_building_types = {
+		# kmpmp: Exclude tea plantation from the expansion list.
 		#building_tea_plantation
-		#kmpmp
+		# kmpmp: begin
 		building_tobacco_plantation
 		building_vineyard
 		building_cotton_plantation
 		building_opium_plantation
 		building_sugar_plantation
+		# kmpmp: end
 	}
 
 	possible_prestige_goods = {
@@ -87,7 +88,7 @@ REPLACE:company_basic_colonial_plantations_2 = {
 			any_scope_building = {
 				OR = {
 					is_building_type = building_coffee_plantation
-					is_building_type = building_tea_plantation #building_sugar_plantation
+					is_building_type = building_tea_plantation # kmpmp: Vanilla 1.13.11 used building_sugar_plantation.
 					#is_building_type = building_tobacco_plantation
 				}
 				level >= 5
@@ -97,8 +98,7 @@ REPLACE:company_basic_colonial_plantations_2 = {
 
 	prosperity_modifier = {
 		state_colony_growth_speed_mult = 0.1
-		# kmpmp
-		building_railway_throughput_add = 0.1
+		building_railway_throughput_add = 0.1 # kmpmp
 	}
 
 	ai_will_do = {
@@ -108,19 +108,19 @@ REPLACE:company_basic_colonial_plantations_2 = {
 
 INJECT:company_basic_silk_and_dye = {
 	prosperity_modifier = {
-		country_influence_mult = 0.05
-		building_textile_mill_throughput_add = -0.1
-		# kmpmp
+		country_influence_mult = 0.05 # kmpmp: total = 0.15
+		building_textile_mill_throughput_add = -0.1 # kmpmp: total = 0
 		country_infamy_decay_mult = 0.1
 	}
 }
 
 INJECT:company_basic_fishing = {
 	prosperity_modifier = {
-		building_shipyard_throughput_add = 0.1 # = 0.15
+		building_shipyard_throughput_add = 0.1 # kmpmp: total = 0.15
 	}
 }
 
+# kmpmp: Adapted from Vanilla company_basic_fishing. Reuses its eligibility and fish prestige-goods triggers.
 REPLACE_OR_CREATE:company_basic_fishing_2 = {
 	icon = "gfx/interface/icons/company_icons/basic_fishing.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_farm_corn.dds"
@@ -144,7 +144,6 @@ REPLACE_OR_CREATE:company_basic_fishing_2 = {
 		building_livestock_ranch
 	}
 
-	# kmpmp
 	extension_building_types = {
 		building_food_industry
 		building_cotton_plantation
@@ -197,7 +196,6 @@ REPLACE_OR_CREATE:company_basic_fishing_2 = {
 
 INJECT:company_basic_forestry = {
 	extension_building_types = {
-		#kmpmp
 		building_textile_mill
 		building_electrics_industry
 		building_paper_mill
@@ -207,7 +205,6 @@ INJECT:company_basic_forestry = {
 
 INJECT:company_basic_oil = {
 	extension_building_types = {
-		#kmpmp
 		building_motor_industry
 		building_iron_mine
 		building_opium_plantation
@@ -216,8 +213,7 @@ INJECT:company_basic_oil = {
 	}
 
 	prosperity_modifier = {
-		state_migration_pull_mult = -0.1
-		#kmpmp
+		state_migration_pull_mult = -0.1 # kmpmp: total = 0
    		building_group_bg_mining_throughput_add = 0.1
     	building_group_bg_oil_extraction_throughput_add = 0.1
 	}
@@ -225,15 +221,13 @@ INJECT:company_basic_oil = {
 
 INJECT:company_basic_gold_mining = {
 	extension_building_types = {
-		#kmpmp
 		building_coal_mine
 		building_sulfur_mine
 		building_iron_mine
 	}
 
 	prosperity_modifier = {
-		country_minting_mult = 0.05
-		# kmpmp
+		country_minting_mult = 0.05 # kmpmp: total = 0.1
 		country_loyalism_increases_full_acceptance_mult = 0.05
 		country_loyalism_increases_second_rate_citizen_mult = 0.05
 		country_loyalism_increases_open_prejudice_mult = 0.05
@@ -244,28 +238,25 @@ INJECT:company_basic_gold_mining = {
 
 INJECT:company_basic_metal_mining = {
 	prosperity_modifier = {
-		building_steel_mill_throughput_add = 0.05
+		building_steel_mill_throughput_add = 0.05 # kmpmp: total = 0.15
 	}
 }
 
 INJECT:company_basic_mineral_mining = {
 	prosperity_modifier = {
-		building_chemical_plant_throughput_add = 0.05
-		# kmpmp
+		building_chemical_plant_throughput_add = 0.05 # kmpmp: total = 0.15
 		building_synthetics_plant_throughput_add = 0.15
 	}
 }
 
 INJECT:company_basic_food = {
 	extension_building_types = {
-		#kmpmp
 		building_rice_farm
 		building_rye_farm
 		building_millet_farm
 	}
 
 	prosperity_modifier = {
-		# kmpmp
 		building_rye_farm_throughput_add = 0.1
 		building_wheat_farm_throughput_add = 0.1
 	}
@@ -294,11 +285,14 @@ REPLACE:company_basic_paper = {
 	}
 
 	extension_building_types = {
+		# kmpmp: Exclude logging camp from the expansion list.
 		#building_logging_camp
+		# kmpmp: begin
 		building_dye_plantation
 		building_synthetics_plant
 		building_sulfur_mine
 		building_coal_mine
+		# kmpmp: end
 	}
 
 	possible_prestige_goods = {
@@ -333,14 +327,12 @@ REPLACE:company_basic_paper = {
 
 INJECT:company_basic_home_goods = {
 	extension_building_types = {
-		#kmpmp
 		building_oil_rig
 		building_arms_industry
 		building_artillery_foundry
 	}
 
 	prosperity_modifier = {
-		# kmpmp
 		country_loyalism_increases_full_acceptance_mult = 0.1
 		country_loyalism_increases_second_rate_citizen_mult = 0.1
 		country_loyalism_increases_open_prejudice_mult = 0.1
@@ -351,13 +343,11 @@ INJECT:company_basic_home_goods = {
 
 INJECT:company_basic_textiles = {
 	extension_building_types = {
-		#kmpmp
 		building_dye_plantation
 		building_synthetics_plant
 	}
 
 	prosperity_modifier = {
-		# kmpmp
 		country_radicalism_increases_full_acceptance_mult = -0.1
 		country_radicalism_increases_second_rate_citizen_mult = -0.1
 		country_radicalism_increases_open_prejudice_mult = -0.1
@@ -370,64 +360,58 @@ INJECT:company_basic_textiles = {
 
 INJECT:company_basic_steel = {
 	extension_building_types = {
-		# kmpmp
 		building_motor_industry
 		building_artillery_foundry
 		building_arms_industry
 	}
 
 	prosperity_modifier = {
-		state_construction_mult = 0.05
-		# kmpmp
+		state_construction_mult = 0.05 # kmpmp: total = 0.1
 		building_steel_mill_throughput_add = 0.05
 	}
 }
 
 INJECT:company_basic_metalworks = {
 	extension_building_types = {
-		#kmpmp
 		building_iron_mine
 		building_arms_industry
 		building_artillery_foundry
 	}
 
 	prosperity_modifier = {
-		building_group_bg_manufacturing_throughput_add = 0.05
+		building_group_bg_manufacturing_throughput_add = 0.05 # kmpmp: total = 0.1
 	}
 }
 
 INJECT:company_basic_shipyards = {
 	prosperity_modifier = {
-		ship_hull_damage_mult = -0.025 # = 0.025
-		# kmpmp
+		ship_hull_damage_mult = -0.025 # kmpmp: total = 0.025
 		ship_armor_mult = 0.025
 	}
 }
 
 INJECT:company_basic_chemicals = {
 	extension_building_types = {
-		#kmpmp
 		building_iron_mine
 		building_oil_rig
 		building_paper_mill
 	}
 
 	prosperity_modifier = {
-		unit_supply_consumption_mult = -0.05
+		unit_supply_consumption_mult = -0.05 # kmpmp: total = -0.1
 	}
 }
 
 INJECT:company_basic_motors = {
 	prosperity_modifier = {
-		military_formation_army_movement_speed_mult = 0.1 # = 0.2
-		# kmpmp
+		military_formation_army_movement_speed_mult = 0.1 # kmpmp: total = 0.2
 		building_rubber_plantation_throughput_add = 0.1
 	}
 }
 
 INJECT:company_basic_electrics = {
 	prosperity_modifier = {
-		building_power_plant_throughput_add = 0.05
+		building_power_plant_throughput_add = 0.05 # kmpmp: total = 0.15
 	}
 }
 
@@ -444,8 +428,9 @@ REPLACE:company_construction_power_bloc = {
 	}
 
 	extension_building_types = {
+		# kmpmp: Exclude lead mine from the expansion list.
 		# building_lead_mine
-		building_explosives_factory
+		building_explosives_factory # kmpmp
 	}
 
 	potential = {
@@ -471,7 +456,7 @@ REPLACE:company_construction_power_bloc = {
 
 	prosperity_modifier = {
 		building_construction_sector_throughput_add = 0.2
-		state_construction_mult = 0.05 #kmpmp
+		state_construction_mult = 0.05 # kmpmp
 	}
 
 	ai_will_do = {

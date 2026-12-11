@@ -1,4 +1,5 @@
 ﻿# root - country
+# kmpmp
 kmpmp_has_any_military_goods_shortage = {
 	OR = {
 		kmpmp_has_goods_shortage = {
@@ -45,6 +46,7 @@ kmpmp_has_any_military_goods_shortage = {
 # LOW - yes/no check market good shortage low
 # MEDIUM - yes/no check market good shortage medium
 # HIGH - yes/no check market good shortage high
+# kmpmp
 kmpmp_has_goods_shortage = {
 	OR = {
 		trigger_if = {
@@ -78,6 +80,7 @@ kmpmp_has_goods_shortage = {
 
 # root - country
 # MARKET_GOOD - market good
+# kmpmp
 kmpmp_has_goods_shortage_low = {
 	market ?= {
 		mg:$MARKET_GOOD$ ?= {
@@ -89,6 +92,7 @@ kmpmp_has_goods_shortage_low = {
 
 # root - country
 # MARKET_GOOD - market good
+# kmpmp
 kmpmp_has_goods_shortage_medium = {
 	market ?= {
 		mg:$MARKET_GOOD$ ?= {
@@ -100,6 +104,7 @@ kmpmp_has_goods_shortage_medium = {
 
 # root - country
 # MARKET_GOOD - market good
+# kmpmp
 kmpmp_has_goods_shortage_high = {
 	market ?= {
 		mg:$MARKET_GOOD$ ?= {

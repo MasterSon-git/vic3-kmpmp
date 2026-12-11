@@ -1,4 +1,5 @@
-﻿military_artillery_fort_buster_generic_diorama_entity = {
+﻿# kmpmp: Based on vanilla military_artillery_siege_generic_diorama_entity.
+military_artillery_fort_buster_generic_diorama_entity = {
 	entity = "military_artillery_siege_generic_entity"
 
 	group = "artillery"
@@ -8,6 +9,7 @@
 	}
 }
 
+# kmpmp: Based on vanilla military_tank_heavy_generic_diorama_entity.
 military_interwar_tank_heavy_generic_diorama_entity = {
 	entity = "military_tank_heavy_generic_entity"
 
@@ -18,6 +20,7 @@ military_interwar_tank_heavy_generic_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_tank_light_generic_diorama_entity.
 military_interwar_tank_light_generic_diorama_entity = {
 	entity = "military_tank_light_generic_entity"
 
@@ -28,6 +31,7 @@ military_interwar_tank_light_generic_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_barricade_mechanized_01_diorama_entity.
 military_barricade_interwar_mechanized_01_diorama_entity = {
 	entity = "military_barricade_mechanized_01_entity"
 
@@ -38,6 +42,7 @@ military_barricade_interwar_mechanized_01_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_infantry_european_mechanized_diorama_entity.
 military_infantry_european_interwar_mechanized_diorama_entity = {
 	entity = "military_infantry_european_mechanized_entity"
 
@@ -56,6 +61,7 @@ military_infantry_european_interwar_mechanized_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_infantry_african_mechanized_diorama_entity.
 military_infantry_african_interwar_mechanized_diorama_entity = {
 	entity = "military_infantry_african_mechanized_entity"
 
@@ -69,6 +75,7 @@ military_infantry_african_interwar_mechanized_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_infantry_arabic_mechanized_diorama_entity.
 military_infantry_arabic_interwar_mechanized_diorama_entity = {
 	entity = "military_infantry_arabic_mechanized_entity"
 
@@ -82,6 +89,7 @@ military_infantry_arabic_interwar_mechanized_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_infantry_eastasian_mechanized_diorama_entity.
 military_infantry_eastasian_interwar_mechanized_diorama_entity = {
 	entity = "military_infantry_eastasian_mechanized_entity"
 
@@ -95,6 +103,7 @@ military_infantry_eastasian_interwar_mechanized_diorama_entity = {
 	}
 }
 
+# kmpmp: Based on vanilla military_infantry_southasian_mechanized_diorama_entity.
 military_infantry_southasian_interwar_mechanized_diorama_entity = {
 	entity = "military_infantry_southasian_mechanized_entity"
 

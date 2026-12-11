@@ -2,7 +2,7 @@
 	building_modifiers = {
 		workforce_scaled = {
 			# input goods
-			goods_input_meat_add = 5
+			goods_input_meat_add = 5 # kmpmp: total = 25
 		}
 	}
 }
@@ -36,6 +36,7 @@ REPLACE:pm_electric_sewing_machines = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -64,6 +65,7 @@ REPLACE:pm_automatic_power_looms = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -98,6 +100,7 @@ REPLACE:pm_assembly_lines_building_furniture_manufactory = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -130,6 +133,7 @@ REPLACE:pm_assembly_lines_building_tooling_workshop = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -166,6 +170,7 @@ REPLACE:pm_brine_electrolysis = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -202,6 +207,7 @@ REPLACE:pm_electric_arc_process = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -237,6 +243,7 @@ REPLACE:pm_electric_engines = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -267,6 +274,7 @@ REPLACE:pm_assembly_lines_building_motor_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -296,6 +304,7 @@ REPLACE:pm_assembly_lines_building_automotive_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -338,6 +347,7 @@ REPLACE:pm_arc_welding_shipbuilding = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -349,8 +359,8 @@ REPLACE:pm_radios = {
 	building_modifiers = {
 		workforce_scaled = {
 			goods_input_electricity_add = 50
-			goods_output_telephones_add = -30 #-20
-			goods_output_radios_add = 50 #40
+			goods_output_telephones_add = -30 # kmpmp: vanilla = -20
+			goods_output_radios_add = 50 # kmpmp: vanilla = 40
 		}
 		
 		level_scaled = {
@@ -358,17 +368,19 @@ REPLACE:pm_radios = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
 INJECT:pm_bolt_action_rifles = {	
 	building_modifiers = {
+
 		workforce_scaled = {
 			# input goods
-			goods_input_oil_add = -5
+			goods_input_oil_add = -5 # kmpmp: total = 5
 			
 			# output goods
-			goods_output_small_arms_add = -5
+			goods_output_small_arms_add = -5 # kmpmp: total = 95
 		}
 	}
 }
@@ -399,6 +411,7 @@ REPLACE:pm_assembly_lines_building_arms_industry = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -428,5 +441,6 @@ REPLACE:pm_assembly_lines_building_munition_plant = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }

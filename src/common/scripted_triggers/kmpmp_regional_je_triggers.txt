@@ -1,4 +1,5 @@
-﻿country_is_valid_for_je_master_of_mediterranean_sea = {
+﻿# kmpmp
+country_is_valid_for_je_master_of_mediterranean_sea = {
     # Near East, Nile Basin, North Africa, South Europe, Balkans
     save_temporary_scope_as = country_to_check
     OR = {
@@ -30,6 +31,7 @@
     }
 }
 
+# kmpmp
 country_is_valid_for_je_leader_of_latin_america = {
     # Reino Unido, Brazil, Mexico, Bolivia, (or andean stuff)
     OR = {
@@ -47,6 +49,7 @@ country_is_valid_for_je_leader_of_latin_america = {
     }
 }
 
+# kmpmp
 country_is_valid_for_je_ruler_of_the_east = {
     # Japan or Russia
     OR = {

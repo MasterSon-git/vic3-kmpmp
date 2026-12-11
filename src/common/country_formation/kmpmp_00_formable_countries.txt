@@ -6,7 +6,7 @@
 	ai_will_do = { always = yes }
 
 	possible = {
-		has_technology_researched = nationalism #pan-nationalism
+		has_technology_researched = nationalism # kmpmp: vanilla = pan-nationalism
 		trigger_if = {
 			limit = {
 				capital ?= {
@@ -27,7 +27,7 @@
 				}
 			}
 		}
-		# kmpmp
+		# kmpmp: Prevent formation after the Reino Unido path succeeds.
 		NOT = {
 			has_variable = reino_unido_won
 		}
@@ -64,7 +64,7 @@ REPLACE:ARA = {
 	ai_will_do = { always = yes }
 
 	possible = {
-		has_technology_researched = nationalism #pan-nationalism
+		has_technology_researched = nationalism # kmpmp: vanilla = pan-nationalism
 	}
 }
 
@@ -81,7 +81,7 @@ REPLACE:UNL = {
 
 	ai_will_do = { always = yes }
 
-	# kmpmp
+	# kmpmp: Require Nationalism before the United Netherlands can form.
 	possible = {
 		has_technology_researched = nationalism
 	}

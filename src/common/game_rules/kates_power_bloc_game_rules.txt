@@ -1,4 +1,5 @@
-﻿# kates_power_bloc_rule_enable_new_principles = {
+﻿# The Power Blocs Expanded integration enables identity switching and the saved-mandate limit (#545). The other imported rules are disabled below.
+# kates_power_bloc_rule_enable_new_principles = {
 # 	default = kates_power_bloc_rule_enable_new_principles_enabled
 
 # 	kates_power_bloc_rule_enable_new_principles_enabled = {}

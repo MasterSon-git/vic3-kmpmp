@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_ev_south_america
 
 # hidden event to end brazil wars if player
+# kmpmp
 kmpmp_ev_south_america.1 = {
     type = country_event
     hidden = yes
@@ -26,6 +27,7 @@ kmpmp_ev_south_america.1 = {
 }
 
 # hidden event to reduce liberty desire from north and south peru if bolivia and brazil are players
+# kmpmp
 kmpmp_ev_south_america.2 = {
     type = country_event
     hidden = yes

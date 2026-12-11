@@ -1,9 +1,12 @@
 ﻿# 1.15 removed these defines. Retain the 1.13.11 values for KMPMP's
 # existing custom diplomatic-action calculation; no infamy redesign here.
+# kmpmp: begin
 kmpmp_legacy_annex_country_infamy = 5.0
 kmpmp_legacy_reduce_autonomy_infamy = 2.0
 kmpmp_legacy_infamy_population_cap = 50
+# kmpmp: end
 
+# kmpmp
 kmpmp_sv_infamy_war_goal_annex_country = {
     if = {
         limit = {
@@ -16,6 +19,7 @@ kmpmp_sv_infamy_war_goal_annex_country = {
     value = kmpmp_sv_infamy_war_goal
 }
 
+# kmpmp
 kmpmp_sv_infamy_war_goal_reduce_autonomy = {
     if = {
         limit = {
@@ -28,6 +32,7 @@ kmpmp_sv_infamy_war_goal_reduce_autonomy = {
     value = kmpmp_sv_infamy_war_goal
 }
 
+# kmpmp
 kmpmp_sv_infamy_war_goal = {
     value = scope:BASE_VALUE
     multiply = {

@@ -41,10 +41,11 @@ REPLACE:company_ilva = {
 	}
 
 	possible = {
-		has_technology_researched = open_hearth_process #arc_welding
+		has_technology_researched = open_hearth_process # kmpmp: vanilla = arc_welding
 		any_scope_state = {
 			state_region = s:STATE_PIEDMONT
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_steel_mill
 				level >= 5
@@ -82,14 +83,13 @@ REPLACE:company_ilva = {
 # Ansaldo
 INJECT:company_ansaldo = {
 	extension_building_types = {
-		building_munition_plant # kmpmp
-		building_iron_mine #kmpmp
+		building_munition_plant
+		building_iron_mine
 	}
 
 	prosperity_modifier = {
-		ship_hull_damage_mult = -0.025
-		unit_army_offense_mult = -0.05
-		# kmpmp
+		ship_hull_damage_mult = -0.025 # kmpmp: total = 0
+		unit_army_offense_mult = -0.05 # kmpmp: total = 0
 		unit_defense_mult = 0.1
 		unit_offense_mult = 0.1
 	}
@@ -97,14 +97,12 @@ INJECT:company_ansaldo = {
 
 # Casa Ricordi
 INJECT:company_ricordi = {
-	# kmpmp
 	possible_prestige_goods = {
 		prestige_good_kmpmp_italian_art
 	}
 
 	prosperity_modifier = {
-		state_loyalists_from_political_movements_mult = 0.1
-		# kmpmp
+		state_loyalists_from_political_movements_mult = 0.1 # kmpmp: total = 0.15
 		country_loyalism_increases_full_acceptance_mult = 0.15
 		country_loyalism_increases_second_rate_citizen_mult = 0.15
 		country_loyalism_increases_open_prejudice_mult = 0.15
@@ -119,9 +117,9 @@ INJECT:company_ricordi = {
 # FIAT
 INJECT:company_fiat = {
 	prosperity_modifier = {
-		unit_army_defense_mult = 0.05 #kmpmp
-		unit_combat_unit_type_light_tanks_offense_mult = 0.1 #kmpmp
-		unit_combat_unit_type_interwar_light_tanks_offense_mult = 0.1 #kmpmp
+		unit_army_defense_mult = 0.05
+		unit_combat_unit_type_light_tanks_offense_mult = 0.1
+		unit_combat_unit_type_interwar_light_tanks_offense_mult = 0.1
 	}
 }
 
@@ -132,6 +130,6 @@ INJECT:company_stt = {
 	}
 
 	prosperity_modifier = {
-		ship_hull_damage_mult = 0.025 # kmpmp
+		ship_hull_damage_mult = 0.025
 	}
 }

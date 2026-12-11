@@ -1,4 +1,5 @@
 ﻿# building pop shares
+# kmpmp
 building_farmers_shares_add = {
 	color = neutral
 	percent = no
@@ -7,6 +8,7 @@ building_farmers_shares_add = {
 	}
 }
 
+# kmpmp
 building_peasants_shares_add = {
 	color = neutral
 	percent = no
@@ -15,6 +17,7 @@ building_peasants_shares_add = {
 	}
 }
 
+# kmpmp
 building_slaves_shares_add = {
 	color = neutral
 	percent = no
@@ -24,6 +27,7 @@ building_slaves_shares_add = {
 }
 
 # building modifiers
+# kmpmp
 building_group_bg_owner_buildings_tax_mult = {
 	decimals = 1
 	color = neutral
@@ -33,6 +37,7 @@ building_group_bg_owner_buildings_tax_mult = {
 	}
 }
 
+# kmpmp
 building_group_bg_agriculture_unincorporated_throughput_add = {
 	color = good
 	percent = yes
@@ -42,6 +47,7 @@ building_group_bg_agriculture_unincorporated_throughput_add = {
 	}
 }
 
+# kmpmp
 building_group_bg_oil_extraction_unincorporated_throughput_add = {
 	color = good
 	percent = yes
@@ -51,6 +57,7 @@ building_group_bg_oil_extraction_unincorporated_throughput_add = {
 	}
 }
 
+# kmpmp
 building_logging_camp_throughput_add = {
 	color = good
 	percent = yes
@@ -60,6 +67,7 @@ building_logging_camp_throughput_add = {
 	}
 }
 
+# kmpmp
 building_oil_rig_throughput_add = {
 	decimals = 0
 	color = good

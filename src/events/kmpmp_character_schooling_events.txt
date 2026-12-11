@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_character_schooling
 
+# kmpmp
 kmpmp_ev_character_schooling.1 = { # schooling heir ig
     type = country_event
     placement = root

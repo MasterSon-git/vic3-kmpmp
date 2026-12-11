@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  kmpmp_je_military_goods_shortage: "$concept_military_goods$ $concept_shortages$"
  kmpmp_je_military_goods_shortage_reason: "Sollten unsere Militärwaren knapp werden, wird uns das auf dem Schlachtfeld stark beeinträchtigen. [Concept('concept_shortage', '$concept_input_goods_shortages|q$')] treten in drei Stufen (#v [SCOPE.ScriptValue('kmpmp_military_goods_shortage_value_low')|%0=-]#!, #v [SCOPE.ScriptValue('kmpmp_military_goods_shortage_value_medium')|%0=-]#! und #v [SCOPE.ScriptValue('kmpmp_military_goods_shortage_value_high')|%0=-]#!) auf, falls der [concept_market_price] darüber liegt."
 
@@ -36,3 +37,4 @@
  kmpmp_shortage_of_airplanes: "$aeroplanes$ [Concept('concept_shortage', '$concept_input_goods_shortage|q$')]"
  kmpmp_shortage_of_airplanes_medium: "#orange Medium#! $kmpmp_shortage_of_airplanes$"
  kmpmp_shortage_of_airplanes_high:  "#red Extreme#! $kmpmp_shortage_of_airplanes$"
+ # kmpmp: end

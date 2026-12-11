@@ -1,4 +1,5 @@
-﻿kmpmp_aus_buff_habsburg_legacy_modifier = {
+﻿# kmpmp
+kmpmp_aus_buff_habsburg_legacy_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
     # -15% radicals from Movements

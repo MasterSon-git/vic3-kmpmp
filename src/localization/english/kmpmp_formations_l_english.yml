@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  kmpmp_formation.1.t: "Parthian unification"
  kmpmp_formation.1.d: "The Iranian People united under Parthia emerges."
  kmpmp_formation.1.f: "How will we shape the future?"
@@ -9,3 +10,4 @@
  kmpmp_formation.2.d: "The $LTN$ arises"
  kmpmp_formation.2.f: "Well we are back in the high middle ages"
  kmpmp_formation.2.a: "For a glory future!"
+ # kmpmp: end

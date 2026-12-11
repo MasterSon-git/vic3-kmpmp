@@ -1,9 +1,9 @@
 ﻿INJECT:pm_canal = {
 	country_modifiers = {
 		workforce_scaled = {
-			country_prestige_add = -30
+			country_prestige_add = -30 # kmpmp: total = 70
 			# bc
-			country_ship_group_supply_ships_construction_efficiency_add = 0.1
+			country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp: Apply the Better Canals shipping bonus to supply-ship construction in 1.15.
 		}
 	}
 
@@ -16,8 +16,8 @@
 	building_modifiers = {
 		workforce_scaled = {
 			# input goods
-			goods_input_tools_add = 40
-			goods_input_coal_add = 85
+			goods_input_tools_add = 40 # kmpmp: total = 50
+			goods_input_coal_add = 85 # kmpmp: total = 100
 			# bc
 			goods_input_wood_add = 100
 			# output goods
@@ -27,9 +27,9 @@
 		}
 
 		level_scaled = {
-			building_employment_clerks_add = -1000
-			building_employment_machinists_add = -1000
-			building_employment_bureaucrats_add = -250
+			building_employment_clerks_add = -1000 # kmpmp: total = 1000
+			building_employment_machinists_add = -1000 # kmpmp: total = 1500
+			building_employment_bureaucrats_add = -250 # kmpmp: total = 250
 		}
 	}
 }
@@ -40,7 +40,7 @@ REPLACE_OR_CREATE:pm_canals_mint = {
 	country_modifiers = {
 		workforce_scaled = {
 			country_prestige_add = 70
-			country_ship_group_supply_ships_construction_efficiency_add = 0.1
+			country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp: Apply the Better Canals shipping bonus to supply-ship construction in 1.15.
 			country_minting_add = 1000
 		}
 	}
@@ -74,7 +74,7 @@ REPLACE_OR_CREATE:pm_canals_eletric = {
 	country_modifiers = {
 		workforce_scaled = {
 			country_prestige_add = 100
-			country_ship_group_supply_ships_construction_efficiency_add = 0.1
+			country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp: Apply the Better Canals shipping bonus to supply-ship construction in 1.15.
 		}
 	}
 
@@ -114,7 +114,7 @@ REPLACE_OR_CREATE:pm_canals_oil = {
 	country_modifiers = {
 		workforce_scaled = {
 			country_prestige_add = 150
-			country_ship_group_supply_ships_construction_efficiency_add = 0.1
+			country_ship_group_supply_ships_construction_efficiency_add = 0.1 # kmpmp: Apply the Better Canals shipping bonus to supply-ship construction in 1.15.
 		}
 	}
 

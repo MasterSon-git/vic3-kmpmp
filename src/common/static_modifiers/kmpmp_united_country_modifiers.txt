@@ -1,4 +1,5 @@
-﻿kmpmp_lion_of_the_north = {
+﻿# kmpmp
+kmpmp_lion_of_the_north = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	# +5% Off / Def Army + Navy
 	unit_offense_mult = 0.05
@@ -15,6 +16,7 @@
 	state_conscription_rate_mult = 0.02
 }
 
+# kmpmp
 kmpmp_greater_scandinavia = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -35,6 +37,7 @@ kmpmp_greater_scandinavia = {
 	country_radicals_from_conquest_mult = -0.1
 }
 
+# kmpmp
 kmpmp_baltic_empire = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -52,6 +55,7 @@ kmpmp_baltic_empire = {
 	country_radicals_from_conquest_mult = -0.05
 }
 
+# kmpmp
 kmpmp_risorgimento = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	unit_offense_mult = 0.05
@@ -62,6 +66,7 @@ kmpmp_risorgimento = {
 	state_conscription_rate_mult = 0.01
 }
 
+# kmpmp
 kmpmp_kingdom_of_the_three_crowns = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_birth_rate_mult = 0.02
@@ -69,6 +74,7 @@ kmpmp_kingdom_of_the_three_crowns = {
 	state_construction_mult = 0.05
 }
 
+# kmpmp
 kmpmp_reino_unido = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_birth_rate_mult = 0.042
@@ -80,6 +86,7 @@ kmpmp_reino_unido = {
 	state_decree_cost_mult = -0.1
 }
 
+# kmpmp
 kmpmp_united_iberia = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	unit_offense_mult = 0.05
@@ -90,6 +97,7 @@ kmpmp_united_iberia = {
 	building_training_rate_mult = 0.05
 }
 
+# kmpmp
 kmpmp_united_netherlands = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_birth_rate_mult = 0.03
@@ -104,6 +112,7 @@ kmpmp_united_netherlands = {
 	country_loyalism_increases_violent_hostility_mult = 0.1
 }
 
+# kmpmp
 kmpmp_parthian_empire = {
 	icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 	state_birth_rate_mult = 0.012

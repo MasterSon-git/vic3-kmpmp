@@ -1,4 +1,5 @@
-﻿kmpmp_break_truce_penalties_modifier = {
+﻿# kmpmp
+kmpmp_break_truce_penalties_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
 
     # add -15% Authority for 5 years
@@ -14,10 +15,10 @@
     country_opposition_ig_approval_add = -8
 }
 
+# kmpmp
 kmpmp_break_truce_penalties_decaying_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
 
-    # kmpmp ??? add something here??
 }
 
 # kmpmp_break_truce_penalties_modifier = {

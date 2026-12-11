@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_ev_spain_america
 
 # Spain offers a Deal
+# kmpmp
 kmpmp_ev_spain_america.1 = {
     type = country_event
     placement = ROOT
@@ -184,6 +185,7 @@ kmpmp_ev_spain_america.1 = {
 }
 
 # economical and political cooperation
+# kmpmp
 kmpmp_ev_spain_america.2 = {
     type = country_event
     placement = ROOT

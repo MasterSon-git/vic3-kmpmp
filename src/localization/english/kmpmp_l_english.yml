@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  kmpmp_japan_buff_start:0 "The path of Westernization"
  kmpmp_japan_buff_start_decaying:0 "Spirit of Shiroyama"
  kmpmp_japan_buff_meiji_complete:0 "Empire of the rising Sun"
@@ -127,13 +128,15 @@
 
  kmpmp_manifest_mexico:0 "Manifest Mexico"
  kmpmp_je_manifest_mexico:0 "$kmpmp_manifest_mexico$"
+ # kmpmp: end
  kmpmp_je_manifest_mexico_reason:0 "Hold $STATE_CALIFORNIA$ to have the "$kmpmp_manifest_mexico$-buff" applied."
  kmpmp_je_manifest_mexico_tooltip:0 "While active "$kmpmp_manifest_mexico$-buff" is applied"
- kmpmp_je_manifest_mexico_fail:0 "Restore $kmpmp_manifest_mexico$"
+ kmpmp_je_manifest_mexico_fail:0 "Restore $kmpmp_manifest_mexico$" # kmpmp
  kmpmp_je_manifest_mexico_fail_reason:0 "Hold $STATE_CALIFORNIA$ to have the "$kmpmp_manifest_mexico$-buff" applied."
  kmpmp_je_manifest_mexico_fail_tooltip:0 "While active "$kmpmp_manifest_mexico$-buff" is applied"
 
  # Successor of Gran Colombia
+ # kmpmp: begin
  kmpmp_je_successor_of_gran_colombia: "Successor of Gran Colombia"
  kmpmp_je_successor_of_gran_colombia_reason: "Mexico is looking to re-establish itself as the successor of Gran Colombia by uniting Central America under its rule."
 
@@ -166,3 +169,4 @@
  kmpmp_character_abdication_legitimacy:0 "Abdication"
  kmpmp_character_resign_from_office_legitimacy:0 "Resign from office"
  kmpmp_no_loyalists_from_capitulate_to_revolution:0 "No loyalists for 50 years"
+ # kmpmp: end
