@@ -44,7 +44,7 @@ function annotationFindings(id, resolved, vanilla, types, references = new Map()
                 const modifier = numericPath(id, path, types);
                 // Ordinary root numeric fields can have source references, but
                 // only in a single active full definition, never as additive totals.
-                const ordinary = !modifier && !parent && note?.name !== 'total' &&
+                const ordinary = !modifier && !parent && !id.startsWith('static_modifiers/') && note?.name !== 'total' &&
                     note?.raw && resolved.layers.length === 1 && fixed(node.value) !== undefined;
                 if (!modifier && !ordinary) continue;
                 const field = layer.fields.get(path);
@@ -64,8 +64,6 @@ function annotationFindings(id, resolved, vanilla, types, references = new Map()
                         String(documented), String(observed), baseFile, node.value]);
                     findings.set(signature, row);
                 }
-                // Nonnumeric vanilla/upstream annotations are outside numeric validation.
-                if (note && note.value === undefined && note.name !== 'total' && !note.raw) continue;
                 if (note?.raw && note.value === undefined) {
                     report('REVIEW', note.name, 'annotation precision exceeds supported literal arithmetic',
                         note.raw, undefined, layer.file);
@@ -80,7 +78,8 @@ function annotationFindings(id, resolved, vanilla, types, references = new Map()
                     report('DOC_MISMATCH', 'total', 'missing required inherited modifier total', undefined,
                         total.total, total.inherited[0]?.file || total.added[0]?.file);
                 }
-                if (!note) continue;
+                // A nonnumeric source note cannot satisfy the inherited-total requirement.
+                if (!note || (note.value === undefined && note.name !== 'total' && !note.raw)) continue;
                 if (note.name === 'total') {
                     if (note.value === undefined) {
                         report('DOC_MISMATCH', 'total', 'missing verifiable numeric total', undefined,
@@ -93,7 +92,8 @@ function annotationFindings(id, resolved, vanilla, types, references = new Map()
                 }
                 const supplied = note.name === 'upstream' ? references.get(layer.file) : undefined;
                 const source = note.name === 'vanilla' ? vanilla :
-                    supplied && view(supplied.index.definitions.get(id), types);
+                    supplied && !supplied.index.databaseIssues.has(id.slice(0, id.lastIndexOf('/'))) &&
+                    view(supplied.index.definitions.get(id), types);
                 const ref = source && (ordinary ? ordinaryReferenceAt(source, path) : referenceAt(source, path));
                 // Explicit historical/template labels are not current same-key references.
                 if (!ref || /^\s*(?:\(|from\s+)(?:historical|template|old\s+vanilla|vanilla\s+\d)/i.test(note.tail || '')) {
