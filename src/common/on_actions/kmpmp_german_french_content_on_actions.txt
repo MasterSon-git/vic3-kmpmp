@@ -14,11 +14,19 @@ kmpmp_check_state_alsace_lorraine = {
                 c:FRA ?= ROOT
             }
 
-            # add je_humiliated_by_the_germans
+            # Start the recovery journal only after a German country gains territory (#546).
             if = {
                 limit = {
-                    NOT = {
-                        owns_entire_state_region = STATE_ALSACE_LORRAINE
+                    s:STATE_ALSACE_LORRAINE = {
+                        any_scope_state = {
+                            owner != ROOT
+                            owner = {
+                                OR = {
+                                    country_has_primary_culture = cu:north_german
+                                    country_has_primary_culture = cu:south_german
+                                }
+                            }
+                        }
                     }
                     NOT = {
                         has_journal_entry = je_humiliated_by_the_germans

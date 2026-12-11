@@ -164,7 +164,7 @@ REPLACE_OR_CREATE:je_humiliated_by_the_germans = {
     icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
     is_shown_when_inactive = {
-        # added through on_actions if STATE_ALSACE_LORRAINE is lost
+        # Added by the French monthly check when a German country owns part of Alsace-Lorraine.
         # c:FRA ?= root
     }
 
