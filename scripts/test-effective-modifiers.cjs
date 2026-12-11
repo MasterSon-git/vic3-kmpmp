@@ -300,6 +300,9 @@ test('Vanilla drift, comment-only repair, and missing versus new-only totals', (
     const [missing] = docs(compare(good, state(1.2, '')));
     assert.equal(missing.annotation, 'total');
     assert.match(missing.reason, /missing required/);
+    const [nonnumeric] = docs(compare(good, state(1.2, '# kmpmp: vanilla = unknown')));
+    assert.equal(nonnumeric.level, 'DOC_MISMATCH');
+    assert.match(nonnumeric.reason, /missing required/);
     const [changedComment] = docs(compare(stale, state(1.2, '# kmpmp: total = 0.6')));
     assert.equal(changedComment.existing, false);
     assert.equal(docs(compare(stale, stale))[0].existing, true);
