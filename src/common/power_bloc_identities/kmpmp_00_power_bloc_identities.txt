@@ -873,7 +873,7 @@ REPLACE:identity_cultural = {
 	}
 
 	member_modifier = {
-		
+		state_birth_rate_mult = 0.025 # kmpmp
 	}
 
 	can_leave = {
