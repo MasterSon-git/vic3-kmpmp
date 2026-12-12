@@ -708,3 +708,69 @@ FAE_oa_on_monthly_pulse = {
         }
     }
 }
+
+# Root = Building
+on_start_expanding_building = {
+    on_actions = {
+        FAE_on_fort_first_construction_queued
+    }
+}
+
+# Root = Building
+on_building_built = {
+    on_actions = {
+        FAE_on_fort_first_completion
+    }
+}
+
+# Root = Building
+on_building_expanded = {
+    on_actions = {
+        FAE_on_fort_first_completion
+    }
+}
+
+# kmpmp: A first build that finishes several levels together only fires expansion callbacks (#664).
+FAE_on_fort_first_construction_queued = {
+    trigger = {
+        is_building_type = fae_building_forts
+        level = 0
+    }
+
+    effect = {
+        # Store the fort identity so a cancelled project cannot mark its replacement.
+        state = {
+            set_variable = {
+                name = FAE_fort_first_construction_pending
+                value = ROOT
+            }
+        }
+    }
+}
+
+# kmpmp: Restart the native, linearly decaying reconstruction penalty when the fort becomes operational (#664).
+FAE_on_fort_first_completion = {
+    trigger = {
+        is_building_type = fae_building_forts
+        level > 0
+        OR = {
+            level = 1
+            state = { var:FAE_fort_first_construction_pending ?= ROOT }
+        }
+    }
+
+    effect = {
+        state = {
+            if = {
+                limit = { var:FAE_fort_first_construction_pending ?= ROOT }
+                remove_variable = FAE_fort_first_construction_pending
+            }
+        }
+        remove_modifier = FAE_md_fort_reconstruction
+        add_modifier = {
+            name = FAE_md_fort_reconstruction
+            days = 364
+            is_decaying = yes
+        }
+    }
+}
