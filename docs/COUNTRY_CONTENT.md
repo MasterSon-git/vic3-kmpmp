@@ -808,6 +808,8 @@ The new technology definitions are in [the KMPMP production technologies](../src
 
 The table compares all 136 company definitions touched by KMPMP with vanilla 1.15.3. A single prosperity value is inherited. An arrow gives the vanilla and effective KMPMP contributions at prosperity, including additive injections. For a new company, zero denotes the absence of a vanilla contribution. The industry charter column lists industries that need an additional charter. Each company links to its definition.
 
+**English display-name note:** the company whose script identifier is `company_persian_luxury_goods` is currently displayed by the English localization as “Persian Luxery Consumer Goods Company”. “Luxery” is the spelling used by the game localization; the internal identifier uses “luxury”. The company table preserves the visible in-game label.
+
 Sunhwaguk, Centro Vitivinícola Nacional and Confédération générale des vignerons require Mutual Funds to found. Vanilla uses Joint-Stock Companies for all three.
 
 | Company | Changed gameplay fields | Core industries | Additional industry charters | Country effects at prosperity |
