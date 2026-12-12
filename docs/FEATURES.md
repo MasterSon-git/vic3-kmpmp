@@ -88,10 +88,12 @@ content that can become available during a campaign.
 - **Diplomatic-play interface rules:** adds warnings before declaring neutrality when relevant alliance or defensive-pact relationships exist, and custom eligibility checks for giving in or capitulating in Open Market and Regime Change plays. See the [scripted GUI rules](../src/common/scripted_guis/kmpmp_diplomatic_play_gui.txt) and [diplomatic-play panel](../src/gui/00_kmpmp_diplomatic_play_panel.gui).
 - **Money transfers:** the lump-sum transfer interface is implemented through
   scripted GUI actions and effects, with confirmation and popup windows. See
-  the [scripted GUI](../src/common/scripted_guis/lump_sum_transfer_gui.txt),
   [effects](../src/common/scripted_effects/lump_sum_transfer_effects.txt),
   [confirmation window](../src/gui/lump_sum_transfer_confirmation.gui) and
-  [popup window](../src/gui/lump_sum_transfer_popups.gui).
+  [popup window](../src/gui/lump_sum_transfer_popups.gui). A sender cannot send
+  another transfer to the same recipient for two years; a delayed hidden event
+  clears the recipient from the sender’s sent-to list. See the [cooldown trigger](../src/common/scripted_triggers/lump_sum_transfer_triggers.txt)
+  and [cleanup event](../src/events/kmpmp_money_transfer_events.txt).
 - **Treaty articles:** the pack includes definitions for treaty-based
   interactions such as alliances, defensive pacts, guarantees, independence
   support, debt and money transfers, state transfers, investment rights and
