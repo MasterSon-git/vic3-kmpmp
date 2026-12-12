@@ -55,6 +55,8 @@ types kmpmp_construction_controls {
 
 		state = {
 			name = kmpmp_construction_begin
+			# Interrupting the old timeout can run its finish callback.
+			on_start = "[PdxGuiWidget.FindChild('kmpmp_construction_timeout').InterruptAnimation('wait')]"
 			on_start = "[GetVariableSystem.Set('kmpmp_construction_pending_country', GetPlayer.GetIDString)]"
 			on_start = "[GetVariableSystem.Clear('kmpmp_construction_auto_pause')]"
 			on_start = "[GetVariableSystem.Clear('kmpmp_construction_waiting_for_queue_pause')]"
@@ -86,7 +88,7 @@ types kmpmp_construction_controls {
 
 		state = {
 			name = kmpmp_construction_execute
-			on_start = "[PdxGuiWidget.FindChild('kmpmp_construction_timeout').InterruptThenTriggerAnimation('wait', 'wait')]"
+			on_start = "[PdxGuiWidget.FindChild('kmpmp_construction_timeout').TriggerAnimation('wait')]"
 			on_start = "[PdxGuiWidget.TriggerAnimation(Concatenate('kmpmp_construction_execute_', GetVariableSystem.Get('kmpmp_construction_action')))]"
 		}
 
