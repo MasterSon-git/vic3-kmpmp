@@ -1,6 +1,6 @@
 # KMPMP changes by country
 
-This guide groups KMPMP’s country-facing changes by the country they affect. The mod’s stated compatibility target is Victoria 3 version 1.15.3. Country-facing effects are checked against the supplied mod files; vanilla baseline comparisons are only asserted where the matching base-game data or an explicit source annotation is available. The [complete country content reference](COUNTRY_CONTENT.md) records the remaining company-baseline and 1836 headquarters-owner limitations, alongside the full numerical values, law effects, company bonuses, and detailed journal-entry, decision, event, and state tables.
+This guide groups KMPMP’s country-facing changes by the country they affect. The mod’s stated compatibility target is Victoria 3 version 1.15.3. Country-facing effects are checked against the supplied mod files. The [complete country content reference](COUNTRY_CONTENT.md) also verifies company prosperity comparisons and 1836 headquarters owners against the installed vanilla 1.15.3 data, alongside the full numerical values, law effects, company bonuses, and detailed journal-entry, decision, event, and state tables.
 
 ## How to read this guide
 
@@ -374,7 +374,7 @@ Other state-trait changes are attached to these regions and their starting owner
 
 ## Named companies by 1836 headquarters
 
-Each entry gives preferred headquarters regions declared in KMPMP company definitions and the 1836 owner labels currently associated with those regions. Several countries can own parts of one region. The preferred headquarters regions are source-backed; the 1836 owner labels have not been independently checked against complete vanilla 1.15.3 `common/history/states` data in this audit, so treat owner assignments as provisional until compared with the matching vanilla start-state files. Headquarters preferences do not establish that a company exists at game start or determine its eventual owner. See the [industry charters and prosperity effects](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
+Each row groups companies by the owners of their preferred headquarters regions; when a row lists several regions, its owner names are the union across those regions. Headquarters preferences come from the KMPMP company definitions. The owner groups were compared with the vanilla 1.15.3 1836 assignments in `common/history/states/00_states.txt`, and names follow the English country localization. A region can contain province slices owned by several countries. Headquarters preferences do not establish that a company exists at game start or determine its eventual owner. See the [industry charters and prosperity effects](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
 
 | Starting owners | Company and preferred regions |
 | --- | --- |
@@ -385,7 +385,7 @@ Each entry gives preferred headquarters regions declared in KMPMP company defini
 | Austria | G. Ricordi & C. (Lombardy)<br>Gebrüder Thonet (Austria)<br>Glasfabrik Ludwig Moser & Söhne (Bohemia)<br>Stabilimento Tecnico Triestino (Istria)<br>Österreichische Waffenfabriks-Gesellschaft (Austria)<br>Škoda Works (Bohemia) |
 | Austria, Krakow | Galician Carpathian Petroleum Company (East Galicia, West Galicia) |
 | Baden | BASF (Baden) |
-| Banjar, Brunei, Bulungan, Dutch East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
+| Banjar, Brunei, Bulungan, East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
 | Belgium, Luxembourg | Société Franco-Belge (Flanders, Wallonia) |
 | Belgium, Netherlands | Philips (Holland, Gelre) |
 | Bolivia | Compañía Estañífera de Llallagua (Potosí)<br>Compañía de Salitres y Ferrocarril de Antofagasta (Antofagasta) |
@@ -414,8 +414,8 @@ Each entry gives preferred headquarters regions declared in KMPMP company defini
 | North Peru | Empresas Eléctricas Asociadas (Lima) |
 | Norway | Agers Mechaniske Værksted (Eastern Norway)<br>Norsk Hydroelektrisk Kvælstofaktieselskap (Western Norway) |
 | Orta Zhuz, Russia | Kirgizian Mining Joint Stock Company (Semipalatinsk) |
-| Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
-| Ottoman Empire, Serbia | Zastava oružje (Western Serbia) |
+| Turkey | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
+| Serbia, Turkey | Zastava oružje (Western Serbia) |
 | Paraguay | La Rosada (Bajo Paraguay) |
 | Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
 | Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
@@ -429,7 +429,7 @@ Each entry gives preferred headquarters regions declared in KMPMP company defini
 | Spain | Fábrica de Armas de Trubia (Asturias) |
 | Sweden | Ericsson (Svealand)<br>LKAB (Norrland) |
 | Two Sicilies | Anglo-Sicilian Sulphur Company (Sicily) |
-| United States | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
+| America | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
 | Venezuela | Caribbean Petroleum Company (Zulia, Miranda) |
 | Wallachia | Steaua Română (Wallachia) |
 
