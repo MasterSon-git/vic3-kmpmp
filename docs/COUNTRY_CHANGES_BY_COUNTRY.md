@@ -1,4 +1,4 @@
-# KMPMP changes by country
+|gives the Ottoman Empire a claim# KMPMP changes by country
 
 This guide groups KMPMP’s country-facing changes by the country they affect. The mod’s stated compatibility target is Victoria 3 version 1.15.3. Country-facing effects are checked against the supplied mod files. The [complete country content reference](COUNTRY_CONTENT.md) also verifies company prosperity comparisons and 1836 headquarters owners against the installed vanilla 1.15.3 data, alongside the full numerical values, law effects, company bonuses, and detailed journal-entry, decision, event, and state tables.
 
@@ -63,8 +63,8 @@ This guide groups KMPMP’s country-facing changes by the country they affect. T
 - **Buildings:** Lower Egypt receives 10 government administrations with horizontal drawer cabinets, 5 paper mills, 4 textile mills, 11 cotton plantations, and 2 logging camps; Palestine gets a tooling workshop.
 - **Interest Group trait:** With Sunni state religion, the Devout receive Da’wat: +20% conversion and +5 percentage points education access.
 - **Arabia formation.** Egypt’s Misri primary culture qualifies it to form Arabia with Nationalism and the territorial threshold. [Formation and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
-- **Ottoman claims:** At the start, Egypt gives Turkey a claim on every state region containing territory Egypt owns, including its pieces of split regions.
-- **Regions and companies:** Lower, Middle, and Upper Egypt have changed resource values; Palestine and Lebanon also change, as does the Adana region shared with Turkey. Egyptian companies and their prosperity effects are in the company index and full table.
+- **Ottoman claims:** At the start, Egypt gives the Ottoman Empire a claim on every state region containing territory Egypt owns, including its pieces of split regions.
+- **Regions and companies:** Lower, Middle, and Upper Egypt have changed resource values; Palestine and Lebanon also change, as does the Adana region shared with the Ottoman Empire. Egyptian companies and their prosperity effects are in the company index and full table.
 
 ### France
 
@@ -126,16 +126,16 @@ This guide groups KMPMP’s country-facing changes by the country they affect. T
 
 - **Starting country:** Starts with Paddle Steamer and Cotton Gin researched and receives the small-nation modifier. The monthly update keeps this tier until “A Proud Nation” completes, then switches the Ottomans to the medium-nation modifier. The exact shared tier values are in the [country-balance table](COUNTRY_CONTENT.md#country-balance).
 - **Starting buildings:** Ankara gets 6 government administrations with horizontal filing cabinets; Konya gets 1 with the same method. Aydin gets 2 iron-frame construction sectors, 3 iron mines using picks and shovels, no explosives or steam automation, and road carts, plus a tooling workshop. Eastern Thrace gets 2 mines with the same methods, a logging camp, and 2 arms industries making muskets. No added starting populations are assigned to Ottoman-owned states.
-- **Starting setup and diplomacy:** Egypt gives Turkey claims on every state region containing Egyptian-owned territory, including split states. KMPMP removes the 15-year Prussian military-assistance treaty to Turkey, so it is absent in 1836. See [the complete Ottoman inventory](COUNTRY_CONTENT.md#ottoman-empire-complete-change-inventory).
+- **Starting setup and diplomacy:** Egypt gives the Ottoman Empire claims on every state region containing Egyptian-owned territory, including split states. KMPMP removes the 15-year Prussian military-assistance treaty to the Ottoman Empire, so it is absent in 1836. See [the complete Ottoman inventory](COUNTRY_CONTENT.md#ottoman-empire-complete-change-inventory).
 - **Characters:** Abdulmecid keeps his vanilla Intelligentsia affiliation and modernizer ideology and exchanges Aesthete for Imperious. Abdulhamid II is moved from the Landowners to the Intelligentsia, gets imperious instead of persistent, and can appear as Intelligentsia leader in a monarchy from 1870 until 1 January 1900 if the group is non-marginal (script chance 50).
 - **Interest Group trait:** The Devout’s Da’wat trait keeps +20% conversion and adds +5 percentage points to education access.
 - **Sick Man of Europe:** The start event gives +150 Authority and −10% decree cost for 20 years, plus +20% defense for 20 years with decay. Continuing adds the Syria, Economy, Education, Separatism, Army, and Bureaucracy entries. The main entry has a 10,950-day timer and a 4-point progress target. Education completion requires at least one university at level 5 or more with over 90% occupancy, and literacy 20 percentage points above its starting value; completion advances the main entry by 1. KMPMP scales the displayed literacy progress by 100 for readability without changing the literacy goal.
 - **Sick Man rewards:** Completion grants 7% loyalists and permanent Restored Fame: +5% army and navy offense and defense, +5% plantation and mine throughput, +5% technology spread and tax capacity, +5 percentage points education access, +5% training rate, and +1 percentage point conscription. The success event offers three choices: **Path to Westernization** adds Greek, Bulgarian, Serbian, and Albanian as primary cultures, claims unowned Balkan, Transylvanian, Crimean, and southern Russian states, and boosts production research, political strength of the Armed Forces and Industrialists, technology spread, capitalist investment, construction, and decree cost for 20 years; **Leader of Islam** adds Kurdish, Bedouin, Persian, Misri, Mashriqi, and Maghrebi as primary cultures, claims unowned Persian, Iranian, Arab, and North African states, and boosts birth rate, military costs, training, army offense, conversion, military research, and technology spread for 25 years; **The Reform Goes On** boosts birth rate, construction, technology spread, minting, all three research categories, and education access for 15 years. Exact state lists and modifier values are in the [Ottoman change inventory](COUNTRY_CONTENT.md#ottoman-empire-complete-change-inventory).
-- **Failure and partial progress:** Timeout applies the decaying Dead Man of Europe penalty, marks Tanzimat failure for 20 years, removes Rumelian tradition from Albanian, Bosniak, and Sephardic cultures, and can start the Great Eastern Crisis when its DLC is active. KMPMP prevents the vanilla outcome that made Turkey unrecognized. Failure with progress above zero can grant “A Little Honor”; failure above 1 progress offers the same three reward paths. Modifier strength scales with progress divided by four. Claims, cultures and durations follow the success choices.
+- **Failure and partial progress:** Timeout applies the decaying Dead Man of Europe penalty, marks Tanzimat failure for 20 years, removes Rumelian tradition from Albanian, Bosniak, and Sephardic cultures, and can start the Great Eastern Crisis when its DLC is active. KMPMP prevents the vanilla outcome that made the Ottoman Empire unrecognized. Failure with progress above zero can grant “A Little Honor”; failure above 1 progress offers the same three reward paths. Modifier strength scales with progress divided by four. Claims, cultures and durations follow the success choices.
 - **A Proud Nation:** Appears after the Sick Man chain is marked complete. The player can press “We are ready” to complete it at once; otherwise it completes automatically from 1887 and changes the Ottoman tier from small to medium.
 - **Arabia and Adriatic Empire.** The Ottoman Leader of Islam reward opens the half-strength, ten-year Unified Arabia path and adds Persian, Turkish, Kurdish and Maghrebi at formation. Adriatic Empire is a separate territorial journal reward. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Conditional events:** In Circassia’s Caucasus sequence, Turkey receives “The Circassian Call,” where it can seek recognition and improve relations by 20 or refuse and lose 10 relations. In the Algerian restoration event, a monarchy can back restored Algeria if Turkey is also a monarchy; Algeria then adds Turkish as a primary culture, becomes Turkey’s puppet if Turkey is recognized or its vassal if not, and receives Turkish loyalists.
-- **Companies:** The Turkey market is the fixed or preferred headquarters for Allatini Mills, Chemins de fer Orientaux, Tersâne-i Âmire, Turkish Petroleum Company, and Zastava oružje. KMPMP displays the Ottoman Tobacco Regie as Ottoman Consumer Company and gives it +15% Society technology spread while prosperous. The exact bonuses, along with the other Turkish-market companies, are in the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
+- **Conditional events:** In Circassia’s Caucasus sequence, the Ottoman Empire receives “The Circassian Call”; it can seek recognition and improve relations by 20, or refuse and lose 10 relations. In the Algerian restoration event, Algeria can choose Ottoman backing if it meets the restoration conditions and the Ottoman Empire is a monarchy. Algeria then adds Turkish as a primary culture, becomes the Ottoman Empire’s puppet if it is recognized or a vassal if not, and receives Turkish loyalists.
+- **Companies:** The Ottoman Empire’s market is the fixed or preferred headquarters for Allatini Mills, Chemins de fer Orientaux, Tersâne-i Âmire, Turkish Petroleum Company, and Zastava oružje. KMPMP displays the Ottoman Tobacco Regie as Ottoman Consumer Company and gives it +15% Society technology spread while prosperous. The exact bonuses, along with the other Turkish-market companies, are in the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
 - **Changed regions:** Resource changes affect the Ottoman slice of Adana, as well as Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, and Trabzon. Basra and Baghdad lose the Euphrates River trait; Diyarbakir loses the Tigris River trait. The [state-region table](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes) gives every changed resource value.
 - **Shared changes:** Ottoman campaigns also use the changed laws, country ranks, diplomatic rules, and all 33 revised and 22 new technologies. The complete reference explains the [law effects](COUNTRY_CONTENT.md#what-each-changed-law-does), [diplomatic changes](COUNTRY_CONTENT.md#country-to-country-diplomatic-actions), and [every technology effect and unlock](COUNTRY_CONTENT.md#technology-changes-explained).
 
@@ -240,12 +240,12 @@ This guide groups KMPMP’s country-facing changes by the country they affect. T
 - **Diplomacy:** Holy Alliance pacts with Austria and Prussia change from 35 to 28 years. Russia’s guarantee of Montenegro changes from 35 to 18 years; its Treaty of Adrianople pacts with Wallachia and Moldavia change from 30 to 17 years. Adds a 12-month truce with Persia.
 - **Regions and companies:** Affected holdings include Volhynia, East Karelia, parts of Lithuania and South Livonia, Hrodna (Brest), Tiflis (Greater Caucasus) and Płock (Mazovia). Elizavetpol also gains undiscovered oil. The state table lists each value. Russian companies and the Russian-American Company appear in the company index and full prosperity table.
 
-### United States
+### United States of America
 
 - **Start and fleet:** Starts with Mercantilism and adds 6 frigates to its largest existing fleet.
 - **Interest Group trait:** With Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **National content:** KMPMP changes the Seminole Wars and the Oregon Border Dispute/Annex Oregon entries, and includes the United States in migration and Indigenous resettlement events. The journal and event inventories link the full conditions and outcomes.
-- **Companies and regions:** Ford Motor Company and United Fruit Company are headquartered in the United States; Standard Oil is conditionally eligible. The company table gives their effects. The owner index lists any changed regions held by the United States at the start.
+- **National content:** KMPMP changes the Seminole Wars and the Oregon Border Dispute/Annex Oregon entries, and includes the United States of America in migration and Indigenous resettlement events. The journal and event inventories link the full conditions and outcomes.
+- **Companies and regions:** Ford Motor Company and United Fruit Company are headquartered in the United States of America; Standard Oil is conditionally eligible. The company table gives their effects. The owner index lists any changed regions held by the United States of America at the start.
 
 ## Interest Group traits by affected country and condition
 
@@ -261,7 +261,7 @@ These entries describe the other country groups receiving the trait changes. The
 | Egypt, Ottoman Empire, Persia, and countries with Sunni, Shiite, or Ibadi state religion | Devout get Da’wat: +20% conversion and an added +5 percentage points to education access. |
 | Japan | Devout get Secular Shrine Theory (+20% conversion, up from +15%, plus +2.5% birth rate); Industrialists get Zaibatsu Cooperation (0% manufacturing-building tax, +10% dividends, +5% construction, +5% authority); opted-in Meiji Japan gives the Armed Forces Battotai and Banzai. |
 | Prussia, North German Federation, and Germany | Armed Forces get An Army with a State (+10% offense and defense, −2.5% military-goods cost); Industrialists get Made in Germany (+2.5% manufacturing-building tax and dividends, +10% capitalist investment efficiency). |
-| Great Britain, Hudson Bay Company, Netherlands, Prussia and the German successor states, Sweden, Norway, Denmark, United States, and any other country with Protestant state religion except the British East India Company | Devout get Work Ethic: +5% company throughput and −2.5% mortality. Sweden’s Industrialists additionally get Kommerskollegium: +5% capitalist investment efficiency, +10% mining-building tax, and +5% tax dividends. |
+| Great Britain, Hudson Bay Company, Netherlands, Prussia and the German successor states, Sweden, Norway, Denmark, United States of America, and any other country with Protestant state religion except the British East India Company | Devout get Work Ethic: +5% company throughput and −2.5% mortality. Sweden’s Industrialists additionally get Kommerskollegium: +5% capitalist investment efficiency, +10% mining-building tax, and +5% tax dividends. |
 
 ## Countries created or changed through formation
 
@@ -299,7 +299,7 @@ KMPMP also changes release eligibility. **Amazonia** uses Mato Grosso, Amazonas,
 | Andean countries | Bolivia and North Peru receive the start, population, migration, Peru-Bolivia, and culture-integration changes listed in their profiles. Eligible Peru, Federation of the Andes, and Peru-Bolivia Confederation countries can also use the Amazonian integration decision. |
 | Dutch East Indies and Russian America | Independent DEI at peace can collapse into Java, form Indonesia with Pan-Nationalism, or take the radicalism outcome. Independent ALK at peace has the adjacent-country collapse, radicalism, Alaska Republic, and Athabaska paths described above. [Requirements and event choices](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events). [Event source](../src/events/00_kmpmp_merge_cultures_dei_breakup.txt) |
 | Indigenous North American countries | KMPMP changes resettlement events involving eligible Indigenous countries and neighboring states; full event triggers and outcomes are in the [country-event table](COUNTRY_CONTENT.md#player-facing-country-events). |
-| Circassia, the Circassian Imamate, Russia, Turkey, and interested powers | KMPMP changes the Caucasus war, appeals for foreign backing, and end-state events. Circassia’s choice can send “The Circassian Call” to qualifying major powers and, through its Imamate alliance choice, to Turkey. The event lets recipients improve relations and pursue recognition or decline involvement. |
+| Circassia, the Circassian Imamate, Russia, Ottoman Empire, and interested powers | KMPMP changes the Caucasus war, appeals for foreign backing, and end-state events. Circassia’s choice can send “The Circassian Call” to qualifying major powers and, through its Imamate alliance choice, to the Ottoman Empire. The event lets recipients improve relations and pursue recognition or decline involvement. |
 
 ## State-region changes by 1836 owner
 
@@ -370,11 +370,11 @@ The state changes listed here are the same changes detailed in the [state-region
 | United Baltic Provinces | Courland, North Livonia, South Livonia (part), Tallinn |
 | United Tribes | North Island (part) |
 
-Other state-trait changes are attached to these regions and their starting owners: Croatia (Croatia), Dalmatia and Istria (Austria), and Montenegro gain Natural Harbors; Western Cuba and Puerto Rico (Spain), the Bahamas and Jamaica (Great Britain), the West Indies (shared among several countries), and Haiti gain the Caribbean Sea trait. Corrientes (Argentina) loses Paraná River; Basra and Baghdad (Turkey) lose Euphrates River; Diyarbakir (Turkey) loses Tigris River. The trait bonuses and full affected-state list are in the [state-trait changes](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes).
+Other state-trait changes are attached to these regions and their starting owners: Croatia (Croatia), Dalmatia and Istria (Austria), and Montenegro gain Natural Harbors; Western Cuba and Puerto Rico (Spain), the Bahamas and Jamaica (Great Britain), the West Indies (shared among several countries), and Haiti gain the Caribbean Sea trait. Corrientes (Argentina) loses Paraná River; Basra and Baghdad (Ottoman Empire) lose Euphrates River; Diyarbakir (Ottoman Empire) loses Tigris River. The trait bonuses and full affected-state list are in the [state-trait changes](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes).
 
 ## Named companies by 1836 headquarters
 
-Each row groups companies by the owners of their preferred headquarters regions; when a row lists several regions, its owner names are the union across those regions. Headquarters preferences come from the KMPMP company definitions. The owner groups were compared with the vanilla 1.15.3 1836 assignments in `common/history/states/00_states.txt`, and names follow the English country localization. A region can contain province slices owned by several countries. Headquarters preferences do not establish that a company exists at game start or determine its eventual owner. See the [industry charters and prosperity effects](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
+Each row groups companies by the owners of their preferred headquarters regions; when a row lists several regions, its owner names are the union across those regions. Headquarters preferences come from the KMPMP company definitions. The owner groups were compared with the vanilla 1.15.3 1836 assignments in `common/history/states/00_states.txt`, and owner labels use the English in-game country names shown at the 1836 start, including dynamic names: TUR is Ottoman Empire, USA is United States of America, and DEI is Dutch East Indies. A region can contain province slices owned by several countries. Headquarters preferences do not establish that a company exists at game start or determine its eventual owner. See the [industry charters and prosperity effects](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
 
 | Starting owners | Company and preferred regions |
 | --- | --- |
@@ -385,7 +385,7 @@ Each row groups companies by the owners of their preferred headquarters regions;
 | Austria | G. Ricordi & C. (Lombardy)<br>Gebrüder Thonet (Austria)<br>Glasfabrik Ludwig Moser & Söhne (Bohemia)<br>Stabilimento Tecnico Triestino (Istria)<br>Österreichische Waffenfabriks-Gesellschaft (Austria)<br>Škoda Works (Bohemia) |
 | Austria, Krakow | Galician Carpathian Petroleum Company (East Galicia, West Galicia) |
 | Baden | BASF (Baden) |
-| Banjar, Brunei, Bulungan, East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
+| Banjar, Brunei, Bulungan, Dutch East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
 | Belgium, Luxembourg | Société Franco-Belge (Flanders, Wallonia) |
 | Belgium, Netherlands | Philips (Holland, Gelre) |
 | Bolivia | Compañía Estañífera de Llallagua (Potosí)<br>Compañía de Salitres y Ferrocarril de Antofagasta (Antofagasta) |
@@ -414,8 +414,8 @@ Each row groups companies by the owners of their preferred headquarters regions;
 | North Peru | Empresas Eléctricas Asociadas (Lima) |
 | Norway | Agers Mechaniske Værksted (Eastern Norway)<br>Norsk Hydroelektrisk Kvælstofaktieselskap (Western Norway) |
 | Orta Zhuz, Russia | Kirgizian Mining Joint Stock Company (Semipalatinsk) |
-| Turkey | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
-| Serbia, Turkey | Zastava oružje (Western Serbia) |
+| Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
+| Serbia, Ottoman Empire | Zastava oružje (Western Serbia) |
 | Paraguay | La Rosada (Bajo Paraguay) |
 | Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
 | Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
@@ -429,7 +429,7 @@ Each row groups companies by the owners of their preferred headquarters regions;
 | Spain | Fábrica de Armas de Trubia (Asturias) |
 | Sweden | Ericsson (Svealand)<br>LKAB (Norrland) |
 | Two Sicilies | Anglo-Sicilian Sulphur Company (Sicily) |
-| America | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
+| United States of America | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
 | Venezuela | Caribbean Petroleum Company (Zulia, Miranda) |
 | Wallachia | Steaua Română (Wallachia) |
 
