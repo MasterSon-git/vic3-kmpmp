@@ -9,9 +9,11 @@ Features include fortifications and engineers, military supplies and stockpiling
 private-construction controls, canal and railway changes, selected Power Bloc
 functionality, diplomatic tools, country content and paper-map themes.
 
-## Country documentation
+## Documentation
 
-The community-maintained [country-by-country overview](docs/COUNTRY_CHANGES_BY_COUNTRY.md)
+The [shared feature overview](docs/FEATURES.md) maps the main non-country
+gameplay systems, interface changes and their source locations. The
+community-maintained [country-by-country overview](docs/COUNTRY_CHANGES_BY_COUNTRY.md)
 summarizes changes affecting individual countries. See the
 [detailed country content reference](docs/COUNTRY_CONTENT.md) for numerical
 values, laws, companies, journal entries, decisions, events and state changes.
@@ -31,9 +33,10 @@ test variants and bug-report information.
 | --- | --- |
 | `src/` | Shared mod payload, metadata variants and thumbnails |
 | `src_test/` | Overlay for the test variant |
-| `scripts/` | PowerShell deployment helpers |
+| `scripts/` | PowerShell deployment helpers and Node.js parsers, validators and tests |
 | `docs/DEVELOPMENT.md` | Local workflow and testing |
 | `LICENSES/` | Original-contribution and upstream license texts |
+| [docs/FEATURES.md](docs/FEATURES.md) | Current shared feature overview |
 | [features.md](features.md) | Earlier feature notes |
 
 ## Contribute
