@@ -1,0 +1,677 @@
+{
+  "paths": {
+    "added": 724,
+    "modified": 101,
+    "identical": 0
+  },
+  "summaries": {
+    "script:new_definition:implicit": 3106,
+    "script:changed_existing_definition:INJECT": 385,
+    "script:changed_existing_definition:REPLACE": 188,
+    "script:changed_existing_definition:INJECT_OR_CREATE": 48,
+    "script:new_definition:REPLACE_OR_CREATE": 208,
+    "script:identical_definition:REPLACE": 8,
+    "script:changed_existing_definition:implicit": 251,
+    "script:identical_definition:implicit": 448,
+    "script:new_definition:REPLACE": 10,
+    "script:optional_missing:TRY_INJECT": 3,
+    "script:new_definition:INJECT": 16,
+    "script:identical_definition:REPLACE_OR_CREATE": 6,
+    "script:changed_existing_definition:REPLACE_OR_CREATE": 7,
+    "localization:new_definition:implicit": 1942,
+    "localization:changed_existing_definition:implicit": 2,
+    "localization:identical_definition:implicit": 1
+  },
+  "byDb": {
+    "common/battle_conditions": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/buildings": {
+      "definitions": 57,
+      "changed_existing_definition": 54,
+      "new_definition": 3,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/building_groups": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/character_interactions": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/character_templates": {
+      "definitions": 6,
+      "changed_existing_definition": 5,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/character_traits": {
+      "definitions": 6,
+      "changed_existing_definition": 3,
+      "new_definition": 3,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/coat_of_arms": {
+      "definitions": 7,
+      "changed_existing_definition": 0,
+      "new_definition": 7,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/combat_unit_groups": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/combat_unit_types": {
+      "definitions": 23,
+      "changed_existing_definition": 15,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 4
+    },
+    "common/commander_orders": {
+      "definitions": 13,
+      "changed_existing_definition": 13,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/company_types": {
+      "definitions": 136,
+      "changed_existing_definition": 123,
+      "new_definition": 13,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/country_creation": {
+      "definitions": 4,
+      "changed_existing_definition": 4,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/country_definitions": {
+      "definitions": 3,
+      "changed_existing_definition": 1,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/country_formation": {
+      "definitions": 7,
+      "changed_existing_definition": 5,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/country_ranks": {
+      "definitions": 8,
+      "changed_existing_definition": 8,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/customizable_localization": {
+      "definitions": 6,
+      "changed_existing_definition": 0,
+      "new_definition": 6,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/decisions": {
+      "definitions": 23,
+      "changed_existing_definition": 0,
+      "new_definition": 23,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/decrees": {
+      "definitions": 15,
+      "changed_existing_definition": 12,
+      "new_definition": 3,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/defines": {
+      "definitions": 59,
+      "changed_existing_definition": 56,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 3
+    },
+    "common/diplomatic_actions": {
+      "definitions": 13,
+      "changed_existing_definition": 11,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/diplomatic_plays": {
+      "definitions": 5,
+      "changed_existing_definition": 5,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/dynamic_country_map_colors": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/dynamic_country_names": {
+      "definitions": 3,
+      "changed_existing_definition": 2,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/flag_definitions": {
+      "definitions": 3,
+      "changed_existing_definition": 1,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/game_concepts": {
+      "definitions": 12,
+      "changed_existing_definition": 0,
+      "new_definition": 12,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/game_rules": {
+      "definitions": 20,
+      "changed_existing_definition": 1,
+      "new_definition": 19,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/goods": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/government_types": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/ideologies": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/institutions": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/interest_groups": {
+      "definitions": 2,
+      "changed_existing_definition": 2,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/interest_group_traits": {
+      "definitions": 15,
+      "changed_existing_definition": 11,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/journal_entries": {
+      "definitions": 65,
+      "changed_existing_definition": 21,
+      "new_definition": 43,
+      "optional_missing": 1,
+      "identical_definition": 0
+    },
+    "common/laws": {
+      "definitions": 52,
+      "changed_existing_definition": 52,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/messages": {
+      "definitions": 8,
+      "changed_existing_definition": 0,
+      "new_definition": 8,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/mobilization_options": {
+      "definitions": 43,
+      "changed_existing_definition": 10,
+      "new_definition": 31,
+      "optional_missing": 2,
+      "identical_definition": 0
+    },
+    "common/mobilization_option_groups": {
+      "definitions": 10,
+      "changed_existing_definition": 2,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 4
+    },
+    "common/modifier_type_definitions": {
+      "definitions": 143,
+      "changed_existing_definition": 3,
+      "new_definition": 138,
+      "optional_missing": 0,
+      "identical_definition": 2
+    },
+    "common/named_colors": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/on_actions": {
+      "definitions": 61,
+      "changed_existing_definition": 32,
+      "new_definition": 29,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/power_bloc_identities": {
+      "definitions": 6,
+      "changed_existing_definition": 6,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/power_bloc_principles": {
+      "definitions": 50,
+      "changed_existing_definition": 50,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/power_bloc_principle_groups": {
+      "definitions": 2,
+      "changed_existing_definition": 2,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/prestige_goods": {
+      "definitions": 10,
+      "changed_existing_definition": 0,
+      "new_definition": 10,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/production_methods": {
+      "definitions": 115,
+      "changed_existing_definition": 57,
+      "new_definition": 54,
+      "optional_missing": 0,
+      "identical_definition": 4
+    },
+    "common/production_method_groups": {
+      "definitions": 17,
+      "changed_existing_definition": 5,
+      "new_definition": 12,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/religions": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/scripted_buttons": {
+      "definitions": 42,
+      "changed_existing_definition": 1,
+      "new_definition": 41,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/scripted_effects": {
+      "definitions": 142,
+      "changed_existing_definition": 3,
+      "new_definition": 139,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/scripted_guis": {
+      "definitions": 1257,
+      "changed_existing_definition": 0,
+      "new_definition": 1257,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/scripted_progress_bars": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/scripted_triggers": {
+      "definitions": 109,
+      "changed_existing_definition": 4,
+      "new_definition": 105,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/script_values": {
+      "definitions": 1063,
+      "changed_existing_definition": 5,
+      "new_definition": 1058,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/ship_types": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/state_traits": {
+      "definitions": 66,
+      "changed_existing_definition": 63,
+      "new_definition": 3,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/static_modifiers": {
+      "definitions": 246,
+      "changed_existing_definition": 16,
+      "new_definition": 230,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/technology": {
+      "definitions": 56,
+      "changed_existing_definition": 33,
+      "new_definition": 23,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/themes": {
+      "definitions": 4,
+      "changed_existing_definition": 0,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/treaty_articles": {
+      "definitions": 14,
+      "changed_existing_definition": 13,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "common/trigger_localization": {
+      "definitions": 4,
+      "changed_existing_definition": 0,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_italian_unification.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 2,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_meiji_restoration.txt": {
+      "definitions": 4,
+      "changed_existing_definition": 4,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_merge_cultures_dei_breakup.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 2,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_merge_cultures_native_resettlement.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_misc_unifications.txt": {
+      "definitions": 5,
+      "changed_existing_definition": 5,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/00_kmpmp_sick_man_events.txt": {
+      "definitions": 4,
+      "changed_existing_definition": 2,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 1
+    },
+    "events/00_vtm_german_unification.txt": {
+      "definitions": 7,
+      "changed_existing_definition": 4,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 1
+    },
+    "events/agitators_events": {
+      "definitions": 4,
+      "changed_existing_definition": 4,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/ase_framework_events.txt": {
+      "definitions": 4,
+      "changed_existing_definition": 0,
+      "new_definition": 4,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/brazil": {
+      "definitions": 4,
+      "changed_existing_definition": 4,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/FAE_events.txt": {
+      "definitions": 3,
+      "changed_existing_definition": 0,
+      "new_definition": 3,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_annex_any_subject_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_apply_game_rules.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_character_schooling_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_china_buff_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_japan_buff_events.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_mexico_buff_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_misc_unifications.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_money_transfer_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_persia_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_redeem_obligation_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_regional_je_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_sardinia_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_south_america_events.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_spain_america_events.txt": {
+      "definitions": 2,
+      "changed_existing_definition": 0,
+      "new_definition": 2,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/kmpmp_spain_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/law_events": {
+      "definitions": 1,
+      "changed_existing_definition": 1,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/soi_events": {
+      "definitions": 4,
+      "changed_existing_definition": 4,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "events/vtm_sgf_formation_events.txt": {
+      "definitions": 1,
+      "changed_existing_definition": 0,
+      "new_definition": 1,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "localization/english": {
+      "definitions": 968,
+      "changed_existing_definition": 2,
+      "new_definition": 965,
+      "optional_missing": 0,
+      "identical_definition": 1
+    },
+    "localization/german": {
+      "definitions": 977,
+      "changed_existing_definition": 0,
+      "new_definition": 977,
+      "optional_missing": 0,
+      "identical_definition": 0
+    },
+    "map_data/state_regions": {
+      "definitions": 573,
+      "changed_existing_definition": 130,
+      "new_definition": 0,
+      "optional_missing": 0,
+      "identical_definition": 443
+    }
+  },
+  "definitionCounts": {
+    "new_definition": 5282,
+    "changed_existing_definition": 881,
+    "identical_definition": 463,
+    "optional_missing": 3
+  }
+}

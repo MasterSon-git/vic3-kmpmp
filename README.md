@@ -17,6 +17,8 @@ community-maintained [country-by-country overview](docs/COUNTRY_CHANGES_BY_COUNT
 summarizes changes affecting individual countries. See the
 [detailed country content reference](docs/COUNTRY_CONTENT.md) for numerical
 values, laws, companies, journal entries, decisions, events and state changes.
+The [Victoria 3 1.15.3 source audit](docs/VANILLA_1_15_3_AUDIT.md) inventories
+the complete shared payload against the vanilla game files.
 
 ## Installation and development
 

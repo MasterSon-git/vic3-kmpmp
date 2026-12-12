@@ -9,7 +9,8 @@ This is not a file-by-file inventory or a substitute for the source. The
 [detailed country content reference](COUNTRY_CONTENT.md) remains the authority
 for country-facing requirements, conditions and numerical effects. The
 [country-by-country guide](COUNTRY_CHANGES_BY_COUNTRY.md) groups those changes
-by recipient country.
+by recipient country. The exhaustive file and definition index for the shared
+payload is in the [Victoria 3 1.15.3 source audit](VANILLA_1_15_3_AUDIT.md).
 
 ## Country and national content
 
