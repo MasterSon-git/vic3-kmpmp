@@ -1,6 +1,6 @@
 # KMPMP changes by country
 
-This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.3. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
+This guide groups KMPMP’s country-facing changes by the country they affect. The mod’s stated compatibility target is Victoria 3 version 1.15.3. Country-facing effects are checked against the supplied mod files; vanilla baseline comparisons are only asserted where the matching base-game data or an explicit source annotation is available. The [complete country content reference](COUNTRY_CONTENT.md) records the remaining company-baseline and 1836 headquarters-owner limitations, alongside the full numerical values, law effects, company bonuses, and detailed journal-entry, decision, event, and state tables.
 
 ## How to read this guide
 
