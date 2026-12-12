@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # KMPMP — Karesak Multiplayer Mod Pack
 
 KMPMP is a community mod pack for **Victoria 3 multiplayer**, published as
