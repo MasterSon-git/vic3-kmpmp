@@ -2,13 +2,13 @@
 
 ## Scope and baseline
 
-This reference compares KMPMP’s country content with Victoria 3 1.15.3. Vanilla requirements are included where they explain eligibility or the effect of a changed rule. The source links point to the bundled scripts. [Third-party credits](../THIRD_PARTY_NOTICES.md)
+This reference documents KMPMP’s country content for its Victoria 3 1.15.3 target. KMPMP-side requirements and effects are checked against the bundled scripts; vanilla requirements and baseline values are included where the corresponding game definitions are available or the source explicitly records them. The complete vanilla 1.15.3 company database and 1836 starting-state history were not available for this audit, so the company-table baseline comparisons and headquarters owner labels are marked provisional where applicable. The source links point to the bundled scripts. [Third-party credits](../THIRD_PARTY_NOTICES.md)
 
 The earlier [feature notes](../features.md) remain a broad overview. This page lists country bonuses, journal entries, decisions, events, new countries, starting population and buildings, companies, and regional economic changes. Each section gives the specific effect and links to its source files.
 
 For a country-first view, see the separate [country-by-country changes guide](COUNTRY_CHANGES_BY_COUNTRY.md). It groups the affected starts, national content, and regional changes by country, then links back here for the full values and effects.
 
-Numeric comparisons use the installed 1.15.3 definitions. An injected modifier adds to the inherited contribution at the same scope and scaling level. Start bonuses, journal rewards and company prosperity can depend on player choices, ownership, investment or approval.
+Numeric comparisons use the mod’s active scripted values and the baseline data available for this audit. An injected modifier adds to the inherited contribution at the same scope and scaling level, but its final total cannot be independently calculated without the underlying vanilla definition. Company rows flag comparisons that still need the complete vanilla company database. Start bonuses, journal rewards and company prosperity can depend on player choices, ownership, investment or approval.
 
 ## Country balance
 
