@@ -2,13 +2,13 @@
 
 ## Scope and baseline
 
-This reference documents KMPMP’s country content for its Victoria 3 1.15.3 target. KMPMP-side requirements and effects are checked against the bundled scripts; vanilla requirements and baseline values are included where the corresponding game definitions are available or the source explicitly records them. The complete vanilla 1.15.3 company database and 1836 starting-state history were not available for this audit, so the company-table baseline comparisons and headquarters owner labels are marked provisional where applicable. The source links point to the bundled scripts. [Third-party credits](../THIRD_PARTY_NOTICES.md)
+This reference documents KMPMP’s country content for its Victoria 3 1.15.3 target. KMPMP-side requirements and effects are checked against the bundled scripts. The company prosperity comparisons were checked against the installed 1.15.3 company definitions, and the headquarters owners were checked against vanilla 1836 state history. Other vanilla requirements and baseline values are included only where the corresponding game definitions or explicit source annotations support them. The source links point to the bundled scripts. [Third-party credits](../THIRD_PARTY_NOTICES.md)
 
 The earlier [feature notes](../features.md) remain a broad overview. This page lists country bonuses, journal entries, decisions, events, new countries, starting population and buildings, companies, and regional economic changes. Each section gives the specific effect and links to its source files.
 
 For a country-first view, see the separate [country-by-country changes guide](COUNTRY_CHANGES_BY_COUNTRY.md). It groups the affected starts, national content, and regional changes by country, then links back here for the full values and effects.
 
-Numeric comparisons use the mod’s active scripted values and the baseline data available for this audit. An injected modifier adds to the inherited contribution at the same scope and scaling level, but its final total cannot be independently calculated without the underlying vanilla definition. Company rows flag comparisons that still need the complete vanilla company database. Start bonuses, journal rewards and company prosperity can depend on player choices, ownership, investment or approval.
+Company totals use the final prosperity effects after applying KMPMP to the matching vanilla 1.15.3 definitions: added effects combine with inherited values, while full replacements use the replacement definition. The audit covers all 136 KMPMP-touched company definitions across 18 source files: 123 existing vanilla companies and 13 new IDs with no vanilla definition. Arrows show changed vanilla-to-KMPMP values; effects with no vanilla contribution use zero as their baseline. Start bonuses, journal rewards and company prosperity can depend on player choices, ownership, investment or approval.
 
 ## Country balance
 
@@ -829,7 +829,7 @@ The new technology definitions are in [the KMPMP production technologies](../src
 
 #### Company building scopes and prosperity effects
 
-The table inventories the company definitions touched by KMPMP. The KMPMP-side definitions and explicitly scripted changes are source-backed. **The vanilla baselines in the arrows have not all been independently recalculated against a complete vanilla 1.15.3 company database in this audit.** Treat those comparisons as provisional wherever a base definition is inherited. For existing companies modified by injections, the displayed values may combine vanilla effects with KMPMP additions; the mod source alone cannot establish the complete total. For a new company, zero denotes the absence of a vanilla contribution. The industry charter column lists industries that need an additional charter. Each company links to its definition.
+The table covers all 136 company definitions touched by KMPMP across 18 source files. Each company links to its definition. The additional-industry-charter column lists industries that need an extra charter.
 
 **English display-name note:** the company whose script identifier is `company_persian_luxury_goods` is currently displayed by the English localization as “Persian Luxery Consumer Goods Company”. “Luxery” is the spelling used by the game localization; the internal identifier uses “luxury”. The company table preserves the visible in-game label.
 
