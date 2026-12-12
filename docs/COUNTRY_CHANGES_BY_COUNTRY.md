@@ -52,7 +52,7 @@ This guide groups KMPMP’s country-facing changes by the country they affect. I
 
 ### China
 
-- **Start and balance.** The day-one event records whether Qing has a player. A separate journal grants +50% unit offense and defense and −50% morale loss. Its invalidation removes the bonus when the China-is-player flag is set. [China journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Start and balance.** A hidden event one day after the start records whether Qing is player-controlled. The China buff journal entry is available to countries with a Han-heritage, Yi, or Manchu primary culture and a capital in North China, South China, Northeast Asia, Central Asia, or the Himalayas. It grants +50% unit offense and defense and −50% morale loss; if Qing is player-controlled, the entry's invalidation removes the modifier. [China journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Interest Group trait:** With Confucian state religion, the Devout receive Asceticism: +1% birth rate, 15% less radical growth from standard-of-living changes at every acceptance level, and the existing 15% reduction in political-movement radicals.
 - **Opium Wars:** KMPMP replaces the Opium Wars journal content shared with Great Britain, changing the conflict’s progress and outcomes. See the national journal and event inventories for the full chain.
 - **Regions and companies:** Shengjing and Northern Jilin (Outer Manchuria) receive changed resource values. Mantetsu is listed under the China headquarters market; its prosperous bonus is in the complete company table.
@@ -367,7 +367,7 @@ The state changes listed here are the same changes detailed in the [state-region
 | Tasmania | Tasmania |
 | Transylvania | Northern Transylvania |
 | Two Sicilies | Calabria, Sicily |
-| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Talinn |
+| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Tallinn |
 | United Tribes | North Island (part) |
 
 Other state-trait changes are attached to these regions and their starting owners: Croatia (Croatia), Dalmatia and Istria (Austria), and Montenegro gain Natural Harbors; Western Cuba and Puerto Rico (Spain), the Bahamas and Jamaica (Great Britain), the West Indies (shared among several countries), and Haiti gain the Caribbean Sea trait. Corrientes (Argentina) loses Paraná River; Basra and Baghdad (Turkey) lose Euphrates River; Diyarbakir (Turkey) loses Tigris River. The trait bonuses and full affected-state list are in the [state-trait changes](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes).

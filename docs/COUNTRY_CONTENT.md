@@ -271,7 +271,7 @@ These are shared rules available to countries, rather than bonuses limited to a 
 | Rivalry | The pact’s forced duration rises from 12 to 60 months. |
 | Embargo | The pact’s forced duration rises from 12 to 60 months. |
 | Subject actions | Raise Payments costs 30 influence (was 25), Exempt from Service 10 (was 0). Support Regime costs 75 (was 50), with legitimacy −5 for the actor and +15 for the target (was −10/+20). Knowledge Sharing costs 75 (was 50), with technology spread −5%/+15% (was −10%/+25%). Grant Own Market changes when the actor can break the pact under the protectorate-market rule. |
-| Annex any subject | Adds a diplomatic action for eligible direct subjects; separate checks preserve the Doctrine of Lapse, Congress of Poland, Peru–Bolivia, Ryukyu, and Japanese serfdom cases. |
+| Annex any subject | The source contains an experimental action and event, but the action is **disabled**: its `potential` contains `always = no`, and its eligibility checks are commented out. The event is therefore not reachable through normal play. The source retains commented notes about Doctrine of Lapse, Congress of Poland, Peru–Bolivia, Ryukyu, and Japanese serfdom; these are not active safeguards. |
 | Diplomatic-play changes | Targets may add war goals in revolutions and secessions. The Scandinavian leadership and unification plays require Nationalism in place of Pan-Nationalism. Their interest-marker and infamy fields are inherited. |
 
 The full changes are in the [diplomatic actions](../src/common/diplomatic_actions), [diplomatic plays](../src/common/diplomatic_plays/kmpmp_00_diplomatic_plays.txt), and [treaty articles](../src/common/treaty_articles). The treaty-article set includes alliance, defensive pact, guarantee independence, support independence, take on debt, transfer money, transfer state, foreign-investment rights, military assistance, goods transfer, prohibit trade with the global market, acquire a company monopoly, law commitment, and occupy state.
@@ -545,7 +545,7 @@ Definitions: [country decisions](../src/common/decisions), [player bonus decisio
 | Ottoman Empire | Sick Man of Europe rewards, failure, and reform outcomes. |
 | Germany | Unification events and their follow-up outcomes. |
 | Game start and national choices | Applies game options and opens China, Japan, Mexico, Sardinia, Persia, South American, Spanish, and regional journal-entry events. |
-| Diplomacy and characters | Adds subject-annexation, heir education, obligation redemption, money-transfer, and law-enactment events. |
+| Diplomacy and characters | Contains an experimental subject-annexation event, but its matching diplomatic action is disabled (`potential = { always = no }`), so the event is not normally reachable. Also adds heir education, obligation redemption, money-transfer, and law-enactment events. |
 | Shared war and investment systems | Adds the Forts & Engineers battle cleanup and Anbeeld’s Stockpile Economy events. |
 
 Country event files are in the [country events](../src/events) folder. Monthly and shared updates are listed under [game updates](../src/common/on_actions).
