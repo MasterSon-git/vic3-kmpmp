@@ -31,6 +31,7 @@ content that can become available during a campaign.
 - **Military supplies:** the bundled Gas, Guns, Garb, and Grub content supplies
   guns, rations and uniforms as mobilization options. Their definitions are in
   [mobilization options](../src/common/mobilization_options/).
+- **Additional mobilization options:** KMPMP adds four doctrine choices, three aircraft options, Rocket Artillery, Military Playbooks and the Utility Gear uniform option. These add battle-condition modifiers, aircraft or artillery support, siege capability, unit experience, or offense/defense bonuses. See [doctrines](../src/common/mobilization_options/kmpmp_doctrines.txt), [reconnaissance](../src/common/mobilization_options/kmpmp_reconnaissance.txt), [special weapons](../src/common/mobilization_options/kmpmp_special_weapons.txt) and [Utility Gear](../src/common/mobilization_options/kmpmp_GGGG_uniforms.txt).
 - **Military-goods shortages:** countries participating in diplomatic plays
   receive a journal entry that checks military-goods prices weekly and applies
   the corresponding shortage effects. The exact tiers, thresholds and affected
@@ -61,6 +62,7 @@ content that can become available during a campaign.
   [management journal entry](../src/common/journal_entries/zzz_zw_cpc_je.txt),
   [scripted controls](../src/common/scripted_buttons/zzz_zw_cpc_scripted_buttons.txt)
   and [building overrides](../src/common/buildings/).
+- **State decrees:** adds the Emmigration Edict, which suppresses migration attraction and turmoil effects at a standard-of-living cost, and the Public Health Program, which increases birth rate and reduces mortality. Their unlocks and exact effects are in the [decree definitions](../src/common/decrees/kmpmp_new_decrees.txt) and [country content reference](COUNTRY_CONTENT.md#shared-mobilization-options-and-decrees).
 - **Canals, railways and production methods:** the pack adapts the Suez, Panama
   and Kiel canal buildings, integrates railway production choices and adds a
   palm-oil production method. Numeric and country-facing effects are in the
@@ -82,6 +84,7 @@ content that can become available during a campaign.
   [diplomatic-action reference](COUNTRY_CONTENT.md#country-to-country-diplomatic-actions).
   The main definitions are in
   [diplomatic actions](../src/common/diplomatic_actions/).
+- **Diplomatic-play interface rules:** adds warnings before declaring neutrality when relevant alliance or defensive-pact relationships exist, and custom eligibility checks for giving in or capitulating in Open Market and Regime Change plays. See the [scripted GUI rules](../src/common/scripted_guis/kmpmp_diplomatic_play_gui.txt) and [diplomatic-play panel](../src/gui/00_kmpmp_diplomatic_play_panel.gui).
 - **Money transfers:** the lump-sum transfer interface is implemented through
   scripted GUI actions and effects, with confirmation and popup windows. See
   the [scripted GUI](../src/common/scripted_guis/lump_sum_transfer_gui.txt),
@@ -110,7 +113,7 @@ conditions, so it is not an active diplomatic action.
   [identities](../src/common/power_bloc_identities/),
   [principles](../src/common/power_bloc_principles/),
   [Power Bloc panel](../src/gui/00_kates_power_bloc_panel.gui) and
-  [formation panel](../src/gui/00_kates_power_bloc_formation_panel.gui).
+  [formation panel](../src/gui/00_kates_power_bloc_formation_panel.gui). KMPMP also replaces the leverage-gain calculation, including the economic-dependence, cultural-proximity and discrimination/religion factors, and adds positive country-level mandate modifiers to mandate progress. The calculation changes are summarized in the [country content reference](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities) and implemented in [Power Bloc script values](../src/common/script_values/zz_kmpmp_01_power_bloc_values.txt).
 - **Monuments:** custom monument production methods and their effects are
   documented in the [country content reference](COUNTRY_CONTENT.md#shared-technology-building-and-production-method-changes)
   and implemented in [monument methods](../src/common/production_methods/kmpmp_08_monuments.txt).
@@ -119,7 +122,7 @@ conditions, so it is not an active diplomatic action.
 
 - **Interface changes:** the mod adapts the top bar, diplomatic-play and
   military panels, outliner, graph tooltips, stockpile controls and other
-  screens. The relevant definitions are in [GUI files](../src/gui/).
+  screens. The diplomatic-play interface also adds alliance/defensive-pact warnings and custom Give In/Capitulate eligibility. The relevant definitions are in [GUI files](../src/gui/).
 - **Map themes and artwork:** selectable themes and map textures are defined
   under [theme definitions](../src/common/themes/kmpmp_themes.txt),
   [map textures](../src/gfx/map/textures/) and
