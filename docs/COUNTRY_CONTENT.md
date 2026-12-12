@@ -568,6 +568,16 @@ Country event files are in the [country events](../src/events) folder. Monthly a
 
 The linked [country effects](../src/common/scripted_effects), [country conditions](../src/common/scripted_triggers), and [monthly game updates](../src/common/on_actions) show the implementation behind these player-facing rules.
 
+#### Default recovery and re-entry
+
+The four Default penalties start at 10% of full strength and increase toward full strength over 365 days. At full strength they give −40% building throughput, −200% training rate, −50% unit offense, and −50% unit defense.
+
+After you leave Default, the **Recovery from Default** modifier starts at the severity you reached and fades linearly over 90 days. The Recovery alert shows the active effects and time remaining. Borrowing rules follow your native Default status.
+
+The game remembers your exit severity in full for 30 days, then fades that memory to zero over the next 60 days. If you enter Default again during recovery, progression resumes from the higher of the remembered severity and the usual 10% entry strength. **Carried Default Penalties** and **Default Carry Adjustment** together show the extra contribution in the country modifiers panel. The combined Default penalties are capped at full strength. Each exit starts a new recovery from the severity reached in that episode. Bankruptcy clears recovery and remembered severity.
+
+[Default hooks](../src/common/on_actions/kmpmp_default_recovery_on_actions.txt) · [Scaling](../src/common/script_values/kmpmp_default_recovery_values.txt) · [Recovery and carry modifiers](../src/common/static_modifiers/kmpmp_default_recovery_modifiers.txt)
+
 ### Shared company types and templates
 
 KMPMP adds, revises, or extends shared company templates for agriculture, plantations, silk and dye, fishing, forestry, oil, mining, food, household goods, textiles, steel and metalworking, shipyards, chemicals, motors, electrical goods, paper, construction, art, and furniture. These templates change which buildings a company can own and which country bonus it grants when prosperous. Named regional and national companies are listed in the company table above; their supported buildings and prosperity bonuses are translated in the detailed company table below.
@@ -962,7 +972,7 @@ The following table gives the direct effects of KMPMP country bonuses in player-
 | Bonus or penalty | Direct gameplay effects |
 | --- | --- |
 | Base Value | Market access price impact +75% → +65%. |
-| Defaulting on Loans | Throughput −50% → −40%. Training rate gains −200%. |
+| Defaulting on Loans | At full strength, throughput −50% → −40% and training rate gains −200%. The inherited −50% offense and defense penalties remain part of the same ramp. See [Default recovery and re-entry](#default-recovery-and-re-entry). |
 | Declared Bankruptcy | Prestige −75% → −50%. |
 | Unincorporated State | Market access price impact −10% → −5%. |
 | Legislative Efficiency | Training Rate: 35%; Military goods cost: -10% |

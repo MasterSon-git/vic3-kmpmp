@@ -1,0 +1,14 @@
+﻿# kmpmp: Use the native country_default alert layout with a recovery tooltip.
+kmpmp_default_recovery = {
+	script_context = player_country
+	texture = "gfx/interface/icons/alert_icons/bankruptcy.dds"
+
+	valid = {
+		in_default = no
+		has_modifier = kmpmp_default_recovery
+	}
+
+	open_panel = budget|assets
+	type = alert
+	color = yellow
+}

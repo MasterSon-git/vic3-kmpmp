@@ -1,0 +1,87 @@
+﻿on_country_default = {
+	on_actions = { kmpmp_default_recovery_on_entry }
+}
+
+on_country_no_longer_default = {
+	on_actions = { kmpmp_default_recovery_on_exit }
+}
+
+# kmpmp
+kmpmp_default_recovery_on_entry = {
+	trigger = { in_default = yes }
+
+	effect = {
+		# A repayment and renewed draw in the same tick can dispatch only entry.
+		if = {
+			limit = { has_variable = kmpmp_default_entry_date }
+			if = {
+				limit = {
+					OR = {
+						modifier:country_kmpmp_bankruptcy_freshness_add < 1
+						modifier:country_kmpmp_bankruptcy_freshness_add <= var:kmpmp_default_entry_bankruptcy_scale
+					}
+				}
+				set_variable = {
+					name = kmpmp_default_carry_offset
+					value = {
+						value = kmpmp_default_accrued_scale
+						subtract = define:NEconomy|IN_DEFAULT_MINIMUM_PENALTY_SCALE
+					}
+				}
+			}
+			else = { kmpmp_clear_default_carry = yes }
+		}
+		else_if = {
+			limit = { has_variable = kmpmp_default_exit_scale }
+			set_variable = { name = kmpmp_default_carry_offset value = kmpmp_default_remembered_offset }
+			remove_variable = kmpmp_default_exit_date
+			remove_variable = kmpmp_default_exit_scale
+			remove_modifier = kmpmp_default_recovery
+		}
+
+		set_variable = { name = kmpmp_default_entry_date value = game_date }
+		set_variable = {
+			name = kmpmp_default_entry_bankruptcy_scale
+			value = modifier:country_kmpmp_bankruptcy_freshness_add
+		}
+		if = {
+			limit = { has_variable = kmpmp_default_carry_offset }
+			if = {
+				limit = { var:kmpmp_default_carry_offset > 0 }
+				kmpmp_start_default_carry = yes
+			}
+			else = { kmpmp_clear_default_carry = yes }
+		}
+	}
+}
+
+# kmpmp
+kmpmp_default_recovery_on_exit = {
+	trigger = {
+		in_default = no
+		has_variable = kmpmp_default_entry_date
+	}
+
+	effect = {
+		if = {
+			limit = {
+				OR = {
+					modifier:country_kmpmp_bankruptcy_freshness_add < 1
+					modifier:country_kmpmp_bankruptcy_freshness_add <= var:kmpmp_default_entry_bankruptcy_scale
+					principal > 0
+				}
+			}
+			set_variable = { name = kmpmp_default_exit_date value = game_date days = 90 }
+			set_variable = { name = kmpmp_default_exit_scale value = kmpmp_default_accrued_scale days = 90 }
+			add_modifier = {
+				name = kmpmp_default_recovery
+				days = 90
+				multiplier = var:kmpmp_default_exit_scale
+				is_decaying = yes
+			}
+		}
+		kmpmp_clear_default_carry = yes
+		remove_variable = kmpmp_default_entry_date
+		remove_variable = kmpmp_default_entry_bankruptcy_scale
+	}
+}

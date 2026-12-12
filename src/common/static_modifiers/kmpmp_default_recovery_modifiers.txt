@@ -1,0 +1,27 @@
+﻿# kmpmp: Use the effective in_default penalties from Vanilla and
+# kmpmp_00_code_static_modifiers.txt. Keep all four fields in sync with them.
+kmpmp_default_recovery = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
+	building_throughput_add = -0.4
+	building_training_rate_mult = -2.0
+	unit_offense_mult = -0.5
+	unit_defense_mult = -0.5
+}
+
+# kmpmp
+kmpmp_default_carry = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_negative.dds
+	building_throughput_add = -0.4
+	building_training_rate_mult = -2.0
+	unit_offense_mult = -0.5
+	unit_defense_mult = -0.5
+}
+
+# kmpmp: Offsets the portion of the carried penalties not yet needed.
+kmpmp_default_carry_adjustment = {
+	icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+	building_throughput_add = 0.4
+	building_training_rate_mult = 2.0
+	unit_offense_mult = 0.5
+	unit_defense_mult = 0.5
+}
