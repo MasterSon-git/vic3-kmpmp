@@ -59,7 +59,7 @@ content that can become available during a campaign.
   under [private construction controls](COUNTRY_CONTENT.md#private-construction-controls).
   The source includes the
   [management journal entry](../src/common/journal_entries/zzz_zw_cpc_je.txt),
-  [scripted controls](../src/common/scripted_guis/zzz_zw_cpc_scripted_guis.txt)
+  [scripted controls](../src/common/scripted_buttons/zzz_zw_cpc_scripted_buttons.txt)
   and [building overrides](../src/common/buildings/).
 - **Canals, railways and production methods:** the pack adapts the Suez, Panama
   and Kiel canal buildings, integrates railway production choices and adds a
