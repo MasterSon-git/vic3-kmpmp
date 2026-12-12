@@ -516,6 +516,12 @@ The bonus decisions are visible to players, have zero AI chance, and can be take
 | Influential State | Year 1870 or later and the country leads a Power Bloc. | +800 influence; −10% infamy decay; +10% state construction efficiency; +50% leverage generation; +5 Power Bloc mandate progress. |
 | Arsenal of Democracy | Wealth, Census, or Universal Suffrage; Presidential or Parliamentary Republic; Philosophical Pragmatism researched; Armed Forces at 20% clout and +10 approval; Intelligentsia at 15% clout and +10 approval. | −5% loan interest; +10% Arms Industries, Munitions Plants, and Artillery Foundries throughput; +10% army offense and defense; +2.5% ship armor and hull damage; +50 authority; +2 percentage points conscription rate. |
 
+#### Government construction pauses
+
+Pausing the last active completed construction sector also pauses the government queue. When you resume government construction from the queue, its shortcut, or Budget **Resume All**, the game reactivates your completed sectors if they are all output-paused. If any completed sector is already active, the other sectors stay paused. Countries without completed sectors can still resume and build with the free baseline.
+
+Resuming a sector on its own leaves the government queue in its current state. The government controls leave private construction and the ship queue independent. The Budget **Pause All** and **Resume All** buttons still include the ship queue.
+
 #### Private construction controls
 
 Private Constructions Management adds a journal entry whose buttons govern private investment:

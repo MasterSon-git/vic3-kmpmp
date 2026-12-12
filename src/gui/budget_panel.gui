@@ -508,8 +508,8 @@ types budget
 												using = default_button_action
 												size = { 210 35 }
 												text = "PAUSE_ALL_CONSTRUCTION_BUTTON"
-												onclick = "[Execute(PauseAllConstruction)]"
-												enabled = "[IsValid(PauseAllConstruction)]"
+												using = kmpmp_construction_request_pause_all # kmpmp
+												enabled = "[And(KmpmpConstructionCanRequest, IsValid(PauseAllConstruction))]" # kmpmp
 												tooltip = "[PauseAllConstructionTooltip]"
 												visible = "[IsValid(PauseAllConstruction)]"
 												using = tooltip_above
@@ -520,8 +520,8 @@ types budget
 												using = default_button_action
 												size = { 210 35 }
 												text = "RESUME_ALL_CONSTRUCTION_BUTTON"
-												onclick = "[Execute(ResumeAllConstruction)]"
-												enabled = "[IsValid(ResumeAllConstruction)]"
+												using = kmpmp_construction_request_resume_all # kmpmp
+												enabled = "[And(KmpmpConstructionCanRequest, IsValid(ResumeAllConstruction))]" # kmpmp
 												tooltip = "[ResumeAllConstructionTooltip]"
 												visible = "[IsValid(ResumeAllConstruction)]"
 												using = tooltip_above
