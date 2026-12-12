@@ -65,13 +65,13 @@ The following populations are created in addition to the vanilla start. Cultures
 
 The active additions total 1,233,304 people for Portugal, 762,245 for Egypt, 1,438,262 for Bolivia, and 50,410 for North Peru: 3,484,221 people overall. Source files: [southern Europe](../src/common/history/pops/kmpmp_01_south_europe.txt), [North Africa](../src/common/history/pops/kmpmp_03_north_africa.txt), [South America](../src/common/history/pops/kmpmp_07_south_america.txt), and [the Middle East](../src/common/history/pops/kmpmp_08_middle_easts.txt).
 
-## Added starting buildings
+## Starting-building setup and levels
 
-KMPMP adds the listed buildings in each named country and state. Where a production method is named below, it is the method selected by the source; entries without one use the game’s default for that building.
+KMPMP’s starting-building history sets up the listed buildings and ownership levels in each named country and state. Unless a row explicitly gives a change (for example, “+2 levels”), the number is the level count configured by the script, not the net number of levels added on top of vanilla. The source comments record vanilla baselines where noted; the setup includes both increases and reductions. Where a production method is named below, it is the method selected by the source; entries without one use the game’s default for that building.
 
-| Country | Added buildings and selected production methods |
+| Country | Starting-building levels and selected production methods |
 | --- | --- |
-| Prussia (PRU) | West Prussia: 3 ports (basic port), 1 shipyard (basic shipbuilding); East Prussia: 1 basic port; Lower Silesia: 2 government administrations (vertical filing cabinets); Pomerania: +3 Naval Administration levels (5 total). |
+| Prussia (PRU) | West Prussia: 3 port levels (vanilla 1; basic port), 1 shipyard (basic shipbuilding); East Prussia: 1 basic port; Lower Silesia: 2 government administrations (vertical filing cabinets); Pomerania: +3 Naval Administration levels (5 total). |
 | Austria (AUS) | Bohemia: 15 government administrations (horizontal drawer cabinets); Istria: 2 subsidized basic ports; Venetia: +1 Naval Administration level (5 total). |
 | France (FRA) | Languedoc: 3 government administrations (vertical filing cabinets). |
 | Great Britain (GBR) | Midlands: 7 government administrations (vertical filing cabinets). |
@@ -83,7 +83,7 @@ KMPMP adds the listed buildings in each named country and state. Where a product
 | Egypt (EGY) | Lower Egypt: 10 government administrations (horizontal drawer cabinets), 5 paper mills, 4 textile mills, 11 cotton plantations, 2 logging camps; Palestine: 1 tooling workshop. |
 | Persia (PER) | Irakajemi: 1 logging camp (simple forestry, no hardwood or equipment, road carts), 1 paper mill (pulp pressing, automation disabled); Tabriz: 6 government administrations (simple organization), 3 logging camps with the Irakajemi methods, 1 tooling workshop (pig iron, automation disabled), 3 iron mines (picks and shovels, no explosives or steam automation, road carts), 2 iron-frame construction sectors, 1 paper mill (pulp pressing, automation disabled). |
 | Siam (SIA) | Bangkok: 5 government administrations (simple organization). |
-| Japan (JAP) | Hokkaido: 1 port; Tohoku: 1 port, 1 iron mine, 1 cotton plantation, 5 government administrations, 1 paper mill, 1 wooden construction sector; Kanto: 2 shipyards, 1 iron mine, 1 wooden construction sector, 2 logging camps, 2 cotton plantations, 3 subsidized ports, 4 government administrations; Tokai: 1 fishing wharf, 1 port; Kansai: 6 government administrations, 5 universities, 1 paper mill, 2 logging camps, 1 port; Chugoku: 2 cotton plantations, 1 port; Shikoku: 1 port. Japan’s source selects basic ports and shipyards, horizontal drawer cabinets for government administrations, picks-and-shovels mining, road-cart cotton plantations, pulp pressing with automation disabled, scholastic education and religious academia at Kansai’s universities, and simple fishing without refrigeration at Tokai. |
+| Japan (JAP) | Hokkaido: 1 port; Tohoku: 1 port, 1 iron mine, 1 cotton plantation, 5 government administrations, 1 paper mill, 1 wooden construction sector; Kanto: 2 shipyards, 1 iron mine, 1 wooden construction sector, 2 logging camps, 2 cotton-plantation levels, 3 port levels (vanilla 1; subsidized), 4 government-administration levels (reduced from vanilla 6); Tokai: 1 fishing wharf, 1 port; Kansai: 6 government administrations, 5 universities, 1 paper mill, 2 logging camps, 1 port; Chugoku: 2 cotton plantations, 1 port; Shikoku: 1 port. Japan’s source selects basic ports and shipyards, horizontal drawer cabinets for government administrations, picks-and-shovels mining, road-cart cotton plantations, pulp pressing with automation disabled, scholastic education and religious academia at Kansai’s universities, and simple fishing without refrigeration at Tokai. |
 | Spain (SPA) | Valencia: 7 government administrations (horizontal drawer cabinets) and +2 Naval Administration levels (12 total). |
 | Portugal (POR) | Alentejo: 1 government administration (horizontal drawer cabinets). |
 | Netherlands (NET) | Holland: 4 government administrations (horizontal drawer cabinets). |
