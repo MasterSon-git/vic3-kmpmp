@@ -9,8 +9,7 @@ This is not a file-by-file inventory or a substitute for the source. The
 [detailed country content reference](COUNTRY_CONTENT.md) remains the authority
 for country-facing requirements, conditions and numerical effects. The
 [country-by-country guide](COUNTRY_CHANGES_BY_COUNTRY.md) groups those changes
-by recipient country. The exhaustive file and definition index for the shared
-payload is in the [Victoria 3 1.15.3 source audit](VANILLA_1_15_3_AUDIT.md).
+by recipient country.
 
 ## Country and national content
 
@@ -28,7 +27,8 @@ content that can become available during a campaign.
   game interfaces and selected naval-invasion behavior. See the
   [fort building](../src/common/buildings/FAE_buildings.txt),
   [battle conditions](../src/common/battle_conditions/FAE_battle_conditions.txt)
-  and [fort production methods](../src/common/production_methods/).
+  and [fort production methods](../src/common/production_methods/). The
+  related event cleanup is in [Forts & Engineers events](../src/events/FAE_events.txt).
 - **Military supplies:** the bundled Gas, Guns, Garb, and Grub content supplies
   guns, rations and uniforms as mobilization options. Their definitions are in
   [mobilization options](../src/common/mobilization_options/).
@@ -55,7 +55,8 @@ content that can become available during a campaign.
   See the [building definitions](../src/common/buildings/ase_buildings.txt),
   [production methods](../src/common/production_methods/ase_production_methods.txt),
   [stockpiling effects](../src/common/scripted_effects/ase_stockpiling_effects.txt)
-  and [stockpile interface](../src/gui/000_ase_stockpile_panel.gui).
+  and [stockpile interface](../src/gui/000_ase_stockpile_panel.gui). The
+  related framework events are in [stockpile events](../src/events/ase_framework_events.txt).
 - **Private construction:** the Controllable Private Construction integration
   provides player controls over eligible private construction and investment.
   The country reference documents the available filters and their conditions
