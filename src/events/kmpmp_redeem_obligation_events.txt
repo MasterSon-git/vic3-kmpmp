@@ -1,5 +1,6 @@
 ﻿namespace = kmpmp_ev_redeem_obligation
 
+# kmpmp
 kmpmp_ev_redeem_obligation.1 = { # remove target from cooldown list
     type = country_event
     hidden = yes

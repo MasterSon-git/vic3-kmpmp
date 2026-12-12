@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_occupy_state = {
+﻿# kmpmp: Add the wartime state occupation article (#581). Its icon and required state input follow Vanilla state_transfer.
+REPLACE_OR_CREATE:kmpmp_occupy_state = {
     kind = directed
     cost = 0
 

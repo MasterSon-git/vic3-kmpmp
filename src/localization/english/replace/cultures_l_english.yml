@@ -1,24 +1,24 @@
-﻿# kmpmp rename cultures to reflect merged cultures
-l_english:
- bambara: "West African"
- fang: "Central African"
- beja: "East African"
- chewa: "South African"
- misri: "Arabian"
- persian: "Iranian-Turanian"
+﻿l_english:
+ # Use the merged culture names.
+ bambara: "West African" # kmpmp
+ fang: "Central African" # kmpmp
+ beja: "East African" # kmpmp
+ chewa: "South African" # kmpmp
+ misri: "Arabian" # kmpmp
+ persian: "Iranian-Turanian" # kmpmp
  # afro_american: ""
  # yankee: "American"
- mayan: "Mesoamerican"
- cherokee: "North American Native"
+ mayan: "Mesoamerican" # kmpmp
+ cherokee: "North American Native" # kmpmp
  # brazilian: "South American"
- amazonian: "South American Native"
+ amazonian: "South American Native" # kmpmp
  # tajik: "Central Asian"
- hazara: "Central Asian"
+ hazara: "Central Asian" # kmpmp
  # mongol: ""
- javan: "Indonesian"
+ javan: "Indonesian" # kmpmp
  # thai: ""
  # burmese: ""
- polynesian: "Oceanic Native"
+ polynesian: "Oceanic Native" # kmpmp
  # north_german: ""
  # dutch: ""
  # danish: ""
@@ -29,4 +29,4 @@ l_english:
  # south_italian: ""
  # serb: "Jugoslav"
  # hungarian: ""
- georgian: "Caucasian"
+ georgian: "Caucasian" # kmpmp

@@ -152,11 +152,13 @@
 		}
 	}
 
+	# The claims on failure follow the timeout effects in Victoria Tweaks Mod’s je_oregon.
 	outcome = {
 		header = je_standard_failure_header
 		effect_header = je_standard_on_failure_header
 		color = "blue_negative"
 		conclusion_desc = je_standard_failure_conclusion_desc
+		# kmpmp: Trigger the claims when relations with Great Britain reach poor.
 		trigger = {
 			c:GBR ?= {
 				relations:ROOT <= relations_threshold:poor
@@ -178,7 +180,7 @@
 		}
 	}
 
-	should_be_pinned_by_default_uninvolved_or_context = yes
+	should_be_pinned_by_default_uninvolved_or_context = yes # kmpmp
 	weight = 100
 
 	activation_description = {
@@ -204,6 +206,7 @@ REPLACE:je_conquer_oregon = {
 			}
 		}
 		effect = {
+			# The completion effects follow Victoria Tweaks Mod’s je_conquer_oregon.
 			s:STATE_OREGON = {
 				add_homeland = cu:yankee
 			}

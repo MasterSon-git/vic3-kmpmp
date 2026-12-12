@@ -1,5 +1,4 @@
-﻿# kmpmp - merge cultures fixes
-REPLACE:je_the_algerian_departements = {
+﻿REPLACE:je_the_algerian_departements = {
 	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
 	group = je_group_france_expansion
@@ -23,10 +22,10 @@ REPLACE:je_the_algerian_departements = {
 			}
 			save_scope_as = je_constantine_state_scope
 		}
-		cu:misri = { #cu:berber = {
+		cu:misri = { # kmpmp: Use merged culture in place of cu:berber.
 			save_scope_as = berber_culture_scope
 		}
-		cu:misri = { #cu:maghrebi = {
+		cu:misri = { # kmpmp: Use merged culture in place of cu:maghrebi.
 			save_scope_as = maghrebi_culture_scope
 		}
 		cu:french = {
@@ -102,8 +101,7 @@ REPLACE:je_the_algerian_departements = {
 					country_average_religious_acceptance = { target = rel:sunni value >= religious_acceptance_medium }
 					# country_average_culture_pop_acceptance = { culture = cu:maghrebi value >= acceptance_status_3 }
 					# country_average_culture_pop_acceptance = { culture = cu:berber value >= acceptance_status_3 }
-					# kmpmp
-					cultural_acceptance_base = { target = cu:misri value >= acceptance_status_3 }
+					cultural_acceptance_base = { target = cu:misri value >= acceptance_status_3 } # kmpmp: Check acceptance for the merged culture in place of separate Maghrebi and Berber checks.
 				}
 			}
 		}

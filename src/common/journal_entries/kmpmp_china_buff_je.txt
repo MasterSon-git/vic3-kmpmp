@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_china_buff_je = {
+﻿# kmpmp: Track China’s regional consolidation goal.
+REPLACE_OR_CREATE:kmpmp_china_buff_je = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"

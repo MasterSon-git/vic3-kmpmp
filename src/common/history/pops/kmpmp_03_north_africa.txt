@@ -1,7 +1,8 @@
-﻿POPS = {
-	# kmpmp double the pops
+﻿# Create additional starting pops in the listed states.
+POPS = {
 	s:STATE_UPPER_EGYPT = {
 		region_state:EGY = {
+			# kmpmp: begin
 			create_pop = {
 				culture = misri
 				size = 349025
@@ -26,6 +27,7 @@
 				culture = sudanese
 				size = 4102
 			}
+			# kmpmp: end
 		}
 	}
 }

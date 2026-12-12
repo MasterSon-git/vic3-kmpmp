@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_subject_demobilization = {
+﻿# kmpmp: Track the demobilization of a subject’s army.
+REPLACE_OR_CREATE:kmpmp_je_subject_demobilization = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/event_military.dds"

@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_adriatic_empire = {
+﻿# kmpmp: Add the Adriatic Empire formation objective (#474).
+REPLACE_OR_CREATE:je_adriatic_empire = {
     activation_description = { always = yes }
 
     group = je_group_foreign_affairs
@@ -74,6 +75,7 @@
 
 }
 
+# kmpmp: Maintain the Adriatic Empire after je_adriatic_empire completes (#474).
 REPLACE_OR_CREATE:je_adriatic_empire_maintain = {
     activation_description = { always = yes }
 

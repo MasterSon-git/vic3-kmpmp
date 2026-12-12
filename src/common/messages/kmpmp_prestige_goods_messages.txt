@@ -1,10 +1,12 @@
-﻿prestige_good_generic_kmpmp_premium_engines_unlocked = {
+﻿# kmpmp
+prestige_good_generic_kmpmp_premium_engines_unlocked = {
 	type = country
 	texture = "gfx/interface/icons/notification_icons/company.dds"
 
 	notification_type = toast
 }
 
+# kmpmp
 prestige_good_generic_kmpmp_premium_silk_unlocked = {
 	type = country
 	texture = "gfx/interface/icons/notification_icons/company.dds"
@@ -12,6 +14,7 @@ prestige_good_generic_kmpmp_premium_silk_unlocked = {
 	notification_type = toast
 }
 
+# kmpmp
 prestige_good_generic_kmpmp_premium_oil_unlocked = {
 	type = country
 	texture = "gfx/interface/icons/notification_icons/company.dds"
@@ -19,6 +22,7 @@ prestige_good_generic_kmpmp_premium_oil_unlocked = {
 	notification_type = toast
 }
 
+# kmpmp
 prestige_good_generic_kmpmp_premium_wine_unlocked = {
 	type = country
 	texture = "gfx/interface/icons/notification_icons/company.dds"

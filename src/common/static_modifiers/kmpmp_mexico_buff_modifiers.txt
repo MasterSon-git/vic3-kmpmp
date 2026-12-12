@@ -1,15 +1,18 @@
-﻿kmpmp_mexico_defend_the_homeland = {
+﻿# kmpmp
+kmpmp_mexico_defend_the_homeland = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
     unit_army_defense_mult = 0.15
 }
 
+# kmpmp
 kmpmp_integrate_mesoamericans_positive = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
-    # 5% pop growth of accepted pops for 5 years
+    # The integration decision grants this 3% birth-rate bonus for five years.
     state_birth_rate_mult = 0.03
 }
+# kmpmp
 kmpmp_manifest_mexico = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -20,6 +23,7 @@ kmpmp_manifest_mexico = {
     state_birth_rate_mult = 0.12
 
 }
+# kmpmp
 kmpmp_integrate_mesoamericans_negative = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
 
@@ -29,6 +33,7 @@ kmpmp_integrate_mesoamericans_negative = {
     country_bureaucracy_mult = -0.1
 }
 
+# kmpmp
 kmpmp_glory_in_latin_america = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
@@ -39,6 +44,7 @@ kmpmp_glory_in_latin_america = {
     state_migration_quota_mult = 0.20
 }
 
+# kmpmp
 kmpmp_united_states_of_latin_america = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 

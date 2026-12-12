@@ -31,7 +31,7 @@ INJECT:company_csfa = {
 	}
 
 	prosperity_modifier = {
-		state_infrastructure_mult = 0.05
+		state_infrastructure_mult = 0.05 # kmpmp: total = 0.1
 	}
 }
 
@@ -54,7 +54,7 @@ INJECT:company_bunge_born = {
 	}
 
 	prosperity_modifier = {
-		building_tooling_workshop_throughput_add = 0.05
+		building_tooling_workshop_throughput_add = 0.05 # kmpmp: total = 0.15
 		building_livestock_ranch_throughput_add = 0.1
 		state_birth_rate_mult = 0.02
 	}
@@ -64,6 +64,7 @@ INJECT:company_bunge_born = {
 REPLACE:company_la_rosada = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/paraguay_la_rosada.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
+	category = bureaucrat_owned
 
 	flavored_company = yes
 
@@ -77,9 +78,11 @@ REPLACE:company_la_rosada = {
 
 	extension_building_types = {
 		building_iron_mine
-		building_lead_mine #kmpmp
-		building_coal_mine #kmpmp
-		building_logging_camp #kmpmp
+		# kmpmp: begin
+		building_lead_mine
+		building_coal_mine
+		building_logging_camp
+		# kmpmp: end
 	}
 
 #	possible_prestige_goods = {
@@ -110,6 +113,7 @@ REPLACE:company_la_rosada = {
 		any_scope_state = {
 			state_region = s:STATE_BAJO_PARAGUAY
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_arms_industry
 				level >= 5
@@ -119,8 +123,8 @@ REPLACE:company_la_rosada = {
 
 	prosperity_modifier = {
 		unit_defense_mult = 0.05
-		building_iron_mine_throughput_add = 0.15 #0.1
-		unit_offense_mult = 0.05 #kmpmp
+		building_iron_mine_throughput_add = 0.15 # kmpmp: vanilla = 0.1
+		unit_offense_mult = 0.05 # kmpmp
 	}
 
 	ai_will_do = {
@@ -209,7 +213,8 @@ REPLACE:company_panama_company = {
 	}
 
 	possible = {
-		NOT = { # kmpmp company can only be established by one country
+		# kmpmp: Only one country can establish this company.
+		NOT = {
 			any_country = {
 				exists = owning_company
 				owning_company = {

@@ -349,9 +349,11 @@ REPLACE:je_north_german_unification = {
 		color = "blue_negative"
 		conclusion_desc = je_standard_failure_conclusion_desc
 		trigger = {
+			# kmpmp: Use the bundled VTM failure condition in place of the Vanilla unification-candidate check.
 			# NOT = {
 			#     is_unification_candidate = GER
 			# }
+			# Inherited from Victoria Tweaks Mod’s je_north_german_unification.
 			custom_tooltip = {
 				text = je_german_unification_german_hegemony_has_been_decided
 				any_country = {
@@ -365,6 +367,7 @@ REPLACE:je_north_german_unification = {
 		}
 	}
 
+	# The invalidation trigger follows Victoria Tweaks Mod’s je_north_german_unification.
 	outcome = {
 		flags = { hidden invalid_outcome }
 		conclusion_desc = je_standard_failure_conclusion_desc
@@ -434,6 +437,7 @@ REPLACE:je_south_german_unification = {
 			}
 		}
 		effect = {
+			# The two South German Confederation events follow Victoria Tweaks Mod’s je_south_german_unification.
 			if = {
 				limit = {
 					NOT = {
@@ -459,9 +463,11 @@ REPLACE:je_south_german_unification = {
 		color = "blue_negative"
 		conclusion_desc = je_standard_failure_conclusion_desc
 		trigger = {
+			# kmpmp: Use the bundled VTM failure condition in place of the Vanilla unification-candidate check.
 			# NOT = {
 			#     is_unification_candidate = GER
 			# }
+			# Inherited from Victoria Tweaks Mod’s je_south_german_unification.
 			custom_tooltip = {
 				text = je_german_unification_german_hegemony_has_been_decided
 				any_country = {
@@ -541,6 +547,7 @@ REPLACE:je_german_unification = {
 			}
 			remove_variable = je_unification_progress
 
+			# Inherited from Victoria Tweaks Mod’s je_german_unification.
 			every_state = {
 				limit = {
 					state_region = {

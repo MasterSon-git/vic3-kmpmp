@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_mobilization_option_school_of_defence = {
+﻿# kmpmp
+REPLACE_OR_CREATE:kmpmp_mobilization_option_school_of_defence = {
 	texture = "gfx/interface/icons/military_icons/mobilization_option_school_of_defence.dds"
 	possible = {
 		market ?= {
@@ -25,6 +26,7 @@
     group = kmpmp_mog_doctrines
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_mobilization_option_grand_battleplan = {
 	texture = "gfx/interface/icons/military_icons/mobilization_option_grand_battleplan.dds"
 	possible = {
@@ -52,6 +54,7 @@ REPLACE_OR_CREATE:kmpmp_mobilization_option_grand_battleplan = {
     group = kmpmp_mog_doctrines
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_mobilization_option_superior_firepower = {
 	texture = "gfx/interface/icons/military_icons/mobilization_option_superior_firepower.dds"
 	possible = {
@@ -79,6 +82,7 @@ REPLACE_OR_CREATE:kmpmp_mobilization_option_superior_firepower = {
     group = kmpmp_mog_doctrines
 }
 
+# kmpmp
 REPLACE_OR_CREATE:kmpmp_mobilization_option_mass_assault = {
 	texture = "gfx/interface/icons/military_icons/mobilization_option_mass_assault.dds"
 	possible = {

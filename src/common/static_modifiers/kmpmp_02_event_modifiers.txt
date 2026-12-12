@@ -1,4 +1,4 @@
 ﻿INJECT:usa_capital_relocated = {
-	country_legitimacy_base_add = 10 # = -5
-	state_incorporation_speed_mult = 0.15 # = -0.1
+	country_legitimacy_base_add = 10 # kmpmp: total = -5
+	state_incorporation_speed_mult = 0.15 # kmpmp: total = -0.1
 }

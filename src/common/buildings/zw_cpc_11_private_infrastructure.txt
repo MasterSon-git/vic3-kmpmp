@@ -63,8 +63,22 @@ REPLACE:building_trade_center = {
 		}
 	}
 
+	# kmpmp: Carry the Vanilla 1.15.3 capacity-based auto-expansion rule into the CPC replacement (#705).
 	should_auto_expand = {
-		default_auto_expand_rule = yes
+		occupancy >= 0.8
+		OR = {
+			cash_reserves_ratio > 0.5
+			is_subsidized = yes
+		}
+		state = {
+			trade_capacity_delta <= 0
+		}
+		NOT = { is_under_construction = yes }
+	}
+
+	# kmpmp: Preserve the Vanilla 1.15.3 Canton System downsizing restriction (#705).
+	can_downsize = {
+		trade_center_downsizing_allowed = yes
 	}
 
 	ownership_type = self

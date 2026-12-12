@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  papermap_cleanmap: "Clean Map"
  papermap_cleanmap_desc: "Clean Map von Salo."
  papermap_navy: "IVW - Navy"
@@ -7,3 +8,4 @@
  papermap_shadedreliefv2_mod_linwajun_desc: "Shaded Relief Map Ver 2 von linwajun."
  papermap_vic2stylemap: "Victoria 2 Style Map"
  papermap_vic2stylemap_desc: "Victoria 2 Style Map von linwajun."
+ # kmpmp: end

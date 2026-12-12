@@ -1,4 +1,5 @@
 ﻿# Prussia NGF Germany
+# kmpmp: Add the German Reichsland objective (#373).
 REPLACE_OR_CREATE:je_the_matter_of_the_reichsland = {
     activation_description = { always = yes }
 
@@ -45,6 +46,7 @@ REPLACE_OR_CREATE:je_the_matter_of_the_reichsland = {
 
 }
 
+# kmpmp: Track the industrial follow-up to je_the_matter_of_the_reichsland (#373).
 REPLACE_OR_CREATE:je_the_industrial_heartland = {
     activation_description = { always = yes }
 
@@ -88,6 +90,7 @@ REPLACE_OR_CREATE:je_the_industrial_heartland = {
 }
 
 #FRANCE:
+# kmpmp: Track the French border objective in the Reichsland chain (#373).
 REPLACE_OR_CREATE:je_the_border_with_the_germans = {
     activation_description = { always = yes }
 
@@ -153,6 +156,7 @@ REPLACE_OR_CREATE:je_the_border_with_the_germans = {
 
 }
 
+# kmpmp: Track the French follow-up after the German victory (#373).
 REPLACE_OR_CREATE:je_humiliated_by_the_germans = {
     activation_description = { always = yes }
 
@@ -160,7 +164,7 @@ REPLACE_OR_CREATE:je_humiliated_by_the_germans = {
     icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
     is_shown_when_inactive = {
-        # added through on_actions if STATE_ALSACE_LORRAINE is lost
+        # Added by the French monthly check when a German country owns part of Alsace-Lorraine.
         # c:FRA ?= root
     }
 

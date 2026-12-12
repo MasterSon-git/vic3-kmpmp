@@ -47,6 +47,8 @@ zw_effect_remove_disallowed_building_type_all = {
 	zw_effect_remove_disallowed_building_type = { building_1 = building_lead_mine }
 	zw_effect_remove_disallowed_building_type = { building_1 = building_sulfur_mine }
 	zw_effect_remove_disallowed_building_type = { building_1 = building_gold_mine }
+	# kmpmp: Clear the copper mine ban when resetting all building restrictions.
+	zw_effect_remove_disallowed_building_type = { building_1 = building_copper_mine }
 	zw_effect_remove_disallowed_building_type = { building_1 = building_coffee_plantation }
 	zw_effect_remove_disallowed_building_type = { building_1 = building_cotton_plantation }
 	zw_effect_remove_disallowed_building_type = { building_1 = building_dye_plantation }

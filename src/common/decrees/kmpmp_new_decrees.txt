@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_decree_emmigration_edict = {
+﻿# kmpmp: Add the Emigration Edict as a counterpart to Vanilla decree_greener_grass_campaign. It discourages immigration and excludes the Greener Grass Campaign.
+REPLACE_OR_CREATE:kmpmp_decree_emmigration_edict = {
 	texture = "gfx/interface/icons/decree/decree_emmigration_edict.dds"
 	state_trigger = {
 		NOR = {
@@ -22,6 +23,7 @@
 	}
 }
 
+# kmpmp: Add the Public Health Program for state birth rate and mortality.
 REPLACE_OR_CREATE:kmpmp_decree_public_health_program = {
 	texture = "gfx/interface/icons/decree/decree_public_health_program.dds"
 	unlocking_technologies = {

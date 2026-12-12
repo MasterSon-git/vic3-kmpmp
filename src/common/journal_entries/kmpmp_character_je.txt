@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_character_schooling_heir_ig = {
+﻿# kmpmp: Track the heir’s schooling and interest group selection.
+REPLACE_OR_CREATE:kmpmp_je_character_schooling_heir_ig = {
     activation_description = { always = yes }
 
     group = je_group_internal_affairs

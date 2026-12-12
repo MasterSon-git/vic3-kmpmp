@@ -1,4 +1,5 @@
 ﻿# in testing phase... it's not working as expected actually
+# kmpmp
 kmpmp_military_goods_shortage_desc_gui = {
 	scope = country
 	saved_scopes = {

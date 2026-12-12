@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:je_spain_regain_influence_in_america = {
+﻿# kmpmp: Track Spain’s objective of regaining influence in the Americas (#357).
+REPLACE_OR_CREATE:je_spain_regain_influence_in_america = {
 	activation_description = { always = yes }
 
 	icon = "gfx/interface/icons/event_icons/event_map.dds"

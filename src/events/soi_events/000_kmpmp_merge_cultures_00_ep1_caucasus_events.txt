@@ -1,6 +1,6 @@
-﻿# kmpmp - merge cultures fixes
-namespace = caucasuswar
+﻿namespace = caucasuswar
 
+# Use the merged cultures in the affected event scopes.
 caucasuswar.6 = {
 	type = country_event
 	placement = scope:invasion_base_state
@@ -63,7 +63,7 @@ caucasuswar.6 = {
 				pop_type = soldiers
 			}
 			add_culture_standard_of_living_modifier = {
-				culture = cu:georgian #cu:north_caucasian
+				culture = cu:georgian # kmpmp: vanilla = cu:ossetian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				multiplier = -2
 				days = short_modifier_time
 			}
@@ -162,10 +162,10 @@ caucasuswar.7 = { #Parliament of Independence
 		if = {
 			limit = {
 				NOT = {
-					country_has_primary_culture = cu:georgian #cu:north_caucasian
+					country_has_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				}
 			}
-			add_primary_culture = cu:georgian #cu:north_caucasian
+			add_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 		}
 		add_modifier = {
 			name = modifier_circassian_last_stand
@@ -181,10 +181,10 @@ caucasuswar.7 = { #Parliament of Independence
 		if = {
 			limit = {
 				NOT = {
-					country_has_primary_culture = cu:georgian #cu:north_caucasian
+					country_has_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 				}
 			}
-			add_primary_culture = cu:georgian #cu:north_caucasian
+			add_primary_culture = cu:georgian # kmpmp: vanilla = cu:abkhazian. Use the merged Georgian culture. Earlier reference: cu:north_caucasian.
 		}
 		create_character = {
 			template = CIR_qerandiqo_berzeg
@@ -294,7 +294,7 @@ caucasuswar.9 = { #Muhammad Amin's arrival
 		create_character = {
 			template = CIR_Muhammad_Amin_Asiyalav
 		}
-		add_primary_culture = cu:georgian #cu:north_caucasian
+		add_primary_culture = cu:georgian # kmpmp: Vanilla 1.13.11 used cu:north_caucasian.
 		ig:ig_devout ?= {
 			add_modifier = {
 				name = modifier_accepted_muhammad_amin
@@ -441,13 +441,13 @@ caucasuswar_end.3 = {
 		scope:dagestan_state = {
 			add_radicals_in_state = {
 				value = very_large_radicals
-				culture = cu:georgian #cu:north_caucasian
+				culture = cu:georgian # kmpmp: Vanilla 1.13.11 used cu:north_caucasian.
 			}
 		}
 		scope:north_caucasus_state = {
 			add_radicals_in_state = {
 				value = very_large_radicals
-				culture = cu:georgian #cu:north_caucasian
+				culture = cu:georgian # kmpmp: Vanilla 1.13.11 used cu:north_caucasian.
 			}
 		}
 		hidden_effect = {

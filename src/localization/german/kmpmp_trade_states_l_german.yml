@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  rule_kmpmp_trade_states_relations: "$trade_states$ Beziehung"
 
  setting_kmpmp_trade_states_relations_ignore: "Ignorieren"
@@ -8,3 +9,4 @@
  setting_kmpmp_trade_states_relations_vanilla_desc: "Vanilla verhalten, Beziehung zu Zielland müssen mindestens $relations_neutral$ sein."
 
  kmpmp_trade_states_influcence_cost: "$trade_states$"
+ # kmpmp: end

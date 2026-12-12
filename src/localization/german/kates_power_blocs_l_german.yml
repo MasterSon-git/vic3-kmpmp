@@ -8,6 +8,7 @@
     # POWER_BLOC_VALUE_PER_COHESION_TT:0 "[concept_power_bloc_mandate_progress] wird um bis zu 10 erhöht, skaliert mit dem Quadrat des aktuellen [Concept('concept_power_bloc_cohesion', 'Kohäsionswerts')]."
     # POWER_BLOC_LOW_MEMBER_PENALTY:0 "#tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],POWER_BLOC_LOW_MEMBER_PENALTY_TT Strafe für niedrige Mitgliederzahl#!"
     # POWER_BLOC_LOW_MEMBER_PENALTY_TT:0 "Eine Strafe für [Concept('concept_power_bloc', 'Machtblöcke')] mit einer niedrigen Mitgliederzahl, die [concept_power_bloc_mandate_progress] um 10% für jedes Mitglied unter 8 reduziert."
+    # kmpmp: begin German localization for Power Blocs Expanded.
     POWER_BLOC_REFORMED_MANDATES: "#tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],POWER_BLOC_REFORMED_MANDATES_TT Reformierter Machtblock#!"
     POWER_BLOC_REFORMED_MANDATES_TT: "Du hast kürzlich deinen [concept_power_bloc] reformiert und hast Anspruch auf #variable [ROOT.Var('saved_mandates').GetValue]#! freie Mandate."
     # POWER_BLOC_FREE_FOUNDING_MANDATES: "#tooltippable;tooltip:[ROOT.GetCountry.GetTooltipTag],POWER_BLOC_FREE_FOUNDING_MANDATES_TT Freie Gründungsmandate#!"
@@ -208,6 +209,7 @@
     # kates_foreign_investment_agreement_desc: "$power_bloc_allow_foreign_investment_all_rank_bool_desc$"
     # kates_foreign_investment_agreement_pact_desc: "Als Mitglied des [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetPowerBloc.GetName] hat [SCOPE.GetRootScope.GetDiplomaticPact.GetFirstCountry.GetName] gegenseitige [concept_foreign_investment_rights] mit allen anderen [Concept('concept_power_bloc_member', 'Machtblock-Mitgliedern')]."
     kates_free_mandates_modifier: "Kostenlose Mandate"
+    # kmpmp: end
     # kates_influence_per_subject_modifier: "Vasallisierung"
     # kates_minting_per_bloc_member_modifier: "Währungsunion"
     # kates_training_rate_per_subject_modifier: "Koloniale Arbeitskraft"

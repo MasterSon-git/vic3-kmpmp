@@ -1,6 +1,7 @@
 ﻿# shows a tooltip to warn before declaring neutrality in a diplomatic play if
 # - initiator is allied
 # - target is allied or has defensive pact
+# kmpmp
 kmpmp_sgui_diplomatic_play_declare_neutrality_warning = {
     scope = country
     saved_scopes = { diplomatic_play }
@@ -52,6 +53,7 @@ kmpmp_sgui_diplomatic_play_declare_neutrality_warning = {
 # enable "Give In" button
 # diplomatic plays open_market, regime_change are not allowed to give in
 # note: diplomatic play is not escalated
+# kmpmp
 kmpmp_sgui_diplomatic_play_can_give_in = {
     scope = diplomatic_play
     saved_scopes = { country }
@@ -86,6 +88,7 @@ kmpmp_sgui_diplomatic_play_can_give_in = {
 # enable "Capitulate" button
 # diplomatic plays open_market, regime_change are not allowed to captitulate,
 # unless the target reaches 10 war support (old range: -80)
+# kmpmp
 kmpmp_sgui_diplomatic_play_can_capitulate = {
     scope = war
     saved_scopes = { country }
@@ -120,6 +123,7 @@ kmpmp_sgui_diplomatic_play_can_capitulate = {
     }
 }
 
+# kmpmp
 kmpmp_sgui_diplomatic_play_can_propose_peace = {
     scope = war
 

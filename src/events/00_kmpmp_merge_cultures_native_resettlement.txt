@@ -1,6 +1,6 @@
-﻿# kmpmp - merge cultures fixes
-namespace = native_resettlement
+﻿namespace = native_resettlement
 
+# Use the merged cultures in the affected event scopes.
 native_resettlement.7 = {
 	type = country_event
 
@@ -27,7 +27,7 @@ native_resettlement.7 = {
 		c:SEQ ?= {
 			save_scope_as = indian_territory_scope
 		}
-		cu:cherokee = { #cu:muskogean = {
+		cu:cherokee = { # kmpmp: Merge cu:muskogean into cu:cherokee.
 			save_scope_as = seminole_people
 		}
 	}
@@ -44,7 +44,7 @@ native_resettlement.7 = {
 			s:STATE_FLORIDA.region_state:USA ?= {
 				every_scope_pop = {
 					limit = {
-						culture = cu:cherokee #cu:muskogean
+						culture = cu:cherokee # kmpmp: Use merged culture in place of cu:muskogean.
 					}
 					move_pop = s:STATE_OKLAHOMA.region_state:SEQ
 				}

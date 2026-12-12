@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  company_rubber_corporation_indochina: "Gummiwerke von Indochina"
  company_taiwanese_tea: "Taiwanesische Tee Geselltschaft"
  company_imperial_porcelan_company: "Kaiserliche Porzellanfabrik"
@@ -22,4 +23,5 @@
  company_imperial_arsenal_japan: "Kaiserliche Arsenalfabrik"
  company_genda_shigyo: "Genda Shigyo"
  company_la_plata_mining: "La Plata Bergbau"
+ # kmpmp: end
  

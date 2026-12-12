@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_successor_of_gran_colombia = {
+﻿# kmpmp: Add the successor route to Gran Colombia (#158, #374).
+REPLACE_OR_CREATE:kmpmp_je_successor_of_gran_colombia = {
 	activation_description = { always = yes }
 
 	icon = "gfx/interface/icons/event_icons/event_map.dds"
@@ -117,6 +118,7 @@
 
 }
 
+# kmpmp: Continue the KMPMP Gran Colombia chain with the territorial consolidation objective (#374).
 REPLACE_OR_CREATE:kmpmp_je_a_true_gran_colombia = {
 	activation_description = { always = yes }
 
@@ -287,6 +289,7 @@ REPLACE_OR_CREATE:kmpmp_je_a_true_gran_colombia = {
 
 }
 
+# kmpmp: Add the regional unification objective in the KMPMP Gran Colombia chain (#374).
 REPLACE_OR_CREATE:kmpmp_je_united_states_of_latin_america = {
 	activation_description = { always = yes }
 
@@ -346,6 +349,7 @@ REPLACE_OR_CREATE:kmpmp_je_united_states_of_latin_america = {
 
 }
 
+# kmpmp: Add the Mexican expansion objective (#158, #374).
 REPLACE_OR_CREATE:kmpmp_je_manifest_mexico = {
 	activation_description = { always = yes }
 
@@ -446,6 +450,7 @@ REPLACE_OR_CREATE:kmpmp_je_manifest_mexico = {
 
 }
 
+# kmpmp: Track the follow-up after kmpmp_je_manifest_mexico fails (#374).
 REPLACE_OR_CREATE:kmpmp_je_manifest_mexico_fail = {
 	activation_description = { always = yes }
 
@@ -494,6 +499,7 @@ REPLACE_OR_CREATE:kmpmp_je_manifest_mexico_fail = {
 
 }
 
+# kmpmp: Track California’s consolidation in the Mexican expansion chain (#374).
 REPLACE_OR_CREATE:kmpmp_je_consolidate_california = {
 	activation_description = { always = yes }
 

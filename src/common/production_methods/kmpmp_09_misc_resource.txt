@@ -23,6 +23,7 @@
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -46,6 +47,7 @@ REPLACE:pm_refrigerated_storage_building_fishing_wharf = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -76,6 +78,7 @@ REPLACE:pm_refrigerated_rail_cars_building_fishing_wharf = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -100,6 +103,7 @@ REPLACE:pm_flash_freezing_building_fishing_wharf = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -123,6 +127,7 @@ REPLACE:pm_refrigerated_storage_building_whaling_station = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -153,6 +158,7 @@ REPLACE:pm_refrigerated_rail_cars_building_whaling_station = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -177,6 +183,7 @@ REPLACE:pm_flash_freezing_building_whaling_station = {
 		}
 	}
 
+	# kmpmp: Electricity can be supplied through the national market.
 	# required_input_goods = electricity
 }
 
@@ -184,7 +191,7 @@ INJECT:pm_steam_derricks = {
 	building_modifiers = {
 		workforce_scaled = {
 			# output goods
-			goods_output_oil_add = 5
+			goods_output_oil_add = 5 # kmpmp: total = 65
 		}
 	}
 }
@@ -193,7 +200,7 @@ INJECT:pm_combustion_derricks = {
 	building_modifiers = {
 		workforce_scaled = {
 			# output goods
-			goods_output_oil_add = 10
+			goods_output_oil_add = 10 # kmpmp: total = 110
 		}
 	}
 }

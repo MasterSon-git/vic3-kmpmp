@@ -1,6 +1,7 @@
 ﻿l_german:
  # PRUSSIA / NGF / DEUTSCHLAND
   
+ # kmpmp: begin
  je_the_matter_of_the_reichsland: "Die Frage des Reichslandes"
  je_the_matter_of_the_reichsland_reason: ""
  kmpmp_the_reichsland_buff: "Das Reichsland"
@@ -24,3 +25,4 @@
  kmpmp_natural_borders_buff_tt: "Halte die Staaten $STATE_RHINELAND$ und $STATE_NORTH_RHINE$ um den Buff zu behalten."
 
  kmpmp_victory_for_the_masses_buff: "Ein Sieg für die Massen"
+ # kmpmp: end

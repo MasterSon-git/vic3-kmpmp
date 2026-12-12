@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  rule_kmpmp_trade_states_relations: "$trade_states$ Relations"
 
  setting_kmpmp_trade_states_relations_ignore: "Ignore"
@@ -8,3 +9,4 @@
  setting_kmpmp_trade_states_relations_vanilla_desc: "Vanilla behavior, relations to target country must be at least $relations_neutral$."
 
  kmpmp_trade_states_influcence_cost: "$trade_states$"
+ # kmpmp: end

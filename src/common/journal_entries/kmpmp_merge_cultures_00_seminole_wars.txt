@@ -1,5 +1,4 @@
-﻿# kmpmp - merge cultures fixes
-REPLACE:je_seminole_wars = {
+﻿REPLACE:je_seminole_wars = {
 	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
 
 	group = je_group_usa_manifest_destiny
@@ -25,7 +24,7 @@ REPLACE:je_seminole_wars = {
 						s:STATE_FLORIDA.region_state:USA ?= {
 							every_scope_pop = {
 								limit = {
-									culture = cu:cherokee #cu:muskogean
+									culture = cu:cherokee # kmpmp: Use merged culture in place of cu:muskogean.
 								}
 								move_pop = s:STATE_OKLAHOMA.region_state:SEQ
 							}
@@ -72,7 +71,7 @@ REPLACE:je_seminole_wars = {
 		c:SML ?= {
 			save_scope_as = seminoles
 		}
-		cu:cherokee = { #cu:muskogean = {
+		cu:cherokee = { # kmpmp: Use merged culture in place of cu:muskogean.
 			save_scope_as = seminole_peoples
 		}
 		s:STATE_OKLAHOMA = {

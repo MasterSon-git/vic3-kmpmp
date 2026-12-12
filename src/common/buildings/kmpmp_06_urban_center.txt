@@ -18,7 +18,19 @@
 	ai_value = {
 		value = 1000
 
-        # kmpmp - electricity isn't a local good
+		# Favor industrialized and populous states, where electricity demand will follow
+		add = {
+			value = "state_has_building_group_levels(bg_manufacturing)"
+			multiply = 100
+			multiply = {
+				value = state_population
+				divide = 1000000
+				max = 2
+			}
+			max = 8000
+		}
+
+		# kmpmp: Electricity trades nationally, so the AI can supply multiple states from one plant.
 		# Need 1 level of Power Plants everywhere as its a local good and a prerequisite to enabling electricity PMs to begin with
 		# if = {
 		# 	limit = {

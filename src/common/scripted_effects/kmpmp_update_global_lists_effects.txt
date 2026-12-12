@@ -1,4 +1,5 @@
-﻿kmpmp_update_global_lists = {
+﻿# kmpmp
+kmpmp_update_global_lists = {
     kmpmp_update_global_list_states_je_master_of_mediterranean_sea = yes
     kmpmp_update_global_list_states_je_leader_of_latin_america = yes
     kmpmp_update_global_list_states_je_ruler_of_the_east = yes
@@ -11,6 +12,7 @@
     kmpmp_update_global_list_states_ltn = yes
 }
 
+# kmpmp
 kmpmp_update_global_list_states_je_master_of_mediterranean_sea = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -89,6 +91,7 @@ kmpmp_update_global_list_states_je_master_of_mediterranean_sea = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_je_leader_of_latin_america = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -233,6 +236,7 @@ kmpmp_update_global_list_states_je_leader_of_latin_america = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_je_ruler_of_the_east = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -312,6 +316,7 @@ kmpmp_update_global_list_states_je_ruler_of_the_east = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_je_the_sugar_monopoly = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -374,6 +379,7 @@ kmpmp_update_global_list_states_je_the_sugar_monopoly = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_ibe = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -473,6 +479,7 @@ kmpmp_update_global_list_states_ibe = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_unl = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -519,6 +526,7 @@ kmpmp_update_global_list_states_unl = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_p01 = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -593,6 +601,7 @@ kmpmp_update_global_list_states_p01 = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_sca = {
     if = {
         limit = { # list version not exists or version <= 0
@@ -650,6 +659,7 @@ kmpmp_update_global_list_states_sca = {
     }
 }
 
+# kmpmp
 kmpmp_update_global_list_states_ltn = {
     if = {
         limit = { # list version not exists or version <= 0

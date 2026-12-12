@@ -464,6 +464,7 @@
 				has_variable = zw_var_auto_invest_disallow_building_lead_mine
 				has_variable = zw_var_auto_invest_disallow_building_sulfur_mine
 				has_variable = zw_var_auto_invest_disallow_building_gold_mine
+				has_variable = zw_var_auto_invest_disallow_building_copper_mine
 			}
 		}
 		effect = {
@@ -476,6 +477,7 @@
 						has_variable = zw_var_auto_invest_disallow_building_lead_mine
 						has_variable = zw_var_auto_invest_disallow_building_sulfur_mine
 						has_variable = zw_var_auto_invest_disallow_building_gold_mine
+						has_variable = zw_var_auto_invest_disallow_building_copper_mine
 					}
 				}
 				zw_effect_remove_disallowed_building_type = { building_1 = building_coal_mine }
@@ -483,6 +485,7 @@
 				zw_effect_remove_disallowed_building_type = { building_1 = building_lead_mine }
 				zw_effect_remove_disallowed_building_type = { building_1 = building_sulfur_mine }
 				zw_effect_remove_disallowed_building_type = { building_1 = building_gold_mine }
+				zw_effect_remove_disallowed_building_type = { building_1 = building_copper_mine }
 			}
 			else = {
 				zw_effect_set_remove_disallowed_building_type = { building_1 = building_coal_mine }
@@ -490,6 +493,7 @@
 				zw_effect_set_remove_disallowed_building_type = { building_1 = building_lead_mine }
 				zw_effect_set_remove_disallowed_building_type = { building_1 = building_sulfur_mine }
 				zw_effect_set_remove_disallowed_building_type = { building_1 = building_gold_mine }
+				zw_effect_set_remove_disallowed_building_type = { building_1 = building_copper_mine }
 			}
 		}
 	}

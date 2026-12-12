@@ -32,7 +32,8 @@
 	possible = {
 		is_diplomatic_play_committed_participant = no
 		scope:target_country = { is_diplomatic_play_committed_participant = no }
-		trigger_if = { # kmpmp
+		# kmpmp: Allow the poor-relations requirement to be disabled by game rule.
+		trigger_if = {
 			limit = {
 				NOT = {
 					has_game_rule = kmpmp_trade_states_relations_ignore
@@ -154,11 +155,13 @@
 			}
 		}
 
+		# kmpmp
 		add_modifier = {
 			name = kmpmp_trade_states_influcence_cost
 			years = 3
 		}
 
+		# kmpmp
 		scope:target_country = {
 			add_modifier = {
 				name = kmpmp_trade_states_influcence_cost

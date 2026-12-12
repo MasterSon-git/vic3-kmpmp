@@ -1,6 +1,6 @@
 ﻿REPLACE:goods_transfer = {
     kind = directed
-    cost = 75 #10
+    cost = 75 # kmpmp: vanilla = 10
 
 	icon = "gfx/interface/icons/diplomatic_treaties_articles_icons/goods_transfer_treaties.dds"
 
@@ -740,13 +740,13 @@
                 #     }
 				# }
 
-                # kmpmp - reduce max infamy to 15, scale infamy cost over full range of requested goods
                 # first 50% of goods from sell orders generate just 30% of max infamy
                 # next 50% of goods takes the rest up to max infamy
+                # Cap infamy at 15 and scale it over the full range of requested goods.
                 add = {
-                    value = 15
-                    multiply = 0.3
-                    save_temporary_value_as = max_infamy_pre_50_percent
+                    value = 15 # kmpmp
+                    multiply = 0.3 # kmpmp
+                    save_temporary_value_as = max_infamy_pre_50_percent # kmpmp
 
 					value = scope:quantity
 					divide = {
@@ -754,17 +754,17 @@
                         multiply = 2 # kmpmp
 						min = 10
 					}
-                    save_temporary_value_as = request_good_to_market_relation
+                    save_temporary_value_as = request_good_to_market_relation # kmpmp
 
-                    # kmpmp recalc to add one good
-                    value = scope:quantity
-                    add = 1 # kmpmp always add one to max the infamy
+                    value = scope:quantity # kmpmp
+                    add = 1 # kmpmp: Always add one to max the infamy
                     divide = {
-						value = scope:market_goods.market_goods_sell_orders
+						value = scope:market_goods.market_goods_sell_orders # kmpmp: Scale the extra unit against the same sales denominator.
                         multiply = 2 # kmpmp
 						min = 10
 					}
                     
+                    # kmpmp
                     if = {
                         limit = {
                             scope:request_good_to_market_relation <= 0.5
@@ -772,6 +772,7 @@
                         divide = 0.5
                         multiply = scope:max_infamy_pre_50_percent
                     }
+                    # kmpmp
                     else = {
                         subtract = 0.5
                         divide = 0.5
@@ -782,8 +783,8 @@
                         add = scope:max_infamy_pre_50_percent
                     }
 					
-					min = 0
-					max = 15
+					min = 0 # kmpmp
+					max = 15 # kmpmp
 				}
 			}
 

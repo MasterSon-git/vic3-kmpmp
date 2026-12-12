@@ -1,12 +1,13 @@
 ﻿# Root = Country
 on_monthly_pulse_country = {
     on_actions = {
-        kmpmp_player_boost_remove_invalid
-        kmpmp_player_boost_effect_state_unincorporated_education_access
-        kmpmp_player_boost_effect_state_unincorporated_construction_mult
+        kmpmp_player_boost_remove_invalid # kmpmp
+        kmpmp_player_boost_effect_state_unincorporated_education_access # kmpmp
+        kmpmp_player_boost_effect_state_unincorporated_construction_mult # kmpmp
     }
 }
 
+# kmpmp
 kmpmp_player_boost_effect_state_unincorporated_education_access = {
     effect = {
         if = {
@@ -28,6 +29,7 @@ kmpmp_player_boost_effect_state_unincorporated_education_access = {
     }
 }
 
+# kmpmp
 kmpmp_player_boost_effect_state_unincorporated_construction_mult = {
     effect = {
         if = {
@@ -49,6 +51,7 @@ kmpmp_player_boost_effect_state_unincorporated_construction_mult = {
 }
 
 
+# kmpmp
 kmpmp_player_boost_remove_invalid = {
     effect = {
         if = {

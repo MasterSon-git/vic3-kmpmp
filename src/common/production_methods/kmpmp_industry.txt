@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_pm_extensive_tank_production = {
+﻿# kmpmp: Adapted from vanilla pm_tank_production for the tank-production variants in #161.
+REPLACE_OR_CREATE:kmpmp_pm_extensive_tank_production = {
 	texture = "gfx/interface/icons/production_method_icons/tanks.dds"
 
 	unlocking_technologies = {
@@ -25,6 +26,7 @@
 	}
 }
 
+# kmpmp: Adapted from vanilla pm_tank_production for the tank-production variants in #161.
 REPLACE_OR_CREATE:kmpmp_pm_focus_tank_production = {
 	texture = "gfx/interface/icons/production_method_icons/tanks.dds"
 
@@ -52,6 +54,7 @@ REPLACE_OR_CREATE:kmpmp_pm_focus_tank_production = {
 	}
 }
 
+# kmpmp: Adapted from vanilla pm_tank_production for the tank-production variants in #161.
 REPLACE_OR_CREATE:kmpmp_pm_prioritize_tank_production = {
 	texture = "gfx/interface/icons/production_method_icons/tanks.dds"
 

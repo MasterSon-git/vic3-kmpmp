@@ -1,12 +1,14 @@
-﻿# COPY-PASTED FOR NOW
+﻿# kmpmp: begin Use local widget and size names for the GDP Plotline Plus graphs.
 @kmpmp_plotline_large_height = 200
 @kmpmp_plotline_small_height = 100
 @kmpmp_plotline_large_width = 840
 @kmpmp_plotline_small_width = 280
+# kmpmp: end
 
 
 types information_panels_types
 {
+	# kmpmp: Based on GDP Plotline Plus’s v3_plotline_gdpX.
 	type kmpmp_v3_plotline_gdp = kmpmp_v3_plotline {
 		using = default_list_position
 		blockoverride "header" {
@@ -45,6 +47,59 @@ types information_panels_types
 		}
 		blockoverride "multiitem" {}
 
+		# kmpmp: begin Port the GDP Plotline Plus 1.15 marker and readout to both KMPMP axis scales.
+		blockoverride "underlay_plotlines_zero_based" {
+			v3_plotline_current_value_marker = {
+				visible = "[GreaterThan_CFixedPoint(GetMax(Country.GetGDPTrend), '(CFixedPoint)0')]"
+				blockoverride "marker_values" {
+					min = 0
+					max = "[GetMax(Country.GetGDPTrend)]"
+					value = "[GetTrendValue(Country.GetGDPTrend)]"
+				}
+			}
+		}
+		blockoverride "underlay_plotlines_non_zero_based" {
+			v3_plotline_current_value_marker = {
+				visible = "[GreaterThan_CFixedPoint(GetMax(Country.GetGDPTrend), GetMin(Country.GetGDPTrend))]"
+				blockoverride "marker_values" {
+					min = "[GetMin(Country.GetGDPTrend)]"
+					max = "[GetMax(Country.GetGDPTrend)]"
+					value = "[GetTrendValue(Country.GetGDPTrend)]"
+				}
+			}
+		}
+		blockoverride "readout_zero_based" {
+			v3_plotline_current_value_readout = {
+				blockoverride "marker_values" {
+					min = 0
+					max = "[GetMax(Country.GetGDPTrend)]"
+					value = "[Max_CFixedPoint(GetTrendValue(Country.GetGDPTrend), Multiply_CFixedPoint(GetMax(Country.GetGDPTrend), '(CFixedPoint)0.12'))]"
+				}
+				blockoverride "marker_peak_visibility" {
+					visible = "[GreaterThan_CFixedPoint(Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), GetTrendValue(Country.GetGDPTrend)), Multiply_CFixedPoint(GetMax(Country.GetGDPTrend), '(CFixedPoint)0.001'))]"
+				}
+				blockoverride "marker_peak_text" {
+					raw_text = "-[Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), GetTrendValue(Country.GetGDPTrend))|K]"
+				}
+			}
+		}
+		blockoverride "readout_non_zero_based" {
+			v3_plotline_current_value_readout = {
+				blockoverride "marker_values" {
+					min = "[GetMin(Country.GetGDPTrend)]"
+					max = "[GetMax(Country.GetGDPTrend)]"
+					value = "[Max_CFixedPoint(GetTrendValue(Country.GetGDPTrend), Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), Multiply_CFixedPoint(Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), GetMin(Country.GetGDPTrend)), '(CFixedPoint)0.88')))]"
+				}
+				blockoverride "marker_peak_visibility" {
+					visible = "[GreaterThan_CFixedPoint(Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), GetTrendValue(Country.GetGDPTrend)), Multiply_CFixedPoint(GetMax(Country.GetGDPTrend), '(CFixedPoint)0.001'))]"
+				}
+				blockoverride "marker_peak_text" {
+					raw_text = "-[Subtract_CFixedPoint(GetMax(Country.GetGDPTrend), GetTrendValue(Country.GetGDPTrend))|K]"
+				}
+			}
+		}
+		# kmpmp: end
+
 		blockoverride "empty_state_visibility" {
 			visible = "[EqualTo_string(GetOldestDate(Country.GetGDPTrend), GetLatestDate(Country.GetGDPTrend))]"
 		}
@@ -56,6 +111,7 @@ types information_panels_types
 		}
 	}
 
+	# kmpmp: Based on GDP Plotline Plus’s v3_plotline_prestigeX.
 	type kmpmp_v3_plotline_prestige = kmpmp_v3_plotline {
 		using = default_list_position
 
@@ -108,6 +164,7 @@ types information_panels_types
 		}
 	}
 
+	# kmpmp: Based on vanilla v3_plotline.
 	type kmpmp_v3_plotline = flowcontainer {
 		margin_top = 10
 
@@ -371,6 +428,7 @@ types information_panels_types
 		}
 	}
 
+	# kmpmp: Based on the graph widget inside vanilla v3_plotline. Allow either a zero-based or a data-based axis.
 	type kmpmp_v3_plotline_graph = widget {
 		block "size" {
 			size = { 360 200 }
@@ -418,6 +476,8 @@ types information_panels_types
 				visible = "[Or(GetVariableSystem.HasValue('kmpmp_v3_plotline_zero_based', 'true'), Not(GetVariableSystem.Exists('kmpmp_v3_plotline_zero_based')))]"
 				size = { 100% 100% }
 
+				block "underlay_plotlines_zero_based" {} # kmpmp: Use the zero-based GDP range.
+
 				block "multiitem" {
 					item = {
 						plotline = {
@@ -450,12 +510,16 @@ types information_panels_types
 						block "line_plotpoints" {}
 					}
 				}
+
+				block "readout_zero_based" {} # kmpmp: Draw the below-peak label above the plot.
 			}
 
 			# Non Zero Based
 			widget = {
 				visible = "[GetVariableSystem.HasValue('kmpmp_v3_plotline_zero_based', 'false')]"
 				size = { 100% 100% }
+
+				block "underlay_plotlines_non_zero_based" {} # kmpmp: Use the data-based GDP range.
 
 				block "multiitem" {
 					item = {
@@ -489,6 +553,8 @@ types information_panels_types
 						block "line_plotpoints_non_zero_based" {}
 					}
 				}
+
+				block "readout_non_zero_based" {} # kmpmp: Draw the below-peak label above the plot.
 			}
 
 			block "extra_plotlines" {}

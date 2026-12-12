@@ -1,5 +1,6 @@
 ﻿LOBBIES = {
 	c:MEX ?= {
+		# kmpmp: begin
 		random_political_lobby = {
 			limit = {
 				is_political_lobby_type = lobby_anti_country
@@ -12,5 +13,6 @@
 			add_lobby_member = PREV.ig:ig_devout
 			add_lobby_member = PREV.ig:ig_landowners
 		}
+		# kmpmp: end
 	}
 }

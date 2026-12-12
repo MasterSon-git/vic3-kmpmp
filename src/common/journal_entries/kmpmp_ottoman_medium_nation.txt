@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_ottoman_medium_nation = {
+﻿# kmpmp: Add the medium-nation objective for the Ottoman Empire.
+REPLACE_OR_CREATE:kmpmp_je_ottoman_medium_nation = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/waving_flag.dds"

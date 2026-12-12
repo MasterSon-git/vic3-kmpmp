@@ -1,5 +1,6 @@
 ﻿GLOBAL = {
     c:CHI ?= {
+        # kmpmp
         trigger_event = { # checks if china is played by player
             id = kmpmp_ev_china_buff.1
             days = 1

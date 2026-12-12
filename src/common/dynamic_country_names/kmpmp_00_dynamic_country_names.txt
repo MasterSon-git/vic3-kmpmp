@@ -1,5 +1,4 @@
 ﻿INJECT:MEX = { # Mexico
-    # kmpmp
     dynamic_country_name = {
         name = dyn_c_gran_colombia
         adjective = dyn_c_gran_colombia_adj
@@ -17,7 +16,6 @@
 }
 
 INJECT:AUS = { # Austria
-    # kmpmp
     dynamic_country_name = {
         name = dyn_c_three-crowns
         adjective = dyn_c_three-crowns_adj

@@ -1,5 +1,6 @@
 ﻿GLOBAL = {
     c:JAP ?= {
+        # kmpmp
         trigger_event = {
             id = kmpmp_ev_japan_buff.1
             days = 7
@@ -8,6 +9,7 @@
     }
 
     c:PRU ?= {
+        # kmpmp
         add_modifier = {
             name = kmpmp_ger_buff_rising_great_power_modifier
             years = 15
@@ -15,6 +17,7 @@
     }
 
     c:AUS ?= {
+        # kmpmp: begin
         add_journal_entry = {
             type = je_empire_of_the_three_crowns
         }
@@ -22,22 +25,28 @@
             name = kmpmp_aus_buff_habsburg_legacy_modifier
             years = 15
         }
+        # kmpmp: end
     }
 
     c:NET ?= {
+        # kmpmp: begin
         add_technology_researched = atmospheric_engine
         add_technology_researched = dialectics
         add_technology_researched = general_staff
         add_technology_researched = power_of_the_purse
+        # kmpmp: end
     }
 
     c:SIC ?= {
+        # kmpmp: begin
         activate_law = law_type:law_interventionism
         add_technology_researched = napoleonic_warfare
         add_technology_researched = paddle_steamer
+        # kmpmp: end
     }
 
     c:SAR ?= {
+        # kmpmp
         trigger_event = {
             id = kmpmp_ev_sardinia.1
             days = 7
@@ -46,29 +55,33 @@
 
     c:SPA ?= {
         s:STATE_SARDINIA = {
-            add_claim = PREV
+            add_claim = PREV # kmpmp
         }
         s:STATE_SICILY = {
-            add_claim = PREV
+            add_claim = PREV # kmpmp
         }
 
+        # kmpmp
         add_journal_entry = {
             type = je_spain_regain_influence_in_america
         }
     }
 
     c:MEX ?= {
+        # kmpmp: begin
         trigger_event = {
             id = kmpmp_ev_mexico_buff.1
             days = 7
         }
         add_technology_researched = paddle_steamer
         add_technology_researched = napoleonic_warfare
+        # kmpmp: end
     }
 
     # give persia control over trucial states hormuz split state
     # give persia control over oman hormuz split state
     s:STATE_LARISTAN ?= {
+        # kmpmp
         every_scope_state = {
             limit = {
                 NOT = {
@@ -80,33 +93,40 @@
     }
 
     c:PER ?= {
+        # kmpmp: begin
         activate_law = law_type:law_tenant_farmers
         activate_law = law_type:law_interventionism
         add_journal_entry = {
             type = je_unite_the_homeland_per
         }
+        # kmpmp: end
 
         # add the following techs at start: paddle Steamer, Mandatory service, cotton gin, academia,
+        # kmpmp: begin
         add_technology_researched = paddle_steamer
         add_technology_researched = mandatory_service
         add_technology_researched = cotton_gin
         add_technology_researched = academia
+        # kmpmp: end
     }
 
-    #kmpmp
 
     c:TUR ?= {
+        # kmpmp: begin
         add_technology_researched = paddle_steamer
         add_technology_researched = cotton_gin
+        # kmpmp: end
     }
 
     c:EGY ?= {
+        # kmpmp
         every_scope_state = {
             state_region = { add_claim = c:TUR }
         }
     }
 
     # add claims for persia on all persian hq states it does not own at start
+    # kmpmp
     every_state_region = {
         limit = {
             region = sr:region_greater_persia
@@ -124,28 +144,30 @@
     }
 
     s:STATE_GOTLAND ?= { #should be moved to history\states
+        # kmpmp
         every_scope_state = {
             set_state_type = unincorporated
         }
     }
 
     s:STATE_KUBAN ?= {
-        remove_homeland = cu:ukrainian #should be moved to history\states
+        remove_homeland = cu:ukrainian # kmpmp: Should be moved to history\states
     }
 
     c:GBR ?= {
-        activate_law = law_type:law_mercantilism
+        activate_law = law_type:law_mercantilism # kmpmp
     }
 
     c:FRA ?= {
-        activate_law = law_type:law_mercantilism
+        activate_law = law_type:law_mercantilism # kmpmp
     }
     
     c:USA ?= {
-        activate_law = law_type:law_mercantilism
+        activate_law = law_type:law_mercantilism # kmpmp
     }
 
     c:BRZ ?= {
+        # kmpmp
         trigger_event = { # hidden event to end brazil wars if player
             id = kmpmp_ev_south_america.1
             days = 1
@@ -153,10 +175,11 @@
     }
 
     c:BOL ?= {
-        change_infamy = -30 #should be moved to history\diplomacy
+        change_infamy = -30 # kmpmp: Should be moved to history\diplomacy
 
         # reduce liberty desire from north and south peru to 25
         # should balance end of brazilian wars if there is player
+        # kmpmp
         trigger_event = {
             id = kmpmp_ev_south_america.2
             days = 1
@@ -164,6 +187,7 @@
     }
 
     # subsidize railways
+    # kmpmp
     every_country = {
         every_scope_building = {
             limit = {

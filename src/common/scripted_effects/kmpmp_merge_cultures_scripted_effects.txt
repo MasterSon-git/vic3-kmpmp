@@ -1,6 +1,7 @@
 ﻿# ROOT - country
 # CULTURE_LIST - list of cultures to replace
 # TARGET_CULTURE - culture to set as primary culture
+# kmpmp
 kmpmp_replace_country_primary_cultures = {
     save_temporary_scope_as = current_country
 
@@ -34,6 +35,7 @@ kmpmp_replace_country_primary_cultures = {
 # ROOT - state_region
 # CULTURE_LIST - list of cultures to replace
 # TARGET_CULTURE - culture to set as primary culture
+# kmpmp
 kmpmp_replace_state_region_homeland_cultures = {
     save_temporary_scope_as = current_state_region
 
@@ -66,6 +68,7 @@ kmpmp_replace_state_region_homeland_cultures = {
 
 # CULTURE_LIST - list of cultures to replace
 # TARGET_CULTURE - culture to set as primary culture
+# kmpmp
 kmpmp_replace_pop_cultures = {
     every_in_global_list = {
         variable = $CULTURE_LIST$

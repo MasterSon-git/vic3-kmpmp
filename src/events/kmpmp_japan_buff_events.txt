@@ -1,6 +1,7 @@
 ﻿namespace = kmpmp_ev_japan_buff
 
 # The path of Westernization
+# kmpmp
 kmpmp_ev_japan_buff.1 = {
     type = country_event
     placement = root
@@ -86,6 +87,7 @@ kmpmp_ev_japan_buff.1 = {
 }
 
 # Empire of the rising Sun
+# kmpmp
 kmpmp_ev_japan_buff.2 = {
     type = country_event
     placement = root
@@ -106,94 +108,139 @@ kmpmp_ev_japan_buff.2 = {
 
     trigger = { # triggered by meiji.2
         has_variable = kmpmp_enable_japan_buffs
+        NOT = { has_variable = kmpmp_meiji_reward_delivered }
     }
 
     immediate = {
+        # Recheck at delivery in case more than one follow-up was queued.
         if = {
             limit = {
-                game_date < 1885.1.1
+                has_variable = kmpmp_enable_japan_buffs
+                NOT = { has_variable = kmpmp_meiji_reward_delivered }
             }
-            add_modifier = {
-                name = kmpmp_japan_buff_meiji_complete
-                years = 15
+            set_variable = kmpmp_meiji_reward_delivered
+            save_scope_as = kmpmp_meiji_claim_offer
+
+            if = {
+                limit = {
+                    game_date < 1885.1.1
+                }
+                add_modifier = {
+                    name = kmpmp_japan_buff_meiji_complete
+                    years = 15
+                }
             }
-        }
 
-        ruler = {
-            save_scope_as = meiji_ruler
-        }
+            ruler = {
+                save_scope_as = meiji_ruler
+            }
 
-        ig:ig_armed_forces = {
-            set_ig_trait = ig_trait:kmpmp_ig_trait_battotai
-            set_ig_trait = ig_trait:kmpmp_ig_trait_banzai
+            ig:ig_armed_forces = {
+                set_ig_trait = ig_trait:kmpmp_ig_trait_battotai
+                set_ig_trait = ig_trait:kmpmp_ig_trait_banzai
+            }
         }
     }
 
     option = { # claims on Siam/Java
         name = kmpmp_ev_japan_buff.2.a
         default_option = yes
-
-        # Siam
-        s:STATE_CAMBODIA = {
-            add_claim = ROOT
-        }
-        s:STATE_TENASSERIM = {
-            add_claim = ROOT
-        }
-        s:STATE_MALAYA = {
-            add_claim = ROOT
-        }
-        s:STATE_BANGKOK = {
-            add_claim = ROOT
-        }
-        s:STATE_LAOS = {
-            add_claim = ROOT
-        }
-        s:STATE_NAKHON_RATCHASIMA = {
-            add_claim = ROOT
-        }
-        s:STATE_CHIANG_MAI  = {
-            add_claim = ROOT
+        trigger = {
+            exists = scope:kmpmp_meiji_claim_offer
+            NOT = { has_variable = kmpmp_meiji_claims_selected }
         }
 
-        # Java
-        s:STATE_WEST_JAVA = {
-            add_claim = ROOT
-        }
-        s:STATE_CENTRAL_JAVA = {
-            add_claim = ROOT
-        }
-        s:STATE_EAST_JAVA = {
-            add_claim = ROOT
+        if = {
+            limit = {
+                exists = scope:kmpmp_meiji_claim_offer
+                NOT = { has_variable = kmpmp_meiji_claims_selected }
+            }
+            set_variable = kmpmp_meiji_claims_selected
+
+            # Siam
+            s:STATE_CAMBODIA = {
+                add_claim = ROOT
+            }
+            s:STATE_TENASSERIM = {
+                add_claim = ROOT
+            }
+            s:STATE_MALAYA = {
+                add_claim = ROOT
+            }
+            s:STATE_BANGKOK = {
+                add_claim = ROOT
+            }
+            s:STATE_LAOS = {
+                add_claim = ROOT
+            }
+            s:STATE_NAKHON_RATCHASIMA = {
+                add_claim = ROOT
+            }
+            s:STATE_CHIANG_MAI  = {
+                add_claim = ROOT
+            }
+
+            # Java
+            s:STATE_WEST_JAVA = {
+                add_claim = ROOT
+            }
+            s:STATE_CENTRAL_JAVA = {
+                add_claim = ROOT
+            }
+            s:STATE_EAST_JAVA = {
+                add_claim = ROOT
+            }
         }
     }
 
     option = { # claims on Borneo/DaiNam
         name = kmpmp_ev_japan_buff.2.b
-
-        # Borneo
-        s:STATE_WEST_BORNEO = {
-            add_claim = ROOT
-        }
-		s:STATE_EAST_BORNEO = {
-            add_claim = ROOT
-        }
-		s:STATE_NORTH_BORNEO = {
-            add_claim = ROOT
+        trigger = {
+            exists = scope:kmpmp_meiji_claim_offer
+            NOT = { has_variable = kmpmp_meiji_claims_selected }
         }
 
-        # Dai Nam
-        s:STATE_TONKIN = {
-            add_claim = ROOT
+        if = {
+            limit = {
+                exists = scope:kmpmp_meiji_claim_offer
+                NOT = { has_variable = kmpmp_meiji_claims_selected }
+            }
+            set_variable = kmpmp_meiji_claims_selected
+
+            # Borneo
+            s:STATE_WEST_BORNEO = {
+                add_claim = ROOT
+            }
+            s:STATE_EAST_BORNEO = {
+                add_claim = ROOT
+            }
+            s:STATE_NORTH_BORNEO = {
+                add_claim = ROOT
+            }
+
+            # Dai Nam
+            s:STATE_TONKIN = {
+                add_claim = ROOT
+            }
+            s:STATE_ANNAM = {
+                add_claim = ROOT
+            }
+            s:STATE_MEKONG = {
+                add_claim = ROOT
+            }
+            s:STATE_CAMBODIA = {
+                add_claim = ROOT
+            }
         }
-        s:STATE_ANNAM = {
-            add_claim = ROOT
-        }
-        s:STATE_MEKONG = {
-            add_claim = ROOT
-        }
-        s:STATE_CAMBODIA = {
-            add_claim = ROOT
+    }
+
+    option = { # Dismiss a duplicate popup if delivery was already queued.
+        name = CANCEL
+        trigger = {
+            NAND = {
+                exists = scope:kmpmp_meiji_claim_offer
+                NOT = { has_variable = kmpmp_meiji_claims_selected }
+            }
         }
     }
 }

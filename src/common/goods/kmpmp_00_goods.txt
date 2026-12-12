@@ -1,4 +1,4 @@
 ﻿INJECT:electricity = {
-	local = no #yes
-	tradeable = no #kmpmp
+	local = no # kmpmp: vanilla = yes
+	tradeable = no
 }

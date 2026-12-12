@@ -1,7 +1,7 @@
-﻿# kmpmp - merge cultures fixes
-namespace = algeria_events
+﻿namespace = algeria_events
 
 # Conquest of Algeira - Success event
+# Use the merged cultures in the affected event scopes.
 algeria_events.1 = {
 	type = country_event
 	placement = scope:algeria_algiers_state_scope
@@ -183,7 +183,7 @@ algeria_events.1 = {
 				state_region = s:STATE_ALGIERS
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -196,7 +196,7 @@ algeria_events.1 = {
 				state_region = s:STATE_ORAN
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -209,7 +209,7 @@ algeria_events.1 = {
 				state_region = s:STATE_CONSTANTINE
 			}
 			add_loyalists_in_state = {
-				culture = cu:misri #cu:berber
+				culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 				value = small_radicals
 			}
 			# add_loyalists_in_state = {
@@ -376,11 +376,11 @@ algeria_events.2 = {
 			if = {
 				limit = {
 					any_scope_pop = {
-						culture = cu:misri #cu:maghrebi
+						culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					}
 				}
 				add_radicals_in_state = {
-					culture = cu:misri #cu:maghrebi
+					culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					value = 0.05
 				}
 			}
@@ -422,11 +422,11 @@ algeria_events.2 = {
 			if = {
 				limit = {
 					any_scope_pop = {
-						culture = cu:misri #cu:maghrebi
+						culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					}
 				}
 				add_loyalists_in_state = {
-					culture = cu:misri #cu:maghrebi
+					culture = cu:misri # kmpmp: Use merged culture in place of cu:maghrebi.
 					value = 0.02
 				}
 			}
@@ -490,7 +490,7 @@ algeria_events.8 = {
 			custom_tooltip = {
 				text = algeria_events.8.tt.1
 				has_variable = algeria_constantine_var
-				country_has_monarchy_law = yes
+				country_has_monarchy_law = yes # kmpmp
 			}
 		}
 		set_variable = algeria_deylik_restored
@@ -521,10 +521,10 @@ algeria_events.8 = {
 			custom_tooltip = {
 				text = algeria_events.8.tt.1
 				has_variable = algeria_constantine_var
-				country_has_monarchy_law = yes
+				country_has_monarchy_law = yes # kmpmp
 				exists = c:TUR
 				c:TUR ?= {
-					country_has_monarchy_law = yes
+					country_has_monarchy_law = yes # kmpmp
 				}
 			}
 		}
@@ -663,7 +663,7 @@ algeria_events.8 = {
 		}
 		add_loyalists = {
 			value = 0.1
-			culture = cu:misri #cu:berber
+			culture = cu:misri # kmpmp: Use merged culture in place of cu:berber.
 		}
 		# add_loyalists = {
 		# 	value = 0.1

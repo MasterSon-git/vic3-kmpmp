@@ -22,8 +22,8 @@ l_german:
 
 # Modifiers
 
-	zw_modifier_intervene_investment_from_abroad_industry: "Investitionen aus dem Ausland"
-	zw_modifier_intervene_investment_from_abroad_agriculture: "Investitionen aus dem Ausland"
+	zw_modifier_intervene_investment_from_abroad_industry: "Investitionen aus dem Ausland" # kmpmp
+	zw_modifier_intervene_investment_from_abroad_agriculture: "Investitionen aus dem Ausland" # kmpmp
 
 # Journal entry
 
@@ -64,29 +64,29 @@ l_german:
 
 	# no foreign investment @green_checkmark! @red_cross!
 
-	zw_no_foreign_private_investment_manufacture_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_manufacture!"
+	zw_no_foreign_private_investment_manufacture_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_manufacture!" # kmpmp
 	zw_no_foreign_private_investment_manufacture_button_desc: ""
 	zw_no_foreign_private_investment_manufacture_button_effect: "$zw_text_investment_abroad$ dürfen nicht $zw_text_manufacture$ bauen."
 
-	zw_no_foreign_private_investment_agro_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_agro!"
+	zw_no_foreign_private_investment_agro_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_agro!" # kmpmp
 	zw_no_foreign_private_investment_agro_button_desc: ""
 	zw_no_foreign_private_investment_agro_button_effect: "$zw_text_investment_abroad$ dürfen nicht $zw_text_agro$ bauen."
 
-	zw_no_foreign_private_investment_resource_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_resource!"
+	zw_no_foreign_private_investment_resource_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_resource!" # kmpmp
 	zw_no_foreign_private_investment_resource_button_desc: ""
 	zw_no_foreign_private_investment_resource_button_effect: "$zw_text_investment_abroad$ dürfen nicht $zw_text_resource$ bauen."
 
-	zw_no_foreign_private_investment_infrastructure_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_infrastructure!"
+	zw_no_foreign_private_investment_infrastructure_button: "@red_cross! Auslands-Investition @zw_texticon_investment_abroad!@zw_texticon_infrastructure!" # kmpmp
 	zw_no_foreign_private_investment_infrastructure_button_desc: ""
 	zw_no_foreign_private_investment_infrastructure_button_effect: "$zw_text_investment_abroad$ dürfen nicht $zw_text_infrastructure$ bauen."
 
 	# intervene investment from foreign countries
 
-	zw_intervene_investment_from_abroad_industry_button: "@red_cross! Auslands-Investition @zw_texticon_investment_from_abroad!@zw_texticon_industry!"
+	zw_intervene_investment_from_abroad_industry_button: "@red_cross! Auslands-Investition @zw_texticon_investment_from_abroad!@zw_texticon_industry!" # kmpmp
 	zw_intervene_investment_from_abroad_industry_button_desc: ""
 	zw_intervene_investment_from_abroad_industry_button_effect: "$zw_text_investment_from_abroad$ in unsere $zw_text_manufacture$ und $zw_text_infrastructure$ dürfen nur bestehende Gebäude erweiten.\n"
 
-	zw_intervene_investment_from_abroad_agriculture_button: "@red_cross! Auslands-Investition @zw_texticon_investment_from_abroad!@zw_texticon_agriculture!"
+	zw_intervene_investment_from_abroad_agriculture_button: "@red_cross! Auslands-Investition @zw_texticon_investment_from_abroad!@zw_texticon_agriculture!" # kmpmp
 	zw_intervene_investment_from_abroad_agriculture_button_desc: ""
 	zw_intervene_investment_from_abroad_agriculture_button_effect: "$zw_text_investment_from_abroad$ in unsere $zw_text_agro$ dürfen nur bestehende Gebäude erweiten.\n"
 
@@ -109,7 +109,7 @@ l_german:
 	zw_text_profit_condition_12: "#indent_newline:16 \n$EFFECT_LIST_BULLET$[concept_infrastructure] < [concept_infrastructure_usage]#!"
 	zw_text_profit_condition_13: "#indent_newline:16 \n$EFFECT_LIST_BULLET$$IS_SUBSIDIZED$ oder $concept_building_balance_profit$ > 0#!"
 	zw_text_profit_condition_14: "#indent_newline:12 \n$EFFECT_LIST_BULLET$$concept_building_balance_profit$ ≥ 200 * $concept_building_levels$#!"
-	zw_text_profit_condition_15: "\n\nWenn ein Gebäude im Bau die Bedingungen nicht mehr erfüllen kann, wird der Bau #white #b nicht#!#! abgebrochen."
+	zw_text_profit_condition_15: "\n\nWenn ein Gebäude im Bau die Bedingungen nicht mehr erfüllen kann, wird der Bau #white #b nicht#!#! abgebrochen." # kmpmp
 
 	#
 

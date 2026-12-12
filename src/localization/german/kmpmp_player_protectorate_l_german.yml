@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  rule_kmpmp_player_protectorate_own_market: "Protektorat - Eigener Markt"
  setting_kmpmp_player_protectorate_own_market_standard: "Standard"
  setting_kmpmp_player_protectorate_own_market_standard_desc: "Protektorats Marktmechaniken verhalten sich wie in Vanilla"
@@ -7,3 +8,4 @@
 
  TRIGGER_KMPMP_PLAYER_PROTECTORATE_IS_OWN_MARKET_FORCED_GLOBAL: "Spielerprotektorat ist zu eigenem Markt gezwungen"
  TRIGGER_KMPMP_PLAYER_PROTECTORATE_IS_OWN_MARKET_FORCED_GLOBAL_NOT: "Spielerprotektorat ist #b nicht#! zu eigenem Markt gezwungen"
+ # kmpmp: end

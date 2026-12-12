@@ -24,12 +24,44 @@ policy. These safeguards apply to automated work:
   Do not run the branch-deletion utility as part of routine setup.
 - Follow CONTRIBUTING.md's validation policy and review the final diff. Report
   what each check established and any material gaps.
+- Follow CONTRIBUTING.md's source-comment convention and verify actual
+  upstream provenance and merge behavior. For replacements (including
+  nonadditive injected blocks), use inline markers for changed/added fields,
+  leading markers for wholly added blocks or definitions, and paired
+  `# kmpmp: begin` / `# kmpmp: end` only where they distinguish consecutive
+  additions from retained upstream content. For purely additive injections,
+  omit redundant ownership markers on new contributions; require verified
+  `# kmpmp: total = X` on additive changes to existing numeric modifiers
+  whenever their effective contribution can be established. Use the actual
+  modifier path, recipient and applicable inherited contributions.
+  Never infer scope from blank lines or mark an inherited mixed block as
+  wholly custom. Identify verified templates once above new definitions.
+  Preserve inherited comments and distinguish verified `vanilla =`,
+  third-party `upstream =`, and effective `total =` references. Never guess
+  provenance or values or erase unverified context. Before treating
+  commented-out code as a maintained upstream reference, verify its source
+  and version. In a comment-only cleanup, preserve deliberately disabled
+  upstream blocks; reevaluate them against upstream on version updates.
 - Run the [effective-modifier validator](docs/DEVELOPMENT.md#effective-modifier-validation)
   for changes to modifier contributions, injected character trait weights,
   entry-mode conversions and vanilla updates.
-  Investigate every new or changed `ERROR` and `REVIEW`. Correct the cause or
-  document in the PR why the result is acceptable. Exit code 0 can still leave
-  `REVIEW` findings open. Unchanged, pre-existing findings do not block independent work.
+  Investigate every new or changed `ERROR`, `REVIEW` and `DOC_MISMATCH`.
+  Correct the cause or document in the PR why the result is acceptable.
+  Exit code 0 can still leave `REVIEW` or `DOC_MISMATCH` findings open. Unchanged, pre-existing findings do not block independent work.
+- **Country documentation is part of implementation.** Before completing any
+  change (including a Vanilla compatibility update) that affects player-facing
+  content described in `docs/COUNTRY_CHANGES_BY_COUNTRY.md` or
+  `docs/COUNTRY_CONTENT.md`, check the relevant sections and update affected
+  entries **in the same PR**. Cover new/changed country formations, starts,
+  releasables, national journal entries, decisions, events, country modifiers,
+  companies, state-region content, and shared mechanics documented there.
+  Keep overview and detailed reference consistent, with accurate paths/links.
+  Verify claims against effective mod behavior and current Vanilla/upstream;
+  never present inherited behavior as a new KMPMP change. If no update is
+  needed, state `Country docs: reviewed, no update needed` with a brief
+  reason in the PR. Scope the review to affected content; do not perform a
+  full documentation audit for unrelated changes. Research-only tasks that
+  do not change behavior are not subject to this update requirement.
 - Keep issue and PR descriptions focused on the current outcome. Update the
   summary rather than appending work logs. Useful intermediate findings and
   progress may be discussed in comments, in moderation. Follow the writing

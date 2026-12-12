@@ -1,4 +1,5 @@
-﻿kmpmp_german_fate_in_the_east_modifier = {
+﻿# kmpmp
+kmpmp_german_fate_in_the_east_modifier = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
 
     # +25% TP for Agriculture and Ranches

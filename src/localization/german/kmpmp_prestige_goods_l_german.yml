@@ -1,4 +1,6 @@
 ﻿l_german:
+ # kmpmp: begin Prestige goods names and descriptions.
  prestige_good_kmpmp_calais_coal: "Calais Kohle"
 
  prestige_good_generic_kmpmp_premium_engines: "Premium Motoren"
+ # kmpmp: end

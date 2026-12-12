@@ -1,8 +1,8 @@
-"Flatmap" = "flatmap_cleanmap.dds"
-"FlatmapOverlay" = "flatmap_overlay_cleanmap.dds"
+"Flatmap" = "flatmap_cleanmap.dds" # kmpmp: Load this theme’s map texture (#226).
+"FlatmapOverlay" = "flatmap_overlay_cleanmap.dds" # kmpmp: Load this theme’s overlay (#226).
 "ImpassableTerrain" = "impassableterrain.dds"
 "EdgeOfWorldClouds" = "edgeofworld_clouds.dds"
 "ColormapTree" = "colormap_tree.dds"
 "WindmapTree" = "windmap_tree.dds"
 "SolLowTexture" = "bronze_diff.dds"
-"PapermapCubemap" = "tavern.dds"
+"PapermapCubemap" = "tavern.dds" # kmpmp: Use the Vanilla papermap cubemap for this theme (#604).

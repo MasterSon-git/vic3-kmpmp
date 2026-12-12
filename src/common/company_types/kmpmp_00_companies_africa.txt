@@ -26,16 +26,18 @@ REPLACE:company_egyptian_rail = {
 	}
 
 	extension_building_types = {
-		building_motor_industry #kmpmp
+		building_motor_industry
 	}
 
+	# kmpmp: Allow the company outside Egypt when its establishment conditions are met.
 	#potential = {
 	#	country_has_primary_culture = cu:misri
 	#}
 
 	possible = {
 		has_technology_researched = corporate_charters
-		any_primary_culture = { # kmpmp
+		# kmpmp
+		any_primary_culture = {
 			has_culture_graphics = arabic
 		}
 		any_scope_state = {
@@ -52,9 +54,8 @@ REPLACE:company_egyptian_rail = {
 	prosperity_modifier = {
 		state_infrastructure_from_population_max_add = 20
 		state_trade_capacity_mult = 0.1
-        # kmpmp
 		# market_land_trade_capacity_add = 150 # no longer supported - use state_trade_capacity_add ?
-		building_group_bg_plantations_throughput_add = 0.1
+		building_group_bg_plantations_throughput_add = 0.1 # kmpmp
 	}
 
 	ai_will_do = {
@@ -124,7 +125,8 @@ REPLACE:company_suez_company = {
 	}
 
 	possible = {
-		NOT = { # kmpmp company can only be established by one country
+		# kmpmp: Only one country can establish this company.
+		NOT = {
 			any_country = {
 				exists = owning_company
 				owning_company = {

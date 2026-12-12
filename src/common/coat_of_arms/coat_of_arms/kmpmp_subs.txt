@@ -1,6 +1,7 @@
 ﻿@third = @[1/3]
 
 # austrian crown
+# kmpmp
 sub_AUS_tc_crown = {
 	colored_emblem = {
 		texture = "ce_crown_aus.dds"
@@ -11,6 +12,7 @@ sub_AUS_tc_crown = {
 }
 
 # hungarian crown
+# kmpmp
 sub_HUN_tc_crown = {
 	colored_emblem = {
 		texture = "ce_crown_hun.dds"
@@ -21,6 +23,7 @@ sub_HUN_tc_crown = {
 }
 
 # croatian crown
+# kmpmp
 sub_CRO_tc_crown = {
 	colored_emblem = {
 		texture = "ce_crown_cro.dds"

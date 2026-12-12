@@ -25,6 +25,7 @@ ase_stockpile_input_mult_all_goods = {
     goods_input_iron_mult = -1
     goods_input_ironclads_mult = -1
     goods_input_lead_mult = -1
+    goods_input_copper_mult = -1 # kmpmp: Stockpile copper using the existing lead settings (#658).
     goods_input_liquor_mult = -1
     goods_input_luxury_clothes_mult = -1
     goods_input_luxury_furniture_mult = -1
@@ -169,6 +170,12 @@ ase_stockpile_input_mult_ironclads = {
 ase_stockpile_input_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_input_lead_mult = 1
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_input_mult_copper = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+    goods_input_copper_mult = 1
 }
 
 ase_stockpile_input_mult_liquor = {
@@ -317,6 +324,7 @@ ase_stockpile_output_mult_all_goods = {
     goods_output_iron_mult = -1
     goods_output_ironclads_mult = -1
     goods_output_lead_mult = -1
+    goods_output_copper_mult = -1 # kmpmp: Stockpile copper using the existing lead settings (#658).
     goods_output_liquor_mult = -1
     goods_output_luxury_clothes_mult = -1
     goods_output_luxury_furniture_mult = -1
@@ -461,6 +469,12 @@ ase_stockpile_output_mult_ironclads = {
 ase_stockpile_output_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_output_lead_mult = 1
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+ase_stockpile_output_mult_copper = {
+    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
+    goods_output_copper_mult = 1
 }
 
 ase_stockpile_output_mult_liquor = {

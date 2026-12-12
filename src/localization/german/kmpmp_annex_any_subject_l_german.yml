@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  kmpmp_annex_any_subject:0 "$dp_annex_war$ erzwingen"
  kmpmp_annex_any_subject_desc:0 "Gibt Straf-[concept_infamy] von '$dp_reduce_autonomy$' - 2x wenn das Zielland [concept_dominion] ist - 4x wenn das Zielland [concept_protectorate] ist"
  kmpmp_annex_any_subject_action_name:0 "$kmpmp_annex_any_subject$"
@@ -10,3 +11,4 @@
  kmpmp_ev_annex_any_subject.1.d:0 "Schnellere Eingliederung"
  kmpmp_ev_annex_any_subject.1.f:0 "Uns läuft die Zeit davon, wir müssen unsere Ziele durchsetzen."
  kmpmp_ev_annex_any_subject.1.a:0 "Auf in den Krieg!"
+ # kmpmp: end

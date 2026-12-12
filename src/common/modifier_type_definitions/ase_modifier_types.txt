@@ -1,4 +1,6 @@
-﻿
+﻿# Anbeeld's Stockpile Economy modifier definitions use REPLACE_OR_CREATE: keys
+# to adapt the imported definitions to the current script mode (#606).
+
 REPLACE_OR_CREATE:goods_input_coffee_add = {
     decimals=1
 	color=bad
@@ -245,6 +247,16 @@ REPLACE_OR_CREATE:goods_input_ironclads_mult = {
 }
 
 REPLACE_OR_CREATE:goods_input_lead_mult = {
+    decimals=0
+	color=bad
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+REPLACE_OR_CREATE:goods_input_copper_mult = {
     decimals=0
 	color=bad
 	percent=yes
@@ -551,6 +563,16 @@ REPLACE_OR_CREATE:goods_output_iron_mult = {
 }
 
 REPLACE_OR_CREATE:goods_output_lead_mult = {
+    decimals=1
+	color=good
+	percent=yes
+	game_data={
+		ai_value=0
+	}
+}
+
+# kmpmp: Stockpile copper using the existing lead settings (#658).
+REPLACE_OR_CREATE:goods_output_copper_mult = {
     decimals=1
 	color=good
 	percent=yes

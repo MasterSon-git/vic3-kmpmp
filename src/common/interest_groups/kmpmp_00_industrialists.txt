@@ -82,6 +82,7 @@
 						c:BIC ?= this
 					}
 				}
+				# Run Vanilla’s British India name and ideology operations in the trait branch.
 				set_interest_group_name = ig_east_india_company
 				remove_ideology = ideology_laissez_faire
 				add_ideology = ideology_colonialist
@@ -94,6 +95,7 @@
 				set_ig_trait = ig_trait:ig_trait_stamped_and_signed
 				set_ig_trait = ig_trait:ig_trait_responsible_government
 			}
+			# Run the Vanilla chartered-company ideology operations in the trait branch.
 			else_if = {
 				limit = {
 					owner = {
@@ -108,11 +110,13 @@
 				remove_ideology = ideology_laissez_faire
 				add_ideology = ideology_colonialist
 
+				# kmpmp: begin Give chartered companies the default industrialist traits in this branch.
 				set_ig_trait = ig_trait:ig_trait_tax_avoidance
 				set_ig_trait = ig_trait:ig_trait_engines_of_progress
 				set_ig_trait = ig_trait:ig_trait_job_creators
+				# kmpmp: end
 			}
-			# kmpmp Germany
+			# kmpmp: Germany
 			else_if = {
 				limit = {
 					OR = {

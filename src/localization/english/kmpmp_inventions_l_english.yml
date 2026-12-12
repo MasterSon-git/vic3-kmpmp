@@ -1,6 +1,7 @@
 ﻿l_english:
 
  # Military
+ # kmpmp: begin Technology names and descriptions.
  KMPMP_BATTLE_SIZE_LESSONS_FROM_THE_GREAT_WAR: "Limited by [concept_technology] $kmpmp_lessons_from_the_great_war$"
  kmpmp_lessons_from_the_great_war: "Lessons from the Great War"
  kmpmp_lessons_from_the_great_war_desc: "The horrors and strategies of the Great War continue to shape our military doctrine."
@@ -89,6 +90,7 @@
 
  kmpmp_modern_farming: "Modern Farming"
  kmpmp_modern_farming_desc: "Farming merges technology, chemistry, and knowledge to boost yields."
+ # kmpmp: end
 
 
 

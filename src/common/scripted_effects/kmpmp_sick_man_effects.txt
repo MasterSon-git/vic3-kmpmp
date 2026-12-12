@@ -1,4 +1,5 @@
-﻿kmpmp_give_claims_for_sick_man_leader_of_islam = {
+﻿# kmpmp
+kmpmp_give_claims_for_sick_man_leader_of_islam = {
     every_state = {
         limit = {
             NOT = { owner = ROOT }
@@ -27,6 +28,7 @@
     }
 }
 
+# kmpmp
 kmpmp_give_claims_for_sick_man_westernization = {
     every_state = {
         limit = {

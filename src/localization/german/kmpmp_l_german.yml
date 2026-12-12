@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  kmpmp_japan_buff_start:0 "Der Weg zum Westen"
  kmpmp_japan_buff_start_decaying:0 "Geist von Shiroyama"
  kmpmp_japan_buff_meiji_complete:0 "Reich der aufgehenden Sonne"
@@ -15,10 +16,6 @@
  kmpmp_ev_japan_buff.2.a:0 "Auf nach Siam und Java!"
  kmpmp_ev_japan_buff.2.b:0 "Lasst uns Borneo und Dai Nam nehmen..."
 
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision:0 "Bitte gib mir die Japan buffs!!!"
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision_desc:0 "Some stupid dev didn't implement the event trigger like he should..."
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision_tooltip:0 "Löst das Ereignis zum hinzufügen der Japan buffs für das abschliessen der Meiji Restauration aus."
-
  kmpmp_buff_small_nation:0 "Kleine Nation buff"
  kmpmp_buff_small_nation_desc:0 "In kleinen Nationen ist man sehr flexibel."
  kmpmp_buff_medium_nation:0 "Mittlere Nation buff"
@@ -26,10 +23,12 @@
  kmpmp_debuff_massive_empire:0 "Riesiges Reich"
  kmpmp_debuff_massive_empire_desc:0 "Ein riesiges Reich indem es schwierig ist den Überblick zu behalten."
  kmpmp_debuff_global_empire:0 "Globales Reich"
+ # kmpmp: end
  kmpmp_debuff_global_empire_desc:0 "Ein globales Reich welches sehr schwer zu verwalten ist.
- kmpmp_debuff_global_empire_decaying:0 "Globales Reich"
+ kmpmp_debuff_global_empire_decaying:0 "Globales Reich" # kmpmp
  kmpmp_debuff_global_empire_decaying_desc:0 "Ein globales Reich welches sehr schwer zu verwalten ist.
 
+ # kmpmp: begin
  kmpmp_mo_utility_gear:0 "Gebrauchsausrüstung"
  kmpmp_mo_utility_gear_desc:0 "Gebrauchsausrüstung" 
  kmpmp_mog_doctrines:0 "Doktrinen"
@@ -124,13 +123,15 @@
 
  kmpmp_manifest_mexico:0 "Manifest Mexico"
  kmpmp_je_manifest_mexico:0 "Manifest Mexico"
+ # kmpmp: end
  kmpmp_je_manifest_mexico_reason:0 "Halte $STATE_CALIFORNIA$ um den "$kmpmp_manifest_mexico$-Buff" zu erhalten."
  kmpmp_je_manifest_mexico_tooltip:0 "Aktiviert den "$kmpmp_manifest_mexico$-Buff""
- kmpmp_je_manifest_mexico_fail:0 "Manifest Mexico wiederherstellen"
+ kmpmp_je_manifest_mexico_fail:0 "Manifest Mexico wiederherstellen" # kmpmp
  kmpmp_je_manifest_mexico_fail_reason:0 "Halte $STATE_CALIFORNIA$ um den "$kmpmp_manifest_mexico$-Buff" zu erhalten."
  kmpmp_je_manifest_mexico_fail_tooltip:0 "Aktiviert den "$kmpmp_manifest_mexico$-Buff""
 
  # Nachfolger von Großkolumbien
+ # kmpmp: begin
  kmpmp_je_successor_of_gran_colombia: "Nachfolger von Großkolumbien"
  kmpmp_je_successor_of_gran_colombia_reason: "Mexiko strebt danach, sich als Nachfolger von Großkolumbien zu etablieren, indem es Mittelamerika unter seine Herrschaft vereint."
 
@@ -163,4 +164,5 @@
  kmpmp_character_abdication_legitimacy:0 "Abgedankt"
  kmpmp_character_resign_from_office_legitimacy:0 "Amtsrücktritt"
  kmpmp_no_loyalists_from_capitulate_to_revolution:0 "Keine Loyalisten für 50 Jahre"
+ # kmpmp: end
 

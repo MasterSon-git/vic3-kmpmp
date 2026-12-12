@@ -1,4 +1,5 @@
-﻿country_kmpmp_power_bloc_mandate_progress_add = {
+﻿# kmpmp
+country_kmpmp_power_bloc_mandate_progress_add = {
 	decimals = 0
 	color = good
 	percent = no
@@ -8,6 +9,7 @@
 	}
 }
 
+# kmpmp
 country_kmpmp_power_bloc_mandate_progress_mult = {
 	decimals = 2
 	color = good
@@ -18,6 +20,7 @@ country_kmpmp_power_bloc_mandate_progress_mult = {
 	}
 }
 
+# kmpmp
 country_kmpmp_war_support_from_power_bloc_principles_add = {
 	decimals = 2
 	color = good
@@ -28,6 +31,7 @@ country_kmpmp_war_support_from_power_bloc_principles_add = {
 	}
 }
 
+# kmpmp
 country_kmpmp_war_support_from_tec_add = {
 	decimals = 2
 	color = good
@@ -38,6 +42,7 @@ country_kmpmp_war_support_from_tec_add = {
 	}
 }
 
+# kmpmp
 country_kmpmp_land_battle_size_mult = {
 	decimals = 2
 	color = neutral
@@ -48,6 +53,7 @@ country_kmpmp_land_battle_size_mult = {
 	}
 }
 
+# kmpmp
 state_zoroastrian_standard_of_living_add = {
 	decimals = 1
 	color = good

@@ -1,7 +1,7 @@
 ﻿INJECT:pm_default_building_mosque_of_djenne = {
 	state_modifiers = {
 		workforce_scaled = {
-            state_education_access_add = -0.12
+            state_education_access_add = -0.12 # kmpmp: total = 0.08
 		}
 	}
 }
@@ -9,13 +9,13 @@
 INJECT:pm_power_bloc_statue_sovereign_empire = {
 	country_modifiers = {
 		workforce_scaled = {
-			country_prestige_add = 2
+			country_prestige_add = 2 # kmpmp: total = 5
 		}
 	}
 	
 	state_modifiers = {
 		workforce_scaled = {
-			state_decree_cost_mult = 0.05
+			state_decree_cost_mult = 0.05 # kmpmp: total = -0.2
 		}
 	}
 }
@@ -23,14 +23,13 @@ INJECT:pm_power_bloc_statue_sovereign_empire = {
 INJECT:pm_power_bloc_statue_ideological_union = {
 	country_modifiers = {
 		workforce_scaled = {
-			country_influence_add = 2
+			country_influence_add = 2 # kmpmp: total = 7
 		}
 	}
 
 	state_modifiers = {
 		workforce_scaled = {
-			state_pop_pol_str_mult = -0.25
-			# kmpmp
+			state_pop_pol_str_mult = -0.25 # kmpmp: total = 0
 			state_tax_capacity_mult = 0.15
 			state_tax_collection_mult = 0.05
 			building_government_administration_throughput_add = 0.1
@@ -41,15 +40,13 @@ INJECT:pm_power_bloc_statue_ideological_union = {
 INJECT:pm_power_bloc_statue_military_treaty = {
 	state_modifiers = {
 		workforce_scaled = {
-			# kmpmp
 			state_birth_rate_mult = 0.01
 		}
 	}
 
 	country_modifiers = {
 		workforce_scaled = {
-			country_prestige_add = -3
-			# kmpmp
+			country_prestige_add = -3 # kmpmp: total = 0
 			country_diplomatic_play_maneuvers_add = 3
 		}
 	}
@@ -58,8 +55,7 @@ INJECT:pm_power_bloc_statue_military_treaty = {
 INJECT:pm_power_bloc_statue_trade_league = {
 	state_modifiers = {
 		workforce_scaled = {
-			state_infrastructure_from_population_mult = -0.1
-			# kmpmp
+			state_infrastructure_from_population_mult = -0.1 # kmpmp: total = 0
 			state_infrastructure_mult = 0.1
 		}
 	}
@@ -68,9 +64,35 @@ INJECT:pm_power_bloc_statue_trade_league = {
 INJECT:pm_power_bloc_statue_religious = {
 	state_modifiers = {
 		workforce_scaled = {
-			state_conversion_mult = 0.75
-			# kmpmp
+			state_conversion_mult = 0.75 # kmpmp: total = 1
 			state_education_access_add = 0.01
+		}
+	}
+}
+
+# kmpmp: Use Vanilla pm_power_bloc_statue_trade_league for staffing and pm_power_bloc_prestige_only for prestige scaling (#668).
+pm_kmpmp_power_bloc_statue_cultural = {
+	texture = "gfx/interface/icons/production_method_icons/wonders.dds"
+
+	unlocking_identity = identity_cultural
+	is_hidden_when_unavailable = yes
+
+	state_modifiers = {
+		workforce_scaled = {
+			state_migration_pull_mult = 0.10
+			state_assimilation_mult = 0.15
+		}
+	}
+
+	country_modifiers = {
+		level_scaled = {
+			country_prestige_add = 3
+		}
+	}
+
+	building_modifiers = {
+		level_scaled = {
+			building_employment_clerks_add = 500
 		}
 	}
 }

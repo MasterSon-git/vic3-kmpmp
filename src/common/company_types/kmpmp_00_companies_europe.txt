@@ -2,8 +2,8 @@
 INJECT:company_ccci = {
 	prosperity_modifier = {
 		building_furniture_manufactory_throughput_add = -0.05
-		building_group_bg_rubber_mortality_mult = -0.1
-		building_textile_mill_throughput_add = 0.1 #kmpmp
+		building_group_bg_rubber_mortality_mult = -0.1 # kmpmp: total = 0.1
+		building_textile_mill_throughput_add = 0.1
 	}
 }
 
@@ -14,20 +14,19 @@ INJECT:company_franco_belge = {
 	}
 
 	prosperity_modifier = {
-		state_infrastructure_mult = 0.05
-		building_iron_mine_throughput_add = 0.1 # kmpmp
+		state_infrastructure_mult = 0.05 # kmpmp: total = 0.1
+		building_iron_mine_throughput_add = 0.1
 	}
 }
 
 # Koninklijke Nederlandse Petroleum Maatschappij
 INJECT:company_nederlandse_petroleum = {
 	building_types = {
-		building_rubber_plantation # kmpmp
+		building_rubber_plantation
 	}
 
 	prosperity_modifier = {
-		state_colony_growth_speed_mult = 0.1
-		# kmpmp
+		state_colony_growth_speed_mult = 0.1 # kmpmp: total = 0.2
 		building_oil_rig_throughput_add = 0.1
 		building_railway_throughput_add = 0.1
 		building_sulfur_mine_throughput_add = 0.1
@@ -37,7 +36,7 @@ INJECT:company_nederlandse_petroleum = {
 # Koninklijke Philips N.V.
 INJECT:company_philips = {
 	prosperity_modifier = {
-		building_power_plant_throughput_add = 0.05 #kmpmp
+		building_power_plant_throughput_add = 0.05
 	}
 }
 
@@ -79,7 +78,7 @@ REPLACE:company_basileiades = {
 	attainable = {
 		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
 			any_scope_state = {
-				state_region = s:STATE_PELOPONNESE #s:STATE_ATTICA
+				state_region = s:STATE_PELOPONNESE # kmpmp: vanilla = s:STATE_ATTICA
 			}
 		}
 	}
@@ -87,7 +86,7 @@ REPLACE:company_basileiades = {
 	possible = {
 		has_technology_researched = railways
 		any_scope_state = {
-			state_region = s:STATE_PELOPONNESE #s:STATE_ATTICA
+			state_region = s:STATE_PELOPONNESE # kmpmp: vanilla = s:STATE_ATTICA
 			is_incorporated = yes
 			any_scope_building = {
 				OR = {
@@ -135,42 +134,41 @@ REPLACE:company_basileiades = {
 # Achilleas Kouppas Machine Manufacturing A.E.
 INJECT:company_kouppas = {
 	prosperity_modifier = {
-		building_steel_mill_throughput_add = 0.05
+		building_steel_mill_throughput_add = 0.05 # kmpmp: total = 0.1
 	}
 }
 
 # Aktiebolaget L. M. Ericsson & Co
 INJECT:company_ericsson = {
 	prosperity_modifier = {
-		country_weekly_innovation_mult = 0.05
-		state_education_access_wealth_add = 0.005
+		country_weekly_innovation_mult = 0.05 # kmpmp: total = 0.15
+		state_education_access_wealth_add = 0.005 # kmpmp: total = 0.01
 	}
 }
 
 # LKAB
 INJECT:company_lkab = {
 	building_types = {
-		building_coal_mine # kmpmp
+		building_coal_mine
 	}
 }
 
 # Aker Mek
 INJECT:company_aker_mek = {
 	extension_building_types = {
-		building_explosives_factory #kmpmp
+		building_explosives_factory
 	}
 
 	prosperity_modifier = {
-		building_fishing_wharf_throughput_add = 0.1
-		building_iron_mine_throughput_add = 0.1 #kmpmp
+		building_fishing_wharf_throughput_add = 0.1 # kmpmp: total = 0.15
+		building_iron_mine_throughput_add = 0.1
 	}
 }
 
 # Nokia AB
 INJECT:company_nokia = {
 	prosperity_modifier = {
-		building_synthetics_plant_throughput_add = -0.05
-		# kmpmp
+		building_synthetics_plant_throughput_add = -0.05 # kmpmp: total = 0
 		building_furniture_manufactory_throughput_add = 0.05
 		building_university_throughput_add = 0.05
 	}
@@ -207,10 +205,11 @@ REPLACE:company_ursus = {
 	}
 
 	possible = {
-		has_technology_researched = pumpjacks #combustion_engine
+		has_technology_researched = pumpjacks # kmpmp: vanilla = combustion_engine
 		any_scope_state = {
 			state_region = s:STATE_GREATER_POLAND
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_motor_industry
 				level >= 5
@@ -221,8 +220,7 @@ REPLACE:company_ursus = {
 	prosperity_modifier = {
 		building_wheat_farm_throughput_add = 0.2
 		building_rye_farm_throughput_add = 0.2
-		# kmpmp
-		building_food_industry_throughput_add = 0.1
+		building_food_industry_throughput_add = 0.1 # kmpmp
 	}
 
 	ai_will_do = {
@@ -356,6 +354,7 @@ REPLACE:company_mozambique_company = {
 	building_types = {
 		building_cotton_plantation
 		building_tea_plantation
+		# kmpmp: Exclude millet farm from the company’s core industries.
 		# building_millet_farm
 		building_coffee_plantation # kmpmp
 		building_tobacco_plantation # kmpmp
@@ -382,7 +381,7 @@ REPLACE:company_mozambique_company = {
 	}
 
 	possible = {
-		has_technology_researched = corporate_charters #mutual_funds
+		has_technology_researched = corporate_charters # kmpmp: vanilla = mutual_funds
 		any_scope_state = {
 			OR = {
 				state_region = s:STATE_MOCAMBIQUE
@@ -457,16 +456,18 @@ REPLACE:company_altos_hornos_de_vizcaya = {
 
 	building_types = {
 		building_steel_mill
+		# kmpmp: Exclude iron mine from the company’s core industries.
 		# building_iron_mine
-		building_tooling_workshop
+		building_tooling_workshop # kmpmp
 	}
 
 	extension_building_types = {
 		building_coal_mine
-		#kmpmp
+		# kmpmp: begin
 		building_iron_mine
 		building_motor_industry
 		building_arms_industry
+		# kmpmp: end
 	}
 
 	possible_prestige_goods = {
@@ -494,10 +495,11 @@ REPLACE:company_altos_hornos_de_vizcaya = {
 
 	possible = {
 		has_technology_researched = steelworking
-		has_technology_researched = mechanical_tools
+		has_technology_researched = mechanical_tools # kmpmp
 		any_scope_state = {
 			state_region = s:STATE_BASQUE_COUNTRY
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_steel_mill
 				level >= 5
@@ -512,7 +514,7 @@ REPLACE:company_altos_hornos_de_vizcaya = {
 
 	ai_will_do = {
 		has_technology_researched = steelworking
-		has_technology_researched = mechanical_tools
+		has_technology_researched = mechanical_tools # kmpmp
 		any_scope_state = {
 			state_region = s:STATE_BASQUE_COUNTRY
 			is_incorporated = yes
@@ -580,6 +582,7 @@ REPLACE:company_espana_industrial = {
 		any_scope_state = {
 			state_region = s:STATE_CATALONIA
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_textile_mill
 				level >= 5
@@ -589,10 +592,9 @@ REPLACE:company_espana_industrial = {
 
 	prosperity_modifier = {
 		country_weekly_innovation_mult = 0.15
-		# kmpmp
-		building_silk_plantation_throughput_add = 0.15
-		building_dye_plantation_throughput_add = 0.10 #0.05
-		building_synthetics_plant_throughput_add = 0.10 #0.05
+		building_silk_plantation_throughput_add = 0.15 # kmpmp
+		building_dye_plantation_throughput_add = 0.10 # kmpmp: KMPMP used 0.05 before #545.
+		building_synthetics_plant_throughput_add = 0.10 # kmpmp: KMPMP used 0.05 before #545.
 	}
 
 	ai_will_do = {
@@ -624,8 +626,8 @@ INJECT:company_trubia = {
 	}
 
 	prosperity_modifier = {
-		unit_defense_mult = 0.05 # kmpmp
-		country_military_goods_cost_mult = -0.05
+		unit_defense_mult = 0.05
+		country_military_goods_cost_mult = -0.05 # kmpmp: total = -0.1
 	}
 }
 
@@ -633,6 +635,7 @@ INJECT:company_trubia = {
 REPLACE:company_zastava = {
 	icon = "gfx/interface/icons/company_icons/historical_company_icons/zastava.dds"
 	background = "gfx/interface/icons/company_icons/company_backgrounds/comp_illu_manufacturing_heavy.dds"
+	category = bureaucrat_owned
 
 	flavored_company = yes
 
@@ -645,7 +648,7 @@ REPLACE:company_zastava = {
 
 	extension_building_types = {
 		building_artillery_foundry
-		building_explosives_factory #kmpmp
+		building_explosives_factory # kmpmp
 	}
 
 	possible_prestige_goods = {
@@ -667,6 +670,7 @@ REPLACE:company_zastava = {
 		hidden_trigger = { # Hide attainable if it's always fulfilled by possible
 			any_scope_state = {
 				# state_region = s:STATE_WESTERN_SERBIA
+				# kmpmp
 				state_region = {
 					is_homeland = cu:serb
 				}
@@ -675,7 +679,7 @@ REPLACE:company_zastava = {
 	}
 
 	possible = {
-		has_technology_researched = rifling #gunsmithing
+		has_technology_researched = rifling # kmpmp: vanilla = gunsmithing
 		# any_scope_state = {
 		# 	state_region = s:STATE_WESTERN_SERBIA
 		# 	is_incorporated = yes
@@ -698,6 +702,7 @@ REPLACE:company_zastava = {
 				count >= 4
 			}
 		}
+		# kmpmp
 		trigger_else = {
 			any_scope_state = {
 				is_incorporated = yes
@@ -710,16 +715,15 @@ REPLACE:company_zastava = {
 	}
 
 	prosperity_modifier = {
-		unit_defense_mult = 0.1 #0.05
-		unit_recovery_rate_add = 0.1 #0.05
-		# kmpmp
-		building_iron_mine_throughput_add = 0.10 #0.05
-		building_coal_mine_throughput_add = 0.1
-		country_military_goods_cost_mult = -0.05
+		unit_defense_mult = 0.1 # kmpmp: vanilla = 0.05
+		unit_recovery_rate_add = 0.1 # kmpmp: vanilla = 0.05
+		building_iron_mine_throughput_add = 0.10 # kmpmp: KMPMP used 0.05 before #545.
+		building_coal_mine_throughput_add = 0.1 # kmpmp
+		country_military_goods_cost_mult = -0.05 # kmpmp
 	}
 
 	ai_will_do = {
-		has_technology_researched = rifling #gunsmithing
+		has_technology_researched = rifling # kmpmp: vanilla = gunsmithing
 		# any_scope_state = {
 		# 	state_region = s:STATE_WESTERN_SERBIA
 		# 	is_incorporated = yes
@@ -738,6 +742,7 @@ REPLACE:company_zastava = {
 				count >= 4
 			}
 		}
+		# kmpmp
 		trigger_else = {
 			any_scope_state = {
 				is_incorporated = yes
@@ -772,7 +777,6 @@ INJECT:company_chr_hansens = {
 	}
 
 	prosperity_modifier = {
-		# kmpmp
 		building_group_bg_agriculture_throughput_add = 0.15
 	}
 }
@@ -780,7 +784,6 @@ INJECT:company_chr_hansens = {
 # A.P. Møller (later Mærsk)
 INJECT:company_ap_moller = {
 	prosperity_modifier = {
-		# kmpmp
 		ship_hull_damage_mult = 0.025
 		ship_armor_mult = 0.025
 	}
@@ -806,10 +809,12 @@ REPLACE:company_cfr = {
 		building_synthetics_plant # kmpmp
 	}
 
+	# kmpmp
 	possible_prestige_goods = {
 		prestige_good_generic_kmpmp_premium_silk
 	}
 
+	# kmpmp
 	prestige_goods_trigger = {
 		custom_tooltip = {
 			text = je_prestige_good_generic_kmpmp_premium_silk_complete_tt
@@ -818,6 +823,7 @@ REPLACE:company_cfr = {
 	}
 
 	potential = {
+		# kmpmp: Use the company’s regional requirements for eligibility.
 		# country_has_primary_culture = cu:romanian
 	}
 
@@ -832,12 +838,12 @@ REPLACE:company_cfr = {
 				is_building_type = building_railway
 				level >= 5
 			}
-			count >= 4 #2
+			count >= 4 # kmpmp: vanilla = 2
 		}
 	}
 
 	prosperity_modifier = {
-		state_infrastructure_mult = 0.1 #0.05
+		state_infrastructure_mult = 0.1 # kmpmp: vanilla = 0.05
 		state_trade_capacity_mult = 0.15
 	}
 
@@ -885,10 +891,12 @@ REPLACE:company_romanian_star = {
 		building_power_plant
 	}
 
+	# kmpmp
 	possible_prestige_goods = {
 		prestige_good_generic_kmpmp_premium_oil
 	}
 
+	# kmpmp
 	prestige_goods_trigger = {
 		custom_tooltip = {
 			text = je_prestige_good_generic_kmpmp_premium_oil_complete_tt
@@ -913,6 +921,7 @@ REPLACE:company_romanian_star = {
 		any_scope_state = {
 			state_region = s:STATE_WALLACHIA
 			is_incorporated = yes
+			# kmpmp
 			any_scope_building = {
 				is_building_type = building_oil_rig
 				level >= 5
@@ -953,16 +962,17 @@ REPLACE:company_romanian_star = {
 	}
 
 	ai_construction_targets = {
+		# kmpmp
 		building_oil_rig = { #building_railway = {
 			level = 5
 			state_trigger = {
 				state_region = s:STATE_WALLACHIA
 			}
 		}
-		# kmpmp
 		building_railway = {
 			level = 5
 			state_trigger = {
+				# kmpmp
 				state_region = {
 					is_homeland = cu:romanian
 				}

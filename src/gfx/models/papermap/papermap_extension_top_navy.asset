@@ -14,6 +14,6 @@ pdxmesh = {
 }
 
 entity = {
-	name = "papermap_extension_top_navy_entity"
-	pdxmesh = "papermap_extension_top_navy_mesh"
+	name = "papermap_extension_top_navy_entity" # kmpmp: Give the Navy map extension its own entity name.
+	pdxmesh = "papermap_extension_top_navy_mesh" # kmpmp: Use the Navy extension mesh.
 }

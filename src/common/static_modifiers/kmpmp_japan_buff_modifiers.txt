@@ -1,4 +1,5 @@
-﻿kmpmp_japan_buff_start = {
+﻿# kmpmp
+kmpmp_japan_buff_start = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_law_enactment_success_add = 0.15
     country_law_enactment_speed_mult = 0.15
@@ -7,11 +8,13 @@
     country_kmpmp_power_bloc_mandate_progress_add = 2
 }
 
+# kmpmp
 kmpmp_japan_buff_start_decaying = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_prestige_mult = 0.5
 }
 
+# kmpmp
 kmpmp_japan_buff_meiji_complete = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_positive.dds
     country_tech_spread_mult = 0.15
@@ -20,8 +23,11 @@ kmpmp_japan_buff_meiji_complete = {
     unit_offense_mult = 0.2
     unit_defense_mult = 0.2
     unit_occupation_mult = 0.3
+    # Give Japan's Power Bloc the same mandate bonus as the start buff (#672).
+    country_kmpmp_power_bloc_mandate_progress_add = 2
 }
 
+# kmpmp
 kmpmp_grow_some_balls = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_flag_negative.dds
 

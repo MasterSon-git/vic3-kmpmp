@@ -1,4 +1,5 @@
 ﻿l_english:
+ # kmpmp: begin
  kmpmp_japan_buff_start:0 "The path of Westernization"
  kmpmp_japan_buff_start_decaying:0 "Spirit of Shiroyama"
  kmpmp_japan_buff_meiji_complete:0 "Empire of the rising Sun"
@@ -14,10 +15,6 @@
  kmpmp_ev_japan_buff.2.f:0 "Due to historical researches we've found out that we had some forgotten claims..."
  kmpmp_ev_japan_buff.2.a:0 "Go for Siam and Java!"
  kmpmp_ev_japan_buff.2.b:0 "Let's take Borneo and Dai Nam..."
-
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision:0 "Please give me the Japan buffs!!!"
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision_desc:0 "Some stupid dev didn't implement the event trigger like he should..."
- kmpmp_fix_japan_buff_meiji_complete_not_triggered_decision_tooltip:0 "Triggers the event to add the Japan buffs for completing Meiji Restauration."
 
  kmpmp_buff_small_nation:0 "Small Nation buff"
  kmpmp_buff_small_nation_desc:0 "In small nations you are very flexible."
@@ -127,13 +124,15 @@
 
  kmpmp_manifest_mexico:0 "Manifest Mexico"
  kmpmp_je_manifest_mexico:0 "$kmpmp_manifest_mexico$"
+ # kmpmp: end
  kmpmp_je_manifest_mexico_reason:0 "Hold $STATE_CALIFORNIA$ to have the "$kmpmp_manifest_mexico$-buff" applied."
  kmpmp_je_manifest_mexico_tooltip:0 "While active "$kmpmp_manifest_mexico$-buff" is applied"
- kmpmp_je_manifest_mexico_fail:0 "Restore $kmpmp_manifest_mexico$"
+ kmpmp_je_manifest_mexico_fail:0 "Restore $kmpmp_manifest_mexico$" # kmpmp
  kmpmp_je_manifest_mexico_fail_reason:0 "Hold $STATE_CALIFORNIA$ to have the "$kmpmp_manifest_mexico$-buff" applied."
  kmpmp_je_manifest_mexico_fail_tooltip:0 "While active "$kmpmp_manifest_mexico$-buff" is applied"
 
  # Successor of Gran Colombia
+ # kmpmp: begin
  kmpmp_je_successor_of_gran_colombia: "Successor of Gran Colombia"
  kmpmp_je_successor_of_gran_colombia_reason: "Mexico is looking to re-establish itself as the successor of Gran Colombia by uniting Central America under its rule."
 
@@ -166,3 +165,4 @@
  kmpmp_character_abdication_legitimacy:0 "Abdication"
  kmpmp_character_resign_from_office_legitimacy:0 "Resign from office"
  kmpmp_no_loyalists_from_capitulate_to_revolution:0 "No loyalists for 50 years"
+ # kmpmp: end

@@ -5,24 +5,28 @@
 GLOBAL = {
 	# State traits
 	every_state = { # We have to do this because "has_state_trait" only works on state scopes, not state regions.
+		# kmpmp: Skip this Victoria Tweaks Mod state-trait adjustment.
 		# if = {
 		# 	limit = {
 		# 		state_region = s:STATE_KHUZESTAN
 		# 	}
 		# 	state_region = { remove_state_trait = state_trait_zagros_mountains }
 		# }
+		# kmpmp: Skip this Victoria Tweaks Mod state-trait adjustment.
 		# if = {
 		# 	limit = {
 		# 		state_region = s:STATE_EQUATORIA # South Sudan
 		# 	}
 		# 	state_region = { add_state_trait = state_trait_nile_river }
 		# }
+		# kmpmp: Skip this Victoria Tweaks Mod state-trait adjustment.
 		# if = { # to stop MAPI stacking
 		# 	limit = {
 		# 		state_region = s:STATE_DIYARBAKIR
 		# 	}
 		# 	state_region = { remove_state_trait = state_trait_tigris_river }
 		# }
+		# kmpmp: Skip this Victoria Tweaks Mod state-trait adjustment.
 		# if = {
 		# 	limit = {
 		# 		OR = {
@@ -32,6 +36,7 @@ GLOBAL = {
 		# 	}
 		# 	state_region = { remove_state_trait = state_trait_euphrates_river }
 		# }
+		# The disabled Armenia/Dagestan condition was recorded in the VTM import (#57).
 		# if = {
 		# 	limit = {
 		# 		OR = {
@@ -42,6 +47,7 @@ GLOBAL = {
 		# 	state_region = { add_state_trait = state_trait_caucasus_mountains }
 		# }
 		# ## Put these last
+		# kmpmp: Skip this Victoria Tweaks Mod state-trait adjustment.
 		# if = {
 		# 	limit = {
 		# 		is_cold_water_port = yes
@@ -67,10 +73,12 @@ GLOBAL = {
 
 	# ## These are mainly small scripting issues and oversights
 	# # Homelands
+	# kmpmp: Skip the Victoria Tweaks Mod homeland adjustment.
 	# s:STATE_TRANSDANUBIA = {
 	# 	remove_homeland = cu:south_german
 	# }
 	# # Incorporation
+	# The disabled Tomsk adjustment was recorded in the VTM import (#57).
 	# s:STATE_TOMSK.region_state:CHI = {
 	# 	set_state_type = unincorporated
 	# }

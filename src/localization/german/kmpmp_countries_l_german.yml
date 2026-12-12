@@ -1,6 +1,7 @@
 ﻿l_german:
- dyn_c_three-crowns:0 "Drei Kronen"
+ dyn_c_three-crowns:0 "Drei Kronen" # kmpmp
  dyn_c_three-crowns_adj:0 "$dyn_c_three-crowns$
+ # kmpmp: begin
  dyn_c_three-crowns_NOM:0 "der $dyn_c_three-crowns$"
  dyn_c_three-crowns_GEN:0 "der $dyn_c_three-crowns$"
  dyn_c_three-crowns_DAT:0 "den $dyn_c_three-crowns$"
@@ -17,10 +18,14 @@
  P01_VON:0 "von Parther"
  P01_IN:0 "in Parther"
  P01_NACH:0 "nach Parther"
+ # kmpmp: end
 
+ # kmpmp: begin
  dyn_c_parthian_empire_name:0 "Partherreich"
  dyn_c_parthian_empire_adj:0 "Partherreich"
+ # kmpmp: end
 
+ # kmpmp: begin
  LTN: "Lateinisches Kaiserreich"
  LTN_ADJ: "Lateinisches Kaiserreich"
  LTN_NOM: "Lateinische Kaiserreich"
@@ -30,6 +35,9 @@
  LTN_VON: "vom Lateinischen Kaiserreich"
  LTN_IN: "im Lateinischen Kaiserreich"
  LTN_NACH: "nach Lateinisches Kaiserreich"
+ # kmpmp: end
 
+ # kmpmp: begin
  dyn_c_gran_colombia: "Großkolumbien"
  dyn_c_gran_colombia_adj: "Groß Kolumbianisch"
+ # kmpmp: end

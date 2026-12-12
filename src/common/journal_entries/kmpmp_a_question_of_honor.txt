@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:kmpmp_je_a_question_of_honor = {
+﻿# kmpmp: Add the Japanese Question of Honor entry (#163).
+REPLACE_OR_CREATE:kmpmp_je_a_question_of_honor = {
     activation_description = { always = yes }
 
     icon = "gfx/interface/icons/event_icons/event_map.dds"

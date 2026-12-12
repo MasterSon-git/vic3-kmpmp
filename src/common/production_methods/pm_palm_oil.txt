@@ -1,4 +1,5 @@
-﻿REPLACE_OR_CREATE:pm_palm_oil = {
+﻿# Grain and oil use the values from the original Palm Oil on Millet Farm import (5e47494).
+REPLACE_OR_CREATE:pm_palm_oil = {
 	texture = "gfx/interface/icons/production_method_icons/millet_palm_oil.dds"
 	
 	building_modifiers = {

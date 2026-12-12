@@ -1,4 +1,5 @@
 ﻿l_german:
+ # kmpmp: begin
  kmpmp_formation.1.t: "Vereinigung der Parther"
  kmpmp_formation.1.d: "Das unter Parther vereinte iranische Volk entsteht"
  kmpmp_formation.1.f: "Wie werden wir die Zukunft gestalten?"
@@ -9,3 +10,4 @@
  kmpmp_formation.2.d: "Das $LTN_NOM$ entsteht"
  kmpmp_formation.2.f: "Nun sind wir zurück im Hochmittelalter"
  kmpmp_formation.2.a: "Für eine glorreiche Zukunft!"
+ # kmpmp: end
