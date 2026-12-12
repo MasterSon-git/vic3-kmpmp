@@ -582,7 +582,7 @@
 	# 	binding_period = { years = 15 } # 14 years from game start
 
 	# 	articles_to_create = {
-	# 		{ # Prussian Military Mission in Turkey
+	# 		{ # Prussian Military Mission in the Ottoman Empire
 	# 			article = military_assistance
 	# 			source_country = c:PRU
 	# 			target_country = c:TUR

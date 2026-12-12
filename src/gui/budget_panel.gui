@@ -1,10 +1,16 @@
-# Vanilla 1.15.3 gui/budget_panel.gui
-# kmpmp: Load the affected types before the Vanilla definitions for #682.
-
+# COPY-PASTED FOR NOW
 @panel_width_minus_10 = 530			# used to be 450
 @panel_width = 540  				# used to be 460
+@panel_width_half = 270				# used to be 230
+@panel_width_plus_10 = 550  		# used to be 470
+@panel_width_plus_14 = 554			# used to be 474
+@panel_width_plus_14_half = 277		# used to be 237
+@panel_width_plus_20 = 560			# used to be 480
+@panel_width_plus_30 = 570			# used to be 490
+@panel_width_plus_70 = 610			# used to be 530
 
-types budget {
+types budget
+{
 	type budget_panel = default_block_window {
 		name = "budget_panel"
 
@@ -138,7 +144,7 @@ types budget {
 					name = "tutorial_highlight_assets"
 				}
 
-
+				
 				blockoverride "fourth_button"
 				{
 					text = "BUDGET_TAB_MONEY_TRANSFER"
@@ -502,10 +508,8 @@ types budget {
 												using = default_button_action
 												size = { 210 35 }
 												text = "PAUSE_ALL_CONSTRUCTION_BUTTON"
-												# onclick = "[Execute(PauseAllConstruction)]"
-												using = kmpmp_construction_request_pause_all # kmpmp
-												# enabled = "[IsValid(PauseAllConstruction)]"
-												enabled = "[And(KmpmpConstructionCanRequest, IsValid(PauseAllConstruction))]" # kmpmp
+												onclick = "[Execute(PauseAllConstruction)]"
+												enabled = "[IsValid(PauseAllConstruction)]"
 												tooltip = "[PauseAllConstructionTooltip]"
 												visible = "[IsValid(PauseAllConstruction)]"
 												using = tooltip_above
@@ -516,10 +520,8 @@ types budget {
 												using = default_button_action
 												size = { 210 35 }
 												text = "RESUME_ALL_CONSTRUCTION_BUTTON"
-												# onclick = "[Execute(ResumeAllConstruction)]"
-												using = kmpmp_construction_request_resume_all # kmpmp
-												# enabled = "[IsValid(ResumeAllConstruction)]"
-												enabled = "[And(KmpmpConstructionCanRequest, IsValid(ResumeAllConstruction))]" # kmpmp
+												onclick = "[Execute(ResumeAllConstruction)]"
+												enabled = "[IsValid(ResumeAllConstruction)]"
 												tooltip = "[ResumeAllConstructionTooltip]"
 												visible = "[IsValid(ResumeAllConstruction)]"
 												using = tooltip_above
@@ -1604,10 +1606,10 @@ types budget {
 				}
 			}
 
-
+			
 			### MONEY TRANSFER
 			flowcontainer = {
-				visible = "[InformationPanel.IsTabSelected('money_transfer')]"
+				visible = "[InformationPanel.IsTabSelected('money_transfer')]"			
 				using = default_content_fade
 				direction = vertical
 				using = default_list_position
@@ -1622,8 +1624,8 @@ types budget {
 					spacing = 30
 					direction = horizontal
 					using = default_list_position
-
-
+					
+					
 					# Ten million
 					flowcontainer = {
 						spacing = 30
@@ -1732,7 +1734,7 @@ types budget {
 							fontsize = 60
 							parentanchor = center
 						}
-
+						
 					}
 					# One hundred k
 					flowcontainer = {
@@ -1889,7 +1891,7 @@ types budget {
 							fontsize = 60
 							parentanchor = center
 						}
-
+						
 					}
 				}
                 divider_clean = {}
@@ -1983,4 +1985,638 @@ types budget {
 			}
 		}
 	}
+
+	type tax_exp_frame_coin = container {
+		minimumsize = { @panel_width_minus_10 50 }
+
+		flowcontainer = {
+
+			parentanchor = vcenter
+			direction = vertical
+			margin_top = 3
+			margin_bottom = 3
+
+			textbox = {
+				autoresize = yes
+				fontsize_min = 12
+				max_width = 230
+				multiline = yes
+				block "text_upper" {
+					raw_text = "Upper text"
+				}
+				parentanchor = left
+				elide = right
+				align = left|nobaseline
+			}
+
+			block "second_line" {
+				textbox = {
+					autoresize = yes
+					block "text_lower" {
+						raw_text = "Lower Text"
+					}
+					using = fontsize_small
+					margin_bottom = 6
+					parentanchor = left
+					elide = right
+					align = left|nobaseline
+				}
+			}
+		}
+
+		block "revenue_controls" {
+			set_level_bar = {
+				position = { 230 0 }
+				parentanchor = vcenter
+			}
+		}
+
+		textbox = {
+			autoresize = yes
+			block "text_money" {
+				raw_text = "@money! 0"
+			}
+			parentanchor = right|vcenter
+			margin_bottom = 6
+		}
+
+		block "divider" {
+			divider_clean = {}
+		}
+	}
+
+	type tax_exp_frame = widget {
+		size = { @panel_width_minus_10 40 }
+
+		textbox = {
+			size = { 340 30 }
+			block "text" {
+				raw_text = "INSERT TYPE TEXT"
+			}
+			parentanchor = left|vcenter
+			elide = right
+			margin_bottom = 6
+		}
+
+		textbox = {
+			autoresize = yes
+			block "text_2" {
+				raw_text = "@money! 0"
+			}
+			parentanchor = right|vcenter
+			margin_bottom = 6
+		}
+
+		block "divider" {
+			divider_clean = {}
+		}
+	}
+
+	### SET LEVEL BAR ITEM
+	type set_level_bar_item = widget {
+		block "size" {
+			size = { 35 32 }
+		}
+
+		using = tooltip_se
+
+		### BUTTON
+		button = {
+			parentanchor = center
+
+			block "button_size" {
+				size = { 35 32 }
+			}
+
+			block "click" {}
+			block "is_clickable_alpha" {}
+
+			button = {
+				block "button_texture" {}
+				block "click" {}
+
+				block "texture_size" {
+					size = { 24 24 }
+				}
+
+				parentanchor = center
+			}
+		}
+
+		### SELECTED FRAME
+		widget = {
+			block "selected_frame_size" {
+				size = { 37 35 }
+			}
+			parentanchor = center
+
+			block "is_selected_visibility" {}
+
+			state = {
+				name = _show
+				duration = 0.35
+				alpha = 1
+			}
+			state = {
+				name = _hide
+				duration = 0
+				alpha = 0
+			}
+
+			icon = {
+				using = highlighted_square_selection
+			}
+		}
+
+		### SELECTED (icon)
+		button = {
+			block "button_texture" {}
+
+			block "is_selected_visibility" {}
+
+			block "selected_texture_size" {
+				size = { 28 28 }
+			}
+
+			parentanchor = center
+		}
+	}
+
+	### SET LEVEL BAR (export tariffs)
+	type set_level_bar_export_tariffs = flowcontainer {
+		using = set_level_bar_background
+
+		### Max tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportTariffsDescMax(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/max_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportTariffsMax(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportTariffsMax(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportTariffsMax(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportTariffsMax(Goods.Self)))]"
+			}
+		}
+
+		### High tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportTariffsDescHigh(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/high_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportTariffsHigh(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportTariffsHigh(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportTariffsHigh(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportTariffsHigh(Goods.Self)))]"
+			}
+		}
+
+		### Low tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportTariffsDescLow(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/low_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportTariffsLow(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportTariffsLow(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportTariffsLow(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportTariffsLow(Goods.Self)))]"
+			}
+		}
+
+		### No tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportTariffsDescNone(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/no_tariffs_no_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportTariffsNone(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportTariffsNone(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportTariffsNone(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportTariffsNone(Goods.Self)))]"
+			}
+		}
+
+		### Low subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportSubventionsDescLow(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/low_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportSubventionsLow(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportSubventionsLow(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportSubventionsLow(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportSubventionsLow(Goods.Self)))]"
+			}
+		}
+
+		### High subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportSubventionsDescHigh(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/high_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportSubventionsHigh(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportSubventionsHigh(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportSubventionsHigh(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportSubventionsHigh(Goods.Self)))]"
+			}
+		}
+
+
+		### Max subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetExportSubventionsDescMax(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/max_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetExportSubventionsMax(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetExportSubventionsMax(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasExportSubventionsMax(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetExportSubventionsMax(Goods.Self)))]"
+			}
+		}
+	}
+
+	### SET LEVEL BAR (import tariffs)
+	type set_level_bar_import_tariffs = flowcontainer {
+		using = set_level_bar_background
+
+		### Max tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportTariffsDescMax(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/max_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportTariffsMax(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportTariffsMax(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportTariffsMax(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportTariffsMax(Goods.Self)))]"
+			}
+		}
+
+		### High tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportTariffsDescHigh(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/high_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportTariffsHigh(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportTariffsHigh(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportTariffsHigh(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportTariffsHigh(Goods.Self)))]"
+			}
+		}
+
+		### Low tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportTariffsDescLow(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/low_tariffs.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportTariffsLow(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportTariffsLow(Goods.Self) )]"
+				using = decrease_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportTariffsLow(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportTariffsLow(Goods.Self)))]"
+			}
+		}
+
+		### No tariffs
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportTariffsDescNone(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/no_tariffs_no_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportTariffsNone(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportTariffsNone(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportTariffsNone(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportTariffsNone(Goods.Self)))]"
+			}
+		}
+
+		### Low subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportSubventionsDescLow(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/low_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportSubventionsLow(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportSubventionsLow(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportSubventionsLow(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportSubventionsLow(Goods.Self)))]"
+			}
+		}
+
+		### High subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportSubventionsDescHigh(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/high_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportSubventionsHigh(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportSubventionsHigh(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportSubventionsHigh(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportSubventionsHigh(Goods.Self)))]"
+			}
+		}
+
+
+		### Max subventions
+		set_level_bar_item = {
+			tooltip = "[SelectLocalization(Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket), GetPlayer.GetImportSubventionsDescMax(Goods.Self), 'NOT_PLAYER_MARKET_PRIORITY')]"
+
+			blockoverride "button_texture" {
+				texture = "gfx/interface/icons/trade_icons/max_subvention.dds"
+			}
+			blockoverride "click" {
+				enabled = "[And(IsValid( GetPlayer.SetImportSubventionsMax(Goods.Self) ), Goods.GetMarket.IsSame(GetPlayer.GetCapital.GetMarket))]"
+				onclick = "[Execute( GetPlayer.SetImportSubventionsMax(Goods.Self) )]"
+				using = increase_button_sound
+			}
+			blockoverride "is_selected_visibility" {
+				visible = "[Goods.GetMarket.GetOwner.HasImportSubventionsMax(Goods.Self)]"
+			}
+			blockoverride "is_clickable_alpha" {
+				alpha = "[TransparentIfFalse(IsValid( Goods.GetMarket.GetOwner.SetImportSubventionsMax(Goods.Self)))]"
+			}
+		}
+	}
+
+	### SET LEVEL BAR (budget tax)
+	type set_level_bar = flowcontainer {
+
+		using = set_level_bar_background
+
+		block "tutorial_highilight_name" {
+			name = "tutorial_highlight_name"
+		}
+
+		### VERY LOW
+		set_level_bar_item = {
+			block "visibility_1" {}
+
+			block "tooltip_1" {
+				tooltip = "[GetPlayer.GetTaxLevelDescVeryLow]"
+			}
+
+			blockoverride "button_texture" {
+				block "texture_1" {
+					texture = "gfx/interface/budget/budget_set_very_low.dds"
+				}
+			}
+
+			blockoverride "click" {
+				block "clicksound_1" {
+					using = budget_coins_lvl_1_button_sound
+				}
+
+				block "button_1_click" {
+					onclick = "[Execute(GetPlayer.SetTaxLevelVeryLow)]"
+					enabled = "[GetPlayer.HasAnyTaxes]"
+				}
+			}
+
+			blockoverride "is_selected_visibility" {
+				block "is_selected_visibility_1" {}
+			}
+
+			blockoverride "is_clickable_alpha" {
+				block "is_clickable_alpha_1" {}
+			}
+		}
+
+		### LOW
+		set_level_bar_item = {
+			block "visibility_2" {}
+
+			block "tooltip_2" {
+				tooltip = "[GetPlayer.GetTaxLevelDescLow]"
+			}
+
+			blockoverride "button_texture" {
+				block "texture_2" {
+					texture = "gfx/interface/budget/budget_set_low.dds"
+				}
+			}
+
+			blockoverride "click" {
+				block "clicksound_2" {
+					using = budget_coins_lvl_2_button_sound
+				}
+
+				block "button_2_click" {
+					onclick = "[Execute(GetPlayer.SetTaxLevelLow)]"
+					enabled = "[GetPlayer.HasAnyTaxes]"
+				}
+			}
+
+			blockoverride "is_selected_visibility" {
+				block "is_selected_visibility_2" {}
+			}
+
+			blockoverride "is_clickable_alpha" {
+				block "is_clickable_alpha_2" {}
+			}
+		}
+		### MEDIUM
+		set_level_bar_item = {
+			block "visibility_3" {}
+
+			block "tooltip_3" {
+				tooltip = "[GetPlayer.GetTaxLevelDescMedium]"
+			}
+
+			blockoverride "button_texture" {
+				block "texture_3" {
+					texture = "gfx/interface/budget/budget_set_medium.dds"
+				}
+			}
+
+			blockoverride "click" {
+				block "clicksound_3" {
+					using = budget_coins_lvl_3_button_sound
+				}
+
+				block "button_3_click" {
+					onclick = "[Execute(GetPlayer.SetTaxLevelMedium)]"
+					enabled = "[GetPlayer.HasAnyTaxes]"
+				}
+			}
+
+			blockoverride "is_selected_visibility" {
+				block "is_selected_visibility_3" {}
+			}
+
+			blockoverride "is_clickable_alpha" {
+				block "is_clickable_alpha_3" {}
+			}
+		}
+		### HIGH
+		set_level_bar_item = {
+			block "visibility_4" {}
+
+			block "tooltip_4" {
+				tooltip = "[GetPlayer.GetTaxLevelDescHigh]"
+			}
+
+			blockoverride "button_texture" {
+				block "texture_4" {
+					texture = "gfx/interface/budget/budget_set_high.dds"
+				}
+			}
+
+			blockoverride "click" {
+				block "clicksound_4" {
+					using = budget_coins_lvl_4_button_sound
+				}
+
+				block "button_4_click" {
+					onclick = "[Execute(GetPlayer.SetTaxLevelHigh)]"
+					enabled = "[GetPlayer.HasAnyTaxes]"
+				}
+			}
+
+			blockoverride "is_selected_visibility" {
+				block "is_selected_visibility_4" {}
+			}
+
+			blockoverride "is_clickable_alpha" {
+				block "is_clickable_alpha_4" {}
+			}
+		}
+		### VERY HIGH
+		set_level_bar_item = {
+			block "visibility_5" {}
+
+			block "tooltip_5" {
+				tooltip = "[GetPlayer.GetTaxLevelDescVeryHigh]"
+			}
+
+			blockoverride "button_texture" {
+				block "texture_5" {
+					texture = "gfx/interface/budget/budget_set_very_high.dds"
+				}
+			}
+
+			blockoverride "click" {
+				block "clicksound_5" {
+					using = budget_coins_lvl_5_button_sound
+				}
+
+				block "button_5_click" {
+					onclick = "[Execute(GetPlayer.SetTaxLevelVeryHigh)]"
+					enabled = "[GetPlayer.HasAnyTaxes]"
+				}
+			}
+
+			blockoverride "is_selected_visibility" {
+				block "is_selected_visibility_5" {}
+			}
+
+			blockoverride "is_clickable_alpha" {
+				block "is_clickable_alpha_5" {}
+			}
+		}
+	}
+}
+
+template set_level_bar_background {
+	background = {
+		using = dark_area_rounded
+		alpha = 0.3
+	}
+	margin_left = 5
+	margin_right = 5
 }

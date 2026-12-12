@@ -23,26 +23,24 @@ Keep changes focused and practical for a community-maintained multiplayer modpac
 - Verify compatibility work against actual game files and script documentation
   for the target build. Preserve intentional KMPMP gameplay and balance changes;
   follow the vanilla-update policy below when upstream behavior changes.
-- Keep overrides small. Prefer replacing individual GUI types or definitions
-  when the game reliably loads them and inherits the surrounding definitions.
-  Keep the full GUI file when that is required for compatibility. Avoid broad
-  cleanup or restructuring in an unrelated fix. Review all affected variants
-  before changing compatibility declarations.
+- Keep overrides small. Avoid broad cleanup or restructuring in an unrelated fix.
+  Review all affected variants before changing compatibility declarations.
 - Preserve file encoding, including UTF-8 BOMs and language headers in localization.
   Provide English and German localization for new player-facing text, or note
   any missing translations.
 
 **Commented-out code is not a historical archive.** Remove obsolete KMPMP
-implementations. Git history preserves them. In a `REPLACE` definition, a
-targeted override, or a full-file override such as a GUI file, preserve relevant
-upstream instructions as comments when a structural replacement obscures the
-original callback, condition, or block. Put the reference beside the replacement
-at its original logical location. Verify the source and version, keep the
-instruction faithful to upstream, and explain the intentional change with
-`# kmpmp`. Compare and update these maintained references during Vanilla or
-bundled-mod migrations. Remove them when the upstream behavior disappears.
-Use Git history for old implementations, PRs for completed migration decisions,
-and issues for unresolved work.
+implementations; Git history preserves them. However, a deliberately disabled
+Vanilla or bundled upstream block may remain commented out in a `REPLACE`
+definition to make the current deviation and upstream diff understandable.
+First verify the block's origin and relevant upstream version; never classify
+an old local implementation as upstream merely because it resembles one.
+Keep such a block faithful to its source, explain its deliberate suppression
+with `# kmpmp`, and treat it as a maintained reference: compare and update it
+when upstream changes, or remove it when that upstream behavior disappears.
+Do not comment out every omitted upstream line by default. Use Git history for
+old implementations, PRs for completed migration decisions, issues for
+unresolved work, and comments to explain current behaviour or constraints.
 
 ## Source annotations for KMPMP changes
 
