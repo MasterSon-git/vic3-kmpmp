@@ -1,0 +1,95 @@
+﻿# kmpmp
+macro = {
+	definition = "KmpmpConstructionCanRequest"
+	replace_with = "And3(GetPlayer.IsLocalPlayer, AccessMetaPlayer.AccessPlayedOrObservedCountry.IsLocalPlayer, Not(GetVariableSystem.Exists('kmpmp_construction_pending_country')))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionAction(Action)"
+	replace_with = "GetVariableSystem.HasValue('kmpmp_construction_action', Action)"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionRequestIsCurrent"
+	replace_with = "And3(GetPlayer.IsLocalPlayer, AccessMetaPlayer.AccessPlayedOrObservedCountry.IsLocalPlayer, GetVariableSystem.HasValue('kmpmp_construction_pending_country', GetPlayer.GetIDString))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionUnlock"
+	replace_with = "GetVariableSystem.Clear('kmpmp_construction_pending_country')"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionSelectedSector"
+	replace_with = "And(State.GetBuilding('building_construction_sector').IsValid, GetVariableSystem.HasValue('kmpmp_construction_selected_sector', State.GetBuilding('building_construction_sector').GetIDString))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionCompletedSector"
+	replace_with = "And(State.GetBuilding('building_construction_sector').IsValid, GreaterThanZero(State.GetBuilding('building_construction_sector').GetExpansionLevel))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionOtherActiveSector"
+	replace_with = "And3(KmpmpConstructionCompletedSector, Not(State.GetBuilding('building_construction_sector').IsConstructionOutputPaused), Not(KmpmpConstructionSelectedSector))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionStateIndex"
+	replace_with = "PdxGuiWidget.GetIndexInDataModel"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionAllStatesScanned"
+	replace_with = "GetVariableSystem.HasValue('kmpmp_construction_states_scanned', ToString_int32(GetDataModelSize(AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessStates)))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionResumeNeedsScan"
+	replace_with = "Or(KmpmpConstructionAction('resume'), And(KmpmpConstructionAction('resume_all'), GetPlayer.IsConstructionPaused))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionNeedsScan"
+	replace_with = "Or3(KmpmpConstructionResumeNeedsScan, KmpmpConstructionAction('pause_sector'), KmpmpConstructionAction('resume_sector'))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionBulkResume"
+	replace_with = "And3(KmpmpConstructionResumeNeedsScan, GetVariableSystem.Exists('kmpmp_construction_has_completed_sector'), Not(GetVariableSystem.Exists('kmpmp_construction_has_active_sector')))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionActionsValid"
+	replace_with = "And5(KmpmpConstructionRequestIsCurrent, KmpmpConstructionCanPauseSelectedSector, Or(Not(KmpmpConstructionNeedsScan), KmpmpConstructionAllStatesScanned), Or(Not(GetVariableSystem.Exists('kmpmp_construction_selected_sector')), GetVariableSystem.HasValue('kmpmp_construction_selected_valid', 'yes')), Not(And(KmpmpConstructionBulkResume, Or(GetVariableSystem.Exists('kmpmp_construction_unavailable_sector'), GetVariableSystem.HasValue('kmpmp_construction_expected_resumes', '0')))))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionCanPauseSelectedSector"
+	replace_with = "Or4(Not(GetVariableSystem.Exists('kmpmp_construction_auto_pause')), GetVariableSystem.Exists('kmpmp_construction_has_active_sector'), GetPlayer.IsConstructionPaused, IsValid(GetPlayer.PauseConstruction))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionSectorResumeKey"
+	replace_with = "Concatenate('kmpmp_construction_resume_state_', ToString_int32(KmpmpConstructionStateIndex))"
+}
+
+# kmpmp
+macro = {
+	definition = "KmpmpConstructionPausedSectorToResume"
+	replace_with = "And3(KmpmpConstructionResumeNeedsScan, KmpmpConstructionCompletedSector, State.GetBuilding('building_construction_sector').IsConstructionOutputPaused)"
+}

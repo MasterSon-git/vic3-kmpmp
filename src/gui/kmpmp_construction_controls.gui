@@ -1,0 +1,260 @@
+# kmpmp
+template kmpmp_construction_request_pause_sector {
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_selected_sector', Building.GetIDString, KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'pause_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp
+template kmpmp_construction_request_resume_sector {
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_selected_sector', Building.GetIDString, KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'resume_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp
+template kmpmp_construction_request_pause {
+	onclick = "[GetVariableSystem.ClearIf('kmpmp_construction_selected_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'pause', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp
+template kmpmp_construction_request_resume {
+	onclick = "[GetVariableSystem.ClearIf('kmpmp_construction_selected_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'resume', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp
+template kmpmp_construction_request_pause_all {
+	onclick = "[GetVariableSystem.ClearIf('kmpmp_construction_selected_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'pause_all', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp
+template kmpmp_construction_request_resume_all {
+	onclick = "[GetVariableSystem.ClearIf('kmpmp_construction_selected_sector', KmpmpConstructionCanRequest)]"
+	onclick = "[GetVariableSystem.SetIf('kmpmp_construction_action', 'resume_all', KmpmpConstructionCanRequest)]"
+	onclick = "[PdxGuiTriggerAllAnimations('kmpmp_construction_request')]"
+}
+
+# kmpmp: Route the stock pause and resume controls through a single local scan (#682).
+types kmpmp_construction_controls {
+	type kmpmp_construction_controller = widget {
+		size = { 0 0 }
+		alwaystransparent = yes
+
+		# Construction actions share one local request so duplicate shortcuts and inputs
+		# while the previous command is still in flight cannot use a stale snapshot.
+		state = {
+			name = kmpmp_construction_request
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionCanRequest, 'kmpmp_construction_begin', ''))]"
+		}
+
+		state = {
+			name = kmpmp_construction_begin
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_pending_country', GetPlayer.GetIDString)]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_auto_pause')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_waiting_for_queue_pause')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_waiting_for_sectors')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_has_completed_sector')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_has_active_sector')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_selected_valid')]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_unavailable_sector')]"
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_states_scanned', '0')]"
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_expected_resumes', '0')]"
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionNeedsScan, 'kmpmp_construction_scan', 'kmpmp_construction_dispatch'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_scan
+			on_start = "[PdxGuiTriggerAllAnimations('kmpmp_construction_scan_state')]"
+			on_start = "[PdxGuiWidget.TriggerAnimation('kmpmp_construction_dispatch')]"
+		}
+
+		state = {
+			name = kmpmp_construction_dispatch
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionActionsValid, 'kmpmp_construction_execute', 'kmpmp_construction_cancel'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_cancel
+			on_start = "[KmpmpConstructionUnlock]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute
+			on_start = "[PdxGuiWidget.FindChild('kmpmp_construction_timeout').InterruptThenTriggerAnimation('wait', 'wait')]"
+			on_start = "[PdxGuiWidget.TriggerAnimation(Concatenate('kmpmp_construction_execute_', GetVariableSystem.Get('kmpmp_construction_action')))]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_pause_sector
+			on_start = "[GetVariableSystem.ClearIf('kmpmp_construction_auto_pause', GetVariableSystem.Exists('kmpmp_construction_has_active_sector'))]"
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(And(GetVariableSystem.Exists('kmpmp_construction_auto_pause'), Not(GetPlayer.IsConstructionPaused)), 'kmpmp_construction_pause_queue_first', 'kmpmp_construction_pause_sector'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_pause_queue_first
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_waiting_for_queue_pause', 'yes')]"
+			on_start = "[Execute(GetPlayer.PauseConstruction)]"
+		}
+
+		state = {
+			name = kmpmp_construction_queue_ready_to_pause_sector
+			trigger_when = "[And3(KmpmpConstructionRequestIsCurrent, GetVariableSystem.Exists('kmpmp_construction_waiting_for_queue_pause'), GetPlayer.IsConstructionPaused)]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_waiting_for_queue_pause')]"
+			on_start = "[PdxGuiWidget.TriggerAnimation('kmpmp_construction_pause_sector')]"
+		}
+
+		state = {
+			name = kmpmp_construction_pause_sector
+			on_start = "[PdxGuiTriggerAllAnimations('kmpmp_construction_pause_selected_sector')]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_resume_sector
+			on_start = "[PdxGuiTriggerAllAnimations('kmpmp_construction_resume_selected_sector')]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_pause
+			on_start = "[Execute(GetPlayer.PauseConstruction)]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_pause_all
+			on_start = "[Execute(PauseAllConstruction)]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_resume
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionBulkResume, 'kmpmp_construction_resume_sectors_first', 'kmpmp_construction_resume_queue'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_execute_resume_all
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionBulkResume, 'kmpmp_construction_resume_sectors_first', 'kmpmp_construction_resume_all_queues'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_resume_sectors_first
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_confirmed_resumes', '0')]"
+			on_start = "[GetVariableSystem.Set('kmpmp_construction_waiting_for_sectors', 'yes')]"
+			on_start = "[PdxGuiTriggerAllAnimations('kmpmp_construction_resume_paused_sectors')]"
+		}
+
+		# Broadcast animation callbacks can run after the initiating widget's
+		# callbacks. Wait for the native flags before asking the queue to resume.
+		state = {
+			name = kmpmp_construction_sectors_ready_to_resume_queue
+			trigger_when = "[And4(KmpmpConstructionRequestIsCurrent, GetVariableSystem.Exists('kmpmp_construction_waiting_for_sectors'), KmpmpConstructionAllStatesScanned, GetVariableSystem.HasValue('kmpmp_construction_confirmed_resumes', GetVariableSystem.Get('kmpmp_construction_expected_resumes')))]"
+			on_start = "[GetVariableSystem.Clear('kmpmp_construction_waiting_for_sectors')]"
+			on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(KmpmpConstructionAction('resume_all'), 'kmpmp_construction_resume_all_queues', 'kmpmp_construction_resume_queue'))]"
+		}
+
+		state = {
+			name = kmpmp_construction_resume_queue
+			on_start = "[Execute(GetPlayer.ResumeConstruction)]"
+		}
+
+		state = {
+			name = kmpmp_construction_resume_all_queues
+			on_start = "[Execute(ResumeAllConstruction)]"
+		}
+
+		# Native flags acknowledge the synchronized commands. The separate ship
+		# controls send their stock commands independently of this controller.
+		state = {
+			name = kmpmp_construction_queue_changed
+			trigger_when = "[And(KmpmpConstructionRequestIsCurrent, Or4(And(KmpmpConstructionAction('pause'), GetPlayer.IsConstructionPaused), And3(KmpmpConstructionAction('pause_all'), GetPlayer.IsConstructionPaused, GetPlayer.IsShipConstructionPaused), And(KmpmpConstructionAction('resume'), Not(GetPlayer.IsConstructionPaused)), And3(KmpmpConstructionAction('resume_all'), Not(GetPlayer.IsConstructionPaused), Not(GetPlayer.IsShipConstructionPaused))))]"
+			on_start = "[KmpmpConstructionUnlock]"
+		}
+
+		state = {
+			name = kmpmp_construction_country_changed
+			trigger_when = "[And(GetVariableSystem.Exists('kmpmp_construction_pending_country'), Not(KmpmpConstructionRequestIsCurrent))]"
+			on_start = "[KmpmpConstructionUnlock]"
+		}
+
+		widget = {
+			name = kmpmp_construction_timeout
+			size = { 0 0 }
+
+			# A rejected or obsolete native command may never be acknowledged.
+			state = {
+				name = wait
+				duration = 15
+				on_finish = "[KmpmpConstructionUnlock]"
+			}
+		}
+
+		# Use the full, non-virtualized state model, independent of the visible
+		# construction list, and require every index to respond before dispatch.
+		# The string cursor advances only when the next model index responds.
+		flowcontainer = {
+			datamodel = "[AccessMetaPlayer.AccessPlayedOrObservedCountry.AccessStates]"
+
+			item = {
+				widget = {
+					size = { 0 0 }
+
+					state = {
+						name = kmpmp_construction_scan_state
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_states_scanned', ToString_int32(Add_int32(KmpmpConstructionStateIndex, '(int32)1')), GetVariableSystem.HasValue('kmpmp_construction_states_scanned', ToString_int32(KmpmpConstructionStateIndex)))]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_has_completed_sector', 'yes', KmpmpConstructionCompletedSector)]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_has_active_sector', 'yes', KmpmpConstructionOtherActiveSector)]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_selected_valid', 'yes', And(KmpmpConstructionSelectedSector, Or(And(KmpmpConstructionAction('pause_sector'), IsValid(State.GetBuilding('building_construction_sector').PauseConstructionOutput)), And(KmpmpConstructionAction('resume_sector'), IsValid(State.GetBuilding('building_construction_sector').ResumeConstructionOutput)))))]"
+						# Validate every native resume command before sending any of them.
+						on_start = "[GetVariableSystem.Clear(KmpmpConstructionSectorResumeKey)]"
+						on_start = "[GetVariableSystem.SetIf(KmpmpConstructionSectorResumeKey, 'waiting', KmpmpConstructionPausedSectorToResume)]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_expected_resumes', Concatenate(GetVariableSystem.Get('kmpmp_construction_expected_resumes'), 'x'), KmpmpConstructionPausedSectorToResume)]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_unavailable_sector', 'yes', And(KmpmpConstructionPausedSectorToResume, Not(IsValid(State.GetBuilding('building_construction_sector').ResumeConstructionOutput))))]"
+						on_start = "[GetVariableSystem.SetIf('kmpmp_construction_auto_pause', 'yes', And3(KmpmpConstructionAction('pause_sector'), KmpmpConstructionSelectedSector, KmpmpConstructionCompletedSector))]"
+					}
+
+					state = {
+						name = kmpmp_construction_pause_selected_sector
+						on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(And(KmpmpConstructionSelectedSector, IsValid(State.GetBuilding('building_construction_sector').PauseConstructionOutput)), 'kmpmp_construction_pause_building', ''))]"
+					}
+
+					state = {
+						name = kmpmp_construction_resume_selected_sector
+						on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(And(KmpmpConstructionSelectedSector, IsValid(State.GetBuilding('building_construction_sector').ResumeConstructionOutput)), 'kmpmp_construction_resume_building', ''))]"
+					}
+
+					state = {
+						name = kmpmp_construction_resume_paused_sectors
+						on_start = "[PdxGuiWidget.TriggerAnimation(Select_CString(And3(KmpmpConstructionCompletedSector, State.GetBuilding('building_construction_sector').IsConstructionOutputPaused, IsValid(State.GetBuilding('building_construction_sector').ResumeConstructionOutput)), 'kmpmp_construction_resume_building', ''))]"
+					}
+
+					state = {
+						name = kmpmp_construction_pause_building
+						on_start = "[Execute(State.GetBuilding('building_construction_sector').PauseConstructionOutput)]"
+					}
+
+					state = {
+						name = kmpmp_construction_resume_building
+						on_start = "[Execute(State.GetBuilding('building_construction_sector').ResumeConstructionOutput)]"
+					}
+
+					state = {
+						name = kmpmp_construction_sector_ready
+						trigger_when = "[And5(KmpmpConstructionRequestIsCurrent, GetVariableSystem.Exists('kmpmp_construction_waiting_for_sectors'), GetVariableSystem.HasValue(KmpmpConstructionSectorResumeKey, 'waiting'), KmpmpConstructionCompletedSector, Not(State.GetBuilding('building_construction_sector').IsConstructionOutputPaused))]"
+						# Each sector contributes one character when its native flag clears.
+						on_start = "[GetVariableSystem.Clear(KmpmpConstructionSectorResumeKey)]"
+						on_start = "[GetVariableSystem.Set('kmpmp_construction_confirmed_resumes', Concatenate(GetVariableSystem.Get('kmpmp_construction_confirmed_resumes'), 'x'))]"
+					}
+
+					state = {
+						name = kmpmp_construction_sector_changed
+						trigger_when = "[And3(KmpmpConstructionRequestIsCurrent, KmpmpConstructionSelectedSector, Or(And3(KmpmpConstructionAction('pause_sector'), State.GetBuilding('building_construction_sector').IsConstructionOutputPaused, Or(Not(GetVariableSystem.Exists('kmpmp_construction_auto_pause')), GetPlayer.IsConstructionPaused)), And(KmpmpConstructionAction('resume_sector'), Not(State.GetBuilding('building_construction_sector').IsConstructionOutputPaused))))]"
+						on_start = "[KmpmpConstructionUnlock]"
+					}
+				}
+			}
+		}
+	}
+}
