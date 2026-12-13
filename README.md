@@ -35,14 +35,20 @@ Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 ## Installation
 
 Subscribe to KMPMP on Steam Workshop and enable it in a dedicated launcher
-playset. KMPMP includes adapted versions of the bundled projects. Keep their
-separate Workshop versions out of this playset. All multiplayer participants
-should use matching game and mod versions, playset order and game rules.
+playset. Enable only one KMPMP variant in a playset. KMPMP includes adapted
+versions of the projects listed in [third-party notices](THIRD_PARTY_NOTICES.md);
+keep their separate Workshop versions out of this playset. All multiplayer
+participants should use matching game and mod versions, playset order and game
+rules. The host should share the selected build ID, load order and game rules
+with participants before the campaign starts.
 
 Check the selected variant's `version` field in its mod metadata to identify the
 KMPMP build. `supported_game_version` is separate and identifies the compatible
 Victoria 3 release. All multiplayer participants should use the same build ID.
-For a local checkout, follow [Development and testing](docs/DEVELOPMENT.md).
+For local single-player use, the repository also provides the `vic3-kspmp`
+variant; create it with `scripts/copy-to-vic3-kspmp.ps1` and follow the
+[variant instructions](docs/DEVELOPMENT.md#source-and-variants). For a local
+checkout or test build, see [Development and testing](docs/DEVELOPMENT.md).
 
 ## Contribute
 
@@ -59,8 +65,7 @@ Thanks to everyone who has helped shape and develop KMPMP:
   - Concept and overall design direction; the driving force behind KMPMP.
 - Yuki
   - GUI bug fixes and testing
-- Tziplays
-- Waysten
+- Additional community contributors: Tziplays and Waysten
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream projects,
 authors and source links.
