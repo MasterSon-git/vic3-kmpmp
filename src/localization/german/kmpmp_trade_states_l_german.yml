@@ -3,10 +3,10 @@
  rule_kmpmp_trade_states_relations: "$trade_states$ Beziehung"
 
  setting_kmpmp_trade_states_relations_ignore: "Ignorieren"
- setting_kmpmp_trade_states_relations_ignore_desc: "Beziehung zu Zielland werden ignoriert."
+ setting_kmpmp_trade_states_relations_ignore_desc: "Die diplomatische Aktion „$trade_states$“ kann bei jeder Beziehungsstufe vorgeschlagen werden. Alle anderen Voraussetzungen gelten weiterhin."
 
  setting_kmpmp_trade_states_relations_vanilla: "Vanilla"
- setting_kmpmp_trade_states_relations_vanilla_desc: "Vanilla verhalten, Beziehung zu Zielland müssen mindestens $relations_neutral$ sein."
+ setting_kmpmp_trade_states_relations_vanilla_desc: "Für die diplomatische Aktion „$trade_states$“ müssen die Beziehungen besser als „$relations_poor$“ sein. Vertragsartikel zur Gebietsübertragung haben in beiden Einstellungen dieselben Voraussetzungen."
 
  kmpmp_trade_states_influcence_cost: "$trade_states$"
  # kmpmp: end

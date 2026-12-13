@@ -32,16 +32,12 @@
 	possible = {
 		is_diplomatic_play_committed_participant = no
 		scope:target_country = { is_diplomatic_play_committed_participant = no }
-		# kmpmp: Allow the poor-relations requirement to be disabled by game rule.
+		# kmpmp: Apply the Vanilla relations check only under the Vanilla game rule setting.
 		trigger_if = {
-			limit = {
-				NOT = {
-					has_game_rule = kmpmp_trade_states_relations_ignore
-				}
-				custom_tooltip = {
-					text = DIPLO_ACTION_RELATIONS_POOR_OR_LESS_NOT
-					scope:target_country.relations:root > relations_threshold:poor
-				}
+			limit = { has_game_rule = kmpmp_trade_states_relations_vanilla }
+			custom_tooltip = {
+				text = DIPLO_ACTION_RELATIONS_POOR_OR_LESS_NOT
+				scope:target_country.relations:root > relations_threshold:poor
 			}
 		}
 		has_diplomatic_relevance = scope:target_country
