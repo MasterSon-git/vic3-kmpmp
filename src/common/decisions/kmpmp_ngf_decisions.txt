@@ -1,0 +1,21 @@
+﻿# kmpmp: Allow an enforced German leadership defeat to open the regional formation event.
+prussia_form_ngf = {
+	is_shown = {
+		kmpmp_ngf_defeated_prussia = yes
+		kmpmp_north_german_federation_available = yes
+	}
+
+	possible = {
+		is_at_war = no
+		kmpmp_ngf_regional_requirements = yes
+	}
+
+	when_taken = {
+		save_scope_value_as = { name = kmpmp_ngf_after_defeat value = yes }
+		trigger_event = { id = german_unification.1 }
+	}
+
+	ai_chance = {
+		value = 10 # Retains the Victoria Tweaks Mod decision's AI weight.
+	}
+}

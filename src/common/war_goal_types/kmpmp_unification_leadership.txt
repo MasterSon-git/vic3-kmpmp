@@ -1,0 +1,12 @@
+﻿INJECT:unification_leadership = {
+	on_enforced = {
+		# Native enforcement still disqualifies the loser from forming Germany.
+		if = {
+			limit = {
+				scope:diplomatic_play ?= { is_diplomatic_play_type = dp_leadership_germany }
+				scope:target_country ?= { c:PRU ?= THIS }
+			}
+			scope:target_country = { set_variable = kmpmp_lost_german_leadership }
+		}
+	}
+}

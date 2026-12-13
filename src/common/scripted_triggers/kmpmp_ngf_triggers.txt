@@ -1,0 +1,89 @@
+﻿# kmpmp: Check the scripted federation's culture, tier, region and available tag.
+kmpmp_north_german_federation_available = {
+	country_has_primary_culture = cu:north_german
+	is_in_geographic_region = geographic_region_german_confederation
+	OR = {
+		country_tier = kingdom
+		country_tier = principality
+	}
+	NOR = {
+		exists = c:NGF
+		exists = c:GER
+	}
+}
+
+# kmpmp: Shared requirements from the Vanilla je_north_german_unification outcome.
+kmpmp_ngf_regional_requirements = {
+	custom_tooltip = {
+		has_global_variable = schleswig_holstein_question_solved
+		text = je_schleswig_holstein_question_solved_trigger_desc
+	}
+	has_technology_researched = nationalism
+}
+
+# kmpmp: Share the Vanilla northern journal's German leadership requirement with confirmation.
+kmpmp_ngf_sole_german_candidate = {
+	is_unification_candidate = GER
+	custom_tooltip = {
+		text = je_german_unification_sole_candidate_trigger_desc
+		NOT = {
+			any_country_in_german_confederation = {
+				NOT = { THIS = ROOT }
+				is_unification_candidate = GER
+			}
+		}
+	}
+}
+
+# kmpmp: Eligibility specific to Prussia's post-defeat decision.
+kmpmp_ngf_defeated_prussia = {
+	c:PRU ?= THIS
+	has_variable = kmpmp_lost_german_leadership
+	country_rank >= rank_value:great_power
+}
+
+# kmpmp: Recheck the northern route after the journal has cleared its progress flag.
+kmpmp_can_confirm_german_federation = {
+	trigger_if = {
+		limit = {
+			OR = {
+				scope:kmpmp_ngf_after_defeat ?= yes
+				scope:german_unification_candidate ?= THIS
+				country_has_primary_culture = cu:north_german
+			}
+		}
+		kmpmp_north_german_federation_available = yes
+		kmpmp_ngf_regional_requirements = yes
+		trigger_if = {
+			limit = { scope:kmpmp_ngf_after_defeat ?= yes }
+			kmpmp_ngf_defeated_prussia = yes
+			is_at_war = no
+		}
+		trigger_else = {
+			kmpmp_ngf_sole_german_candidate = yes
+		}
+	}
+}
+
+# kmpmp: Use the regional participant rules from Vanilla german_unification.1 and .2.
+kmpmp_can_join_ngf = {
+	is_in_geographic_region = geographic_region_german_confederation
+	country_has_primary_culture = cu:north_german
+	country_rank < rank_value:great_power
+	NOR = {
+		THIS = $FOUNDER$
+		is_subject_type = subject_type_colony
+		is_subject_type = subject_type_dominion
+		is_subject_type = subject_type_chartered_company
+	}
+	OR = {
+		is_subject = no
+		is_subject_of = $FOUNDER$
+	}
+}
+
+# kmpmp: An offer follows its original founder while that country remains NGF.
+kmpmp_ngf_join_offer_valid = {
+	scope:german_unification_candidate ?= { c:NGF ?= THIS }
+	kmpmp_can_join_ngf = { FOUNDER = scope:german_unification_candidate }
+}
