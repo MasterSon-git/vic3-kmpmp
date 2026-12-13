@@ -296,6 +296,8 @@ Mexico gains the Gran Colombia name after completing A True Gran Colombia. Austr
 
 ### Formation, territorial ambition, and regional standing
 
+Four regional entries still display an **“under construction”** warning in their in-game descriptions: Master of the Mediterranean Sea, Leader of Latin America, Ruler of the East, and The Sugar Monopoly. Their entries and scripted conditions are present, but the localized journal text is unfinished; treat the in-game descriptions accordingly.
+
 | Journal entry | Who and when | What must happen and what the result does |
 | --- | --- | --- |
 | [Adriatic Empire and Maintain Adriatic Empire](../src/common/journal_entries/kmpmp_adriatic_empire_je.txt) | Countries with North or South Italian primary culture, Austria, the Ottoman Empire, or a country formed from the Ottoman Empire; Pan-Nationalism is required to activate. | Fully owning at least 9 of Apulia, Abruzzo, Umbria, Romagna, Venetia, Istria, Croatia, Dalmatia, Montenegro, and Albania grants the permanent Adriatic modifier and opens the maintenance entry. The modifier gives +25% supply-ship construction efficiency, +5% ship armor and hull damage, +20% trade quantity, and +10% trade-center, port, and sulfur-mine throughput. Falling below 7 of the 10 states removes the modifier and reopens the original entry. |
