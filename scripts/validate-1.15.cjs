@@ -41,10 +41,14 @@ function check(name, action) {
     }
 }
 assert(fs.existsSync(path.join(game, 'common')), `Game directory does not exist: ${game}`);
-check('all variants target 1.15.3', () => {
-    for (const name of ['metadata_kmpmp', 'metadata_kmpmp_test', 'metadata_kspmp']) {
-        assert.equal(JSON.parse(read(path.join(root, 'src/.metadata', name + '.json'))).supported_game_version, '1.15.3');
-    }
+check('all variants share a non-empty build version and target 1.15.3', () => {
+    const metadata = ['metadata_kmpmp', 'metadata_kmpmp_test', 'metadata_kspmp']
+        .map(name => JSON.parse(read(path.join(root, 'src/.metadata', name + '.json'))));
+    const versions = metadata.map(item => item.version);
+    assert(versions.every(version => typeof version === 'string' && version.trim().length > 0),
+        'Every variant must declare a non-empty package build version');
+    assert.equal(new Set(versions).size, 1, 'All variants must share the same package build version');
+    for (const item of metadata) assert.equal(item.supported_game_version, '1.15.3');
 });
 const scriptFiles = ['src', 'src_test'].flatMap(variant => ['common', 'events', 'map_data'].flatMap(directory =>
     files(path.join(root, variant, directory)).filter(file => file.endsWith('.txt'))));
