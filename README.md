@@ -1,9 +1,9 @@
 # KMPMP — Karesak Multiplayer Mod Pack
 
-KMPMP is a community mod pack for **Victoria 3 multiplayer**, published as
-[Machiavelli MP Mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637).
-It combines adapted community mods with features, interface changes and balance
-adjustments developed by KMPMP contributors for organised multiplayer games.
+KMPMP is short for **Karesak Multiplayer Mod Pack**. It is published on the
+[Steam Workshop as Machiavelli MP Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637).
+The pack combines adapted community projects with gameplay, interface and
+balance changes for organised Victoria 3 multiplayer campaigns.
 
 Features include fortifications and engineers, military supplies and stockpiling,
 private-construction controls, canal and railway changes, selected Power Bloc
@@ -28,7 +28,6 @@ Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 | [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, diplomatic actions and Society research |
 | [Power Blocs](docs/POWER_BLOCS.md) | Identities, reform, leverage, membership and principle effects |
 | [DLC compatibility](docs/DLC.md) | Optional DLC-gated content and campaign features |
-| [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
 
 <a name="installation-and-development"></a>
 
@@ -46,34 +45,21 @@ and playset before joining.
 Check the selected variant's `version` field in its mod metadata to identify the
 KMPMP build. `supported_game_version` is separate and identifies the compatible
 Victoria 3 release. All multiplayer participants should use the same build ID.
-For local single-player use, the repository also provides the `vic3-kspmp`
-variant; create it with `scripts/copy-to-vic3-kspmp.ps1` and follow the
-[variant instructions](docs/DEVELOPMENT.md#source-and-variants). For a local
-checkout or test build, see [Development and testing](docs/DEVELOPMENT.md).
+The repository also provides a local single-player variant. Its internal label
+is **KSPMP**, its metadata name is *Karesak Community Mod Pack*, and the
+`copy-to-vic3-kspmp.ps1` script deploys it as `vic3-kspmp`. See [Development and
+testing](docs/DEVELOPMENT.md#source-and-variants) for local setup.
 
-## Contribute
+## For contributors
 
-Bug reports, translations and focused improvements are welcome.
-[CONTRIBUTING.md](CONTRIBUTING.md) is the authoritative development policy;
-[AGENTS.md](AGENTS.md) adds safeguards for AI coding agents.
+Bug reports, translations and focused improvements are welcome. Read
+[CONTRIBUTING.md](CONTRIBUTING.md) for the development policy and
+[Development and testing](docs/DEVELOPMENT.md) for local setup and validation.
 Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues) for
 reproducible bugs and proposals.
 
-## Credits
+## Project information
 
-Thanks to everyone who has helped shape and develop KMPMP:
-- Eiwei
-  - Concept and overall design direction; the driving force behind KMPMP.
-- Yuki
-  - GUI bug fixes and testing
-- Additional community contributors: Tziplays and Waysten
-
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream projects,
-authors and source links.
-
-## Licensing
-
-Original KMPMP code uses **0BSD**; original creative contributions use **CC0 1.0**.
-Attribution for that original work is optional and appreciated; commercial reuse
-is permitted. Third-party and game-derived material retains its own terms and
-is excluded from these grants. See [LICENSE.md](LICENSE.md) for the scope.
+[Core contributor credits](CREDITS.md) ·
+[Bundled project and author notices](THIRD_PARTY_NOTICES.md) ·
+[License terms](LICENSE.md)
