@@ -1,0 +1,80 @@
+﻿# kmpmp: Follow the native calendar ramp verified in #681.
+kmpmp_default_ramp_days = {
+	value = define:NEconomy|IN_DEFAULT_DAYS_TO_FULL_PENALTY
+}
+
+# kmpmp
+kmpmp_default_elapsed_days = {
+	value = game_date
+	subtract = var:kmpmp_default_entry_date
+}
+
+# kmpmp
+kmpmp_default_native_scale = {
+	value = kmpmp_default_elapsed_days
+	divide = kmpmp_default_ramp_days
+	multiply = kmpmp_default_carry_headroom
+	add = define:NEconomy|IN_DEFAULT_MINIMUM_PENALTY_SCALE
+	max = 1
+}
+
+# kmpmp
+kmpmp_default_accrued_scale = {
+	value = kmpmp_default_native_scale
+	if = {
+		limit = { has_variable = kmpmp_default_carry_offset }
+		add = kmpmp_default_carry_scale
+	}
+	max = 1
+}
+
+# kmpmp
+kmpmp_default_carry_headroom = {
+	value = 1
+	subtract = define:NEconomy|IN_DEFAULT_MINIMUM_PENALTY_SCALE
+}
+
+# kmpmp
+kmpmp_default_carry_adjustment_initial = {
+	value = kmpmp_default_carry_headroom
+	subtract = var:kmpmp_default_carry_offset
+	min = 0
+}
+
+# kmpmp: Round up so the combined penalty rises no faster than the native rate.
+kmpmp_default_carry_adjustment_days = {
+	value = kmpmp_default_carry_adjustment_initial
+	multiply = kmpmp_default_ramp_days
+	divide = kmpmp_default_carry_headroom
+	ceiling = yes
+}
+
+# kmpmp: Match the two native timer fractions when capturing severity at exit.
+kmpmp_default_carry_scale = {
+	value = 1
+	subtract = kmpmp_default_native_scale
+	if = {
+		limit = { kmpmp_default_carry_adjustment_days > 0 }
+		subtract = {
+			value = kmpmp_default_carry_adjustment_days
+			subtract = kmpmp_default_elapsed_days
+			divide = kmpmp_default_carry_adjustment_days
+			min = 0
+			multiply = kmpmp_default_carry_adjustment_initial
+		}
+	}
+	min = 0
+}
+
+# kmpmp: Hold remembered severity for 30 days, then lose it over the next 60.
+kmpmp_default_remembered_offset = {
+	value = var:kmpmp_default_exit_date
+	add = 90
+	subtract = game_date
+	divide = 60
+	min = 0
+	max = 1
+	multiply = var:kmpmp_default_exit_scale
+	subtract = define:NEconomy|IN_DEFAULT_MINIMUM_PENALTY_SCALE
+	min = 0
+}

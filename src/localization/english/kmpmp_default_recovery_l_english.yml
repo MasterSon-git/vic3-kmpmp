@@ -1,0 +1,12 @@
+﻿l_english:
+ kmpmp_default_recovery: "Recovery from Default"
+ kmpmp_default_recovery_desc: "The economic and military penalties of [concept_default] fade over 90 days. Returning to Default before recovery ends can restore some or all of the severity you had when you exited."
+ kmpmp_default_carry: "Carried Default Penalties"
+ kmpmp_default_carry_desc: "The penalties carried over from a recent [concept_default]. The Default Carry Adjustment reduces this contribution while the combined penalties are still building."
+ kmpmp_default_carry_adjustment: "Default Carry Adjustment"
+ kmpmp_default_carry_adjustment_desc: "This adjustment offsets part of the Carried Default Penalties so renewed [concept_default] resumes from the remembered severity and worsens at the usual rate."
+ alert_kmpmp_default_recovery_name: "$kmpmp_default_recovery$"
+ alert_kmpmp_default_recovery_desc: "$kmpmp_default_recovery_desc$\n\n[GetPlayer.GetTimedModifier('kmpmp_default_recovery').GetTooltip]"
+ alert_kmpmp_default_recovery_hint: ""
+ alert_kmpmp_default_recovery_action: "$alert_country_default_action$"
+ kmpmp_default_recovery_setting_name: "$kmpmp_default_recovery$"

@@ -1,0 +1,7 @@
+﻿# kmpmp: Read the native bankruptcy timer independently of other penalties.
+country_kmpmp_bankruptcy_freshness_add = {
+	script_only = yes
+	hidden = yes
+	decimals = 5
+	color = neutral
+}

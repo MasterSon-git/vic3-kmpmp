@@ -1,0 +1,12 @@
+﻿l_german:
+ kmpmp_default_recovery: "Erholung vom Zahlungsausfall"
+ kmpmp_default_recovery_desc: "Die wirtschaftlichen und militärischen Auswirkungen eines [Concept('concept_default', 'Zahlungsausfalls')] klingen über 90 Tage ab. Bei einem erneuten Zahlungsausfall während der Erholung können die Auswirkungen des vorherigen Ausfalls teilweise oder vollständig zurückkehren."
+ kmpmp_default_carry: "Fortwirkende Folgen des Zahlungsausfalls"
+ kmpmp_default_carry_desc: "Die nachwirkenden Folgen eines kürzlichen [Concept('concept_default', 'Zahlungsausfalls')]. Der Ausgleich mindert diesen Beitrag, solange die gesamten Nachteile noch zunehmen."
+ kmpmp_default_carry_adjustment: "Ausgleich für fortwirkende Zahlungsausfallfolgen"
+ kmpmp_default_carry_adjustment_desc: "Dieser Ausgleich schwächt einen Teil der fortwirkenden Nachteile ab. Ein erneuter [concept_default] setzt beim gemerkten Schweregrad an und verschärft sich im gewohnten Tempo."
+ alert_kmpmp_default_recovery_name: "$kmpmp_default_recovery$"
+ alert_kmpmp_default_recovery_desc: "$kmpmp_default_recovery_desc$\n\n[GetPlayer.GetTimedModifier('kmpmp_default_recovery').GetTooltip]"
+ alert_kmpmp_default_recovery_hint: ""
+ alert_kmpmp_default_recovery_action: "$alert_country_default_action$"
+ kmpmp_default_recovery_setting_name: "$kmpmp_default_recovery$"
