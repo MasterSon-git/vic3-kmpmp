@@ -11,7 +11,7 @@ Game rules, power and recognition, domestic politics, Power Blocs and diplomacy 
 | Age of Warfare | Player countries get a 25-year decaying modifier with +60% Arms Industries, Artillery Foundries and Munitions Plants throughput, −30% mobilization goods requirements, and −15% Small Arms, Ammunition and Artillery input. | Disable the modifier or apply it to all countries. |
 | Multiculturalism | The law is available. | The host can ban the law. |
 | Protectorate markets | Vanilla market rules. | The host can keep player-controlled protectorates in their own markets. The monthly rule exempts Trade League members and members of blocs with Market Unification III. |
-| Trading States relations | Ignore relations. | Direct trades and Transfer State treaties use the same relations eligibility in either setting. |
+| Trade States Relations | **Ignore** waives the relations requirement for the direct Trade States action. | **Vanilla** requires relations above Poor (strictly greater than −20). State Transfer treaties have the same eligibility in both settings. |
 | Monument effects | Full effects. | Prestige Only and No Effects also apply to Cultural Commonwealth statues. |
 | Power Bloc identity switch and saved mandates | Switch enabled, nine saved mandates. | The host can disable switching and change the limit. [Bloc rules](POWER_BLOCS.md#identities-and-membership) |
 | AI siege bonus | No extra siege multiplier for the AI. | Forts & Engineers offers Low, Medium, High, Very High and Extreme settings. [Fortifications](MILITARY.md#fortifications) |
@@ -28,7 +28,7 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 | Increase/damage relations | Influence cost falls from 150 to 50 for improving relations and from 100 to 50 for damaging them. Progress and caps are inherited. |
 | Break truce | Available against a truce partner to a non-revolutionary country that can start aggressive plays and has not committed to a play. Breaking it creates 10% radicals and a five-year penalty. The diplomatic incident starts at 1 infamy per million target population, bounded between 5 and the Infamous threshold, then modified by infamy generation. You must honor the next truce with that target before breaking another one. [Action](../src/common/diplomatic_actions/break_truce.txt) · [Infamy calculation](../src/common/script_values/break_truce.txt) |
 | Redeem obligation | Adds a six-month bilateral cooldown so the same pair cannot repeatedly convert obligations into relation gain; redeeming gives +30 relations and clears the obligation. |
-| Trade states and Transfer State treaties | The Trade States Relations setting currently leaves the same eligibility rules in effect in both modes. Other requirements, including diplomatic relevance and territorial checks, still apply. The direct trade gives both participants −150 influence for three years and creates six-month one-way truces from the land recipient to eligible third-party neighbors. Transfer State treaty articles charge 150 influence and can also create the neighboring truces. [Trade action](../src/common/diplomatic_actions/kmpmp_04_trade_states.txt) · [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt) |
+| Trade States and State Transfer treaties | Trade States is a standalone diplomatic action. Under **Vanilla**, relations of −20 block the action and −19 meets the relations check. **Ignore** removes that check. Both settings retain diplomatic relevance and territorial checks. A direct trade gives both participants −150 influence for three years. Both a direct trade and a State Transfer treaty can create six-month one-way truces from the land recipient to eligible third-party neighbors. [Trade action](../src/common/diplomatic_actions/kmpmp_04_trade_states.txt) · [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt) |
 | Lump-sum transfer | Send money to a country at peace, fighting alongside you, or fighting without a player enemy. Open **Budget → Money Transfer**, choose the amount and find the recipient by region. The minimum is £1,000. The sender can use reserves and unused credit, up to the recipient’s unused reserve capacity plus its debt. Each sender has a two-year cooldown per recipient. [Transfer eligibility](../src/common/scripted_triggers/lump_sum_transfer_triggers.txt) |
 | Rivalry | The pact’s forced duration rises from 12 to 60 months. |
 | Embargo | The pact’s forced duration rises from 12 to 60 months. |
@@ -39,7 +39,7 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 
 ### Treaty articles
 
-Transfer State charges 150 influence to the source and applies −150 influence to the recipient through the article. Its negotiation checks exclude countries committed to a play and require diplomatic relevance. The initiator must be out of default and free of revolutionary status. Prohibit Trade with Global Market stops reducing relations automatically.
+State Transfer charges 150 influence to the giver and applies −150 influence to the recipient through the article. The article has no minimum relations threshold. Neither party can be committed to a diplomatic play. The giver must have diplomatic relevance to the recipient, be out of default and be non-revolutionary. Prohibit Trade with Global Market stops reducing relations automatically.
 
 | Treaty article | Influence, Vanilla → KMPMP |
 | --- | ---: |
@@ -48,7 +48,7 @@ Transfer State charges 150 influence to the source and applies −150 influence 
 | Support Independence | 50 → 25 |
 | Take on Debt | 0 → 125 |
 | Transfer Money | 25 → 100 |
-| Transfer State | 0 → 150 |
+| State Transfer | 0 → 150 |
 | Foreign Investment Rights | 25 → 100 |
 | Military Assistance | 25 → 50 |
 | Transfer Goods | 10 → 75 |

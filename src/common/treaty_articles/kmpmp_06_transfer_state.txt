@@ -25,21 +25,11 @@
 		country_influence_add = -150
 	}
 
-	# kmpmp: Apply the state-transfer restrictions when negotiating a treaty.
+	# kmpmp: Apply the non-relations restrictions to voluntary state transfers.
+	# Vanilla treaties have no Trade States relations threshold.
 	possible = {
 		is_diplomatic_play_committed_participant = no
 		scope:other_country = { is_diplomatic_play_committed_participant = no }
-		trigger_if = {
-			limit = {
-				NOT = {
-					has_game_rule = kmpmp_trade_states_relations_ignore
-				}
-				custom_tooltip = {
-					text = DIPLO_ACTION_RELATIONS_POOR_OR_LESS_NOT
-					scope:other_country.relations:root > relations_threshold:poor
-				}
-			}
-		}
 		has_diplomatic_relevance = scope:other_country
 		is_revolutionary = no
 		in_default = no	
