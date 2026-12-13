@@ -11,32 +11,30 @@ functionality, diplomatic tools, country content and paper-map themes.
 
 ## Documentation
 
-- [Shared features](docs/FEATURES.md) explains how to use KMPMP’s military,
-  economic and diplomatic changes.
-- [Changes by country](docs/COUNTRY_CHANGES_BY_COUNTRY.md) covers starts and
-  campaign choices.
-- The [detailed reference](docs/COUNTRY_CONTENT.md) gives exact requirements,
-  values, company options and regional changes.
+Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 
-## Installation and development
+- [Shared features](docs/FEATURES.md) covers gameplay systems, interface changes, and map themes.
+- [Country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) help you plan a multiplayer opening and choose campaign goals.
+- [National content](docs/COUNTRY_CONTENT.md) lists exact starts, formations, journal entries, decisions and events.
+
+| Reference | What you can look up |
+| --- | --- |
+| [Companies](docs/COMPANIES.md) | Founding requirements, industries, prosperity, prestige goods and headquarters |
+| [State regions](docs/STATE_REGIONS.md) | Resources, state traits, 1836 ownership, incorporation and decrees |
+| [Economy](docs/ECONOMY.md) | Construction, stockpiles, production methods and production research |
+| [Military](docs/MILITARY.md) | Forts, mobilization, supply, war support and military research |
+| [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, Power Blocs, diplomatic actions and Society research |
+| [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
+
+## Installation
 
 Subscribe to KMPMP on Steam Workshop and enable it in a dedicated launcher
-playset. Avoid enabling the original mods alongside KMPMP, as overlapping
-features can cause conflicts. All multiplayer participants should use matching
-game and mod versions, playset order and game rules.
+playset. KMPMP includes adapted versions of the bundled projects. Keep their
+separate Workshop versions out of this playset. All multiplayer participants
+should use matching game and mod versions, playset order and game rules.
 
 Check the [mod metadata](src/.metadata/metadata_kmpmp.json) for the declared game
-version. See [Development and testing](docs/DEVELOPMENT.md) for local installation,
-test variants and bug-report information.
-
-| Path | Purpose |
-| --- | --- |
-| `src/` | Shared mod payload, metadata variants and thumbnails |
-| `src_test/` | Overlay for the test variant |
-| `scripts/` | PowerShell deployment helpers and Node.js parsers, validators and tests |
-| `docs/DEVELOPMENT.md` | Local workflow and testing |
-| `LICENSES/` | Original-contribution and upstream license texts |
-| [features.md](features.md) | Earlier feature notes |
+version. For a local checkout, follow [Development and testing](docs/DEVELOPMENT.md).
 
 ## Contribute
 

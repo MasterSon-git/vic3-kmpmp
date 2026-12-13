@@ -55,24 +55,15 @@ policy. These safeguards apply to automated work:
   Investigate every new or changed `ERROR`, `REVIEW` and `DOC_MISMATCH`.
   Correct the cause or document in the PR why the result is acceptable.
   Exit code 0 can still leave `REVIEW` or `DOC_MISMATCH` findings open. Unchanged, pre-existing findings do not block independent work.
-- **Player documentation is part of implementation.** Before completing any
-  change (including a Vanilla compatibility update) that affects player-facing
-  content described in `docs/COUNTRY_CHANGES_BY_COUNTRY.md` or
-  `docs/COUNTRY_CONTENT.md`, check the relevant sections and update affected
-  entries **in the same PR**. Cover new/changed country formations, starts,
-  releasables, national journal entries, decisions, events, country modifiers,
-  companies, state-region content, and shared mechanics documented there.
-  Keep overview and detailed reference consistent, with accurate paths/links.
-  Include the shared feature overview (docs/FEATURES.md), when present, for
-  affected shared mechanics. Follow CONTRIBUTING.md's audience and scope
-  policy: write for players, consolidate repeated details, and keep historical
-  script analysis in issues/PRs, not player guides.
-  Verify claims against effective mod behavior and current Vanilla/upstream;
-  never present inherited behavior as a new KMPMP change. If no update is
-  needed, state `Country docs: reviewed, no update needed` with a brief
-  reason in the PR. Scope the review to affected content; do not perform a
-  full documentation audit for unrelated changes. Research-only tasks that
-  do not change behavior are not subject to this update requirement.
+- **Player documentation is part of implementation.** For player-facing
+  changes, including Vanilla updates, update the affected country profiles,
+  shared overview and national or thematic references **in the same PR**.
+  Use the [documentation index](README.md#documentation) to find the affected
+  pages. Follow CONTRIBUTING.md’s player documentation policy and verify
+  claims against effective mod behavior and current Vanilla or upstream.
+  If no update is needed, state `Country docs: reviewed, no update needed` in
+  the PR with a brief reason. Research-only tasks without behavior changes
+  are exempt.
 - Keep issue and PR descriptions focused on the current outcome. Update the
   summary rather than appending work logs. Useful intermediate findings and
   progress may be discussed in comments, in moderation. Follow the writing

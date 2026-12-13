@@ -1,17 +1,13 @@
-# KMPMP country content reference
+# National content
 
-## Scope and baseline
+National starts, balance modifiers, formations and campaign choices in KMPMP for Victoria 3 **1.15.3**, compared with Vanilla 1.15.3. See [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
-Exact requirements and effects for KMPMP multiplayer in Victoria 3 **1.15.3**, compared with Vanilla 1.15.3. See [changes by country](COUNTRY_CHANGES_BY_COUNTRY.md) for campaign planning and the [shared feature overview](FEATURES.md) for using the mod’s shared systems.
-
-- [Country balance](#country-balance), [starts](#start-setup) and [formations and releases](#formable-and-releasable-countries)
-- [Diplomacy](#country-to-country-diplomatic-actions), [journal entries](#complete-national-journal-entry-inventory) and [decisions](#player-facing-country-decisions)
-- [State resources](#country-facing-state-region-economic-changes), [mobilization and decrees](#shared-mobilization-options-and-decrees) and [technology and production](#shared-technology-building-and-production-method-changes)
-- [Companies](#company-building-scopes-and-prosperity-effects), [prestige goods](#kmpmp-premium-prestige-goods-exact-additions-and-effects) and [modifier values](#country-bonuses-and-penalties)
+- [Country balance](#country-balance) · [Starts](#start-setup) · [Formations and releases](#formable-and-releasable-countries) · [Treaties and truces](#historical-diplomacy-differences)
+- [Journal entries](#national-journal-entries) · [Decisions](#player-facing-country-decisions) · [Events](#player-facing-country-events) · [National modifiers](#country-bonuses-and-penalties)
 
 ## Country balance
 
-The start script assigns balance modifiers by country. A monthly check maintains the tiers as countries form or meet their progression conditions, so these effects can change during a campaign.
+These balance modifiers apply from the opening and can change as a country forms or progresses. Mandate progress affects a country while it leads a Power Bloc.
 
 | Tier | Countries assigned at the start | Effect |
 | --- | --- | --- |
@@ -19,7 +15,7 @@ The start script assigns balance modifiers by country. A monthly check maintains
 | Medium nation | Austria (AUS), Spain (SPA) | +5,000 country minting; +2.5% education access and university throughput; +5% government administration and railway throughput; +5% supply-ship construction efficiency; −2.5% military goods and mobilization costs; +5 barracks maximum level; +10% authority; +4 Power Bloc mandate progress; +10% incorporation speed. |
 | Massive empire | France (FRA), Great Britain (GBR), Russia (RUS) | +5% military goods costs and military wages; −5% unit offense and defense; +5% ammunition, artillery, and small-arms input costs; −20% Power Bloc mandate progress; +5% incorporation speed. |
 
-Arabia, Italy, Iberia, Scandinavia, Parthia, Latin Empire and United Netherlands get Medium Nation when formed. Brazil and Portugal switch to Medium Nation after winning Reino Unido, and Mexico does so after completing *A True Gran Colombia*. North German Federation, Germany and South German Federation get Massive Empire. The Ottoman Empire switches from Small to Medium Nation on completing [A Proud Nation](#ottoman-empire-complete-change-inventory). Japan loses its nation-size bonus at the first monthly update after Meiji success, including after a timeout that yields the success event. Its opt-in rewards have their own durations.
+Arabia, Italy, Iberia, Scandinavia, Parthia, Latin Empire and United Netherlands get Medium Nation when formed. Brazil and Portugal switch to Medium Nation after winning Reino Unido, and Mexico does so after completing *A True Gran Colombia*. North German Federation, Germany and South German Federation get Massive Empire. The Ottoman Empire switches from Small to Medium Nation on completing [A Proud Nation](#ottoman-tanzimat-and-a-proud-nation). Japan loses its nation-size bonus at the first monthly update after Meiji success, including after a timeout that yields the success event. Its opt-in rewards have their own durations.
 
 Great Britain starts with Massive Empire and **Global Empire**. Global Empire starts at −10% government-administration throughput and construction efficiency, −15% university throughput, migration attraction and qualifications, +1 expected standard of living for each stratum, and −10% Power Bloc mandate progress. These penalties fade over 50 years. Massive Empire continues at full strength.
 
@@ -35,18 +31,18 @@ Definitions: [initial country tiers](../src/common/history/global/kmpmp_country_
 | Two Sicilies (SIC) | Starts with Interventionism, Napoleonic Warfare, and Paddle Steamer. |
 | Sardinia-Piedmont (SAR) | A player-only event fires after seven days. Lucca annexes Parma and Modena; Sardinia-Piedmont receives claims on Emilia and Tuscany. [Event](../src/events/kmpmp_sardinia_events.txt) |
 | Spain (SPA) | Starts with claims on Sardinia and Sicily and the “Regain Influence in America” journal entry. |
-| Mexico (MEX) | Starts with Paddle Steamer and Napoleonic Warfare. A hidden event gives a player-controlled Mexico a 15-year decaying Defend the Homeland modifier. [Event](../src/events/kmpmp_mexico_buff_events.txt) |
+| Mexico (MEX) | Starts with Paddle Steamer and Napoleonic Warfare. An event gives a player-controlled Mexico a 15-year decaying Defend the Homeland modifier. [Event](../src/events/kmpmp_mexico_buff_events.txt) |
 | Persia (PER) | Starts with Tenant Farmers and Interventionism, Paddle Steamer, Mandatory Service, Cotton Gin, and Academia, plus the Unite the Homelands journal entry. The start script transfers non-Persian state slices in Laristan to Persia and adds claims across unowned parts of Greater Persia. |
-| Ottoman Empire (TUR) | Starts with Paddle Steamer and Cotton Gin. The monthly update gives the small-nation modifier until Ottoman progression qualifies it for the medium tier. |
+| Ottoman Empire (TUR) | Starts with Paddle Steamer and Cotton Gin. |
 | Egypt (EGY) | The start script adds Ottoman claims to the state regions Egypt owns at game start. |
 | Great Britain, France, United States of America | Start with Mercantilism in place of Protectionism. |
 | Brazil (BRZ), Bolivia (BOL) | A hidden start event resolves Brazil-initiated diplomatic plays for a player-controlled Brazil. Bolivia loses 30 infamy; if both Brazil and Bolivia are player-controlled, North and South Peru’s liberty desire is set to 25. [Events](../src/events/kmpmp_south_america_events.txt) |
 
-The global start script also subsidizes every railway. It marks Gotland unincorporated and removes the Ukrainian homeland from Kuban. These effects are in [KMPMP global start history](../src/common/history/global/kmpmp_global.txt).
+Every starting railway is subsidized. Gotland starts unincorporated and Kuban loses its Ukrainian homeland. Central American states receive a one-time reduction of each pop’s radical share by 100%. In Mexico, an existing lobby against the United States is assigned to the Devout and Landowners. [Global start history](../src/common/history/global/kmpmp_global.txt) · [Central American radicals](../src/common/history/global/kmpmp_remove_radicals_global.txt) · [Mexican lobbies](../src/common/history/lobbies/kmpmp_lobbies.txt)
 
 Japan has its own player-facing sequence. After seven days, the player may opt into Japan’s buffs; accepting grants a 12-year start modifier, a 50-year decaying modifier, claims on Korea and selected Qing states, and a more aggressive Shogunate leader ideology. Seven days after the Meiji success event, an opted-in Japan receives a one-time follow-up that adds military Interest Group traits. If the follow-up fires before 1885, Japan also receives a 15-year modifier that adds +2 mandate progress to any Power Bloc it leads. The same follow-up offers one choice of claims, either Siam and Java or Borneo and Dai Nam. See [Japan’s start events](../src/events/kmpmp_japan_buff_events.txt), the [Meiji journal entry](../src/common/journal_entries/kmpmp_00_meiji_restoration.txt), and the [Meiji success and reward events](../src/events/00_kmpmp_meiji_restoration.txt).
 
-Ferdinand Philippe moves from the Armed Forces to the Industrialists and gains Imperious. General Chiodo’s birth date changes from 16 April 1791 to 16 April 1796. Abdulmecid retains his vanilla modernizer ideology and exchanges Aesthete for Imperious. Abdulhamid II moves from the Landowners to the Intelligentsia and exchanges Persistent for Imperious. His leader usage requires non-marginal Intelligentsia in the Ottoman Empire under a monarchy. [French heir](../src/common/character_templates/kmpmp_country_fra.txt), [Sardinian commander](../src/common/character_templates/kmpmp_historical_commanders_europe.txt), [Ottoman princes](../src/common/character_templates/kmpmp_country_tur.txt).
+Ferdinand Philippe moves from the Armed Forces to the Industrialists and gains Imperious. General Chiodo’s birth date changes from 16 April 1791 to 16 April 1796. Abdulmecid retains his vanilla modernizer ideology and exchanges Aesthete for Imperious. Abdulhamid II moves from the Landowners to the Intelligentsia and exchanges Persistent for Imperious. His leader usage requires non-marginal Intelligentsia in the Ottoman Empire under a monarchy, from 1870 until the 1900 cutoff. [French heir](../src/common/character_templates/kmpmp_country_fra.txt), [Sardinian commander](../src/common/character_templates/kmpmp_historical_commanders_europe.txt), [Ottoman princes](../src/common/character_templates/kmpmp_country_tur.txt).
 
 ## Added starting population
 
@@ -62,7 +58,7 @@ The following populations are created in addition to the vanilla start. Cultures
 | Bolivia | La Paz | 110,396 South Andean; 159,000 Quechua; 134,002 Aimara; 23,500 Amazonian; 1,600 Afro-Caribeno |
 | North Peru (NPU) | Lima | 24,800 South Andean; 21,200 Quechua; 2,190 Afro-Caribeno; 620 Afro-Caribeno enslaved people; 1,600 Amazonian |
 
-The active additions total 1,233,304 people for Portugal, 762,245 for Egypt, 1,438,262 for Bolivia, and 50,410 for North Peru: 3,484,221 people overall. Source files: [southern Europe](../src/common/history/pops/kmpmp_01_south_europe.txt), [North Africa](../src/common/history/pops/kmpmp_03_north_africa.txt), [South America](../src/common/history/pops/kmpmp_07_south_america.txt), and [the Middle East](../src/common/history/pops/kmpmp_08_middle_easts.txt).
+The active additions total 1,233,304 people for Portugal, 762,245 for Egypt, 1,438,262 for Bolivia, and 50,410 for North Peru: 3,484,221 people overall. [Southern Europe](../src/common/history/pops/kmpmp_01_south_europe.txt), [North Africa](../src/common/history/pops/kmpmp_03_north_africa.txt), [South America](../src/common/history/pops/kmpmp_07_south_america.txt), and [the Middle East](../src/common/history/pops/kmpmp_08_middle_easts.txt).
 
 ## Starting buildings
 
@@ -87,9 +83,9 @@ These are the states and industries affected at the 1836 start. Counts are given
 | Netherlands | Government administration in Holland uses horizontal drawer cabinets. |
 | Carlist Spain | Arms industries in Basque Country make muskets with automation disabled. |
 
-## Ottoman Empire: complete change inventory
+## Ottoman Tanzimat and A Proud Nation
 
-This section covers the Tanzimat and its follow-up. For other Ottoman changes, see [starts](#start-setup), [historical treaties](#historical-diplomacy-differences), [Arabia](#formable-and-releasable-countries), [Adriatic Empire](#formation-territorial-ambition-and-regional-standing), [the Caucasus and Algeria](#player-facing-country-events), and [companies](#company-building-scopes-and-prosperity-effects).
+This section covers the Tanzimat and its follow-up. For other Ottoman changes, see [starts](#start-setup), [historical treaties](#historical-diplomacy-differences), [Arabia](#formable-and-releasable-countries), [Adriatic Empire](#formation-territorial-ambition-and-regional-standing), [the Caucasus and Algeria](#player-facing-country-events), and [companies](COMPANIES.md#company-building-scopes-and-prosperity-effects).
 
 | Stage | Requirements and outcome |
 | --- | --- |
@@ -103,6 +99,8 @@ This section covers the Tanzimat and its follow-up. For other Ottoman changes, s
 [Journal entries](../src/common/journal_entries/kmpmp_00_sick_man.txt) · [Events](../src/events/00_kmpmp_sick_man_events.txt) · [Modifier values](../src/common/static_modifiers/kmpmp_ottoman_buff_modifiers.txt)
 
 ## Formable and releasable countries
+
+At game start KMPMP consolidates certain primary cultures, their homelands and the corresponding pop cultures. The country replacements target West African, Central African, East African, South African, Arabian, Iranian-Turanian, Afro-American, Mesoamerican, North American Native, South American Native, Central Asian, Mongol, Indonesian, Thai, Burmese, Oceanic Native, North German, Dutch, Danish, Swedish, English, Finnish, Spanish, Corsican, Hungarian, Caucasian. For example, Icelandic maps to Danish, Sami to Swedish, and Basque, Catalan and Galician to Spanish. These changes can affect who qualifies for a culture-based formation. [Global culture conversion](../src/common/history/global/kmpmp_merge_cultures_global.txt), [replacement effects](../src/common/scripted_effects/kmpmp_merge_cultures_scripted_effects.txt).
 
 The normal formation panel checks country tier, primary culture and full control of the counted state regions. The target generally has a higher tier. Puppets, vassals, personal unions and crown lands have the vanilla annex-on-formation setting. Supporters can contribute to a major unification. A separate full-ownership trigger checks that the forming country itself owns every slice of the region. Incorporation is required where specified. Culture requirements use the country’s current primary cultures, including changes from history or events. The fractions below are the scripted values. The engine supplies the integer requirement shown in the formation panel.
 
@@ -170,20 +168,7 @@ KMPMP replaces culture-homeland lookup with fixed release regions. All four reta
 | Egypt | Sinai, Egyptian Desert, Matruh, Middle Egypt, Lower Egypt and Upper Egypt. |
 | Occitania | Provence, Languedoc, Guyenne, Auvergne-Limousin and Aquitaine. Rhône is excluded. |
 
-## Diplomacy and shared country rules
-
-### Additional start and diplomacy changes
-
-| Area | Complete change |
-| --- | --- |
-| All countries | A day-one event applies the selected KMPMP game rules to every country. Railways in every country start subsidized. Central American states receive a one-time −100% adjustment to each pop’s radical share. |
-| Mexico (MEX) | A lobby against the United States of America is assigned to the Devout and Landowners when a matching lobby exists. The country also receives its player-only start event and technologies listed above. |
-| China (CHI) | The day-one event records whether Qing is player-controlled. The separate journal entry applies and removes the military modifier. |
-| Bolivia and Brazil | Bolivia loses 30 infamy at start and receives the player-dependent Peru liberty-desire adjustment; a player-controlled Brazil receives the event that resolves its initial Brazil wars. |
-| Territorial setup | Persia receives non-Persian state slices in Laristan and claims unowned Greater Persian regions. Egypt gives the Ottoman Empire claims on each state region it owns at start. Gotland starts unincorporated, and Kuban loses the Ukrainian homeland. |
-| Country balance | Start tiers are in the earlier balance table. Monthly updates reassign tiers to formed Arabia, Italy, Iberia, Scandinavia, Parthia, Latin Empire, United Netherlands, and the listed German tags, and apply Mexico, Brazil/Portugal, Japan, and Ottoman progression rules. |
-
-The [global start script](../src/common/history/global/kmpmp_global.txt), [culture lists](../src/common/history/global/kmpmp_country_lists_global.txt), [central-American radical adjustment](../src/common/history/global/kmpmp_remove_radicals_global.txt), [Mexico lobby setup](../src/common/history/lobbies/kmpmp_lobbies.txt), [China start history](../src/common/history/global/kmpmp_china_buff_global.txt), and [game-rule application event](../src/events/kmpmp_apply_game_rules.txt) contain these changes.
+## Starting fleets
 
 KMPMP adds frigates to the largest existing fleet. Pomerania, Venetia and Valencia also gain [Naval Administration levels](#starting-buildings) to crew their larger fleets.
 
@@ -198,7 +183,7 @@ KMPMP adds frigates to the largest existing fleet. Pomerania, Venetia and Valenc
 | Spain | 14 | 9 → 23 |
 | United States of America | 6 | 21 → 27 |
 
-#### Historical diplomacy differences
+## Historical diplomacy differences
 
 | Vanilla entry or relation | KMPMP 1.15.3 change |
 | --- | --- |
@@ -214,145 +199,22 @@ KMPMP adds frigates to the largest existing fleet. Pomerania, Venetia and Valenc
 
 The separate [starting truce script](../src/common/history/diplomacy/kmpmp_truces.txt) adds bilateral truces: Russia–Persia for 12 months, France–Sardinia-Piedmont for 12 months, France–Spain for 24 months, Portugal–Spain for 60 months, and Portugal–Brazil for 84 months. The full treaty rules are in the [historical treaty definitions](../src/common/history/treaties/00_historical_treaties.txt).
 
-#### Country-to-country diplomatic actions
+## Country names, flags and colors
 
-These are shared rules available to countries, rather than bonuses limited to a specific starting country.
+Mexico gains the Gran Colombia name after completing A True Gran Colombia. Austria qualifies for the [Three Crowns flag](../src/common/flag_definitions/kmpmp_00_flag_definitions.txt) and [map color](../src/common/dynamic_country_map_colors/000_kmpmp_dynamic_country_map_colors.txt) with Hungarian, Serbian, Bosniak, Croat and Romanian primary cultures. The [name](../src/common/dynamic_country_names/kmpmp_00_dynamic_country_names.txt) also requires a Habsburg monarchy outside the Austria geographic region. Parthia receives a monarchy-dependent country name and dedicated flag; the Latin Empire receives a dedicated flag.
 
-| Replaced or added action | KMPMP change |
-| --- | --- |
-| Increase/damage relations | Influence cost falls from 150 to 50 for improving relations and from 100 to 50 for damaging them. Progress and caps are inherited. |
-| Break truce | Adds a per-target restriction against repeated use, a scaled diplomatic incident, +10% radicals multiplied by the penalty scale, and a five-year penalty modifier. AI will not propose it. |
-| Redeem obligation | Adds a six-month bilateral cooldown so the same pair cannot repeatedly convert obligations into relation gain; redeeming gives +30 relations and clears the obligation. |
-| Trade states and Transfer State treaties | The Trade States Relations setting currently leaves the same eligibility rules in effect in both modes. Other requirements, including diplomatic relevance and territorial checks, still apply. The direct trade gives both participants −150 influence for three years and creates six-month one-way truces from the land recipient to eligible third-party neighbors. Transfer State treaty articles charge 150 influence and can also create the neighboring truces. [Trade action](../src/common/diplomatic_actions/kmpmp_04_trade_states.txt) · [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt) |
-| Rivalry | The pact’s forced duration rises from 12 to 60 months. |
-| Embargo | The pact’s forced duration rises from 12 to 60 months. |
-| Subject actions | Raise Payments costs 30 influence (was 25), Exempt from Service 10 (was 0). Support Regime costs 75 (was 50), with legitimacy −5 for the actor and +15 for the target (was −10/+20). Knowledge Sharing costs 75 (was 50), with technology spread −5%/+15% (was −10%/+25%). Grant Own Market changes when the actor can break the pact under the protectorate-market rule. |
-| Diplomatic-play changes | Targets may add war goals in revolutions and secessions. The Scandinavian leadership and unification plays require Nationalism in place of Pan-Nationalism. Their interest-marker and infamy fields are inherited. The interface warns before declaring neutrality when the initiator is an ally or the target has an alliance or defensive pact. For Open Market and Regime Change plays, Give In is disabled; the defender can capitulate only once its war support is at or below 10. |
+## National journal entries
 
-The full changes are in the [diplomatic actions](../src/common/diplomatic_actions), [diplomatic plays](../src/common/diplomatic_plays/kmpmp_00_diplomatic_plays.txt), and [treaty articles](../src/common/treaty_articles). The treaty-article set includes alliance, defensive pact, guarantee independence, support independence, take on debt, transfer money, transfer state, foreign-investment rights, military assistance, goods transfer, prohibit trade with the global market, acquire a company monopoly, law commitment, and occupy state.
+Four regional entries are labeled under construction in-game. The tables include their current requirements and effects.
 
-### Country ranks, laws, political groups, and identities
-
-| Definition group | All KMPMP changes |
-| --- | --- |
-| Country ranks | Relative prestige thresholds change from 0.75 to 0.65 for Great Powers, 0.50 to 0.40 for Major Powers and 0.15 to 0.14 for Minor Powers. Great Powers gain +15% mandate progress. Major Powers gain −15% influence, Minor and Insignificant Powers −25% each, alongside their vanilla flat influence. Technology spread for Unrecognized Major, Regional and ordinary Unrecognized Powers changes from −15% to −10%, −20% to −15% and −25% to −12.5%, respectively. The Decentralized throughput penalty changes from −40% to 0%. |
-| Law definitions | Adds the law effects listed below. Institution effects scale with investment while the corresponding law is enacted; KMPMP does not enact them automatically. Multiculturalism and Militarized Police replace their vanilla definitions. |
-| Interest-group definitions | The replacements change the Armed Forces and Industrialists enable scripts. They add German trait branches. The Industrialists also include branches for the British East India Company and other company countries. The vanilla attraction and leader-weight fields are carried over. |
-| Interest-group traits | KMPMP adds effects to eleven existing traits and defines four KMPMP traits. The table below gives every changed effect and the country or religion rule that assigns the trait. KMPMP also changes the Armed Forces and Industrialists trait assignment rules. |
-| Character ideology | The Fascist country trigger uses Nationalism in place of Political Agitation and retains the Brazil exclusion. The replacement carries over vanilla law stances and leader weights. |
-| Power Bloc identities | Replaces Trade League, Sovereign Empire, Ideological Union, Military Treaty Organization, Religious, and Cultural identities. Cultural Commonwealth grants +2.5% birth rate in the states of every bloc member, including the leader. |
-| Power Bloc leverage and mandate calculations | Replaces the shared leverage-gain calculation. The revised formula increases the economic-dependence base contribution from 200 to 300 and the Foreign Investment principle multiplier from 1.5 to 2; it also recalibrates cultural-proximity, primary-culture discrimination, and religious-acceptance factors. Shared-religion leverage receives a further 25% multiplier with Sacred Civics. The mandate-progress calculation adds positive country-level mandate-progress modifiers from the bloc leader. |
-| Power Bloc principles | Modifies existing Construction levels II and III; Internal Trade I/II/III; Market Unification I/II; Advanced Research III; Defensive Cooperation I/II/III; Aggressive Coordination I/II/III; External Trade I/II/III; Food Standardization I/II/III; Police Coordination I/II/III; Transport I/II/III; Military Industry I/II/III; Colonial Offices I/II/III; Foreign Investment I/II/III; Creative Legislature III; Freedom of Movement I/II/III; Exploit Members III; Sacred Civics II/III; Ideological Truth I/II/III; Companies I/II/III; and Shared Canon II/III. Shared Canon raises assimilation from +10% to +25% at either of those tiers. KMPMP also replaces the level lists for Creative Legislature and Ideological Truth. |
-| Country naming and presentation | Mexico gains the Gran Colombia name after completing A True Gran Colombia. Austria qualifies for the [Three Crowns flag](../src/common/flag_definitions/kmpmp_00_flag_definitions.txt) and [map color](../src/common/dynamic_country_map_colors/000_kmpmp_dynamic_country_map_colors.txt) with Hungarian, Serbian, Bosniak, Croat and Romanian primary cultures. The [name](../src/common/dynamic_country_names/kmpmp_00_dynamic_country_names.txt) also requires a monarchy, a House of Habsburg ruler and a false Austria geographic-region test. Parthia receives a monarchy-dependent country name and dedicated flag; the Latin Empire receives a dedicated flag. |
-| Country ranks and formables | Parthia and the Latin Empire are new. Arabia is a vanilla empire raised to hegemony. See the [formation requirements and rewards](#formable-and-releasable-countries). |
-
-Sources: [country ranks](../src/common/country_ranks/kmpmp_00_country_ranks.txt), [laws](../src/common/laws), [interest-group traits](../src/common/interest_group_traits), [Fascist ideology](../src/common/ideologies/kmpmp_01_character_ideologies.txt), [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt), [Power Bloc principles](../src/common/power_bloc_principles/kmpmp_00_power_bloc_principles.txt), [country names](../src/common/dynamic_country_names), [flags](../src/common/flag_definitions), and [dynamic map colors](../src/common/dynamic_country_map_colors/000_kmpmp_dynamic_country_map_colors.txt).
-
-#### What each changed law does
-
-Each value is the contribution of the enacted law in vanilla → KMPMP. Institution effects are per investment level. Only changed fields are shown. [Law definitions](../src/common/laws)
-
-| Law | Effective change |
-| --- | --- |
-| State Religion | Acceptance from State Religion +25 → +30. |
-| Total Separation | Acceptance from State Religion +15 → +20, Acceptance from Religious Traits +15 → +20, Acceptance from Religious Trait Groups +15 → +20, Acceptance from no shared Religious Traits +15 → +20. |
-| State Atheism | Authority +200 → +300, Acceptance from State Religion +15 → +30, Acceptance from no shared Religious Traits -10 → -15. |
-| Ethnostate | Birth Rate 0% → +8%, Migration Attraction 0% → -10%, Migration Restrictiveness 0 → -10. |
-| National Supremacy | Migration Attraction 0% → -5%. |
-| Cultural Exclusion | Migration Attraction 0% → +5%. |
-| Multiculturalism | The game-rule ban hides the law and blocks enactment and imposition. |
-| Frontier Colonization | Per institution level — Migration Attraction in Unincorporated States 0% → +5%, Colonial Growth Generation 0 → +0.1. |
-| Colonial Resettlement | Per institution level — Education Access in Unincorporated States 0% → +4%, Manufacturing Industries Throughput in Unincorporated States 0% → +2%, Infrastructure 0% → +3%. |
-| Colonial Exploitation | Per institution level — Agriculture Throughput in Unincorporated States 0% → +3%, Plantations Throughput in Unincorporated States 0% → +3%, Rubber Plantations Throughput in Unincorporated States 0% → +3%, Mines Throughput in Unincorporated States 0% → +3%, Oil Extractors Throughput in Unincorporated States 0% → +3%, Forestries Throughput in Unincorporated States 0% → +3%. |
-| Autocracy | Migration Attraction 0% → -10%. |
-| Technocracy | Max Number of Companies +1 → 0, Free Company Charters +1 → 0, Consumption Tax Cost 0% → -20%, Education Access 0% → +5%, Migration Attraction 0% → +5%, Workforce Ratio 0% → +3%. |
-| Oligarchy | Authority +100 → +150, Migration Attraction 0% → -5%. |
-| Landed Voting | Aristocrats Investment Pool contribution efficiency 0% → +15%. |
-| Wealth Voting | Migration Attraction 0% → +5%. |
-| Census Suffrage | Migration Attraction 0% → +10%. |
-| Universal Suffrage | Migration Attraction 0% → +15%. |
-| Anarchy | Authority −50% → −25%. Grants +10% qualifications, +5 percentage points of education access, and a 25-point minimum legitimacy floor. The floor rises to 50 points with Ideological Truth III. |
-| Single-Party State | Authority +250 → +200, Migration Attraction 0% → -10%. |
-| Traditionalism | Market Access Price Impact -15% → -10%. |
-| Interventionism | Government Dividends Efficiency +25% → +30%. |
-| Agrarianism | Aristocrats Investment Pool contribution efficiency +50% → +80%, Clergymen Investment Pool contribution efficiency +50% → +80%,  Capitalists Investment Pool contribution efficiency -25% → -20%. |
-| Industry Banned | Agriculture Throughput +10% → +20%, Plantations Throughput +10% → +20%, Production Research Speed -25% → -10%, Technology Spread for Production -25% → -10%, Government Dividends Efficiency +30% → +50%, Education Access for Peasants -10% → 0%. |
-| Laissez-Faire | Loan interest rate -25% → +20%, Throughput 0% → +10%. |
-| Cooperative Ownership | Manufacturing Industries Throughput 0% → +10%, Mines Throughput 0% → +10%. |
-| Command Economy | Government Dividends Efficiency +40% → +35%, Taxation Capacity 0% → +25%, Throughput 0% → -10%,  Bureaucracy 0% → -10%. |
-| Private Schools | Per institution level — Education Access (Wealth-based) +0.5% → +0.8%, Assimilation 0% → +10%. |
-| Monarchy | Political Strength of  Aristocrats +25% → +15%, Armed Forces Political Strength 0% → +10%. |
-| Presidential Republic | Legitimacy from including the Head of State In Government +10 → +15, Legitimacy penalty from Ideological Incompatibility +20% → +15%,  Authority +100 → +150, Migration Attraction 0% → +5%. |
-| Parliamentary Republic | Migration Attraction 0% → +10%. |
-| Theocracy | Legitimacy from including the Head of State In Government +20 → +25, Legitimacy penalty from Ideological Incompatibility +10% → 0%,  Authority +200 → +250, Radicalism increases for the Full Acceptance Status 0% → -10%, Radicalism increases for the Second-class Citizen Status 0% → -20%, Loyalism increases for the Full Acceptance Status 0% → +10%, Loyalism increases for the Second-class Citizen Status 0% → +20%. |
-| Council Republic | Authority 0 → +100, Dividends Tax Rate 0% → +5%, Decree Cost 0% → -5%. |
-| Corporate State | Max Number of Companies 0 → +1, Free Company Charters 0 → +1. |
-| Charity Hospitals | Per institution level — Mortality -3% → -1%, Birth Rate 0% → +1.5%. |
-| Private Health Insurance | Per institution level — Mortality per Wealth -0.2% → -0.3%, Pollution Health Effects Reduction -10% → -17.5%, Standard of Living for the Upper Strata +0.5 → +1, Standard of Living for the Middle Strata 0 → +0.5. |
-| [Old Age Pension](../src/common/laws/kmpmp_02_welfare.txt) | Mortality falls by 1% per Social Security level in incorporated states, reaching −5% at level 5. The existing workforce reduction, welfare payments, dependent wages and minimum wage still apply. |
-| Secret Police | Per institution level — Suppression impact on Political Movement attraction -5% → -10%, Political Movement Activism -5% → -10%. |
-| Guaranteed Liberties | Per institution level — Conscriptable Battalions 0% → -0.5%, Migration Attraction 0% → +8%. |
-| No Migration Controls | Leverage Resistance -25% → 0%, Migration Restrictiveness 0 → +20. |
-| Migration Controls | Migration Restrictiveness +60 → +50. |
-| Local Police Force | Per institution level — State Penalties from Turmoil -5% → -20%. |
-| Dedicated Police Force | Per institution level — State Penalties from Turmoil 0% → -8%. |
-| Militarized Police Force | Identification Documents replaces Mass Surveillance as the unlock. Per police level, turmoil effects gain −10% and turmoil mortality changes from +0.4% to +0.5%. The investment cap, Armed Forces strength, radicalism and enactment rules are inherited. |
-| Women in the Workplace | Birth Rate -5% → -4%. |
-| Debt Slavery | Capitalists Investment Pool contribution efficiency 0% → +10%. |
-| Slave Trade | Birth Rate 0% → +1%, Plantations Throughput 0% → +5%,  Aristocrats Investment Pool contribution efficiency 0% → +25%, Technology Spread 0% → +10%. |
-| Legacy Slavery | Birth Rate 0% → +2%, Plantations Throughput 0% → +10%,  Aristocrats Investment Pool contribution efficiency 0% → +10%, Technology Spread 0% → +5%. |
-| Free Trade | Trade Capacity 0% → +25%. |
-| Peasant Levies | Conscription Rate +4% → +3%, Military Goods Cost -10% → -20%. |
-| Professional Army | Adds the conscription institution.<br>Morale Loss -10% → -5%, Conscription Rate +1% → +0.5%, Maximum Conscription Limit +50 → +55, Weekly Experience Gain for Armies +100% → +35%, Max National Defence Institution Investment 0 → +3.<br>Per institution level — Conscription Rate 0% → +0.3%, Army Offense 0% → +5%, Army Defense 0% → +5%, Armed Forces Political Strength 0% → +5%, Military Goods Cost 0% → +1%. |
-| National Militia | Adds the conscription institution.<br>Morale Loss -5% → 0%, Barracks Max Level +5 → +35, Military Goods Cost 0% → -10%, Weekly Experience Gain for Armies 0% → +5%, Max National Defence Institution Investment 0 → +3.<br>Per institution level — Conscription Rate 0% → +0.5%, Army Offense 0% → +1%, Army Defense 0% → +4%, Mobilization Goods Requirements 0% → -2%. |
-| Mass Conscription | Adds the conscription institution.<br>Conscription Rate +3% → +4%, Training Rate +100% → +85%, Barracks Max Level +100 → +125, Weekly Experience Gain for Armies 0% → -10%, Max National Defence Institution Investment 0 → +3.<br>Per institution level — Conscription Rate 0% → +1%, Army Offense 0% → +2%, Army Defense 0% → +2%, Mobilization Goods Requirements 0% → -1%. |
-
-#### Interest-group trait effects and country assignments
-
-These are the KMPMP changes to trait effects; any vanilla effect named alongside it remains part of the trait unless the row says it is replaced. Trait bonuses follow the approval threshold attached to that Interest Group trait.
-
-| Trait and Interest Group | Countries or conditions that receive it | What KMPMP changes and what the trait does |
-| --- | --- | --- |
-| **Élan Vital** — Armed Forces | France and any country with French as a primary culture. | Adds +5% army defense to the existing +15% army offense. |
-| **El Buen Jefe** — Armed Forces | Countries whose primary culture is Hispanophone, belongs to the European heritage group, and is not Iberian. This includes eligible Spanish-speaking Latin American countries; Spain itself is excluded by the heritage check. | Adds +10% army offense and +10% army defense to the existing +10% authority. |
-| **Asceticism** — Devout | Countries with Hindu, Mahayana, Theravada, or Confucian state religion. | Adds +1% birth rate and reduces radical growth from standard-of-living changes by 15% at each of the five culture-acceptance levels. Its existing −15% radicals from political movements remains. |
-| **Da’wat** — Devout | Countries with Sunni, Shiite, or Ibadi state religion, including the Ottoman Empire’s separate Devout assignment. | Adds +5 percentage points to education access. The existing +20% conversion remains. |
-| **Secular Shrine Theory** — Devout | Countries with Shinto state religion, including Japan. | Raises the conversion bonus from +15% to +20% and adds +2.5% birth rate. |
-| **Work Ethic** — Devout | Countries with Protestant state religion, except the British East India Company. | Adds −2.5% mortality to the existing +5% company throughput. |
-| **Zaibatsu Cooperation** — Industrialists | Japan. | Changes manufacturing-building tax from +10% to 0%, and adds +10% tax dividends, +5% state construction, and +5% authority. |
-| **Kommerskollegium** — Industrialists | Sweden. | Adds +5% tax dividends to its existing +5% capitalist investment-pool efficiency and +10% mining-building tax. |
-| **The Goods Must Flow** — Industrialists | Brazil when the relevant downloadable content is active. | Adds +10% production-technology research speed to the existing +10% infrastructure. |
-| **Bacharéis** — Intelligentsia | Brazil when the relevant downloadable content is active. | Adds +10% Society-technology research speed and reduces radical growth from standard-of-living changes by 10% at each culture-acceptance level. Its existing −10% radicals from political movements remains. |
-| **Wiener Walzer** — Landowners | Austria and Germany formed from Austria. | Adds +15% aristocrat investment-pool efficiency to the existing +15% prestige. |
-| **Battotai** — Armed Forces | Japan after Meiji completion, if Japan opted into the start bonus. | Adds +12.5% army offense and defense and +2.5% morale damage; reduces army recovery by 5%. |
-| **Banzai** — Armed Forces | Japan after Meiji completion, if Japan opted into the start bonus. | Adds +10% military-technology research speed and reduces radicals from conquest by 10%. |
-| **An Army with a State** — Armed Forces | Prussia, the North German Federation, and Germany. | Adds +10% army offense and defense and reduces military-goods costs by 2.5%. |
-| **Made in Germany** — Industrialists | Prussia, the North German Federation, and Germany. | Adds +2.5% manufacturing-building tax, +2.5% tax dividends, and +10% capitalist investment-pool efficiency. |
-
-The new German on-enable branches assign An Army with a State and Made in Germany. In the company-country branch, DEI, Russian America, HBC and other company countries use Colonialist in place of Laissez-Faire. The British East India Company has its own named Industrialists branch. [Armed Forces assignments](../src/common/interest_groups/kmpmp_00_armed_forces.txt), [Industrialist assignments](../src/common/interest_groups/kmpmp_00_industrialists.txt).
-
-KMPMP adds four game rules. **Age of Warfare** is player-only by default; it can be disabled or applied to every country. Each affected country gets a 25-year decaying modifier that raises Arms Industries, Artillery Foundries, and Munitions Plants throughput by 60%, lowers battalion mobilization-goods requirements by 30%, and lowers Small Arms, Ammunition, and Artillery input by 15%. **Trading States relations** defaults to ignoring relations. Both settings currently behave the same in [direct trades and Transfer State treaties](#country-to-country-diplomatic-actions). **Multiculturalism** is allowed by default; the other option bans the law. **Protectorate markets** follow vanilla rules by default; the player-only option keeps protectorates of a player in their own markets until the Power Bloc adopts Market Unification III. The selected options are applied at game start. Details are in the [game options](../src/common/game_rules/kmpmp_game_rules.txt) and [protectorate market option](../src/common/game_rules/kmpmp_player_protectorate_game_rules.txt).
-
-At game start the culture-merge script replaces listed primary cultures, replaces corresponding homelands, converts the listed pop cultures and clears its temporary lists. The country replacements target West African, Central African, East African, South African, Arabian, Iranian-Turanian, Afro-American, Mesoamerican, North American Native, South American Native, Central Asian, Mongol, Indonesian, Thai, Burmese, Oceanic Native, North German, Dutch, Danish, Swedish, English, Finnish, Spanish, Corsican, Hungarian, Caucasian. For example, Icelandic maps to Danish, Sami to Swedish, and Basque, Catalan and Galician to Spanish. These changes can affect who qualifies for a culture-based formation. [Global culture conversion](../src/common/history/global/kmpmp_merge_cultures_global.txt), [replacement effects](../src/common/scripted_effects/kmpmp_merge_cultures_scripted_effects.txt).
-
-#### Country modifier effects
-
-KMPMP uses temporary bonuses and penalties for game starts, national journal entries, decisions, military shortages, country size, diplomacy, and formation rewards. The tables later in this document translate each listed modifier into its direct gameplay effect. The country sections above explain when the larger rewards and penalties apply.
-
-### Complete national journal-entry inventory
-
-This inventory explains the changed and added entries in terms of who can use them, what completes them, and what the result does. Entries that are continuously checked are described as ongoing effects rather than one-time rewards. Four regional entries are explicitly marked unfinished in their English text; their current scripted effects are still listed here.
-
-#### Replacements and revisions to existing national entries
+### Replacements and revisions to existing national entries
 
 | Journal entry | Who and when | What changed, what must happen, and what the result does |
 | --- | --- | --- |
-| [Corn Laws](../src/common/journal_entries/kmpmp_00_corn_laws.txt) | Powerful Landowners in government under Protectionism or Mercantilism. | KMPMP lowers the grain premium needed to activate from over 25% to over 20%, and doubles the monthly selection weight of corn_laws.2 from 10 to 20. Free Trade retains the vanilla completion event. The loyalist and Landowner effects displayed in the journal are tooltips for that event. |
 | [The Meiji Restoration](../src/common/journal_entries/kmpmp_00_meiji_restoration.txt) | Japan. | The revised entry asks Japan to earn three progress points within 12 years. It requires completion of the Army and Economy objectives and either Diplomacy or the Iwakura Mission objective, depending on installed content. Success starts the Meiji reward event. If the timer expires after any progress, the success event still fires; if Japan made no progress, it fires the failure event. For Japan that opted into KMPMP’s starting bonuses, the one-time follow-up arrives seven days after the success event, grants the Battotai and Banzai Armed Forces traits at any date, and offers one claim package. Only the 15-year modifier requires the event to fire before 1 January 1885. |
-| [The Sick Man of Europe](../src/common/journal_entries/kmpmp_00_sick_man.txt) | Ottoman Empire. | See [Tanzimat and its follow-up](#ottoman-empire-complete-change-inventory) for the start bonuses, 30-year deadline, four-point goal, recognition protection and three reward paths. |
+| [The Sick Man of Europe](../src/common/journal_entries/kmpmp_00_sick_man.txt) | Ottoman Empire. | See [Tanzimat and its follow-up](#ottoman-tanzimat-and-a-proud-nation) for the start bonuses, 30-year deadline, four-point goal, recognition protection and three reward paths. |
 | [Tanzimat: Education Reform](../src/common/journal_entries/kmpmp_00_sick_man.txt) | Ottoman Empire during Sick Man. | Increase literacy by 20 percentage points from the starting value and have a university at level 5 or above with over 90% occupancy. This earns one point toward Sick Man. |
 | [Opium Wars](../src/common/journal_entries/kmpmp_00_opium_wars.txt) | Great Britain and China through the shared Opium Wars entry. | The inherited success condition recognizes the target opening Free Trade, granting foreign investment rights, or allowing a British treaty port in its territory after the target has the war-loss marker. The successful path fires the follow-up event after five days. Timeout or failure gives every subject or lower-level subject of the journal owner +60 liberty desire, then cleans up the entry and its variables. |
-| [Strike!](../src/common/journal_entries/kmpmp_00_strike_je.txt) | Appears after Political Agitation and Human Rights, if the country is not a Council Republic, Trade Unions are non-marginal with at least 10% clout, and Industrialists are non-marginal. | It can activate when the Trade Unions are out of government with approval below 0; Workplace Safety or Social Security is below level 3; and an incorporated state has laborers or machinists with at least 20% radicals plus a worker pop employed in manufacturing, mining, or private infrastructure with standard of living below 15 and acceptance level 4 or higher. The strike has a 60-month progress target and event pulses. At the end, the event appeases or crushes the strikers according to whether the government chose a negotiator or breaker. Council Republic invalidates and ends the entry. |
 | [Great Reforms: Military Reform](../src/common/journal_entries/kmpmp_03_russia.txt) | Russia while Alexander II remains ruler. | Completion checks Rifling, Mass Conscription, a level-3-or-higher munitions plant, and at least half the army using the most advanced infantry method unlocked by Russia’s technologies: Skirmish Infantry, Trench Infantry, Squad Infantry, Mechanized Infantry, or Interwar Mechanized Infantry. Every barracks must avoid the scripted goods-shortage and no-organization methods. Completion adds one Great Reforms progress point. The entry is cleaned up if Alexander II stops ruling. |
 | [Populating South America](../src/common/journal_entries/kmpmp_02_south_america_migration.txt) | Eligible country in South America with a European-heritage primary culture. It must have Quinine, at least Minor Power rank, average standard of living 10, peace, independence, an open migration law, and a qualifying cultural law. | The population target is recalculated weekly from incorporated South American states: 1.3 times 1.5 million per state, bounded between the starting incorporated population plus 4 million and plus 10 million. Reaching it starts the migration-completion event and grants the populated South America modifier. The entry also has an in-entry control to manage the migration campaign. |
 | [Populating Central America](../src/common/journal_entries/kmpmp_02_south_america_migration.txt) | Eligible country in Central America under the same technology, rank, standard-of-living, peace, independence, migration-law, and cultural-law checks as the South American entry. | The weekly target is 1.3 times 1 million per incorporated Central American state, with the same starting-population floor and ceiling of +4 million and +10 million. Meeting it starts the completion event and grants the populated South America modifier. The entry includes the migration control button. |
@@ -373,7 +235,7 @@ This inventory explains the changed and added entries in terms of who can use th
 | [The Border with the Germans](../src/common/journal_entries/kmpmp_german_french_content.txt) | France from 1845. | If France fully owns and incorporates Alsace-Lorraine when the entry begins, it receives the historical-border modifier. The entry completes in 1871 and removes that modifier. Losing full control of Alsace-Lorraine causes failure and removes it earlier. |
 | [Humiliated by the Germans](../src/common/on_actions/kmpmp_german_french_content_on_actions.txt) | France’s monthly check finds part of Alsace-Lorraine owned by another country with North German or South German as a primary culture. | A seven-year recovery timer starts. If France has not regained all of Alsace-Lorraine when the timer expires, it receives the Humiliated by the Germans penalty. Taking the region back completes the entry without the penalty. |
 
-#### Formation, territorial ambition, and regional standing
+### Formation, territorial ambition, and regional standing
 
 | Journal entry | Who and when | What must happen and what the result does |
 | --- | --- | --- |
@@ -397,30 +259,15 @@ This inventory explains the changed and added entries in terms of who can use th
 | [Regain Influence in America](../src/common/journal_entries/kmpmp_spain_america.txt) | Spain from the start. | Reach cordial relations with Central America to make it a Spanish protectorate and unlock [A Mutually Beneficial Deal](#player-facing-country-decisions). The entry can fail if Central America disappears or becomes another country’s subject. |
 | [China buff](../src/common/journal_entries/kmpmp_china_buff_je.txt) | The visibility test pairs a Han-heritage, Yi or Manchu primary culture with a capital in North China, South China, Northeast Asia, Central Asia or the Himalayas. | The entry adds +50% unit offense and defense and −50% morale loss on activation. It invalidates and removes the modifier when the day-one China-is-player flag is true. |
 | [A Question of Honor](../src/common/journal_entries/kmpmp_a_question_of_honor.txt) | Japan from 1860 while it is a junior member of a customs union. | Japan receives Grow some Balls: +10% tax waste; +10% radical growth and −10% loyalist growth at every discrimination level; −15 base legitimacy; and −2 Interest Group approval. Leaving junior status removes the penalty. |
-| [Baby Boom](../src/common/journal_entries/kmpmp_baby_boom.txt) | One-time entry for Sweden or Scandinavia, Portugal, Netherlands or United Netherlands, Bolivia, Federation of the Andes, Peru, Peru-Bolivia Confederation, Brazil, or Mexico. | After Pharmaceuticals is researched and average standard of living reaches 10, completion grants +5% birth rate for five years. The scripted reward is five years and +5%, regardless of the inaccurate comment in the source file. |
-| [Heir Schooling](../src/common/journal_entries/kmpmp_character_je.txt) | Available through a character interaction for an heir aged 8 or younger; the ruler must not be a subject or personal-union junior. | Starting schooling gives the heir’s current Interest Group −2 approval for two years, marks the heir as in school for ten years, and adds 2 percentage points tax waste for ten years. A popup offers up to three non-marginal Interest Groups other than the heir’s current group, weighted toward groups with more clout; the chosen group gets +1 approval for two years. When the ten-year schooling period ends, the heir joins the selected group. If the heir dies first, the entry, cost modifier, and saved choice are removed. [Popup choices](../src/events/kmpmp_character_schooling_events.txt) |
-| [Truce Broken with Another Country](../src/common/journal_entries/kmpmp_break_truce_je.txt) | Country that broke a truce; one entry is tracked for each target. | The target is added to a list of countries whose next truce must be honored. When a new truce is made with that target, the entry waits until it expires, then removes the restriction and allows another truce break against that country. |
-| [Subject Demobilization](../src/common/journal_entries/kmpmp_subject_demobilization.txt) | A subject fighting in its overlord’s war. | The war-support meter gains one of ten points for every threshold reached from 45 down to 0. At 10 points, weekly processing blocks new mobilization and sends home mobilized armies that are not in battle. The entry and block are removed if the target war ends or the subject is no longer a participant. Fleets are not demobilized by this script. |
-| [Military Goods Shortages](../src/common/journal_entries/kmpmp_military_goods_shortage_je.txt) | Eligible countries committed to a diplomatic play. | Checked weekly. Low is **50% to below 60%** above base price, medium **60% to below 75%**, high **75% or more**. Small arms reduce training by 10/15/30%. Ammunition reduces army recovery by 5/15/25%. Artillery reduces cannon, mobile, shrapnel, siege and fort-buster artillery offense by 5/10/25%. Tanks reduce the offense and defense of mechanized infantry, Panzergrenadiers and tank units by 5/10/15 flat points. Radio shortages start at medium and reduce squad infantry, mechanized infantry, Panzergrenadiers, siege and fort-buster artillery, and tank offense by 10/20%. Leaving the play removes the penalties. [Shortage effects](../src/common/static_modifiers/kmpmp_military_goods_shortage_modifiers.txt) |
-| [Private Constructions Management](../src/common/journal_entries/zw_cpc_je.txt) | Player only; the decision adds this journal entry once. | Its controls can restrict domestic private construction to incorporated states; allow only expansion of existing buildings separately for manufacturing, agriculture, resources, or infrastructure; set a maximum number of levels to expand while construction is in progress; and apply profit checks. Individual building controls cover food, textile, furniture, glass, tooling, paper, chemical, explosives, synthetic, steel, motor, shipyard, automotive, and electrical industries; military industries; art academies; plantations; mines and other resource buildings; power plants; railways; ports; and trade centers. Outbound investment can be blocked separately for manufacturing, agriculture, resources, or infrastructure. Inbound investment from abroad can be limited to expanding existing manufacturing/infrastructure or agriculture buildings. For ordinary buildings, the profit filter requires at least 90% occupancy, 100% market access, and weekly profit of at least 200 times the building’s level. For railways, it requires 90% occupancy. When relative infrastructure is 1 or less, the railway must be subsidized or have positive weekly profit; when it exceeds 1, the railway needs 100% market access, no goods shortage, and weekly profit of at least 200 times its level. These controls affect private construction, not privatization, and do not cancel a construction already in progress if eligibility later changes. KMPMP’s extra controls are in the [journal-entry injection](../src/common/journal_entries/zzz_zw_cpc_je.txt). |
+| [Baby Boom](../src/common/journal_entries/kmpmp_baby_boom.txt) | One-time entry for Sweden or Scandinavia, Portugal, Netherlands or United Netherlands, Bolivia, Federation of the Andes, Peru, Peru-Bolivia Confederation, Brazil, or Mexico. | After Pharmaceuticals is researched and average standard of living reaches 10, completion grants +5% birth rate for five years. |
 | [Master of the Mediterranean Sea](../src/common/journal_entries/kmpmp_regional_je.txt) | Any country holding territory in the Near East, Nile Basin, North Africa, Southern Europe or Balkans. | Fully owning at least 6 and strictly more listed states than every other eligible country grants Hegemony (+5% ship armor, +5% hull damage, +10% trade-center throughput). Owning all 13 grants Domination (+10% ship armor and hull damage, +20% trade-center throughput); every other eligible country gets −2 Armed Forces approval, −10% trade-center throughput, and −15% prestige. The 13 regions are Cyprus, Crete, East and West Aegean Islands, Malta, Sicily, Sardinia, Corsica, Balearic Islands, Ionian Islands, Tunisia, Al-Rif, and Libya. Island regions must be incorporated. The English entry is marked under construction. |
 | [Leader of Latin America](../src/common/journal_entries/kmpmp_regional_je.txt) | Brazil, Mexico, Bolivia, Portugal if Brazil no longer exists, and any country with North Andean or South Andean primary culture. | The journal grants Spearhead of Latin America (+5% birth rate, +25% prestige, +10 legitimacy, and +15% migration pull) to a valid country that controls at least 10 regions and strictly more than every other valid country. The 29 regions are Yucatan, Chiapas, Guatemala, San Salvador, Honduras, Nicaragua, Costa Rica, Panama, Antioquia, Cauca, Guaviare, Cundinamarca, Zulia, Miranda, Bolivar, Guayana, Santiago, Los Rios, Araucania, Patagonia, South Atlantic Islands, Rio Negro, Tucuman, Chaco, La Pampa, Buenos Aires, Santa Fe, Bajo Paraguay, and Alto Paraguay. The English entry is marked under construction. |
 | [Ruler of the East](../src/common/journal_entries/kmpmp_regional_je.txt) | Japan and Russia. | Fully owning 7 of the 13 regions gives Hegemony: +5% army offense, army defense and technology spread. All 13 give Domination: +10% army offense and defense, +5% technology spread and +10% lead- and sulfur-mine throughput. At those tiers the rival receives −5% or −10% army offense, defense and technology spread, and +3 or +5 percentage points of tax waste, respectively. The regions are Northern, Outer, and Southern Manchuria; Sariwon, Pyongyang, Seoul, Yangho, Busan; Uliastai, Urga, Alxa, Hinggan, and Shengjing. The English entry is marked under construction. |
 | [The Sugar Monopoly](../src/common/journal_entries/kmpmp_regional_je.txt) | All countries receive this journal entry; it monitors control of 9 Caribbean regions. | Fully owning at least 5 of the 9 regions grants Hegemony (+5% food-industry and port throughput). Only one country can meet that threshold at a time. Fully owning all 9 grants Monopoly (+10% food-industry and port throughput) and gives the other countries a negative modifier (−5% food-industry and sugar-plantation throughput). The regions are West Indies, Puerto Rico, Haiti, Santo Domingo, Bahamas, West, Central, and East Cuba, and Jamaica. Island regions must be incorporated. The English entry is marked under construction. |
 
-#### KMPMP premium prestige goods: exact additions and effects
+## Player-facing country decisions
 
-KMPMP adds ten brands. Four use the Vanilla-style company journal. Basileiades develops **Premium Engines**, Căile Ferate Române **Premium Silk**, Steaua Română **Premium Oil**, and Centro Vitivinícola Nacional **Premium Wine**. The [company table](#company-building-scopes-and-prosperity-effects) lists all added brands, reused Vanilla brands and removals.
-
-The journal becomes available when the company can develop the brand and activates once it is prosperous. It advances for each month the company is prosperous and the country ranks in the top three producers of the base good. Completion requires 36 qualifying months and that both conditions still hold. Losing the company can cause the journal to select another qualifying company and restart progress. Completion unlocks the brand for its company. The brand definitions give a +10% prestige bonus when produced.
-
-Premium Engines, Premium Silk, Premium Wine and Russia Porcelain each add a fourth variant of their base good. These variants trigger [known compatibility warnings](https://github.com/MasterSon-git/vic3-kmpmp/pull/647). The configured unlocks are established. Production, prestige accounting and persistence of these fourth variants remain unverified.
-
-[Journal entries](../src/common/journal_entries/kmpmp_prestige_goods_je.txt) · [Brand definitions](../src/common/prestige_goods/kmpmp_prestige_goods.txt)
-
-### Player-facing country decisions
-
-These are the player-facing decisions added or replaced by KMPMP. The first table gives the country-specific decisions and what taking each one actually changes.
+These are the player-facing decisions added or replaced by KMPMP. The table lists the countries that can take each decision and its rewards and follow-up.
 
 | Decision | Who can take it and requirements | Immediate effect and follow-up |
 | --- | --- | --- |
@@ -431,51 +278,10 @@ These are the player-facing decisions added or replaced by KMPMP. The first tabl
 | Integrate the Mesoamericans | Bolivia, Federation of the Andes, Peru, or Peru-Bolivia Confederation after Nationalism, once. | Adds Amazonian as a primary culture, gives 5% Amazonian loyalists and 5% South Andean radicals, grants +3% birth rate for five years, and applies decaying −10% authority and −10% bureaucracy for 20 years. |
 | [Start Reino Unido](../src/common/decisions/kmpmp_country_decisions.txt) | Brazil or Portugal while both countries exist; the decision is globally one-use. | Adds Reino Unido to both countries’ journals. Brazil claims Entre Douro e Minho, Beira, Estremadura, and Alentejo; Portugal claims Minas Gerais, Rio de Janeiro, and Bahia. The entry then handles the relationship, annexation, culture, and protectorate requirements described in the journal inventory. The surviving country receives the Reino Unido modifier: +4.2% birth rate, +10% army offense and defense, +10% plantation and logging throughput, +15% university throughput, and −10% decree cost. |
 | [A Mutually Beneficial Deal](../src/common/decisions/kmpmp_spain_america_decisions.txt) | Spain, once after Regain Influence in America, while Mexico exists. | **Claims:** Mexico claims Guatemala, San Salvador, Honduras, Nicaragua and Costa Rica, loses 50 relations with Spain, and Spain claims the 14 Mexican starting states plus Texas.<br>**Cooperation:** Mexico gains +5% state construction efficiency, +10% technology spread and −10% military-goods cost for ten years. Spain separately chooses whether to accept the political deal. Acceptance brings Mexico into Spain’s Power Bloc if Spain leads one and Mexico is outside it, and makes Central America a puppet if present.<br>**Return to the Spanish Empire:** Mexico annexes Central America if present, becomes Spain’s protectorate, gains 10% radicals and 10% loyalists, and permanently gets +10% minting, +10% gold-mine throughput, +10% infrastructure, +5 percentage points education access and +5% technology spread. Spain gains 30 infamy. [Event](../src/events/kmpmp_spain_america_events.txt) |
-| [Remove Everything Related to Stockpiling](../src/common/decisions/ase_decisions.txt) | Player country. AI will not take it. In multiplayer, the cleanup event only runs when there is no second player country. | Fires the stockpiling cleanup event: removes the stockpiling system’s buildings and stored country and market state. The source localization says to exit and disable the stockpiling mod immediately after using it; this decision is for removing that system from an ongoing save. |
-| [Private Constructions Management](../src/common/decisions/zw_cpc_decisons.txt) | Player country; one-time decision that adds the journal entry. | Adds the controls described below for domestic private construction, foreign investment in and from the country, building categories, profitability, and eligible states. |
 
-The separate North German Federation formation decision is **modified, not disabled**. Prussia can still form the federation through the revised decision once its conditions are met; the formation and result are described in the [Prussia and German states country profile](COUNTRY_CHANGES_BY_COUNTRY.md#prussia-and-the-german-states).
+Prussia can form the North German Federation through the revised decision once its requirements are met. See the [Prussia and German states country profile](COUNTRY_CHANGES_BY_COUNTRY.md#prussia-and-the-german-states).
 
-#### Thirteen selectable player bonuses
-
-The bonus decisions are visible to players, have zero AI chance, and can be taken only when the country is not under the 15-year selection lock. Taking one removes the previously selected bonus and applies the new one. The bonus itself has no fixed end date; it remains until replaced, except Unite the Workers of the World, which is also removed if its maintenance requirements stop being met.
-
-| Bonus decision | Additional requirements | Full effect while active |
-| --- | --- | --- |
-| The Art of the Deal | No Interest Group requirement. | +20% artillery input cost; −20% ship supply efficiency; +15% authority; +400 influence; +20 diplomatic maneuvers; +7,000 minting; +13 weekly innovation; +15% technology spread. |
-| Imperialist Overseas Empire | No Interest Group requirement. | −10% army offense and defense in owned territory; −15% ship supply efficiency; +10% income from subjects; −20% radicals from conquest; +20% trade advantage; +20% colony growth; +10% ship armor and hull damage; −20% unit supply consumption; in unincorporated states, +10% building throughput, +10 percentage points education access, and +5% construction efficiency; −10% port-connection cost. |
-| Military-Industrial Complex | Armed Forces and Industrialists must each have at least 10% clout and positive approval. | +15% military wages; −5% military-goods cost; +10% army offense and defense; +10% production and military research speed; −10% Society research speed and spread; 10% less loyalist growth and 10% more radical growth from standard-of-living changes at all five cultural acceptance levels. |
-| State Capitalism | No Interest Group requirement. | +150 authority; −25% capitalist investment-pool efficiency; −5% Society research speed and spread; +10% tax on dividends; −15.5% decree cost; +10% construction-sector throughput. |
-| Autarky | No Interest Group requirement. | −30% trade advantage; −10% decree cost; +2.5% state construction efficiency; +15% army offense and defense on owned territory; +10% throughput for agriculture, mines, fishing, whaling, oil extraction, rubber, and universities; +150 authority. |
-| Social & Welfare State | Intelligentsia must have at least 10% clout and positive approval. | −100 authority; −10% company throughput bonus; −10% production and −5% military research speed; +40% government wages; +10 percentage points education access and +0.5 percentage points per wealth level; +3% birth rate; +15% university throughput; 10% more loyalist growth at all five cultural acceptance levels; +15% Society research speed. |
-| Corporative Socialism | Trade Unions must have at least 15% clout and +5 approval. | −5% production and Society research speed and spread; +5% dividend tax, manufacturing tax, and mining tax; −20% mobilization-goods requirements; +150 authority; +2% birth rate; −2% mortality. |
-| Military Police State | Armed Forces need at least 25% clout and +10 approval; Petty Bourgeoisie need at least 20% clout and +10 approval. | −10% technology spread; −15% mass-migration attraction; −10% Society research speed; +2% birth rate; −2% mortality; +25% army offense and defense; 10% less radical growth from standard-of-living changes at all five cultural acceptance levels; +150 authority. |
-| Tycoon Capitalism | Industrialists need at least 5% clout and +5 approval. | −10% military research speed; +4% mortality; +1 expected minimum standard of living for lower strata; +10% company throughput bonus, dividend tax, manufacturing tax, and state construction efficiency; +20% capitalist investment-pool efficiency. |
-| Rhine Capitalism | No Command Economy or Council Republic. Armed Forces, Industrialists, and Trade Unions each need at least 15% clout and +5 approval. | −5% bureaucracy and authority; +10% manufacturing tax and dividend tax; +1 standard of living for all pops; +5 percentage points working-adult ratio; +2% birth rate; +5% army offense and defense; +15% minimum wages. |
-| Unite the Workers of the World | Trade Unions need at least 20% clout; country must have Council Republic and Command Economy or Cooperative Ownership; it cannot have Landed, Wealth, Census, or Universal Suffrage or Single-Party State, and it cannot have an alliance. | +100 diplomatic maneuvers; −20% infamy generation; −10% military-goods cost; +10 base legitimacy; −25% radicals from conquest; +10 flat army offense and defense; −30% morale loss; −20% mobilization-goods requirements; +30% training rate. It notifies other player countries when chosen. Monthly checks remove the bonus and selection lock if the eligibility rules cease to hold. |
-| Influential State | Year 1870 or later and the country leads a Power Bloc. | +800 influence; −10% infamy decay; +10% state construction efficiency; +50% leverage generation; +5 Power Bloc mandate progress. |
-| Arsenal of Democracy | Wealth, Census, or Universal Suffrage; Presidential or Parliamentary Republic; Philosophical Pragmatism researched; Armed Forces at 20% clout and +10 approval; Intelligentsia at 15% clout and +10 approval. | −5% loan interest; +10% Arms Industries, Munitions Plants, and Artillery Foundries throughput; +10% army offense and defense; +2.5% ship armor and hull damage; +50 authority; +2 percentage points conscription rate. |
-
-#### Government construction pauses
-
-Pausing the last active completed construction sector also pauses the government queue. When you resume government construction from the queue, its shortcut, or Budget **Resume All**, the game reactivates your completed sectors if they are all output-paused. If any completed sector is already active, the other sectors stay paused. Countries without completed sectors can still resume and build with the free baseline.
-
-Resuming a sector on its own leaves the government queue in its current state. The government controls leave private construction and the ship queue independent. The Budget **Pause All** and **Resume All** buttons still include the ship queue.
-
-#### Private construction controls
-
-Private Constructions Management adds a journal entry whose buttons govern private investment:
-
-- **Domestic construction:** choose whether private investors may build only in incorporated states, whether they may expand only existing buildings, and whether to allow manufacturing and urban facilities, agriculture and ranching, resource buildings, or infrastructure and power. Infrastructure includes railways, power plants, trade centers, and ports; resource buildings include mines, logging, rubber, fishing, whaling, and oil. Copper mines use the resource filters and the Mines toggle. Resetting building bans also clears the copper mine restriction.
-- **Profitability filters:** when expansion is limited to existing buildings, ordinary buildings need at least 90% occupancy, 100% market access, and a building balance of at least 200 times its level. Railways use occupancy and infrastructure demand or a subsidy/positive-profit check, plus the profit threshold.
-- **Outbound investment:** can be allowed or blocked separately for manufacturing, agriculture, resources, and infrastructure.
-- **Inbound foreign investment:** can be allowed for expanding existing manufacturing, infrastructure, and agriculture buildings.
-- **State-level ban:** the player-only **Ban Private Constructions** decree costs no authority and blocks domestic private construction in the state where it is active. It is checked alongside the journal-entry filters, so it can stop construction in a particular state without changing the country's settings for other states.
-- **Scope:** these settings govern private construction. They do not restrict privatization, and construction already underway is not canceled if a building later fails the filter.
-
-Definitions: [country-specific decisions](../src/common/decisions/kmpmp_country_decisions.txt), [player bonus decisions](../src/common/decisions/kmpmp_player_boost_decisions.txt), [bonus effects](../src/common/static_modifiers/kmpmp_player_boost_modifiers.txt), [stockpiling cleanup](../src/common/decisions/ase_decisions.txt), [private construction decision](../src/common/decisions/zw_cpc_decisons.txt), [private construction entry](../src/common/journal_entries/zw_cpc_je.txt), and [KMPMP entry additions](../src/common/journal_entries/zzz_zw_cpc_je.txt).
-
-### Player-facing country events
+## Player-facing country events
 
 | Event chain | What it covers |
 | --- | --- |
@@ -488,9 +294,8 @@ Definitions: [country-specific decisions](../src/common/decisions/kmpmp_country_
 | Dutch East Indies and Russian America | Indonesian and Athabaskan choices adapt vanilla independence events to the merged cultures. [Requirements and choices](#formations-through-decisions-journals-and-events) |
 | Indigenous resettlement | The Florida resettlement event selects Cherokee pops in place of Muskogean pops. [Resettlement event](../src/events/00_kmpmp_merge_cultures_native_resettlement.txt) |
 | Germany | The bundled German unification chain’s player choices and the KMPMP-specific changes are summarized below. [German unification events](../src/events/00_vtm_german_unification.txt), [Austria’s SGF reward](../src/events/vtm_sgf_formation_events.txt), and [KMPMP formation effects](../src/events/kmpmp_misc_unifications.txt) |
-| Money transfers and obligations | A money transfer blocks another transfer to the same recipient for two years. Transfers are allowed to countries at peace, to countries fighting alongside you, or to countries with no player enemy. Redeeming an obligation gives +30 relations and starts a six-month bilateral cooldown. [Transfer eligibility](../src/common/scripted_triggers/lump_sum_transfer_triggers.txt) · [Obligations](../src/common/diplomatic_actions/kmpmp_02_obligation_actions.txt) |
 
-#### Changed event branches
+### Changed event branches
 
 **Italian unification**
 
@@ -511,579 +316,15 @@ Definitions: [country-specific decisions](../src/common/decisions/kmpmp_country_
 - When the Circassian Imamate is defeated, one choice adds loyalists and temporary state modifiers in Dagestan and North Caucasus. The other adds Georgian radicals there and uses a longer temporary state modifier. Georgian replaces Vanilla’s Dagestani radicals in Dagestan and its Ossetian and Caucasian Turk radicals in North Caucasus.
 - The recipient event itself is unchanged from Vanilla 1.15.3: major powers with the relevant interest can seek recognition and gain 20 relations with Circassia, or decline and lose 10.
 
-### Country systems that update during play
-
-- **Country-size balance.** Monthly checks use country tags and progression flags. Prestige-rank modifiers are a separate system.
-- **Formation and claims:** scripted checks support Arabia, Iberia, Italy, the Netherlands, Scandinavia, Parthia, and the Latin Empire. The earlier formable section lists their state and technology requirements.
-- **Culture integration:** KMPMP groups cultures for its formation and integration rules. Separate effects can change a country primary culture, state homelands, or pop cultures; the shared lists alone do not convert anyone.
-- **Military shortages:** small-arms, ammunition, artillery, radio, tank, and airplane shortages apply tiered penalties to training, recovery, offense, or defense where defined.
-- **War support from occupation:** There is an extra penalty based on the share of your incorporated states whose controller differs from their owner. The count includes occupation outside the war being evaluated. The contribution is 0 for no occupation, −0.1 below 10%, −0.5 at 10–<25%, −1 at 25–<50%, −2 at 50–<75%, −3 at 75–<90% and −10 at 90% or more. [Occupation count](../src/common/script_values/kmpmp_sv.txt) · [War-support values](../src/common/script_values/zz_kmpmp_war_support_values.txt)
-- **Recognition progress:** Each month, GDP per capita of at least 1 and average standard of living above 12 each give +1, replacing Vanilla’s top-20 rankings in those categories. GDP per capita of 0.8 or less gives −1 in place of Vanilla’s penalty for absolute GDP outside the top 30. Standard of living below 10 also gives −1. The bonus for a top-10 absolute GDP and the other Vanilla checks still apply. [Recognition progress](../src/common/scripted_progress_bars/zz_kmpmp_00_victoria_progress_bars.txt)
-- **Territory checks:** national content can check whether a country or its subject controls a whole state region and whether it is incorporated. Island status and wartime support are also checked by related decisions and journal entries.
-- **Monthly and war-end updates:** recurring checks refresh country-size and formation bonuses, regional journal-entry progress, German–French border status, player boosts, and protectorate-market handling. War-end checks remove temporary war effects.
-- **Vanilla rule changes:** KMPMP changes capitulation after revolution, recognition after enforced war goals, strike completion, and several mechanized-unit presentation triggers.
-
-### Country-facing state-region economic changes
-
-KMPMP changes the following arable-land values, resource caps, arable crop lists, and undiscovered resources against the supplied vanilla 1.15.3 state-region files. Values are vanilla → KMPMP. A dash marks an absent resource cap or deposit definition. Other state metadata is in the linked full regional definitions.
-
-| Region file | State | All changed values |
-| --- | --- | --- |
-| Western Europe | Saxony | Arable land 100→140; iron 30→40; logging 6→16. |
-| Western Europe | Styria | Sulfur cap —→15. |
-| Western Europe | Scania | Arable land 20→30; iron cap —→5. |
-| Western Europe | Rhineland | Arable land 55→70; iron cap —→20; logging 11→14. |
-| Western Europe | Götaland | Arable land 35→50; iron 15→25. |
-| Western Europe | Baden | Arable land 50→70; iron 15→25; logging 11→17. |
-| Western Europe | Hannover | Arable land 60→90; fishing 4→10; logging 9→15. |
-| Western Europe | Bavaria | Arable land 65→95. |
-| Western Europe | Ruhr | Arable land 39→50; iron 10→35; logging 4→15. |
-| Western Europe | Pomerania | Arable land 55→75; fishing 10→12. |
-| Western Europe | Brunswick | Arable land 30→70. |
-| Western Europe | Auvergne-Limousin | Sulfur cap —→25. |
-| Western Europe | Eastern Norway | Arable land 20→40; iron 18→30. |
-| Western Europe | Elbe | Arable land 30→65; fishing 5→10; logging 9→15. |
-| Western Europe | North Rhine | Arable land 77→90; coal 25→35; iron 20→30; logging 7→15. |
-| Western Europe | Brandenburg | Arable land 50→85; coal 44→60; logging 6→14. |
-| Western Europe | Western Norway | Arable land 20→40; sulfur 20→30; undiscovered oil amount —→25. |
-| Western Europe | Anhalt | Arable land 75→100; coal 44→57. |
-| Western Europe | Hesse | Arable land 80→95; iron 30→40; logging 8→13. |
-| Western Europe | Normandy | Coal cap —→20. |
-| Western Europe | Gelre | Iron cap —→20. |
-| Western Europe | Burgundy | Coal cap —→20. |
-| Western Europe | Schleswig-Holstein | Arable land 40→55; fishing 6→10; logging 6→10. |
-| Western Europe | Northern Norway | Arable land 20→30; iron 18→25; sulfur 20→30; whaling 10→15. |
-| Western Europe | Franconia | Arable land 80→110. |
-| Western Europe | Lorraine | Coal cap —→20. |
-| Western Europe | Svealand | Arable land 30→45; coal cap —→15. |
-| Southern Europe | Croatia | Fishing 5→15. |
-| Southern Europe | Lombardy | Arable land 110→130; iron 27→40; lead 19→30. |
-| Southern Europe | Catalonia | Coal 14→24; iron 5→22; lead 6→37; logging 6→9. |
-| Southern Europe | Cape Verde | Arable land 4→6. |
-| Southern Europe | Dalmatia | Fishing 13→15. |
-| Southern Europe | Northern Thrace | Coal cap —→30; fishing 6→12. |
-| Southern Europe | Valencia | Coal 12→22; logging 5→10; sulfur cap —→20. |
-| Southern Europe | Lower Andalusia | Arable land 67→95; logging 4→12. |
-| Southern Europe | Sicily | Iron cap —→20. |
-| Southern Europe | Asturias | Arable land 21→42; iron 5→40. |
-| Southern Europe | Alentejo | Arable land unchanged; coal 4→30; fishing 6→4; iron 16→30; logging 2→10. |
-| Southern Europe | Basque Country | Coal 4→60. |
-| Southern Europe | Aragon | Coal 18→28; iron 5→22. |
-| Southern Europe | Galicia | Fishing 8→12; iron 4→36. |
-| Southern Europe | Calabria | Coal 16→30; iron 24→30. |
-| Eastern Europe | Greater Poland | Logging 9→15. |
-| Eastern Europe | East Prussia | Arable land 40→70; fishing 10→15. |
-| Eastern Europe | Mazovia | Coal 24→54; iron cap —→30; logging 8→20. |
-| Eastern Europe | Central Hungary | Arable land 110→130. |
-| Eastern Europe | Northern Transylvania | Arable land 50→80; sulfur cap —→30. |
-| Eastern Europe | Posen | Arable land 90→115; iron 24→36; logging 9→15. |
-| Eastern Europe | Ruthenia | Iron cap —→30. |
-| Eastern Europe | West Prussia | Arable land 40→70; fishing 10→13; logging 8→12. |
-| North Africa | Middle Egypt | Arable land 50→60; logging 2→5. |
-| North Africa | Upper Egypt | Arable land 40→60; logging 2→5. |
-| North Africa | Lower Egypt | Fishing 6→10; logging 2→7; sulfur 20→30. |
-| North America | Veracruz | Logging 6→13. |
-| North America | Jalisco | Coal cap —→25. |
-| North America | Mexico | Coal cap —→30; iron 9→20; lead 12→25; logging 7→15. |
-| Central America | Santo Domingo | Arable land 30→40. |
-| Central America | Bahamas | Arable land 10→30; tobacco plantation added to arable-resource list. |
-| Central America | West Indies | Arable land 30→40. |
-| South America | Ceará | Coal cap —→15; iron 18→20. |
-| South America | Bahia | Coal cap —→20; iron 15→20. |
-| South America | Lima | Arable land 40→77; iron 21→30; logging 11→20; sulfur 28→40. |
-| South America | Antofagasta | Arable land 10→60; coal cap —→30; fishing 5→10; logging cap —→9. |
-| Middle East | Semnan | Iron Mines cap 4→—. |
-| Middle East | Fars | Iron Mines cap 5→—. |
-| Middle East | Adana | Arable land 15→30; iron cap —→20. |
-| Middle East | Urmia | Arable land 50→70; logging 2→10. Iron Mines cap 10→—. |
-| Middle East | Kastamonu | Arable land 35→50; iron cap —→30; logging 11→15. |
-| Middle East | Luristan | Arable land 40→53; logging 3→8. Iron Mines cap 3→—. |
-| Middle East | Persian Kurdistan | Logging 4→12. Iron Mines cap 3→—. |
-| Middle East | Aydin | Arable land 35→47; iron cap —→30; logging 5→10. |
-| Middle East | Basra | Arable land 30→55. |
-| Middle East | Erzurum | Iron 30→35; lead 36→46; logging 9→14; sulfur cap —→35. |
-| Middle East | Lebanon | Iron cap —→20; logging 4→10. |
-| Middle East | Tabriz | Coal 20→30; iron 20→35; logging 5→8. |
-| Middle East | Mosul | Arable land 30→50; iron cap —→15. |
-| Middle East | Mazandaran | Iron 11→31. |
-| Middle East | Ankara | Arable land 65→85; opium plantation removed from arable-resource list. |
-| Middle East | Palestine | Coal cap —→20; logging 5→10. |
-| Middle East | Trabzon | Arable land 40→52. Iron Mines cap 21→—. |
-| Middle East | Konya | Arable land 40→58; fishing 6→12; logging 4→15. |
-| Middle East | Irakajemi | Iron 7→27. |
-| Middle East | Sistan | Iron 14→29. |
-| Middle East | Baghdad | Arable land 40→55. |
-| Central Asia | Kandahar | Iron Mines cap 5→—. |
-| Central Asia | Azerbaijan | Undiscovered oil 100→150. |
-| Central Asia | Kabul | Iron 10→1. |
-| Central Asia | Tiflis (Greater Caucasus) | Undiscovered oil amount —→60. |
-| Central Asia | Baluchistan | Iron 20→10. |
-| Central Asia | Herat | Iron 6→41. |
-| East Asia | Outer Manchuria | Undiscovered oil 20→25. |
-| East Asia | Hokkaido | Coal 59→56; iron 4→43; lead 5→50; logging 9→21; sulfur 22→47. |
-| East Asia | Shikoku | Coal cap —→25; iron 4→30. |
-| East Asia | Shengjing | Undiscovered oil 20→25. |
-| East Asia | Kanto | Iron 3→9; undiscovered oil amount —→15. |
-| East Asia | Tohoku | Arable land 80→100; coal 6→30. |
-| Indonesia | South Sumatra | Undiscovered oil 20→25. |
-| Australasia | North Island | Arable land 30→40. |
-| Australasia | Western Australia | Arable land 36→110. |
-| Australasia | Tasmania | Arable land 15→25. |
-| Australasia | Northern Territory | Arable land 10→30. |
-| Australasia | Queensland | Arable land 20→90. |
-| Australasia | South Island | Arable land 30→50. |
-| Australasia | New South Wales | Arable land 40→70. |
-| Russia | Volhynia | Arable land 40→70. |
-| Russia | East Karelia | Arable land 10→20. |
-| Russia | Courland | Arable land 22→47; fishing 6→8. |
-| Russia | West Karelia | Arable land 22→32. |
-| Russia | Ostrobothnia | Arable land 15→25. |
-| Russia | Kuopio | Arable land 25→35. |
-| Russia | Kola | Arable land 2→12. |
-| Russia | Oulu | Arable land 8→18. |
-| Russia | Brest | Arable land 75→100. |
-| Russia | Elizavetpol | Undiscovered oil amount —→30. |
-| Russia | Lithuania | Arable land 56→66. |
-| Russia | South Livonia (Riga) | Arable land 38→63. |
-| Russia | Uusimaa | Arable land 32→42. |
-| Russia | Merz | Iron 21→6. |
-| Russia | Tallinn | Arable land 22→50. |
-| Russia | North Livonia (Tartu) | Arable land 18→45. |
-
-The complete state definitions are in the 13 [KMPMP state-region files](../src/map_data/state_regions). The table records every detected change to arable land, arable crop eligibility, capped resources, and undiscovered resources; it does not restate unchanged state fields.
-
-The same state files also change state-trait assignment. Croatia, Dalmatia, Montenegro, and Istria gain Natural Harbors. Western Cuba, Bahamas, West Indies, Puerto Rico, Jamaica, and Haiti gain Caribbean Sea. Corrientes loses Paraná River; Basra and Baghdad lose Euphrates River; Diyarbakir loses Tigris River. The change is to the state’s active trait list.
-
-KMPMP also changes the country effects of shared state traits:
-
-| Trait change | Full set of affected traits and values |
-| --- | --- |
-| Construction throughput from terrain | The injections cancel each listed vanilla construction penalty, bringing that trait’s net construction effect to zero. Offsets by trait: Scottish Highlands +10%; Northern Canadian Terrain +20%; Cascades +10%; Northern California Coastal Forests +10%; Great Basin Desert +25%; Floridian Wetlands +15%; Rocky Mountains +20%; Sierra Madre Occidental +10%; Sierra Madre Oriental +10%; Central American Cordilleras +10%; Atacama Desert +10%; Andes +10%; Alps +15%; Caucasus Mountains +20%; Congo Forest +20%; Sahara Desert +25%; Atlas Mountains +15%; Zagros Mountains +10%; Alborz Mountains +10%; Baluchistan Mountains +20%; Arabian Desert +25%; Mount Lebanon +5%; Himalayas +25%; Burmese Teak +10%; Indochinese Forest +10%; Borneo Rainforest +10%; Gobi Desert +25%; Taklamakan Desert +25%; Siberian Terrain +20%; Great Dividing Range +10%; Australian Desert +25%. |
-| River and strait market access price impact | Adds Market access price impact +5% to Oresund, St. Lawrence, Ohio, Columbia, Orinoco, Uruguay, Paraná, Paraguay, Amazon, Elbe, Oder, Rhône, Loire, Seine, Po, Guadalquivir, Drava, Congo, Niger, Zambezi, Tigris, Euphrates, Ob, Brahmaputra, Mekong, Kapuas, Sarawak, Pearl, Angara, and Yenisei river/strait traits. Douro River rises from +2.5% to +5%. |
-| New Caribbean trait | Creates Caribbean Sea with +10% sugar-plantation and tobacco-plantation throughput; assigned to the six Caribbean states above. |
-| Difficult terrain | Victoria Tweaks Mod uses Difficult Terrain (−10% construction) and Very Difficult Terrain (−20%). Dynamite disables both traits. Mountain terrain whose construction penalty is covered by this system grants no separate Dynamite relief. |
-
-Definitions are in [construction state traits](../src/common/state_traits/vtm_construction_traits.txt), [river state traits](../src/common/state_traits/kmpmp_rivers_traits.txt), [KMPMP state traits](../src/common/state_traits/kmpmp_traits.txt), and [terrain state traits](../src/common/state_traits/vtm_generic_traits.txt).
-
-### State-region changes by 1836 owner
-
-Use this index with the [state values above](#country-facing-state-region-economic-changes). Split regions appear under every starting owner listed for that region. Resource and trait effects stay with the state region when territory changes hands.
-
-| Country at start | State regions with changed resources or arable values |
-| --- | --- |
-| Abkhazia, Mingrelia, Svaneti | Tiflis (part) |
-| Anangu, Ngumpin-Yapa, Worrorra | Northern Territory (part), Western Australia (part) |
-| Anhalt | Anhalt (part) |
-| Arnhem, Larrakia, Yolngu | Northern Territory (part) |
-| Arrernte, Garawa | Northern Territory (part), Queensland (part) |
-| Austria | Dalmatia, Lombardy, Styria |
-| Baden | Baden |
-| Bavaria | Bavaria, Franconia, Rhineland (part) |
-| Belgium | Gelre (part) |
-| Bolivia | Antofagasta |
-| Brazil | Bahia, Ceará |
-| Bremen, Hamburg | Elbe (part) |
-| Brunswick | Brunswick (part) |
-| Bukhara, Khiva, Turkmenia | Merv (part) |
-| Carlist Spain | Aragon (part), Basque Country, Catalonia (part) |
-| China | Northern Jilin, Shengjing |
-| Croatia | Croatia |
-| Denmark, Venezuela | West Indies (part) |
-| Douriango, Kulin, Yura | New South Wales (part) |
-| Dutch East Indies | South Sumatra |
-| Egypt | Adana (part), Lebanon, Lower Egypt, Middle Egypt, Palestine, Upper Egypt |
-| Ezochi | Yezo (part) |
-| Finland | Kuopio, Ostrobothnia, Oulu, Uusimaa, West Karelia |
-| France | Auvergne-Limousin, Burgundy, Lorraine, Normandy, West Indies (part) |
-| Frankfurt, Hesse, Hesse-Kassel, Nassau, Waldeck | Hesse (part) |
-| Great Britain | Bahamas, West Indies (part) |
-| Haiti | Santo Domingo |
-| Hanover | Brunswick (part), Elbe (part), Hanover (part) |
-| Herat | Herat |
-| Holstein, Lübeck, Schleswig | Schleswig-Holstein (part) |
-| Hungary | Great Hungarian Plain, Ruthenia |
-| Japan | Kanto, Shikoku, Tohoku, Yezo (part) |
-| Kabul, Kafiristan | Kabulistan (part) |
-| Kalat | Baluchistan (part) |
-| Kandahar | Baluchistan (part), Bampur (part), Kandahar |
-| Karna | New South Wales (part), Northern Territory (part), Queensland (part) |
-| Kartu, Mirning, Noongar, Pilbara, Western Australia | Western Australia (part) |
-| Makran, Oman | Baluchistan (part), Bampur (part) |
-| Mara, Pama, Waka-Gabi | Queensland (part) |
-| Mexico | Jalisco, México, Veracruz |
-| Netherlands | Gelre (part), West Indies (part) |
-| New South Wales | New South Wales (part), North Island (part), Northern Territory (part), Queensland (part) |
-| Ngāi Tahu | South Island (part) |
-| Ngāti Toa | North Island (part), South Island (part) |
-| North Peru | Lima |
-| Norway | Eastern Norway, Northern Norway, Western Norway |
-| Oldenburg | Hanover (part) |
-| Ottoman Empire | Adana (part), Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, Trabzon |
-| Paakintyi, Wiradjuri | New South Wales (part), Queensland (part) |
-| Persia | Fars, Irak-i-Ajami, Luristan, Mazandaran, Persian Kurdistan, Semnan, Tabriz, Urmia |
-| Poland | Lithuania (part), Płock (part), Warszawa |
-| Portugal | Alentejo, Cape Verde |
-| Prussia | Anhalt (part), Brandenburg, Brunswick (part), East Prussia, North Rhine, Pomerania, Posen, Rhineland (part), Ruhr, West Prussia |
-| Russia | Baku, East Karelia, Elizavetpol, Hrodna, Kola, Lithuania (part), Płock (part), South Livonia (part), Tiflis (part), Volhynia |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Saxony (part) |
-| Spain | Aragon (part), Asturias, Catalonia (part), Galicia, Lower Andalusia, Valencia |
-| Sweden | Götaland, Scania, Svealand |
-| Tasmania | Tasmania |
-| Transylvania | Northern Transylvania |
-| Two Sicilies | Calabria, Sicily |
-| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Tallinn |
-| United Tribes | North Island (part) |
-
-### Incorporation
-
-KMPMP reduces base incorporation time from 25 to 10 years for unrelated homelands and from 15 to 10 years for shared-tradition or shared-trait-group matches. The [nation-size modifiers](#country-balance) also give Small Nation +15%, Medium Nation +10%, and Massive Empire +5% incorporation speed. [Incorporation defines](../src/common/defines/kmpmp_00_defines.txt)
-
-## Shared mobilization options and decrees
-
-KMPMP adds ten mobilization options across four groups, alongside the bundled Gas, Guns, Garb, and Grub supplies:
-
-| Group | Added options | Unlock and effects |
-| --- | --- | --- |
-| Doctrines | School of Defence, Grand Battleplan, Superior Firepower, Mass Assault | Napoleonic Warfare and potential supply of the required good. Upkeep is 1 paper per battalion, or 0.5 ammunition for Superior Firepower. The doctrines respectively favor Dug In over Aggressive Maneuver, Careful Maneuver over Blunder, Charted Terrain over Surprise Maneuver, and Aggressive Maneuver over Exhausted. |
-| Reconnaissance | Close Air Support, Fighter Planes, Tactical Bombers | Combined Arms Strategy. Consume 2, 2 and 4 aeroplanes respectively. Close Air Support gives +10% offense and +10 percentage points kill rate. Fighter Planes give +10% defense and +10 percentage points recovery rate. Tactical Bombers give +25% offense and +30% defense. |
-| Special weapons | Rocket Artillery, Military Playbooks | Rocket Artillery technology unlocks the option. Its 6 artillery upkeep gives +2 siege ability, +15 flat offense and defense, +20% devastation and +5 percentage points kill rate, with −80% battle occupation. Military Playbooks unlock with Line Infantry and potential paper supply. Its 3 paper upkeep gives +50% unit experience gain. |
-| Uniforms | Utility Gear | Line Infantry and potential supply of fabric and tools. Can be selected in place of Modern Uniforms. Consumes 1 of each good for +5% offense and defense. |
-
-Changing aircraft or special weapons costs half the formation’s current organization on activation while mobilized. Removing either also incurs that organization cost. Activating Utility Gear while mobilized costs a quarter after the first week of a campaign.
-
-Each added state decree costs **100 Authority**.
-
-| Decree | Unlock and effects |
-| --- | --- |
-| Emmigration Edict | Romanticism. In a state connected to its market without Greener Grass Campaign, gives −1 standard of living, −25% turmoil effects and −75% migration attraction. |
-| Public Health Program | Unlocks with Centralization and gives +9% birth rate and −5% mortality in the state. |
-
-Sources: [doctrine options](../src/common/mobilization_options/kmpmp_doctrines.txt), [reconnaissance options](../src/common/mobilization_options/kmpmp_reconnaissance.txt), [special-weapons options](../src/common/mobilization_options/kmpmp_special_weapons.txt), [utility gear](../src/common/mobilization_options/kmpmp_GGGG_uniforms.txt), and [decrees](../src/common/decrees/kmpmp_new_decrees.txt).
-
-## Shared technology, building, and production-method changes
-
-KMPMP changes 33 existing technologies and adds 22. The [sixth era](../src/common/technology/eras/kmpmp_eras.txt) has a base research cost of 20,000. The technology tables below list the individual effects and tree connections.
-
-| Buildings and production methods | Effective changes from vanilla 1.15.3 |
-| --- | --- |
-| Power plants and private construction | The power-plant AI omits Vanilla’s +4,000 incentive for the first local plant because electricity supplies the national market. Controllable Private Construction adds government and private construction conditions across industries, agriculture, resources and infrastructure, including eligibility checks for Trade Centers and opium plantations. [Power plants](../src/common/buildings/kmpmp_06_urban_center.txt), [CPC Trade Centers](../src/common/buildings/zw_cpc_11_private_infrastructure.txt), [CPC plantations](../src/common/buildings/zw_cpc_04_plantations.txt), [player controls](#private-construction-controls) |
-| Electricity and activation | The replacements remove the accessible-electricity prerequisite from electric sewing machines, power looms, six industry-specific assembly lines, brine electrolysis, electric arc steelmaking and engines, arc-welded ships and construction, radios, electric fencing, refrigerated storage and rail cars, flash freezing, electric rollers and sawmills, arcades, electric streetlights, film art and electric trains. Their electricity inputs remain in their recipes. [Industry](../src/common/production_methods/kmpmp_01_industry.txt), [livestock](../src/common/production_methods/kmpmp_02_agro.txt), [resources](../src/common/production_methods/kmpmp_09_misc_resource.txt), [urban methods](../src/common/production_methods/kmpmp_06_urban_center.txt), [construction](../src/common/production_methods/kmpmp_13_construction.txt) |
-| Industry, farming and oil | At full workforce, Canned Meat uses 20 → 25 meat. Bolt Action Rifles uses 10 → 5 oil and produces 100 → 95 small arms. Radio Production changes its telephone-output adjustment from −20 to −30 and radio output from 40 to 50. Steam and combustion derricks produce 60 → 65 and 100 → 110 oil respectively. Palm Groves on millet farms exchanges 15 grain output for 10 oil. Per level, slaughterhouses shift 200 jobs from machinists to laborers and mechanized slaughterhouses shift 350. [Industry](../src/common/production_methods/kmpmp_01_industry.txt), [oil](../src/common/production_methods/kmpmp_09_misc_resource.txt), [millet farms](../src/common/production_methods/pm_palm_oil.txt), [slaughterhouses](../src/common/production_methods/kmpmp_02_agro.txt) |
-| Ports and railways | Cargo, Industrial and Modern Ports each add 5 percentage points of market access price impact in their state, independent of building level. Experimental, steam, electric and diesel trains add 2.5, 5, 10 and 15 points respectively. Ordinary/joint steam trains use 3/4 coal instead of 5/6. Ordinary/joint electric trains use 6/4 electricity instead of 8/10 and produce 30/40 transportation instead of 35/45. Make My Railway Profitable Again! supplies the passenger, gauge and automation choices. [Ports](../src/common/production_methods/kmpmp_11_private_infrastructure.txt), [railway methods](../src/common/production_methods/zzz_mrpa_railway.txt), [KMPMP rail adjustments](../src/common/production_methods/zzzz_kmpmp_mrpa_railway.txt) |
-| Shipyards | Per fully staffed level, Metal Shipbuilding produces 52 Steamers from 24 Steel, 8 Coal and 8 Engines. Arc-Welding Shipbuilding produces 64 Steamers from 24 Steel, 24 Electricity and 8 Engines. Both recipes use and produce 20% fewer goods. They still provide 15 and 20 Ship Construction points respectively. [Shipyard production methods](../src/common/production_methods/kmpmp_01_industry.txt) |
-| Urban centers and monuments | Increased Exchange changes migration attraction from +20% to +10%. The Mosque of Djenné changes education access from +20 to +8 percentage points at full workforce. [Urban centers](../src/common/production_methods/kmpmp_06_urban_center.txt), [monuments](../src/common/production_methods/kmpmp_08_monuments.txt) |
-| Power Bloc statues | At full workforce, Sovereign Empire changes prestige +3 → +5 and state decree cost −25% → −20%. Ideological Union changes influence +5 → +7 and state pop political strength +25% → 0%, adding +15% tax capacity, +5% tax collection and +10% government-administration throughput. Military Treaty replaces +3 prestige with +3 diplomatic maneuvers and +1% state birth rate. Trade League switches +10% population-based infrastructure to +10% total infrastructure. Religious Convocation raises conversion from +25% to +100% and adds 1 percentage point of education access. The Cultural Commonwealth method employs 500 clerks per level and gives +3 country prestige per level. Each fully staffed level adds +10% migration attraction and +15% assimilation in the host state. The Prestige Only and No Effects monument rules use their usual fallback methods. [Statue methods](../src/common/production_methods/kmpmp_08_monuments.txt) |
-| Suez, Panama and Kiel canals | Better Canals adds an ownership group and toll, electric and petroleum methods. At full workforce the basic canal gives 70 prestige (vanilla 100), +10% supply-ship construction efficiency and 50 infrastructure. It uses 50 tools, 100 coal and 100 wood, produces 300 services and 300 transportation, and employs 1,000 clerks, 1,500 machinists and 250 bureaucrats per level. [Buildings](../src/common/buildings/bc_10_canals.txt), [methods](../src/common/production_methods/bc_10_canals.txt) |
-| Fortifications | Forts & Engineers adds a capped fortification building with construction, design, heavy arms, light arms and operating status methods. After KMPMP’s injections, the defense contributions of bastions, polygonal forts and bunkers are +1.6, +1.4 and +3.2 respectively. The Gatling and automatic machine-gun methods contribute +0.8 and +1.6 defense. The first completed fort gets a fresh reconstruction defense penalty that decays over 52 weeks. Later design or material changes use the native timer. [Reconstruction timing](../src/common/on_actions/FAE_on_actions.txt), [Building](../src/common/buildings/FAE_buildings.txt), [design](../src/common/production_methods/FAE_fort_design.txt), [design adjustments](../src/common/production_methods/zz_kmpmp_FAE_fort_design.txt), [light arms](../src/common/production_methods/FAE_fort_small_arms.txt), [light-arms adjustments](../src/common/production_methods/zz_kmpmp_FAE_fort_small_arms.txt) |
-| Stockpiles | Anbeeld’s Stockpile Economy supplies separate saving and spending buildings. Their methods create inputs or outputs for stored goods, including copper under the same policy as lead. Both buildings disable direct construction, expansion and downsizing. [Buildings](../src/common/buildings/ase_buildings.txt), [methods](../src/common/production_methods/ase_production_methods.txt) |
-
-### Technology changes, explained
-
-These research effects apply to every country that researches the technology. “Technology-tree links” names the technologies the game tree connects from; it does not claim that every displayed link is a hard research prerequisite.
-
-#### Effects added to or changed on existing technologies
-
-| Technology | Exact KMPMP effect |
-| --- | --- |
-| Flash Freezing | Adds +5% throughput to fishing wharves and +5% throughput to whaling buildings. |
-| Electric Telegraph | Reduces radicals caused by conquest by 5% and reduces war support lost to casualties by 25%. |
-| Military Statistics | Adds 1 maximum investment level to the conscription institution and reduces radicals caused by conquest by 5%. |
-| War Propaganda | Reduces radicals caused by conquest by 5%; increases war support gained from battles by 25% and reduces war support lost from battles by 20%. |
-| Wargaming | Adds 1 maximum investment level to the conscription institution. |
-| Organized Sports | Reduces radicals caused by conquest by 5% and increases infamy decay by 10%. |
-| Psychiatry | Increases infamy decay by 5% and reduces infamy generated by 5%. |
-| Realism | Reduces infamy generated by 5%. |
-| Nationalism | Reduces infamy generated by 3% and enables the homeland-based infamy reduction rule. |
-| Postal Savings | The building cash-reserve bonus rises from +20% to +30%. |
-| Civilizing Mission | Reduces radicals caused by conquest by 5% and infamy generated by 5%. |
-| Anarchism | Reduces radicals caused by conquest by 5%. |
-| Socialism | Adds 5 percentage points to government-dividend efficiency. |
-| Corporatism | Reduces radicalism growth under Full Acceptance by 10% and under Second-class Citizen by 5%; increases the effect of Market Access on state prices by 5%. |
-| Pan-Nationalism | Reduces infamy generated by 5% and enables the shared-language infamy reduction rule. |
-| Camera | Reduces infamy generated by 5% and reduces resistance to diplomatic leverage by 25%. |
-| Philosophical Pragmatism | Increases infamy decay by 5% and reduces infamy generated by 5%. |
-| Identification Documents | Increases the effect of Market Access on state prices by 5%. |
-| Zeppelins | Market access price impact changes from +5% to 0%. |
-| Central Planning | Government-dividend efficiency changes from +5% to 0%. Adds one maximum company. |
-| Psychoanalysis | Increases infamy decay by 5%, and reduces radicals caused by conquest and infamy generated by 5% each. |
-| Film | Reduces infamy generated by 5% and resistance to diplomatic leverage by 25%. |
-| Multilateral Alliances | Reduces radicals caused by conquest by 5%. |
-| Macroeconomics | Maximum companies change from +1 to 0 and market access price impact from +5% to 0%. Adds +25% building cash reserves. |
-| Behaviorism | Increases infamy decay by 5% and reduces infamy generated by 5%. |
-| Paved Roads | Adds 20 state trade capacity and increases the effect of Market Access on state prices by 5%. |
-| Dynamite | Gives Combat Engineers +2 siege ability and disables Difficult Terrain and Very Difficult Terrain. |
-| Standing Army | Adds 1 to the maximum level of state fortifications. |
-| Napoleonic Warfare | Adds 1 to the maximum level of state fortifications. |
-| Field Works | Adds 1 to the maximum level of state fortifications. |
-| Breech-Loading Artillery | Adds 2 to the maximum level of state fortifications. |
-| Defense in Depth | Adds 2 to the maximum level of state fortifications. |
-| Concrete Fortifications | Adds 3 to the maximum level of state fortifications. |
-
-#### New KMPMP technologies
-
-| Technology | Effect or unlock | Technology-tree links |
-| --- | --- | --- |
-| International Tradehubs (era 5) | +10% port throughput. | Concrete Dockyards. |
-| Lessons from the Great War (era 6) | +10% unit recovery rate; +5% army and navy offense and defense; +2 character advancement speed; reduces total combat width by 50%. | Mobile Armor; Chemical Warfare. |
-| Anti Tank Defences (era 6) | +2 maximum fortification levels and +5% army defense. | Concrete Fortifications; Lessons from the Great War. |
-| Combined Arms Strategy (era 6) | Unlocks the Close Air Support, Air Superiority, and Tactical Bombers mobilization options. | Military Aviation; Lessons from the Great War. |
-| Interwar Tanks (era 6) | Unlocks Interwar Heavy Tank and Interwar Light Tank combat units. | Mobile Armor; Lessons from the Great War. |
-| Rocket Technology (era 6) | Adds +1 siege ability. | Military Aviation; Chemical Warfare. |
-| Rocket Artillery (era 6) | Unlocks the Rocket Artillery mobilization option. | Rocket Technology. |
-| Interwar Mechanized Infantry (era 6) | Unlocks the Interwar Infantry combat unit. | NCO Training; Lessons from the Great War. |
-| Blitzkrieg (era 6) | +30% occupation, +1 general advancement speed, +30% army movement speed, +5% army offense and defense, and +5 offense for Interwar Mechanized Infantry. | Stormtroopers; Lessons from the Great War. |
-| Modern Farming (era 5) | +10% plantation throughput and +15% agriculture throughput; reduces harvest losses from floods, wildfires, extreme winds, and drought by 20%. | Nitrogen Fixation; Mechanized Farming. |
-| Elastan (era 5) | +10% chemical plant throughput. | Art Silk. |
-| Modern Communication (era 6) | +10% railway and electrics industry throughput. | Radio; Electric Railway. |
-| Modern Drilling (era 6) | +15% oil-extraction throughput. | Compression Ignition; Electrical Capacitors; Oil Turbine. |
-| Modern Foodproduction (era 6) | +20% livestock-ranch throughput and +10% food-industry throughput. | Dough Rollers; Flash Freezing. |
-| Modern Infrastructure (era 6) | +15% railway and motor-industry throughput and +10% government-administration throughput. | Electric Railway; Compression Ignition; Arc Welding. |
-| Cinema (era 6) | +10% electrics-industry throughput and +0.2 war support from technology. | Radio. |
-| Highways (era 6) | −5% military-goods cost; automobile consumption gives +0.5 infrastructure; raises the population-based infrastructure cap by 40 and adds 1 population-based infrastructure; adds 40 state trade capacity. | Paved Roads. |
-| Filmworks (era 6) | Reduces radicals caused by conquest by 5%, increases infamy decay by 10%, and increases assimilation and conversion by 50%. | Behaviorism; Mass Propaganda. |
-| Vaccination campaigns (era 6) | Reduces health-system institution cost by 10% and mortality by 5%. | Antibiotics; Mass Propaganda. |
-| Abolish the gold standard (era 6) | Gives buildings +75% cash reserves. | Macroeconomics; Modern Financial Instruments. |
-| Public flights (era 6) | +10% state infrastructure and +10% railway and automotive-industry throughput. | Zeppelins; Paved Roads. |
-| Globalism (era 6) | Adds 1 maximum company, +25% state trade capacity, and +10% supply-ship construction efficiency. | Multilateral Alliances; Modern Financial Instruments. |
-
-The new technology definitions are in [the KMPMP production technologies](../src/common/technology/technologies/kmpmp_production.txt), [the KMPMP military technologies](../src/common/technology/technologies/kmpmp_military.txt), [the KMPMP society technologies](../src/common/technology/technologies/kmpmp_society.txt), and the [era definition](../src/common/technology/eras/kmpmp_eras.txt). Effects added to existing technologies are in the KMPMP technology injection files in [the technology folder](../src/common/technology/technologies).
-
-## Company building scopes and prosperity effects
-
-These are the 136 companies changed or added by KMPMP. **New** names a KMPMP company. Each row gives the current core industries and optional industry charters. **+** and **−** mark options added or removed since Vanilla 1.15.3. Arrows compare the Vanilla and KMPMP prosperity bonuses.
-
-The availability column records changed requirements for existing companies and the specific requirements for new ones. A regional interest governs visibility where listed. Founding still requires meeting the company’s building and other conditions. Building levels are minimums. See [prestige goods](#kmpmp-premium-prestige-goods-exact-additions-and-effects) for unlocks and [preferred headquarters](#named-companies-by-1836-headquarters) for geography.
-
-| Company | Industries and charters | Availability and brand changes | Country effects at prosperity |
-| --- | --- | --- | --- |
-| [Misr Spinning and Weaving Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Textile Mills, Cotton Plantations<br>Charters Silk Plantations | — | Loyalists from Political Movements +10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Dye Plantations throughput 0% → +10% |
-| [Egyptian State Railways](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Railway, **+Opium Plantations**<br>Charters Motor Industries | Visible beyond Misri countries. Founding requires a primary culture using Arabic graphics, Corporate Charters and level-5 railways in at least two incorporated Nile Basin states. | Maximum Infrastructure from Population +20<br>Trade Capacity +10%<br>Plantations Throughput 0% → +10% |
-| [Suez Canal Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Suez Canal in Sinai (at least 50% occupancy) and a level-5 port or trade center. The added worldwide founding check misses ordinarily owned companies. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
-| [Fundidora de Fierro y Acero de Monterrey](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Coal Mines<br>Charters Iron Mines, **+Railway**, **+Motor Industries** | — | Railway throughput +5%<br>Iron Mines throughput +10%<br>Coal Mines throughput 0% → +5% |
-| [El Águila](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Oil Rigs<br>Charters Power Plants, **+Motor Industries** | — | Supply Ships Construction Efficiency +15%<br>Industrialists Approval +3<br>Industrialists Political Strength 0% → +10%<br>Mines Throughput 0% → +5% |
-| [Compañía de Salitres y Ferrocarril de Antofagasta](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Sulfur Mines, Railway<br>Charters Iron Mines, **+Coal Mines**, **+Explosives Factory**, **+Synthetics Plants** | — | Infrastructure +5% → +10%<br>Industrialists Approval +3 |
-| [Caribbean Petroleum Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Oil Rigs<br>Charters Power Plants, **+Motor Industries**, **+Railway** | — | Supply Ships Construction Efficiency +10%<br>Industrialists Approval +3<br>Industrialists Political Strength 0% → +15% |
-| [Bunge & Born](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Wheat Farms, Maize Farms, Food Industries<br>Charters Fertilizer Plants, **+Livestock Ranches** | — | Rural Folk Pop Attraction +20%<br>Tooling Workshops throughput +10% → +15%<br>Livestock Ranches throughput 0% → +10%<br>Birth Rate 0% → +2% |
-| [La Rosada](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Arms Industries, Artillery Foundry<br>Charters Iron Mines, **+Lead Mines**, **+Coal Mines**, **+Logging Camps** | Loses Refined Steel. | Defense +5%<br>Iron Mines throughput +10% → +15%<br>Offense 0% → +5% |
-| [Peruvian Amazon Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Rubber Plantations<br>Charters Logging Camps | — | Loyalists from Political Movements +10%<br>Rubber Industry Employee Mortality +10%<br>Rubber Plantations throughput 0% → +10%<br>Plantations Throughput 0% → +10% |
-| [Klabin Irmãos & Cia.](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Paper Mills, Logging Camps<br>Charters Sulfur Mines, **+Dye Plantations**, **+Synthetics Plants** | — | Tooling Workshops throughput +10%<br>Maximum Infrastructure from Population +15<br>Arts Academy throughput 0% → +20% |
-| [Panama Canal Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Panama Canal in Panama (at least 50% occupancy) and a level-5 port or trade center. The added worldwide founding check misses ordinarily owned companies. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
-| [Tersâne-i Âmire](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Shipyards, Artillery Foundry, **+Iron Mines**<br>Charters Steel Mills, Explosives Factory | — | Ship Armor +5% → +3.75%<br>Motor Industries throughput 0% → +10%<br>Hull Attack Damage 0% → +3.75% |
-| [Ottoman Consumer Company](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Tobacco Plantations<br>Charters Opium Plantations | — | Technology Spread for Production +10%<br>Technology Spread for Society 0% → +15% |
-| [Allatini Mills](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Wheat Farms, Food Industries, **+Tea Plantations**<br>Charters Rye Farms, Glassworks, **+Vineyards** | Can meet the level-5 building requirement in incorporated Macedonia with vineyards or tea plantations as well as wheat farms. | Food Industries throughput +10%<br>Radicalism increases for the Violent Hostility Status -5% → -10%<br>Radicalism increases for the Cultural Erasure Status -5% → -10%<br>Radicalism increases for the Open Prejudice Status -5% → -10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Birth Rate 0% → +2% |
-| [Chemins de fer Orientaux](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Railway<br>Charters Motor Industries | — | Prestige +10%<br>Sulfur Mines throughput 0% → +10%<br>Lead Mines throughput 0% → +10% |
-| [Sunhwaguk](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Tobacco Plantations, Rice Farms<br>Charters Food Industries, Fertilizer Plants, **+Vineyards**, **+Opium Plantations**, **+Coffee Plantations**, **+Tea Plantations**, **+Cotton Plantations** | Requires Mutual Funds instead of Joint-Stock Companies. | Technology Spread +10% → +20%<br>Plantations Throughput 0% → +10% |
-| [Nam Định Textile Factory](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Textile Mills<br>Charters Cotton Plantations, Silk Plantations | — | Technology Spread +10% → +7.5% |
-| [Imperial Dye Corporation of Persia](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core **+Dye Plantations**, **+Sulfur Mines**, **−Tobacco Plantations**<br>Charters **+Synthetics Plants**, **−Opium Plantations** | In at least four incorporated Greater Persia states, changes the level-five plantation requirement from tobacco to dye plantations. | Technology Spread +20% → +10%<br>Rural Folk Approval -2 → 0<br>Infrastructure 0% → +15% |
-| [San Miguel](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Food Industries<br>Charters Wheat Farms, Maize Farms, Rye Farms, **+Millet Farms** | Mutual Funds replaces Corporate Charters. Every slice of Luzon, Visayas and Mindanao must be incorporated and held by the founder or its subjects, replacing the Indonesian food-industry requirement. Subject territory in Indonesia can also make the company attainable. | Radicals from Political Movements -10%<br>Birth Rate 0% → +6%<br>Mortality 0% → -2% |
-| [B.Grimm](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Rice Farms, **+Opium Plantations**, **+Logging Camps**<br>Charters Fertilizer Plants, **+Wheat Farms**, **+Rye Farms**, **+Millet Farms** | In incorporated Bangkok, a level-five rice farm is replaced by a level-five rice farm or opium plantation. | Infrastructure per 100,000 Population +10%<br>Food Industries throughput +10%<br>Livestock Ranches throughput 0% → +10%<br>Fishing Wharves throughput 0% → +10% |
-| [Škoda Works](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Steel Mills, Motor Industries, Artillery Foundry<br>Charters Automotive Industries, Arms Industries | — | General Advancement Speed +1<br>Siege Artillery Offense +15%<br>Sulfur Mines throughput 0% → +10%<br>Shrapnel Artillery Offense 0% → +5%<br>Heavy Tanks Offense 0% → +10%<br>Breakthrough Tank Offense 0% → +10% |
-| [MÁVAG](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Motor Industries, Tooling Workshops<br>Charters Automotive Industries | — | Railway throughput +10%<br>Iron Mines throughput 0% → +10% |
-| [Manfréd Weiss Steel and Metal Works](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Steel Mills, Munition Plants, Automotive Industries<br>Charters Iron Mines | — | Offense +5%<br>Technology Spread for Military +5%<br>Defense 0% → +5%<br>Coal Mines throughput 0% → +10% |
-| [Galician Carpathian Petroleum Company](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Oil Rigs<br>Charters Power Plants, Coal Mines | — | Railway throughput +5% → +10%<br>Tooling Workshops throughput +10% |
-| [Österreichische Waffenfabriks-Gesellschaft](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Arms Industries, Artillery Foundry, **+Explosives Factory**<br>Charters Steel Mills, Munition Plants, Electrics Industries | — | Munition Plants throughput +10%<br>Defense +5%<br>Offense 0% → +5% |
-| [Estaleiro Mauá](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Shipyards, Artillery Foundry<br>Charters Logging Camps, **+Port** | — | Supply Ships Construction Efficiency +10%<br>Steel Mills throughput +10%<br>Iron Mines throughput 0% → +5%<br>Infrastructure 0% → +20% |
-| [Companhia Fiação e Tecidos de Pernambuco](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core **+Cotton Plantations**, **+Sugar Plantations**, **−Textile Mills**<br>Charters **+Textile Mills**, Livestock Ranches, **+Dye Plantations**, **+Rubber Plantations**, **−Cotton Plantations** | The level-5 requirement in Pernambuco changes from a textile mill to a cotton or sugar plantation.<br>Loses Designer Clothes. | Cotton Plantations throughput +10%<br>Rubber Plantations throughput +5% → +10% |
-| [Amadeo Rossi & Cia.](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Arms Industries, Munition Plants<br>Charters Explosives Factory | — | Livestock Ranches throughput +10%<br>Fertilizer Plants throughput +5%<br>Military Goods Cost 0% → -5% |
-| [Compañía Estañífera de Llallagua](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Lead Mines, **+Iron Mines**, Copper Mines<br>Charters Sulfur Mines, **+Glassworks**, **+Munition Plants**, **−Iron Mines** | Potosi Lead. | Lead Mines throughput +10%<br>Industrialists Political Strength +15% |
-| [Centro Vitivinícola Nacional](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Vineyards<br>Charters Livestock Ranches, **+Coffee Plantations**, **+Tea Plantations**, **+Tobacco Plantations**, **+Motor Industries** | Removes Vanilla’s Argentina-only eligibility gate while retaining the same DLC feature gate. Requires Mutual Funds instead of Joint-Stock Companies.<br>Premium Wine. | Prestige +20%<br>Company Construction Bonus 0% → +10% |
-| [Ferrocarril Central Córdoba](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Railway<br>Charters Coal Mines, Motor Industries | — | Wheat Farms throughput +10%<br>Livestock Ranches throughput +5% → +10%<br>Motor Industries throughput 0% → +10% |
-| [Empresas Eléctricas Asociadas](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Power Plants<br>Charters Coal Mines, Copper Mines | — | Infrastructure per 100,000 Population +5% → +10%<br>State Construction Efficiency +5%<br>Infrastructure 0% → +5% |
-| [Compagnie du Congo](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Rubber Plantations, Logging Camps, Iron Mines<br>Charters Railway, Livestock Ranches | — | Prestige +15%<br>Rubber Industry Employee Mortality +20% → +10%<br>Furniture Manufacturies throughput 0% → -5%<br>Textile Mills throughput 0% → +10% |
-| [Société Franco-Belge](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Railway<br>Charters Steel Mills, **+Coal Mines** | — | Infrastructure +5% → +10%<br>Iron Mines throughput 0% → +10% |
-| [Nederlandse Petroleum Maatschappij](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Oil Rigs, **+Rubber Plantations**<br>Charters Power Plants | — | Colony Growth Speed +10% → +20%<br>Oil Rigs throughput 0% → +10%<br>Railway throughput 0% → +10%<br>Sulfur Mines throughput 0% → +10% |
-| [Philips](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Electrics Industries<br>Charters Power Plants, Motor Industries | — | Innovation +5%<br>Maximum Innovation Investment +15<br>Power Plants throughput 0% → +5% |
-| [Basileiades](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Shipyards<br>Charters Tooling Workshops | Showing as attainable and founding move from Attica to Peloponnese. Founding still requires Railways and a level-5 motor industry or shipyard in the incorporated state.<br>Premium Engines. | Supply Ships Construction Efficiency +20%<br>Infrastructure +5% |
-| [Kouppas](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Tooling Workshops<br>Charters Automotive Industries | — | Railway throughput +10%<br>Steel Mills throughput +5% → +10% |
-| [Ericsson](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Electrics Industries<br>Charters Iron Mines, Copper Mines | — | Innovation +10% → +15%<br>Education Access (Wealth-based) +0.5% → +1% |
-| [LKAB](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Iron Mines, **+Coal Mines**<br>Charters Steel Mills | — | Iron Mines throughput +20% |
-| [Agers Mechaniske Værksted](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Shipyards, Motor Industries<br>Charters Tooling Workshops, **+Explosives Factory** | — | Supply Ships Construction Efficiency +15%<br>Fishing Wharves throughput +5% → +15%<br>Iron Mines throughput 0% → +10% |
-| [Nokia](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Paper Mills, Logging Camps, Power Plants<br>Charters Electrics Industries | — | Electrics Industries throughput +10%<br>Synthetics Plants throughput +5% → 0%<br>Furniture Manufacturies throughput 0% → +5%<br>University throughput 0% → +5% |
-| [Ursus](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries<br>Charters Automotive Industries, Steel Mills | Requires Pumpjacks instead of Combustion Engine; the incorporated Greater Poland motor-industry condition remains. | Wheat Farms throughput +20%<br>Rye Farms throughput +20%<br>Food Industries throughput 0% → +10% |
-| [Lilpop, Rau i Loewenstein](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Steel Mills, Iron Mines, Tooling Workshops<br>Charters Motor Industries | Adds Lesser Poland to the states that can satisfy its existing Steelworking and level-five steel-mill requirement. | Motor Industries throughput +10% |
-| [Companhia de Moçambique](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Cotton Plantations, Tea Plantations, **+Coffee Plantations**, **+Tobacco Plantations**, **−Millet Farms**<br>Charters Logging Camps, **+Rice Farms** | Requires Corporate Charters instead of Mutual Funds. Its Mozambique-region and level-five cotton-or-tea-plantation requirements remain. | Colony Growth Speed +10%<br>Colonial Growth Generation +0.1 |
-| [Altos Hornos de Vizcaya](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Steel Mills, **+Tooling Workshops**, **−Iron Mines**<br>Charters Coal Mines, **+Iron Mines**, **+Motor Industries**, **+Arms Industries** | Adds Mechanical Tools alongside Steelworking. The steel mill in incorporated Basque Country still qualifies. | Infrastructure +10%<br>Defense 0% → +10% |
-| [La España Industrial](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Textile Mills, Cotton Plantations<br>Charters Silk Plantations | Adds Mechanized Workshops to the Cotton Gin requirement; the incorporated Catalonia textile-mill condition remains. | Innovation +15%<br>Silk Plantations throughput 0% → +15%<br>Dye Plantations throughput 0% → +10%<br>Synthetics Plants throughput 0% → +10% |
-| [Fábrica de Armas de Trubia](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Arms Industries, Artillery Foundry<br>Charters Munition Plants, Explosives Factory, **+Fertilizer Plants** | — | Offense +5%<br>Military Goods Cost -5% → -10%<br>Defense 0% → +5% |
-| [Zastava oružje](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Arms Industries, Munition Plants<br>Charters Artillery Foundry, **+Explosives Factory** | Rifling replaces Gunsmithing. The Western Serbia arms-industry requirement becomes four incorporated Serbian-homeland states for a country with Turkish primary culture, or eight otherwise. Holding a Serbian-homeland state makes it attainable. | Defense +5% → +10%<br>Recovery Rate +5% → +10%<br>Iron Mines throughput 0% → +10%<br>Coal Mines throughput 0% → +10%<br>Military Goods Cost 0% → -5% |
-| [Chr. Hansen](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Food Industries, Fertilizer Plants<br>Charters Synthetics Plants, **+Sulfur Mines**, **+Iron Mines**, **+Oil Rigs** | — | Livestock Ranches throughput +10%<br>Fishing Wharves throughput +10%<br>Agriculture Throughput 0% → +15% |
-| [A.P. Møller](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Shipyards<br>Charters Port, Logging Camps | — | Supply Ships Construction Efficiency +20%<br>Industrialists Pop Attraction +10%<br>Hull Attack Damage 0% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Căile Ferate Române](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Railway, **+Silk Plantations**<br>Charters Motor Industries, **+Livestock Ranches**, **+Synthetics Plants** | Removes the Romanian-primary-culture eligibility gate and raises the railway requirement from two to four incorporated Romanian-homeland states, each with a level-five railway.<br>Premium Silk. | Infrastructure +5% → +10%<br>Trade Capacity +15% |
-| [Steaua Română](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Oil Rigs<br>Charters Power Plants | Keeps Pumpjacks and the level-5 oil rig in incorporated Wallachia. Adds four incorporated Romanian-homeland states with a level-5 railway in each.<br>Premium Oil. | Oil Extractors Throughput +20% |
-| [Société Mokta El Hadid](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Iron Mines, Sulfur Mines<br>Charters Lead Mines, **+Coal Mines** | — | Colony Growth Speed in non-Homeland States +10%<br>Throughput in Unincorporated States 0% → +10% |
-| [Dollfus-Mieg et Cie](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Textile Mills, Coal Mines<br>Charters Dye Plantations, Cotton Plantations, **+Synthetics Plants** | — | Assimilation +10%<br>Silk Plantations throughput 0% → +10%<br>Synthetics Plants throughput 0% → +10% |
-| [Confédération générale des vignerons](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Vineyards<br>Charters Food Industries, Glassworks, **+Motor Industries** | Requires Mutual Funds instead of Joint-Stock Companies. | Prestige +15%<br>Vineyards throughput +10%<br>Birth Rate 0% → +2% |
-| [Forges et Chantiers de la Méditerranée](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Shipyards, Automotive Industries<br>Charters Steel Mills, Port | — | Hull Attack Damage +2.5%<br>Heavy Tanks Offense +10%<br>Ship Armor 0% → +2.5%<br>Breakthrough Tank Offense 0% → +10% |
-| [Compagnie des mines d'Anzin](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Coal Mines<br>Charters Iron Mines, **+Lead Mines**, **+Sulfur Mines** | Adds Dynamite and raises the incorporated French Low Countries coal-mine requirement from level five to level ten.<br>Calais Coal. | Steel Mills throughput +5%<br>Railway throughput +10% |
-| [Rheinmetall](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Artillery Foundry, Munition Plants, Explosives Factory<br>Charters Motor Industries, Steel Mills, **+Coal Mines** | — | Siege Artillery Offense +10%<br>Shrapnel Artillery Offense +10%<br>Army Defense +5%<br>Heavy Tanks Offense 0% → +5%<br>Breakthrough Tank Offense 0% → +5% |
-| [F. Schichau](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Motor Industries, Shipyards<br>Charters Railway, Steel Mills, **+Power Plants** | — | Hull Attack Damage +2.5%<br>Submarine Hull Attack Damage +5%<br>Ship Armor 0% → +2.5% |
-| [Siemens & Halske](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Electrics Industries<br>Charters Motor Industries, Railway | — | Power Plants throughput +15%<br>Motor Industries throughput 0% → +10%<br>Steel Mills throughput 0% → +5% |
-| [Preußische Staatseisenbahnen](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Railway<br>Charters Motor Industries | — | Army Speed +10% → +20%<br>Coal Mines throughput 0% → +10%<br>Iron Mines throughput 0% → +10%<br>Sulfur Mines throughput 0% → +5% |
-| [BASF](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Synthetics Plants, Fertilizer Plants<br>Charters Dye Plantations, Sulfur Mines | — | Innovation +10%<br>Oil Extractors Throughput +5% → +10%<br>Sulfur Mines throughput 0% → +5% |
-| [Sir W. G. Armstrong Whitworth & Co.](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Shipyards, Motor Industries, Munition Plants<br>Charters Automotive Industries | — | Aircraft Carrier Hull Attack Damage +7.5%<br>Ship Armor +5%<br>Hull Attack Damage 0% → +5% |
-| [John Brown & Company](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Shipyards, Steel Mills<br>Charters Iron Mines | — | Prestige +5%<br>Supply Ships Construction Efficiency +10% → +15%<br>Port throughput 0% → +10% |
-| [Great Western Railway](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Railway<br>Charters Coal Mines | — | Prestige +5%<br>Radicals from Political Movements -5% → 0%<br>Iron Mines throughput 0% → +10%<br>Lead Mines throughput 0% → +10%<br>Motor Industries throughput 0% → +5%<br>Steel Mills throughput 0% → +5% |
-| [Ilva](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Steel Mills, Iron Mines, **+Railway**<br>Charters Coal Mines | — | Railway throughput +10%<br>Artillery Foundry throughput +5%<br>Shipyards throughput 0% → +5% |
-| [Gio. Ansaldo & C.](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Artillery Foundry, Steel Mills, Tooling Workshops<br>Charters Power Plants, **+Munition Plants**, **+Iron Mines** | — | Hull Attack Damage +2.5% → 0%<br>Army Offense +5% → 0%<br>Defense 0% → +10%<br>Offense 0% → +10% |
-| [G. Ricordi & C.](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Arts Academy<br>Charters Vineyards | Italian Art. | Prestige +15%<br>Loyalists from Political Movements +5% → +15%<br>Loyalist gain at all five acceptance levels 0% → +15%<br>Paper Mills throughput 0% → +10%<br>Sulfur Mines throughput 0% → +10% |
-| [FIAT](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills | — | Army Speed +10%<br>Army Offense +5%<br>Army Defense 0% → +5%<br>Light Tanks Offense 0% → +10%<br>Recon Tank Offense 0% → +10% |
-| [Stabilimento Tecnico Triestino](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Shipyards, Artillery Foundry<br>Charters Motor Industries, Steel Mills, **+Port** | — | Ship Armor +2.5%<br>Supply Ships Construction Efficiency +15%<br>Hull Attack Damage 0% → +2.5% |
-| [Mitsubishi](../src/common/company_types/kmpmp_00_companies_japan.txt) | Core Shipyards, Iron Mines, Paper Mills<br>Charters Coal Mines, Steel Mills, Motor Industries, Artillery Foundry, **+Logging Camps**, **+Synthetics Plants** | — | Industrialists Political Strength +10%<br>Automotive Industries throughput +10%<br>Hull Attack Damage 0% → +5%<br>Ship Armor 0% → +5%<br>Aircraft Carrier Hull Attack Damage 0% → +5% |
-| [Mantetsu](../src/common/company_types/kmpmp_00_companies_japan.txt) | Core Railway, Coal Mines, Glassworks<br>Charters Food Industries, Fertilizer Plants | — | Colony Growth Speed in non-Homeland States +10%<br>Wheat Farms throughput +15%<br>Loyalist gain at all five acceptance levels 0% → +15% |
-| [Glasfabrik Ludwig Moser & Söhne](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Lead Mines | — | Influence +5% → +10%<br>Arts Academy throughput +5%<br>Leverage Generation +10%<br>Steel Mills throughput 0% → +10% |
-| [Compañía Sansinena de Carnes Congeladas](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Livestock Ranches, Food Industries<br>Charters Port, **+Wheat Farms**, **+Maize Farms**, **+Rye Farms** | — | Trade Advantage +10%<br>Port throughput +10% |
-| [Königliche Porzellan-Manufaktur Meissen](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Lead Mines | — | Prestige +10%<br>Arts Academy throughput +5% → 0%<br>Synthetics Plants throughput +5% → +10%<br>State Construction Efficiency 0% → +5% |
-| [Russian-American Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Logging Camps, Whaling Stations, Port<br>Charters Coal Mines, Fishing Wharves, **+Iron Mines** | — | Colony Growth Speed +10% → +20%<br>Conversion +5% → +25%<br>Textile Mills throughput +5% → +10% |
-| [Gebrüder Thonet](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Furniture Manufacturies<br>Charters Logging Camps | — | Petite Bourgeoisie Pop Attraction +5%<br>Radicals from Political Movements -5%<br>Furniture Manufacturies throughput +10%<br>Tooling Workshops throughput 0% → +10% |
-| [Kinkozan Sobei](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Logging Camps | — | Influence +5%<br>Infamy Decay +10%<br>Leverage Generation +5% → +10% |
-| [Maple & Co.](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Furniture Manufacturies<br>Charters Logging Camps | — | Prestige +5%<br>Government Structures Throughput +10%<br>Furniture Manufacturies throughput 0% → +10%<br>Rubber Plantations throughput 0% → +10% |
-| [Anglo-Sicilian Sulphur Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Sulfur Mines<br>Charters Port, **+Iron Mines**, **+Lead Mines** | — | Munition Plants throughput +10%<br>Plantations Throughput +5%<br>Agriculture Throughput +5%<br>Explosives Factory throughput 0% → +5% |
-| [Norsk Hydroelektrisk Kvælstofaktieselskap](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Fertilizer Plants, Power Plants<br>Charters Sulfur Mines, Copper Mines, **+Coal Mines** | — | Agriculture Throughput +10%<br>Technology Spread for Production +5%<br>Food Industries throughput 0% → +10% |
-| [John Holt and Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Rubber Plantations, Logging Camps, Port<br>Charters Shipyards | — | Plantations Throughput +10% → +15%<br> Bureaucracy Institution Cost Multiplier -5% → -10% |
-| [Imperial Ethiopian Railway Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Railway<br>Charters Motor Industries | — | Coffee Plantations throughput +10%<br>Livestock Ranches throughput +5% → +10%<br>Tobacco Plantations throughput 0% → +10% |
-| [Lanfang Kongsi](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Gold Mines, Port<br>Charters Rice Farms, Iron Mines | — | Agriculture Throughput +5% → +10%<br>Home Defense +10%<br>Home Offense 0% → +10% |
-| [Abrau-Dyurso](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Food Industries, Vineyards<br>Charters Wheat Farms, Rye Farms | — | Radicals from Political Movements -15%<br>Radical gain at all five acceptance levels 0% → -20%<br>Morale Loss 0% → -20%<br>Birth Rate 0% → +2% |
-| [Society of Putilov Factories](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Motor Industries, Artillery Foundry, Shipyards<br>Charters Munition Plants, Explosives Factory | — | Railway throughput +10%<br>Infrastructure +5%<br>Hull Attack Damage 0% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Branobel](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Oil Rigs<br>Charters Power Plants | — | Migration Attraction +10% → 0%<br>Railway throughput +5%<br>Lead Mines throughput 0% → +5%<br>Sulfur Mines throughput 0% → +5% |
-| [Izhevsk Arms Plant](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Arms Industries, Munition Plants<br>Charters Artillery Foundry, Steel Mills | — | Arms Industries throughput +10%<br>Artillery Foundry throughput +10%<br>Automotive Industries throughput 0% → +10%<br>Army Defense 0% → +5% |
-| [Savva Morozov & Sons](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Textile Mills<br>Charters Cotton Plantations | — | Prestige +10% → 0%<br>Industrialists Pop Attraction +10%<br>Livestock Ranches throughput 0% → +10%<br>Logging Camps throughput 0% → +10%<br>Tooling Workshops throughput 0% → +10%<br>Furniture Manufacturies throughput 0% → +10% |
-| [Da Afghan Nassaji Sherkat](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Textile Mills<br>Charters Cotton Plantations | — | Trade Capacity +5%<br>Cotton Plantations throughput +10%<br>Textile Mills throughput 0% → +10% |
-| [MM. Nicolas Portalis et Cie.](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Silk Plantations<br>Charters Cotton Plantations | — | Prestige +10%<br>Radicalism increases for the Violent Hostility Status -5%<br>Radicalism increases for the Cultural Erasure Status -5%<br>Radicalism increases for the Open Prejudice Status -5%<br>Oil Rigs throughput 0% → +10%<br>Legitimacy 0 → +10 |
-| [Hanseong Jeongi Hoesa](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Power Plants<br>Charters Railway, **+Oil Rigs**, **+Coal Mines**, **+Motor Industries** | — | Arts Academy throughput +5% → +10%<br>Railway throughput +5% → +15% |
-| [Kirgizian Mining Joint Stock Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Coal Mines<br>Charters Iron Mines | — | Power Plants throughput +10%<br>Steel Mills throughput 0% → +10%<br>Tooling Workshops throughput 0% → +10% |
-| [Arthur Guinness Son & Co. Ltd](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Food Industries<br>Charters Wheat Farms, Rye Farms | — | Radicals from Political Movements -10%<br>Radicalism increases for the Violent Hostility Status -5%<br>Radicalism increases for the Cultural Erasure Status -5%<br>Radicalism increases for the Open Prejudice Status -5%<br>Birth Rate 0% → +6% |
-| [Oriental Development Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Rice Farms, Millet Farms, Wheat Farms<br>Charters Maize Farms, Food Industries, **+Rye Farms**, **+Coffee Plantations**, **+Tea Plantations**, **+Livestock Ranches**, **+Tobacco Plantations**, **+Opium Plantations**, **+Cotton Plantations** | — | Railway throughput +5%<br>Migration Attraction +10% → +25%<br>Mortality 0% → -1% |
-| [Turkish Petroleum Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Oil Rigs<br>Charters Power Plants | — | Trade Capacity +5% → +25%<br>Railway throughput +5% → +15% |
-| [Standard Oil](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Oil Rigs, Railway<br>Charters Port | — | Railway throughput +20% → +10% |
-| [United Fruit Company](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Sugar Plantations, Banana Plantations<br>Charters Railway | — | Plantations Throughput +20%<br>Infamy Decay -25% → 0%<br>Cotton Plantations throughput 0% → +10% |
-| [Ford Motor Company](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills, Rubber Plantations | — | Motor Industries throughput +15%<br>Automotive Industries throughput +5% → +10% |
-| [Quality Grains Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Wheat Farms, Rye Farms<br>Charters Maize Farms | — | Livestock Ranches throughput +10% → +20% |
-| [Agricultural Development Society](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Rice Farms, Millet Farms, Maize Farms<br>Charters Rye Farms, **+Livestock Ranches** | — | Livestock Ranches throughput +10% → 0%<br>Food Industries throughput +10% → 0%<br>Millet Farms throughput 0% → +15% |
-| [Grand East Plantations Ltd.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Opium Plantations, Tea Plantations<br>Charters Tobacco Plantations, **+Coffee Plantations**, **+Cotton Plantations**, **+Sugar Plantations**, **+Vineyards** | — | Radicals from Political Movements -10%<br>Radical gain at all five acceptance levels 0% → -5%<br>Motor Industries throughput 0% → +10% |
-| [Standard Colonial Products](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Coffee Plantations, **+Tea Plantations**, **−Sugar Plantations**, **−Tobacco Plantations**<br>Charters **+Tobacco Plantations**, **+Vineyards**, **+Cotton Plantations**, **+Opium Plantations**, **+Sugar Plantations**, **−Tea Plantations** | Changes its any-state level-five plantation requirement from coffee, sugar, or tobacco to coffee or tea. | Colony Growth Speed +10%<br>Railway throughput 0% → +10% |
-| [Silk & Dye Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Silk Plantations, Dye Plantations<br>Charters Textile Mills | — | Influence +10% → +15%<br>Textile Mills throughput +10% → 0%<br>Infamy Decay 0% → +10% |
-| [Combine of Fisheries](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Fishing Wharves, Whaling Stations<br>Charters Shipyards | — | Supply Ships Construction Efficiency +10%<br>Shipyards throughput +5% → +15% |
-| [Fish and Meat Company](../src/common/company_types/kmpmp_99_basic_companies.txt) **New** | Core Fishing Wharves, Livestock Ranches<br>Charters Food Industries, Cotton Plantations, Wheat Farms, Rye Farms, Rice Farms, Logging Camps | Level-5 fishing wharf or whaling station in any owned state, including unincorporated states.<br>Select Fish, an existing brand that uses the standard fish unlock. | Food Industries throughput +10%<br>Capitalists Investment Pool contribution efficiency +5% |
-| [United Forestry Conglomerate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Logging Camps, Rubber Plantations<br>Charters Tooling Workshops, **+Textile Mills**, **+Electrics Industries**, **+Paper Mills**, **+Furniture Manufacturies** | — | Infrastructure per 100,000 Population +0.7<br>Maximum Infrastructure from Population +15 |
-| [Consolidated Petroleum](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Oil Rigs<br>Charters Coal Mines, **+Motor Industries**, **+Iron Mines**, **+Opium Plantations**, **+Sulfur Mines**, **+Lead Mines** | — | Migration Attraction +10% → 0%<br>Mines Throughput 0% → +10%<br>Oil Extractors Throughput 0% → +10% |
-| [Precious Metals Syndicate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Gold Mines<br>Charters Lead Mines, **+Coal Mines**, **+Sulfur Mines**, **+Iron Mines** | — | Minting +5% → +10%<br>Loyalists from Political Movements +5%<br>Loyalist gain at all five acceptance levels 0% → +5% |
-| [Metal Mining Consortium](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Iron Mines, Lead Mines, Copper Mines<br>Charters Coal Mines | — | Steel Mills throughput +10% → +15%<br>Pollution Health Effects Reduction +5% |
-| [Standard Minerals](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Sulfur Mines, Coal Mines<br>Charters Iron Mines | — | Fertilizer Plants throughput +10% → +15%<br>Synthetics Plants throughput 0% → +15% |
-| [Premium Foods](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Food Industries<br>Charters Livestock Ranches, Wheat Farms, **+Rice Farms**, **+Rye Farms**, **+Millet Farms** | — | Birth Rate +5%<br>Rye Farms throughput 0% → +10%<br>Wheat Farms throughput 0% → +10% |
-| [Paper & Pulp Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Paper Mills, **+Logging Camps**<br>Charters **+Dye Plantations**, **+Synthetics Plants**, **+Sulfur Mines**, **+Coal Mines**, **−Logging Camps** | — | Bureaucracy +10% |
-| [Premium Home Goods](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Glassworks, Furniture Manufacturies<br>Charters Logging Camps, Lead Mines, **+Oil Rigs**, **+Arms Industries**, **+Artillery Foundry** | — | Loyalists from Political Movements +7.5%<br>Loyalist gain at all five acceptance levels 0% → +10% |
-| [Fine Attire Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Textile Mills<br>Charters Cotton Plantations, Silk Plantations, **+Dye Plantations**, **+Synthetics Plants** | — | Radicals from Political Movements -10%<br>Radical gain at all five acceptance levels 0% → -10%<br>Cotton Plantations throughput 0% → +10%<br>Tooling Workshops throughput 0% → +5% |
-| [Consolidated Steelworks](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Steel Mills<br>Charters Iron Mines, Coal Mines, **+Motor Industries**, **+Artillery Foundry**, **+Arms Industries** | — | State Construction Efficiency +5% → +10%<br>Steel Mills throughput 0% → +5% |
-| [Combine of Metalworks](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Tooling Workshops<br>Charters Steel Mills, **+Iron Mines**, **+Arms Industries**, **+Artillery Foundry** | — | Manufacturing Industries Throughput +5% → +10% |
-| [Combined Shipbuilding Syndicate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Shipyards<br>Charters Logging Camps | — | Hull Attack Damage +5% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Chemical Industries Group](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Fertilizer Plants, Synthetics Plants<br>Charters Sulfur Mines, **+Iron Mines**, **+Oil Rigs**, **+Paper Mills** | — | Supply Consumption -5% → -10%<br>Fertilizer Plants throughput +10% |
-| [Standard Motors](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills | — | Army Speed +10% → +20%<br>Fleet Speed +10%<br>Rubber Plantations throughput 0% → +10% |
-| [Home Electrics Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Electrics Industries<br>Charters Copper Mines, Iron Mines, Rubber Plantations | — | Power Plants throughput +10% → +15% |
-| [United Construction Conglomerate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Steel Mills, Tooling Workshops, Glassworks<br>Charters **+Explosives Factory**, **−Lead Mines** | — | Construction Sector throughput +20%<br>State Construction Efficiency 0% → +5% |
-| [Standard Art Academy](../src/common/company_types/kmpmp_basic_companies.txt) **New** | Core Arts Academy<br>Charters Paper Mills | Any incorporated state with an Arts Academy at level five or higher. | Power Plants throughput +15%<br>Tooling Workshops throughput +15%<br>Prestige +15% |
-| [Furniture Facilities](../src/common/company_types/kmpmp_basic_companies.txt) **New** | Core Furniture Manufacturies, Logging Camps | Any incorporated state with a Furniture Manufactory at level five or higher. | Paper Mills throughput +10%<br>Tooling Workshops throughput +10% |
-| [Great Rubber Corporation of Indochina](../src/common/company_types/kmpmp_companies.txt) **New** | Core Rubber Plantations | Interest in Indochina. A holding in Malaya makes it attainable. Found with a level-5 rubber plantation in incorporated Malaya. | Electrics Industries throughput +5%<br>Trade Center throughput +5% |
-| [Taiwanese Tea Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Tea Plantations | Interest in South China. A holding in Formosa makes it attainable. Found with a level-10 tea plantation in incorporated Formosa.<br>China Tea, an existing brand. | Motor Industries throughput +10%<br>Consumption Tax Cost -20% |
-| [Imperial Porcelan Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Glassworks, Lead Mines<br>Charters Dye Plantations, Oil Rigs, Logging Camps | Interest in Russia. A holding in Ingria makes it attainable. Found with Chemical Bleaching and a level-5 glassworks or lead mine in incorporated Ingria.<br>Russia Porcelain. | Logging Camps throughput +10%<br>Sulfur Mines throughput +10% |
-| [Heineken International](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Glassworks<br>Charters Cotton Plantations, Lead Mines, Silk Plantations | Interest in Western Europe. A holding in Holland or Gelre makes it attainable. Found with a level-5 textile mill or glassworks in an incorporated holding in either region.<br>Designer Clothes, an existing brand. | Paper Mills throughput +10%<br>Sulfur Mines throughput +10%<br>Technology Spread +5% |
-| [Shell](../src/common/company_types/kmpmp_companies.txt) **New** | Core Synthetics Plants, Sulfur Mines<br>Charters Oil Rigs, Coal Mines | Dutch primary culture. Found with Pumpjacks and a level-5 oil rig in incorporated Holland or Friesland. | Supply Ships Construction Efficiency +15%<br>Power Plants throughput +10%<br>Textile Mills throughput +10% |
-| [Persian Luxery Consumer Goods Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Furniture Manufacturies<br>Charters Electrics Industries | Interest in Greater Persia. Full ownership of Irak-i-Ajami makes it attainable. Found with a level-5 textile mill or furniture manufactory in an incorporated Greater Persia state.<br>Designer Clothes, through the standard clothes unlock. | Silk Plantations throughput +10%<br>Synthetics Plants throughput +20% |
-| [Korean Tungsten Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Iron Mines, Lead Mines<br>Charters Tooling Workshops | Interest in Northeast Asia. A holding in Seoul makes it attainable. Found with a level-5 lead mine in incorporated Seoul.<br>Korean Lead. | Steel Mills throughput +10%<br>Shipyards throughput +10% |
-| [Imperial Arsenal Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Arms Industries, Automotive Industries, Steel Mills<br>Charters Tooling Workshops, Iron Mines, Coal Mines | Interest in Northeast Asia. A holding in Tohoku makes it attainable. Found with Breech-Loading Artillery and a level-5 arms industry in incorporated Tohoku. | Shrapnel Artillery Offense +10%<br>Siege Artillery Offense +15%<br>Light Tanks Offense +20%<br>Recon Tank Offense +20% |
-| [Genda Shigyo](../src/common/company_types/kmpmp_companies.txt) **New** | Core Paper Mills, Logging Camps, Sulfur Mines<br>Charters Explosives Factory, Fertilizer Plants | Interest in Northeast Asia. A holding in Chugoku makes it attainable. Found with a level-5 paper mill in incorporated Chugoku. | Cotton Plantations throughput +10%<br>Synthetics Plants throughput +15% |
-| [La Plata Mining](../src/common/company_types/kmpmp_companies.txt) **New** | Core Sulfur Mines<br>Charters Fertilizer Plants, Munition Plants, Lead Mines, Iron Mines | Interest in La Plata. Hold a slice in each of Los Ríos, Araucania and Patagonia to make it attainable, then incorporate those holdings to found it. Having both Argentina and Chile as direct puppets satisfies either stage.<br>La Plata Sulfur. | Agriculture Throughput +10%<br>Synthetics Plants throughput +10% |
-
-### Named companies by 1836 headquarters
-
-This index groups preferred headquarters regions by their 1836 owners. Where a company lists several regions, the row lists the owners across all of them. Use the [company table](#company-building-scopes-and-prosperity-effects) for actual availability.
-
-| Starting owners | Company and preferred regions |
-| --- | --- |
-| Ait Abbas, Constantine, France | Société Mokta El Hadid (Constantine) |
-| Angoche, Gaza, Manica, Maravi, Maseko, Mutapa, Portugal, Tungi | Companhia de Moçambique (Mocambique, Zambezia, Lourenço Marques) |
-| Argentina | Ferrocarril Central Córdoba (Córdoba) |
-| Argentina, Mapuche | Compañía Sansinena de Carnes Congeladas (Buenos Aires) |
-| Austria | G. Ricordi & C. (Lombardy)<br>Gebrüder Thonet (Austria)<br>Glasfabrik Ludwig Moser & Söhne (Bohemia)<br>Stabilimento Tecnico Triestino (Istria)<br>Österreichische Waffenfabriks-Gesellschaft (Austria)<br>Škoda Works (Bohemia) |
-| Austria, Krakow | Galician Carpathian Petroleum Company (East Galicia, West Galicia) |
-| Baden | BASF (Baden) |
-| Banjar, Brunei, Bulungan, Dutch East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
-| Belgium, Luxembourg | Société Franco-Belge (Flanders, Wallonia) |
-| Belgium, Netherlands | Philips (Holland, Gelre) |
-| Bolivia | Compañía Estañífera de Llallagua (Potosí)<br>Compañía de Salitres y Ferrocarril de Antofagasta (Antofagasta) |
-| Brazil | Companhia Fiação e Tecidos de Pernambuco (Pernambuco)<br>Estaleiro Mauá (Rio de Janeiro) |
-| Bukhara, Kunduz, Maimana | Da Afghan Nassaji Sherkat (Southern Turkestan) |
-| Carlist Spain | Altos Hornos de Vizcaya (Basque Country) |
-| Carlist Spain, Spain | La España Industrial (Catalonia) |
-| Chile | La Plata Mining (Los Ríos) |
-| China | Mantetsu (Shengjing)<br>Taiwanese Tea Company (Formosa) |
-| Colombia | Panama Canal Company (Panama) |
-| Dai Nam, Sip Song Chau Tai | Nam Định Textile Factory (Tonkin) |
-| Denmark | A.P. Møller (Zealand)<br>Chr. Hansen (Zealand) |
-| Ecuador, North Peru | Peruvian Amazon Company (Pastaza) |
-| Egypt | MM. Nicolas Portalis et Cie. (Lebanon)<br>Misr Spinning and Weaving Company (Lower Egypt)<br>Suez Canal Company (Sinai) |
-| Finland | Nokia (Uusimaa) |
-| France | Compagnie des mines d'Anzin (French Low Countries)<br>Confédération générale des vignerons (Champagne)<br>Dollfus-Mieg et Cie (Burgundy) |
-| France, Sardinia-Piedmont | Forges et Chantiers de la Méditerranée (Provence) |
-| Great Britain | Arthur Guinness Son & Co. Ltd (Leinster)<br>John Brown & Company (Lowlands)<br>Maple & Co. (Home Counties)<br>Sir W. G. Armstrong Whitworth & Co. (Yorkshire) |
-| Great Britain, Johore, Perak, Selangor, Siam | Great Rubber Corporation of Indochina (Malaya) |
-| Greece | Basileiades (Attica)<br>Kouppas (Attica) |
-| Hungary | Manfréd Weiss Steel and Metal Works (Great Hungarian Plain)<br>MÁVAG (Great Hungarian Plain) |
-| Japan | Genda Shigyo (Chugoku)<br>Imperial Arsenal Factory (Tohoku)<br>Kinkozan Sobei (Osaka)<br>Mitsubishi (Kanto) |
-| Korea | Hanseong Jeongi Hoesa (Gyeonggi)<br>Korean Tungsten Company (Gyeonggi)<br>Oriental Development Company (Gyeonggi) |
-| Mexico | Fundidora de Fierro y Acero de Monterrey (Río Grande) |
-| Netherlands | Heineken International (Holland)<br>Shell (Holland, Friesland) |
-| North Peru | Empresas Eléctricas Asociadas (Lima) |
-| Norway | Agers Mechaniske Værksted (Eastern Norway)<br>Norsk Hydroelektrisk Kvælstofaktieselskap (Western Norway) |
-| Orta Zhuz, Russia | Kirgizian Mining Joint Stock Company (Semipalatinsk) |
-| Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
-| Serbia, Ottoman Empire | Zastava oružje (Western Serbia) |
-| Paraguay | La Rosada (Bajo Paraguay) |
-| Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
-| Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
-| Poland | Ursus (Warszawa) |
-| Poland, Russia | Lilpop, Rau i Loewenstein (Płock, Warszawa) |
-| Prussia | F. Schichau (West Prussia)<br>Rheinmetall (Ruhr, North Rhine)<br>Siemens & Halske (Brandenburg) |
-| Russia | Abrau-Dyurso (Ingria, Moscow)<br>Branobel (Baku)<br>Imperial Porcelan Factory (Ingria)<br>Izhevsk Arms Plant (Perm)<br>Savva Morozov & Sons (Moscow)<br>Society of Putilov Factories (Ingria) |
-| Sardinia-Piedmont | FIAT (Piedmont)<br>Gio. Ansaldo & C. (Piedmont)<br>Ilva (Piedmont) |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Königliche Porzellan-Manufaktur Meissen (Saxony) |
-| Siam | B.Grimm (Bangkok) |
-| Spain | Fábrica de Armas de Trubia (Asturias) |
-| Sweden | Ericsson (Svealand)<br>LKAB (Norrland) |
-| Two Sicilies | Anglo-Sicilian Sulphur Company (Sicily) |
-| United States of America | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
-| Venezuela | Caribbean Petroleum Company (Zulia, Miranda) |
-| Wallachia | Steaua Română (Wallachia) |
-
-**Companies with no preferred headquarters region**
-
-Bunge & Born, Centro Vitivinícola Nacional, Compagnie du Congo, Căile Ferate Române, Egyptian State Railways, El Águila, Great Western Railway, Imperial Dye Corporation of Persia, Imperial Ethiopian Railway Company, John Holt and Company, Klabin Irmãos & Cia., Nederlandse Petroleum Maatschappij, Ottoman Consumer Company, Preußische Staatseisenbahnen, Russian-American Company, San Miguel, Standard Oil, Sunhwaguk, United Construction Conglomerate.
-
 ## Country bonuses and penalties
 
 This table lists additional modifier values. See the relevant journal, decision or country setup for effects already listed there.
 
 | Bonus or penalty | Direct gameplay effects |
 | --- | --- |
-| Base Value | Market access price impact +75% → +65%. |
-| Defaulting on Loans | Throughput −50% → −40%. Training rate gains −200%. |
-| Declared Bankruptcy | Prestige −75% → −50%. |
-| Unincorporated State | Market access price impact −10% → −5%. |
-| Legislative Efficiency | Training Rate: 35%; Military goods cost: -10% |
-| Political Dysfunction | Opposition IG approval −10 → 0 and radicals from political movements +20% → 0%. Adds −40% training rate, +20% military goods cost and +10% tax waste. |
-| Diplomatic Overreach | Infamy Decay: -50%; Innovation: -30%; Mandate Progress: -30% |
-| Reputable | Authority: 10%; Influence: +100; Radicals from Conquest: -15% |
-| Notorious | Authority: -10%; Influence: -100; Trade Advantage: -15%; Innovation: -5%; Government Dividends Efficiency: -5%; Military goods cost: 5%; Technology Spread: -10% |
-| Pariah | Trade Advantage: -50%; Technology Spread: -25%; Influence: -100; Authority: -20%; Innovation: -15%; Government Dividends Efficiency: -10%; Military goods cost: 10% |
-| Government Owned Debt | Government dividends waste +100% → +50%. |
-| Army Power Projection | Prestige from Army Power Projection: -0.02% |
-| Humiliated by Rival | Influence: -25% |
-| Weak Power Bloc | Cohesion −50% → −25%. |
 | Capital Not in Washington D.C. | Legitimacy −15 → −5. Incorporation speed −25% → −10%. |
 | Unified Arabia | Minting: +10,000; State Construction Efficiency: 10%; Birth Rate: 8%; Loan interest rate: -25% |
 | Arabia | Offense: 5%; Defense: 5%; Birth Rate: 2%; Technology Spread: 5%; Plantations throughput: 10% |
-| Broken truce | Authority: -15%; Influence: -15%; Infamy Decay: -25%; Opposition Interest Group approval: -8 |
-| Abdication | Legitimacy: -10 |
-| Resign from office | Legitimacy: -15 |
 | North German Federation | Birth Rate: 7%; State Construction Efficiency: 5%; Loan interest rate: -15%; Army Offense: 5%; Army Defense: 5% |
 | The Reichsland | Loan interest rate: -15% |
 | The Reichsland Training | Training Rate: 20% |
@@ -1094,21 +335,6 @@ This table lists additional modifier values. See the relevant journal, decision 
 | Spirit of Shiroyama | Prestige: 50% |
 | Empire of the rising Sun | Technology Spread: 15%; Infamy Generation: -10%; Infamy Decay: 15%; Offense: 20%; Defense: 20%; Battle Occupation: 30%; Power Bloc Mandate Progress: +2 |
 | Defend the homeland | Army Defense: 15% |
-| The Art of the Deal | Artillery input: 20%; Supply Efficiency: -20%; Authority: 15%; Influence: +400; Maneuvers per Diplomatic Play: +20; Minting: +7,000; Innovation: +13; Technology Spread: 15% |
-| Imperialist overseas empire | Home Defense: -10%; Home Offense: -10%; Supply Efficiency: -15%; Income transfer from Subjects: 10%; Radicals from Conquest: -20%; Trade Advantage: 20%; Colony Growth Speed: 20%; Ship Armor: 10%; Hull Attack Damage: 10%; Supply Consumption: -20%; Throughput in Unincorporated States: 10%; Education Access in Unincorporated States: 10%; State Construction Efficiency in Unincorporated States: 5%; Merchant Marine Cost of Port Connections: -10% |
-| Imperialist overseas empire | Education Access: 100% |
-| Imperialism Oversea Empire State Unincorporated Construction Mult | State Construction Efficiency: 100% |
-| Military-Industrial Complex | Military Wages: 15%; Military goods cost: -5%; Offense: 10%; Defense: 10%; Production Research Speed: 10%; Military Research Speed: 10%; Society Research Speed: -10%; Technology Spread for Society: -10%; Loyalist gain under Full Acceptance: -10%; Loyalist gain under Second-class Citizen: -10%; Loyalist gain under Open Prejudice: -10%; Loyalist gain under Cultural Erasure: -10%; Loyalist gain under Violent Hostility: -10%; Radicalism gain under Full Acceptance: 10%; Radicalism gain under Second-class Citizen: 10%; Radicalism gain under Open Prejudice: 10%; Radicalism gain under Cultural Erasure: 10%; Radicalism gain under Violent Hostility: 10% |
-| State Capitalism | Capitalists Investment Pool contribution efficiency: -25%; Technology Spread for Society: -5%; Society Research Speed: -5%; Dividends Tax Rate: +0.1; Government Dividends Efficiency: 0%; Decree Cost: -15.5%; Construction Sector throughput: 10%; Authority: +150 |
-| Autarky | Trade Advantage: -30%; Decree Cost: -10%; State Construction Efficiency: 2.5%; Home Defense: 15%; Home Offense: 15%; Agriculture throughput: 10%; Mines throughput: 10%; Fishing Industry throughput: 10%; Whaling Industry throughput: 10%; Oil Extractors throughput: 10%; Rubber Plantations throughput: 10%; University throughput: 10%; Authority: +150 |
-| Social & Welfare State | Authority: -100; Company Throughput Bonus: -10%; Production Research Speed: -10%; Military Research Speed: -5%; Government Wages: 40%; Education Access: 10%; Education access based on wealth: +0.005; Birth Rate: 3%; University throughput: 15%; Loyalist gain under Full Acceptance: 10%; Loyalist gain under Second-class Citizen: 10%; Loyalist gain under Open Prejudice: 10%; Loyalist gain under Cultural Erasure: 10%; Loyalist gain under Violent Hostility: 10%; Society Research Speed: 15% |
-| Corporative Socialism | Production Research Speed: -5%; Technology Spread for Production: -5%; Society Research Speed: -5%; Technology Spread for Society: -5%; Dividends Tax Rate: +0.05; Manufacturing Tax Income: 5%; Mining Tax Income: 5%; Mobilize Battalion Mobilization Goods Requirements: -20%; Authority: +150; Birth Rate: 2%; Mortality: -2% |
-| Military Police State | Technology Spread: -10%; Mass Migration Attraction: -15%; Society Research Speed: -10%; Birth Rate: 2%; Mortality: -2%; Army Offense: 25%; Army Defense: 25%; Radicalism gain under Full Acceptance: -10%; Radicalism gain under Second-class Citizen: -10%; Radicalism gain under Open Prejudice: -10%; Radicalism gain under Cultural Erasure: -10%; Radicalism gain under Violent Hostility: -10%; Authority: +150 |
-| Tycoon Capitalism | Military Research Speed: -10%; Mortality: 4%; Minimum Expected Standard of Living for the Lower Strata: +1; Company Throughput Bonus: 10%; Dividends Tax Rate: +0.1; Manufacturing Tax Income: 10%; State Construction Efficiency: 10%; Capitalists Investment Pool contribution efficiency: 20% |
-| Rhine Capitalism | Bureaucracy: -5%; Authority: -5%; Manufacturing Tax Income: 10%; Dividends Tax Rate: +0.1; Standard of Living: +1; Workforce Ratio: 5%; Birth Rate: 2%; Army Offense: 5%; Army Defense: 5%; Building Wage Target: 15% |
-| Unite the workers of the World | Maneuvers per Diplomatic Play: +100; Infamy Generation: -20%; Military goods cost: -10%; Legitimacy: +10; Radicals from Conquest: -25%; Army Offense: +10; Army Defense: +10; Morale Loss: -30%; Mobilize Battalion Mobilization Goods Requirements: -20%; Training Rate: 30% |
-| Influential State | Influence: +800; Infamy Decay: -10%; State Construction Efficiency: 10%; Leverage Generation: 50%; Mandate Progress: +5 |
-| Arsenal of Democracy | Loan interest rate: -5%; Arms Industries throughput: 10%; Munition Plants throughput: 10%; Artillery Foundry throughput: 10%; Army Defense: 10%; Army Offense: 10%; Ship Armor: 2.5%; Hull Attack Damage: 2.5%; Authority: +50; Conscription Rate: 2% |
 | Lion of the North | Offense: 5%; Defense: 5%; Birth Rate: 5%; Military goods cost: -5%; Recovery Rate: 10%; Minting: 10%; Conscriptable Battalions: 2% |
 | Risorgimento buff | Offense: 5%; Defense: 5%; Technology Spread: 5%; Birth Rate: 2%; State Construction Efficiency: 5%; Conscriptable Battalions: 1% |
 | United Iberia | Offense: 5%; Defense: 5%; Technology Spread: 5%; Taxation Capacity: 5%; Birth Rate: 3%; Training Rate: 5% |

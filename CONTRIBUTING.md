@@ -219,36 +219,25 @@ documentation when behaviour or workflow changes.
 
 **Player documentation (required for affected content)**
 
-The primary audience of player guides is players preparing for or playing a
-campaign, especially multiplayer. Explain what changes from supported Vanilla,
-who can use it, the relevant conditions, and the effective gameplay outcome.
-Use the shared feature overview (`docs/FEATURES.md`, when present) for shared
-mechanics and how players use them; the country-by-country guide for country
-starts and campaign choices; and the detailed reference for exact values,
-requirements, exceptions and supporting source links. Keep one authoritative
-location for detailed information and link from summaries instead of repeating
-tables. Keep implementation details, historical source comments and defect
-investigations in developer material or the relevant issue/PR. Do not present
-unverified script assignments as effective opening conditions.
+Write for players preparing for or playing a campaign, especially multiplayer.
+Explain the effective difference from supported Vanilla, who can use it, and
+the conditions and effects. Include inherited mechanics when they explain a
+mod-specific change. Verify opening conditions and outcomes against the
+effective mod and the target Vanilla or upstream source.
 
-The [country-by-country guide](docs/COUNTRY_CHANGES_BY_COUNTRY.md) and
-[detailed country reference](docs/COUNTRY_CONTENT.md) document the effective
-differences between KMPMP, including its bundled mods, and the currently
-supported Vanilla version. Include unchanged Vanilla mechanics only where they
-explain a mod-specific change, requirement or interaction. For version updates,
-refresh the comparison baseline and remove differences that no longer exist.
-Record migration findings, including restored Vanilla behavior, in the
-corresponding PR.
+Use the [shared overview](docs/FEATURES.md) for systems players share and the
+[country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) for openings and campaign
+choices. Keep exact requirements, effects and tables in
+[national content](docs/COUNTRY_CONTENT.md) or the relevant
+[thematic reference](README.md#documentation). Summarize country-relevant facts
+in profiles and link to the detailed entry. Keep source links that help verify
+claims. Use developer docs, issues or PRs for implementation and history.
 
-When a change affects covered player-facing content, review the relevant
-sections and update affected entries in the same PR. This includes country
-formations, releases, starts, national journal entries, decisions, events,
-modifiers, companies, state-region changes and shared mechanics. Keep the
-summary and detailed reference consistent. Verify claims against effective mod
-behavior and the target Vanilla or upstream sources. Scope review to the
-affected content. If no update is needed, state `Country docs: reviewed, no update needed`
-with a brief reason in the PR. Research-only tasks without behavior changes
-are exempt.
+Update affected profiles, overview and reference sections in the same PR as
+player-facing changes. For Vanilla updates, refresh the comparison baseline
+and record migration findings in the PR.
+If no update is needed, state `Country docs: reviewed, no update needed`
+with a brief reason. Research-only tasks without behavior changes are exempt.
 
 **Documentation scope:** Keep general documentation (such as
 `docs/DEVELOPMENT.md`) focused on reusable development procedures,
