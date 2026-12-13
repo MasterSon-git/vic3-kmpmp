@@ -86,7 +86,8 @@ $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
 node scripts/validate-1.15.cjs $gameDir
 ```
 
-The checker expects 1.15.3 metadata, parses the mod scripts and checks selected
+The checker verifies that all three variants target 1.15.3 and share one
+non-empty package build version. It parses the mod scripts and checks selected
 game identifiers, state and province references, journal entries, GUI syntax,
 localization and prestige-good definitions. Update and verify the checker when
 the target version changes. Use the checks below for engine behavior when needed.
