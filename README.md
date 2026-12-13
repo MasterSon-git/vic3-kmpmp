@@ -46,7 +46,6 @@ Check the selected variant's `version` field in its mod metadata to identify the
 KMPMP build. `supported_game_version` is separate and identifies the compatible
 Victoria 3 release. All multiplayer participants should use the same build ID.
 
-
 ## For contributors
 
 Bug reports, translations and focused improvements are welcome. Read
