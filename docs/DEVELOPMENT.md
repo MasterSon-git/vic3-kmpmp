@@ -6,9 +6,13 @@ scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for developmen
 ## Source and variants
 
 `src/` is the shared mod payload. The scripts select a variant's metadata from
-`src/.metadata/` and its matching thumbnail. The `src_test/` overlay loads after `src/`. Deployment
-skips the placeholder files that keep empty directories in Git. Add test-only
-overrides to the overlay.
+`src/.metadata/` and its matching thumbnail. The `src_test/` overlay loads after
+`src/`. Deployment skips the placeholder files that keep empty directories in
+Git. Add test-only overrides to the overlay.
+
+All three variant metadata files use the same `version` build identifier. This
+release uses `1.15.3+20261214`; `supported_game_version` remains `1.15.3`. Update
+the three `version` fields together whenever a new package build is published.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
@@ -41,8 +45,9 @@ Production and test copy the full shared payload.
 Enable the intended local variant in a dedicated launcher playset. Disable other
 copies of KMPMP and standalone bundled mods. Treat installed vanilla files and
 Workshop subscriptions as read-only references. The workspace paths are
-machine-specific. The branch-cleanup script force-deletes local branches and
-is not needed for normal development.
+machine-specific. The optional [branch-cleanup script](../scripts/git-delete-local-branches-not-on-remote.ps1)
+force-deletes local branches whose remote tracking branch is gone. It is not
+needed for normal development; inspect its behavior before running it.
 
 ## Testing and bug reports
 
@@ -66,11 +71,12 @@ for reports and proposals.
 
 ### Static compatibility checks
 
-Run the read-only compatibility checker with Node.js 18 or newer. From the
-repository root, pass the installed game directory:
+Run the read-only compatibility checker with Node.js 18.15 or newer. From the
+repository root, set the installed game directory and pass it to the checker:
 
 ```powershell
-node scripts/validate-1.15.cjs "C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game"
+$gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
+node scripts/validate-1.15.cjs $gameDir
 ```
 
 The checker expects 1.15.3 metadata, parses the mod scripts and checks selected
@@ -80,13 +86,26 @@ the target version changes. Use the checks below for engine behavior when needed
 
 ### Windows engine smoke tests
 
-The following headless launch was verified with Victoria 3 1.15.3 in #705.
+Use this headless launch template for a startup smoke test. It is not a
+substitute for a fresh-campaign, feature-specific or multiplayer test.
 
-1. Keep Steam running. Use a disposable working directory and an isolated user
-   profile. In the profile's `content_load.json`, set `enabledMods` to an array
-   containing one object with the current mod package's absolute `path`. Use an
-   empty array for Vanilla. Set `disabledDLC` and `enabledUGC` to empty arrays
-   for an all-available-DLC test with only the selected mod.
+1. Keep Steam running. Set the paths and create a disposable user directory and
+   working directory. If Documents is redirected, adjust `$sourceUserDir`.
+   Copy the two settings files into the isolated directory, then edit its
+   `content_load.json` so `enabledMods` contains only the selected mod package's
+   absolute `path`. Use an empty array for Vanilla. Set `disabledDLC` and
+   `enabledUGC` to empty arrays for an all-available-DLC test with only the mod.
+
+   ```powershell
+   $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
+   $exe = Join-Path (Split-Path $gameDir -Parent) 'binaries\victoria3.exe'
+   $sourceUserDir = Join-Path $env:USERPROFILE 'Documents\Paradox Interactive\Victoria 3'
+   $userDir = Join-Path $env:TEMP ('vic3-kmpmp-smoke-user-' + [guid]::NewGuid())
+   $scratch = Join-Path $env:TEMP ('vic3-kmpmp-smoke-work-' + [guid]::NewGuid())
+   New-Item -ItemType Directory -Force -Path $userDir, $scratch | Out-Null
+   Copy-Item (Join-Path $sourceUserDir 'content_load.json') $userDir
+   Copy-Item (Join-Path $sourceUserDir 'pdx_settings.json') $userDir
+   ```
 2. Use the native `-nosounds` flag. In the profile's `pdx_settings.json`, set
    these keys under `Audio` to numeric zero. Read them back before each launch
    and skip the test if silence cannot be established.
@@ -105,10 +124,8 @@ The following headless launch was verified with Victoria 3 1.15.3 in #705.
    }
    ```
 
-3. Use a temporary PowerShell session to set the Steam app IDs and launch the
-   installed `binaries/victoria3.exe`. Set `$exe`, `$profile` and `$scratch`
-   to the executable, isolated profile and disposable working directory.
-   Adjust the end date to exercise the relevant pulses.
+3. Use the same PowerShell session to set the Steam app IDs and launch the
+   installed executable. Adjust the end date to exercise the relevant pulses.
 
    ```powershell
    $env:SteamAppId = '529340'
@@ -121,12 +138,12 @@ The following headless launch was verified with Victoria 3 1.15.3 in #705.
        '--no_notifications'
        '-handsoff'
        '-run_until=1836.3.15'
-       ('-userdir="' + $profile + '"')
+       ('-userdir="' + $userDir + '"')
    )
    Start-Process -FilePath $exe -ArgumentList $arguments -WorkingDirectory $scratch `
        -WindowStyle Hidden -PassThru `
-       -RedirectStandardOutput (Join-Path $profile 'stdout.txt') `
-       -RedirectStandardError (Join-Path $profile 'stderr.txt')
+       -RedirectStandardOutput (Join-Path $userDir 'stdout.txt') `
+       -RedirectStandardError (Join-Path $userDir 'stderr.txt')
    ```
 
 4. Check `logs/debug.log` for initialization, mounted DLCs and shutdown, and
@@ -139,9 +156,11 @@ The following headless launch was verified with Victoria 3 1.15.3 in #705.
 ## Effective-modifier validation
 
 Use Node.js 18.15+ from the mod repository root. For an ordinary PR, compare the
-merge base and proposed mod against the same installed game directory.
+merge base and proposed mod against the same installed game directory. Define
+`$gameDir` if this is a new PowerShell session.
 
 ```powershell
+$gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
 $base = git merge-base origin/main HEAD
 node scripts/validate-effective-modifiers.cjs --vanilla $gameDir --mod-base $base --mod-head HEAD
 ```
@@ -151,6 +170,11 @@ and the corresponding mod revisions. For a vanilla reference Git repository
 with `src/game/common`, `game/common` or `common` at its root, run
 
 ```powershell
+$vanillaRepo = 'C:\path\to\vanilla-reference-repository'
+$oldGameRef = 'previous-vanilla-commit'
+$newGameRef = 'target-vanilla-commit'
+$oldModRef = 'previous-mod-commit'
+$newModRef = 'target-mod-commit'
 node scripts/validate-effective-modifiers.cjs --vanilla $vanillaRepo --old-vanilla-ref $oldGameRef --vanilla-ref $newGameRef --mod-base $oldModRef --mod-head $newModRef
 ```
 
