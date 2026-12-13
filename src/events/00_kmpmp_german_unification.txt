@@ -1,0 +1,389 @@
+﻿namespace = german_unification
+
+# North/South German Confederation
+german_unification.1 = {
+	type = country_event
+	placement = ROOT
+
+	title = german_unification.1.t
+	desc = {
+		first_valid = {
+			# kmpmp: Keep the regional event text accurate after a leadership defeat.
+			triggered_desc = {
+				desc = kmpmp_ngf_after_defeat_desc
+				trigger = { scope:kmpmp_ngf_after_defeat ?= yes }
+			}
+			triggered_desc = {
+				desc = german_unification.1.d1
+				trigger = {
+					country_has_primary_culture = cu:north_german
+				}
+			}
+			triggered_desc = {
+				desc = german_unification.1.d2
+				trigger = {
+					country_has_primary_culture = cu:south_german
+				}
+			}
+		}
+	}
+	flavor = german_unification.1.f
+
+	event_image = {
+		video = "unspecific_signed_contract"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+	duration = 3
+
+	trigger = {
+	}
+
+	immediate = {
+		# kmpmp: The northern route applies participation after the founder takes the NGF tag.
+		if = {
+			limit = {
+				NOR = {
+					country_has_primary_culture = cu:north_german
+					scope:kmpmp_ngf_after_defeat ?= yes
+					scope:german_unification_candidate ?= THIS
+				}
+			}
+			set_variable = je_german_confederate_unifier
+			kmpmp_invite_german_confederates = yes
+		}
+	}
+
+	option = {
+		name = german_unification.1.a
+		default_option = yes
+		trigger = { kmpmp_can_confirm_german_federation = yes } # kmpmp
+		show_as_unavailable = { always = yes } # kmpmp
+
+		# kmpmp: Recheck before any reward or formation effect, including on timeout.
+		if = {
+			limit = { kmpmp_can_confirm_german_federation = yes }
+			every_interest_group = {
+				limit = {
+					is_in_government = yes
+				}
+				leader = {
+					add_modifier = {
+						name = german_unification_popularity
+						days = long_modifier_time
+					}
+				}
+			}
+			if = {
+				limit = { kmpmp_north_german_federation_available = yes } # kmpmp
+
+				# Reconcile with Austria if we didn't conquer states from them or release any crucial territories
+				hidden_effect = {
+					if = {
+						limit = {
+							exists = c:AUS
+							c:AUS ?= {
+								country_rank >= rank_value:great_power
+								NOT = { has_claim = root }
+								owns_entire_state_region = STATE_BOHEMIA
+								owns_entire_state_region = STATE_CENTRAL_HUNGARY
+								owns_entire_state_region = STATE_LOMBARDY
+							}
+						}
+
+						c:AUS ?= {
+							set_mutual_secret_goal = {
+								country = root
+								secret_goal = reconcile
+							}
+						}
+					}
+				}
+
+				kmpmp_form_ngf = yes # kmpmp
+			}
+			else_if = {
+				limit = {
+					country_has_primary_culture = cu:south_german
+					NOT = { country_has_primary_culture = cu:north_german } # kmpmp: Keep a blocked northern route from taking the southern tag.
+					NOT = { exists = c:SGF }
+					OR = {
+						country_tier = kingdom
+						country_tier = principality
+					}
+				}
+				change_tag = SGF
+			}
+		}
+	}
+	option = {
+		name = german_unification.1.b
+		trigger = { kmpmp_can_confirm_german_federation = yes } # kmpmp
+		show_as_unavailable = { always = yes } # kmpmp
+
+		# kmpmp: Recheck before any reward or formation effect, including on timeout.
+		if = {
+			limit = { kmpmp_can_confirm_german_federation = yes }
+			add_modifier = {
+				name = partial_german_unification_influence_prestige
+				days = normal_modifier_time
+			}
+			if = {
+				limit = { kmpmp_north_german_federation_available = yes } # kmpmp
+				kmpmp_form_ngf = yes # kmpmp
+			}
+			else_if = {
+				limit = {
+					country_has_primary_culture = cu:south_german
+					NOT = { country_has_primary_culture = cu:north_german } # kmpmp: Keep a blocked northern route from taking the southern tag.
+					NOT = { exists = c:SGF }
+					OR = {
+						NOT = { exists = c:AUS }
+						NOT = { c:AUS ?= THIS }
+					}
+					OR = {
+						country_tier = kingdom
+						country_tier = principality
+					}
+				}
+				change_tag = SGF
+			}
+		}
+	}
+
+	after = {
+		je_north_german_unification_cleanup = yes
+		je_south_german_unification_cleanup = yes
+	}
+}
+
+# Annex a German country after forming NGF/SGF
+german_unification.2 = {
+	type = country_event
+	placement = ROOT
+
+	title = german_unification.2.t
+	# kmpmp: A northern founder can be disqualified from German leadership.
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:kmpmp_ngf_offer ?= yes
+					kmpmp_ngf_join_offer_valid = yes
+				}
+				desc = kmpmp_ngf_join_offer_desc
+			}
+			triggered_desc = {
+				trigger = { scope:kmpmp_ngf_offer ?= yes }
+				desc = kmpmp_ngf_join_offer_expired_desc
+			}
+			desc = german_unification.2.d
+		}
+	}
+	flavor = german_unification.2.f
+
+	event_image = {
+		video = "unspecific_signed_contract"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+	duration = 3
+
+	immediate = {
+		# kmpmp: Northern offers use their saved founder. Keep the Vanilla lookup for southern offers.
+		if = {
+			limit = { NOT = { scope:kmpmp_ngf_offer ?= yes } }
+			random_country = {
+				limit = { is_unification_candidate = GER }
+				save_scope_as = german_unification_candidate
+			}
+		}
+	}
+
+	option = {
+		name = german_unification.2.a
+		trigger = {
+			trigger_if = { # kmpmp
+				limit = { scope:kmpmp_ngf_offer ?= yes }
+				kmpmp_ngf_join_offer_valid = yes
+			}
+			trigger_else = {
+				OR = {
+					is_subject = no
+					is_subject_of = scope:german_unification_candidate
+				}
+			}
+		}
+
+		# kmpmp: Recheck eligibility before applying a northern offer's effects.
+		if = {
+			limit = {
+				trigger_if = {
+					limit = { scope:kmpmp_ngf_offer ?= yes }
+					kmpmp_ngf_join_offer_valid = yes
+				}
+			}
+			scope:german_unification_candidate = { annex_with_incorporation = root }
+		}
+		ai_chance = {
+			base = 9
+		}
+	}
+	option = {
+		name = german_unification.2.b
+		default_option = yes
+		# kmpmp: An expired northern offer has no refusal penalties.
+		if = {
+			limit = {
+				trigger_if = {
+					limit = { scope:kmpmp_ngf_offer ?= yes }
+					kmpmp_ngf_join_offer_valid = yes
+				}
+			}
+			add_radicals = {
+				value = medium_radicals
+				culture = cu:south_german
+			}
+			add_radicals = {
+				value = medium_radicals
+				culture = cu:north_german
+			}
+			change_relations = {
+				country = scope:german_unification_candidate
+				value = -50
+			}
+			every_scope_state = {
+				if = {
+					limit = {
+						NOT = { has_claim_by = scope:german_unification_candidate }
+					}
+				}
+				state_region = {
+					add_claim = scope:german_unification_candidate
+				}
+			}
+			hidden_effect = {
+				scope:german_unification_candidate = {
+					set_secret_goal = {
+						country = root
+						secret_goal = conquer
+					}
+				}
+			}
+		}
+
+		ai_chance = {
+			base = 1
+		}
+	}
+}
+
+# German National Identity
+german_unification.5 = {
+	type = country_event
+	placement = ROOT
+
+	title = german_unification.5.t
+	flavor = german_unification.5.f
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				desc = german_unification.5.d1
+				trigger = {
+					this = scope:german_unifier_candidate
+				}
+			}
+			triggered_desc = {
+				desc = german_unification.5.d2
+				trigger = {
+					exists = scope:german_unifier_candidate
+				}
+			}
+			triggered_desc = {
+				desc = german_unification.5.d3
+				trigger = {
+					always = yes
+				}
+			}
+		}
+	}
+
+	event_image = {
+		video = "europenorthamerica_political_extremism"
+	}
+
+	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
+
+	icon = "gfx/interface/icons/event_icons/waving_flag.dds"
+
+	duration = 3
+
+	trigger = {}
+
+	option = {
+		name = german_unification.5.a
+		default_option = yes
+		if = {
+			limit = {
+				is_in_geographic_region = geographic_region_german_confederation
+				country_has_primary_culture = cu:north_german
+			}
+			add_journal_entry = {
+				type = je_north_german_unification
+			}
+
+			# kmpmp: Give claims on north germany
+			if = {
+				limit = {
+					c:PRU ?= ROOT
+				}
+				every_state = {
+					limit = {
+						NOT = { owner = ROOT }
+						state_region = {
+							is_homeland = cu:north_german
+						}
+					}
+
+					state_region = { add_claim = ROOT }
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				is_in_geographic_region = geographic_region_german_confederation
+				country_has_primary_culture = cu:south_german
+			}
+			add_journal_entry = {
+				type = je_south_german_unification
+			}
+
+			# kmpmp: Give claims on south germany
+			if = {
+				limit = {
+					c:AUS ?= ROOT
+				}
+				every_state = {
+					limit = {
+						NOT = { owner = ROOT }
+						state_region = {
+							is_homeland = cu:south_german
+						}
+					}
+
+					state_region = { add_claim = ROOT }
+				}
+			}
+		}
+	}
+
+	after = {
+		je_german_unification_idea_cleanup = yes
+	}
+}

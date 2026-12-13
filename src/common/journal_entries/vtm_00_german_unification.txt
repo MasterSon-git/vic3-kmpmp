@@ -14,18 +14,10 @@
 				kmpmp_north_german_federation_available = yes # kmpmp
 				has_variable = je_unification_progress
 			}
-			is_unification_candidate = GER
-			custom_tooltip = {
-				text = je_german_unification_sole_candidate_trigger_desc
-				NOT = {
-					any_country_in_german_confederation = {
-						NOT = { this = root }
-						is_unification_candidate = GER
-					}
-				}
-			}
+			kmpmp_ngf_sole_german_candidate = yes # kmpmp: Also required at northern formation confirmation.
 		}
 		effect = {
+			save_scope_as = german_unification_candidate # kmpmp: Keep a pending northern event on its original route.
 			trigger_event = { id = german_unification.1 } # North German Confederation
 			remove_variable = je_unification_progress
 		}

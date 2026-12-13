@@ -42,10 +42,5 @@
 ### MISSING LOCS
  german_unification.100.d1:0 "#TODO If you see this ingame and you are not OPB please make a report!#!"
  german_unification.101.d1:0 "#TODO If you see this ingame and you are not OPB please make a report!#!"
- prussia_form_ngf:0 "Den Norddeutschen Bund gründen"
- prussia_form_ngf_desc:0 "Nach der Niederlage im Streit um die deutsche Führung kann Preußen die norddeutschen Staaten weiterhin zur Gründung eines Bundes einladen."
- kmpmp_ngf_after_defeat_desc:0 "Nach der Niederlage im Streit um die deutsche Führung können wir die norddeutschen Mitglieder des Deutschen Bundes weiterhin unter einem gemeinsamen Banner vereinen."
- kmpmp_ngf_join_offer_desc:0 "[SCOPE.sCountry('german_unification_candidate').GetName] hat uns eingeladen, dem Norddeutschen Bund beizutreten. Sollen wir unsere Eigenständigkeit für die deutsche Einheit aufgeben?"
- kmpmp_ngf_join_offer_expired_desc:0 "Wir können dem Norddeutschen Bund über dieses Angebot nicht mehr beitreten."
 
 
