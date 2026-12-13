@@ -28,6 +28,10 @@ execution policy for this workflow:
 | `.\scripts\copy-to-vic3-kmpmp_test.ps1` | `vic3-kmpmp-test` |
 | `.\scripts\copy-to-vic3-kspmp.ps1` | `vic3-kspmp` |
 
+The **KSPMP** label identifies the local single-player variant. Its metadata
+display name is *Karesak Community Mod Pack*; it is separate from the
+multiplayer Workshop package published as Machiavelli MP Mod.
+
 Folders default to `%USERPROFILE%\Documents\Paradox Interactive\Victoria 3\mod\`.
 Use `-Destination` with a complete mod-folder path if Documents is redirected
 or you want an isolated copy:
