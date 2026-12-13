@@ -1,6 +1,6 @@
 ﻿l_german:
  dyn_c_three-crowns:0 "Drei Kronen" # kmpmp
- dyn_c_three-crowns_adj:0 "$dyn_c_three-crowns$
+ dyn_c_three-crowns_adj:0 "$dyn_c_three-crowns$"
  # kmpmp: begin
  dyn_c_three-crowns_NOM:0 "der $dyn_c_three-crowns$"
  dyn_c_three-crowns_GEN:0 "der $dyn_c_three-crowns$"
