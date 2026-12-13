@@ -160,7 +160,6 @@ ase_stockpile_input_mult_iron = {
     goods_input_iron_mult = 1
 }
 
-
 ase_stockpile_input_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_input_lead_mult = 1
@@ -186,7 +185,6 @@ ase_stockpile_input_mult_luxury_furniture = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_input_luxury_furniture_mult = 1
 }
-
 
 ase_stockpile_input_mult_meat = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
@@ -449,7 +447,6 @@ ase_stockpile_output_mult_iron = {
     goods_output_iron_mult = 1
 }
 
-
 ase_stockpile_output_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_output_lead_mult = 1
@@ -475,7 +472,6 @@ ase_stockpile_output_mult_luxury_furniture = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
     goods_output_luxury_furniture_mult = 1
 }
-
 
 ase_stockpile_output_mult_meat = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds

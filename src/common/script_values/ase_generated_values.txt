@@ -1293,8 +1293,6 @@ ase_stockpile_market_volume_average_iron = {
     }
 }
 
-
-
 ase_stockpile_market_volume_records_lead = {
     if = {
         limit = {
@@ -1565,8 +1563,6 @@ ase_stockpile_market_volume_average_luxury_furniture = {
         }
     }
 }
-
-
 
 ase_stockpile_market_volume_records_meat = {
     if = {
@@ -3660,8 +3656,6 @@ ase_stockpile_country_price_target_spending_iron = {
     max = ase_stockpile_country_price_target_spending_max
 }
 
-
-
 ase_stockpile_country_price_target_saving_lead = {
     if = {
         limit = {
@@ -3892,8 +3886,6 @@ ase_stockpile_country_price_target_spending_luxury_furniture = {
     min = ase_stockpile_country_price_target_spending_min
     max = ase_stockpile_country_price_target_spending_max
 }
-
-
 
 ase_stockpile_country_price_target_saving_meat = {
     if = {
@@ -6024,10 +6016,6 @@ ase_stockpile_market_reserve_limit_iron = {
     min = 20
 }
 
-
-
-
-
 ase_stockpile_market_reserve_lead = {
     if = {
         limit = {
@@ -6293,10 +6281,6 @@ ase_stockpile_market_reserve_limit_luxury_furniture = {
     multiply = 2.00
     min = 20
 }
-
-
-
-
 
 ase_stockpile_market_reserve_meat = {
     if = {
@@ -7754,7 +7738,6 @@ ase_stockpile_market_transfer_iron = {
     }
 }
 
-
 ase_stockpile_market_transfer_lead = {
     if = {
         limit = {
@@ -7845,7 +7828,6 @@ ase_stockpile_market_transfer_luxury_furniture = {
         value = 0
     }
 }
-
 
 ase_stockpile_market_transfer_meat = {
     if = {
@@ -8823,8 +8805,6 @@ ase_stockpile_country_to_market_reserve_iron = {
     }
 }
 
-
-
 ase_stockpile_country_reserve_lead = {
     if = {
         limit = {
@@ -8965,8 +8945,6 @@ ase_stockpile_country_to_market_reserve_luxury_furniture = {
         value = 0
     }
 }
-
-
 
 ase_stockpile_country_reserve_meat = {
     if = {
@@ -9792,7 +9770,6 @@ ase_stockpile_country_transfer_iron = {
     }
 }
 
-
 ase_stockpile_country_transfer_lead = {
     if = {
         limit = {
@@ -9853,7 +9830,6 @@ ase_stockpile_country_transfer_luxury_furniture = {
         value = 0
     }
 }
-
 
 ase_stockpile_country_transfer_meat = {
     if = {
@@ -11063,9 +11039,6 @@ ase_stockpile_state_to_market_reserve_iron = {
     }
 }
 
-
-
-
 ase_stockpile_state_reserve_lead = {
     if = {
         limit = {
@@ -11286,9 +11259,6 @@ ase_stockpile_state_to_market_reserve_luxury_furniture = {
         value = 0
     }
 }
-
-
-
 
 ase_stockpile_state_reserve_meat = {
     if = {
@@ -12434,7 +12404,6 @@ ase_stockpile_state_transfer_iron = {
     }
 }
 
-
 ase_stockpile_state_transfer_lead = {
     if = {
         limit = {
@@ -12495,7 +12464,6 @@ ase_stockpile_state_transfer_luxury_furniture = {
         value = 0
     }
 }
-
 
 ase_stockpile_state_transfer_meat = {
     if = {
@@ -13067,7 +13035,6 @@ ase_will_country_stockpile_iron = {
     }
 }
 
-
 ase_will_country_stockpile_lead = {
     if = {
         limit = {
@@ -13143,7 +13110,6 @@ ase_will_country_stockpile_luxury_furniture = {
         value = 0
     }
 }
-
 
 ase_will_country_stockpile_meat = {
     if = {
@@ -14633,9 +14599,6 @@ ase_stockpile_country_reserve_weeks_max_factor_iron = {
     }
 }
 
-
-
-
 ase_stockpile_country_reserve_weeks_target_lead = {
     value = 52
     multiply = ase_stockpile_country_reserve_weeks_target_factor_lead
@@ -14906,9 +14869,6 @@ ase_stockpile_country_reserve_weeks_max_factor_luxury_furniture = {
         max = 2.00
     }
 }
-
-
-
 
 ase_stockpile_country_reserve_weeks_target_meat = {
     value = 52

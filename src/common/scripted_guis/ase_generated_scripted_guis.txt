@@ -13155,31 +13155,6 @@ ase_stockpile_state_reset_priority_and_direction_iron = {
     }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ase_stockpile_country_change_direction_to_both_lead = {
     scope = country
 
@@ -16170,31 +16145,6 @@ ase_stockpile_state_reset_priority_and_direction_luxury_furniture = {
         always = no
     }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 ase_stockpile_country_change_direction_to_both_meat = {
     scope = country
