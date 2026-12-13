@@ -80,26 +80,36 @@ Inputs and flat contributions are for one fully staffed level. Bastions, Polygon
 
 ## Land units
 
-Line, Skirmish, Trench, Squad and Mechanized Infantry each gain 10 percentage points of unit recovery. All six Vanilla infantry types can upgrade to Panzergrenadiers. Cavalry is available as a default unit group. [Land unit definitions](../src/common/combat_unit_types/kmpmp_00_land_combat_unit_types.txt) · [Unit groups](../src/common/combat_unit_groups/kmpmp_00_combat_unit_groups.txt)
+All six Vanilla infantry types can upgrade to Panzergrenadiers. Cavalry is available as a default unit group. Existing land units retain their Vanilla Supply Capacity. [Land unit definitions](../src/common/combat_unit_types/kmpmp_00_land_combat_unit_types.txt) · [Unit groups](../src/common/combat_unit_groups/kmpmp_00_combat_unit_groups.txt)
 
-| Existing unit | Changed upkeep or combat stats |
-| --- | --- |
-| Cannon Artillery | Kill rate +10 → +20 percentage points, 2 siege. |
-| Mobile Artillery | Kill rate +20 → +30 percentage points, flat morale loss 8 → 7, 3 siege. |
-| Shrapnel Artillery | Kill rate +30 → +40 percentage points, 4 siege. |
-| Siege Artillery | Kill rate +25 → +35 percentage points, flat morale loss 6 → 5, 6 siege. |
-| Heavy Tank | Kill rate +25 → +35 percentage points, 10 siege. Can upgrade to Breakthrough Tanks. |
-| Dragoons | Grain 1 → 2 and +2 Iron, offense 20 → 30, defense 25 → 20, flat morale loss 8 → 12, −15 percentage points recovery and +5 points kill rate. |
-| Cuirassiers | Grain 1 → 2, Small Arms 2 → 0.5 and +1 Iron, defense 20 → 25, flat morale loss 8 → 10 and −10 percentage points recovery. |
-| Lancers | Small Arms 2 → 1, Iron 2 → 3, offense 30 → 25, defense 20 → 25, flat morale loss 6 → 12, kill rate +5 → +10 percentage points and −10 points recovery. Removes the +5% morale-loss multiplier. |
-| Light Tank | Offense 45 → 60, flat morale loss 4 → 6, −10 percentage points recovery and 8 siege. Can upgrade to Recon Tanks. |
+| Existing unit | Supply Capacity | Changed upkeep or combat stats |
+| --- | ---: | --- |
+| Irregular Infantry | 25 | — |
+| Line Infantry | 30 | +10 percentage points recovery. |
+| Skirmish Infantry | 40 | +10 percentage points recovery. |
+| Trench Infantry | 50 | +10 percentage points recovery. |
+| Squad Infantry | 60 | +10 percentage points recovery. |
+| Mechanized Infantry | 80 | +10 percentage points recovery. |
+| Cannon Artillery | 30 | Kill rate +10 → +20 percentage points, 2 siege. |
+| Mobile Artillery | 40 | Kill rate +20 → +30 percentage points, flat morale loss 8 → 7, 3 siege. |
+| Shrapnel Artillery | 60 | Kill rate +30 → +40 percentage points, 4 siege. |
+| Siege Artillery | 80 | Kill rate +25 → +35 percentage points, flat morale loss 6 → 5, 6 siege. |
+| Heavy Tank | 100 | Kill rate +25 → +35 percentage points, 10 siege. Can upgrade to Breakthrough Tanks. |
+| Hussars | 25 | — |
+| Dragoons | 40 | Grain 1 → 2 and +2 Iron, offense 20 → 30, defense 25 → 20, flat morale loss 8 → 12, −15 percentage points recovery and +5 points kill rate. |
+| Cuirassiers | 40 | Grain 1 → 2, Small Arms 2 → 0.5 and +1 Iron, defense 20 → 25, flat morale loss 8 → 10 and −10 percentage points recovery. |
+| Lancers | 70 | Small Arms 2 → 1, Iron 2 → 3, offense 30 → 25, defense 20 → 25, flat morale loss 6 → 12, kill rate +5 → +10 percentage points and −10 points recovery. Removes the +5% morale-loss multiplier. |
+| Light Tank | 100 | Offense 45 → 60, flat morale loss 4 → 6, −10 percentage points recovery and 8 siege. Can upgrade to Recon Tanks. |
+| Shipboard Marines | 30 | — |
+| Landing Marines | 45 | — |
+| Assault Marines | 60 | — |
 
-| Added unit | Unlock | Offense / defense | Upkeep | Other effects |
-| --- | --- | ---: | --- | --- |
-| Fort-Buster Artillery | Defense in Depth | 55 / 30 | 10 Artillery, 10 Ammunition, 1 Radios | 18 siege, +35 percentage points kill rate, +5 flat morale loss, +20% devastation, +10% occupation, −25% naval invasion efficiency and −20% mobilization and movement speed. Cannon, Mobile, Shrapnel and Siege Artillery can upgrade into it. It can also convert to Siege Artillery. |
-| Breakthrough Tank | Interwar Tanks | 95 / 40 | 5 each Tanks, Artillery, Ammunition and Oil, 2 Radios | 12 siege, +40 percentage points kill rate, +3 flat morale loss, +20% morale damage, +25% devastation, −25% naval invasion efficiency and −20% mobilization and movement speed. It can convert to Heavy Tanks. |
-| Recon Tank | Interwar Tanks | 75 / 60 | 3 each Tanks, Artillery, Oil and Ammunition, 2 Radios | 10 siege, +5 flat morale loss, +15% devastation, −10 percentage points recovery, +35% occupation, −25% naval invasion efficiency and +20% mobilization speed. It can convert to Light Tanks. |
-| Panzergrenadiers | Interwar Mechanized Infantry | 60 / 70 | 3 each Small Arms and Ammunition, 2 each Oil and Radios, 1 Tanks | +2 flat morale loss, +10% devastation and +15 percentage points recovery. Blitzkrieg adds another 5 flat offense. |
+| Added unit | Unlock | Offense / defense | Supply Capacity | Upkeep | Other effects |
+| --- | --- | ---: | ---: | --- | --- |
+| Fort-Buster Artillery | Defense in Depth | 55 / 30 | 80 | 10 Artillery, 10 Ammunition, 1 Radios | 18 siege, +35 percentage points kill rate, +5 flat morale loss, +20% devastation, +10% occupation, −25% naval invasion efficiency and −20% mobilization and movement speed. Cannon, Mobile, Shrapnel and Siege Artillery can upgrade into it. It can also convert to Siege Artillery. |
+| Breakthrough Tank | Interwar Tanks | 95 / 40 | 100 | 5 each Tanks, Artillery, Ammunition and Oil, 2 Radios | 12 siege, +40 percentage points kill rate, +3 flat morale loss, +20% morale damage, +25% devastation, −25% naval invasion efficiency and −20% mobilization and movement speed. It can convert to Heavy Tanks. |
+| Recon Tank | Interwar Tanks | 75 / 60 | 100 | 3 each Tanks, Artillery, Oil and Ammunition, 2 Radios | 10 siege, +5 flat morale loss, +15% devastation, −10 percentage points recovery, +35% occupation, −25% naval invasion efficiency and +20% mobilization speed. It can convert to Light Tanks. |
+| Panzergrenadiers | Interwar Mechanized Infantry | 60 / 70 | 80 | 3 each Small Arms and Ammunition, 2 each Oil and Radios, 1 Tanks | +2 flat morale loss, +10% devastation and +15 percentage points recovery. Blitzkrieg adds another 5 flat offense. |
 
 Artillery Commander traits add +5%/+10%/+15% offense to Fort-Buster Artillery and +5%/+10%/+15% offense and defense to Heavy and Breakthrough Tanks. Fort-Buster and Breakthrough units also contribute to the chance of gaining these traits when they make up at least 20% of a qualifying army. [Artillery commander traits](../src/common/character_traits/zz_kmpmp_skill_traits.txt)
 
