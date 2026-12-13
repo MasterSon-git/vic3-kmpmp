@@ -1,6 +1,6 @@
 # Issue #665 — Bunker production-method confirmation feasibility
 
-**Baseline:** KMPMP `main` at `4e64089` (the repository targets Victoria 3 1.15.3).  
+**Baseline:** KMPMP `main` at `4e64089` (the repository targets Victoria 3 1.15.3).
 **Finding:** A reliable, bunker-only interception before the native production-method change has not been established. This is a source-only feasibility finding, not an implementation of the requested confirmation flow.
 
 ## Scope
