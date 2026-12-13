@@ -11,8 +11,8 @@ themselves.
 | DLC | Source gate | KMPMP content affected |
 | --- | --- | --- |
 | Voice of the People | `voice_of_the_people_content`; the Algerian event file also uses `dlc004`. | The France-specific Industrialists trait assignment and selected Algerian event content. [Interest Groups](../src/common/interest_groups/kmpmp_00_industrialists.txt) · [Algerian events](../src/events/agitators_events/00_kmpmp_merge_cultures_algeria_events.txt) |
-| Colossus of the South | `rp1_content`; selected events also use `dlc008`. | Brazilian and Andean company definitions, and Brazil-specific Interest Group trait assignments. [Companies](../src/common/company_types/kmpmp_00_companies_cots.txt) · [Armed Forces](../src/common/interest_groups/kmpmp_00_armed_forces.txt) · [Industrialists](../src/common/interest_groups/kmpmp_00_industrialists.txt) |
-| Sphere of Influence | `power_bloc_features`, `subject_and_bloc_actions`, and `foreign_investment`; the Caucasus event file uses `dlc010` as one of its explicit DLC IDs. | Added Power Bloc identities, the Raise Subject Payments and Knowledge Sharing diplomatic actions, and the foreign-investment treaty article when its feature gate is active. [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt) · [Raise Subject Payments](../src/common/diplomatic_actions/kmpmp_32_subjects_raise_payments.txt) · [Knowledge Sharing](../src/common/diplomatic_actions/kmpmp_40_subjects_knowledge_sharing.txt) · [Foreign investment rights](../src/common/treaty_articles/kmpmp_07_foreign_investment_rights.txt) |
+| Colossus of the South | `rp1_content`; selected events also use `dlc008`. | Brazilian and Andean company definitions, and Brazil-specific Interest Group trait assignments. [Companies](../src/common/company_types/kmpmp_00_companies_cots.txt) · [Armed Forces](../src/common/interest_groups/kmpmp_00_armed_forces.txt) · [Industrialists](../src/common/interest_groups/kmpmp_00_industrialists.txt) · [Brazilian events](../src/events/brazil/00_kmpmp_merge_cultures_brazilian_slavery.txt) · [Pedro events](../src/events/brazil/00_kmpmp_merge_cultures_pedro_brazil_events.txt) |
+| Sphere of Influence | `power_bloc_features`, `subject_and_bloc_actions`, and `foreign_investment`; the Caucasus event file uses `dlc010` as one of its explicit DLC IDs. | Added Power Bloc identities, the Raise Subject Payments and Knowledge Sharing diplomatic actions, and the foreign-investment treaty article when its feature gate is active. [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt) · [Raise Subject Payments](../src/common/diplomatic_actions/kmpmp_32_subjects_raise_payments.txt) · [Knowledge Sharing](../src/common/diplomatic_actions/kmpmp_40_subjects_knowledge_sharing.txt) · [Foreign investment rights](../src/common/treaty_articles/kmpmp_07_foreign_investment_rights.txt) · [Caucasus event gate](../src/events/soi_events/000_kmpmp_merge_cultures_00_ep1_caucasus_events.txt) |
 | Pivot of Empire | `ip2_content`. | The British India Armed Forces trait branch. [Armed Forces](../src/common/interest_groups/kmpmp_00_armed_forces.txt) |
 | National Awakening | `ip3_content`. | The Ottoman Sick Man journal/event path and selected Interest Group trait assignments. [Sick Man journal](../src/common/journal_entries/kmpmp_00_sick_man.txt) · [Interest Groups](../src/common/interest_groups/kmpmp_00_industrialists.txt) |
 | The Great Wave | `ep2_content`. | The DLC-specific branch in Japan's Meiji Restoration content. [Meiji Restoration](../src/common/journal_entries/kmpmp_00_meiji_restoration.txt) |
@@ -21,7 +21,8 @@ themselves.
 
 The Caucasus event definition also contains the explicit gate
 `dlc = { dlc010 dlc019 }`. This guide records those source identifiers rather
-than assigning an unverified product name to `dlc019`.
+than assigning an unverified product name to `dlc019`; see the linked event
+definition in the Sphere of Influence row.
 
 A feature gate controls only the content named in the table; it does not mean
 that the whole mod or a full country route requires that DLC. For campaign
