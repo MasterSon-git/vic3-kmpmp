@@ -16,7 +16,11 @@ the three `version` fields together whenever a new package build is published.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
-own location:
+own location. If Windows blocks a checked-out script because of the current
+PowerShell execution policy, inspect the script first and use a process-only
+exception in that terminal with `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`.
+It resets when the PowerShell process closes. Do not change the machine-wide
+execution policy for this workflow:
 
 | Command | Default local mod folder |
 | --- | --- |
@@ -40,7 +44,8 @@ files. Close the game before replacing its mod folder.
 The single-player variant excludes directories named `defines` and `map`,
 then restores `gfx/map/textures/` and `common/defines/kmpmp_00_defines.txt`.
 This also excludes localization `map/` folders; `map_data/` remains included.
-Production and test copy the full shared payload.
+Production and test copy the full shared payload. Use only one variant in a
+launcher playset; the single-player variant is the local `vic3-kspmp` package.
 
 Enable the intended local variant in a dedicated launcher playset. Disable other
 copies of KMPMP and standalone bundled mods. Treat installed vanilla files and
@@ -71,8 +76,10 @@ for reports and proposals.
 
 ### Static compatibility checks
 
-Run the read-only compatibility checker with Node.js 18.15 or newer. From the
-repository root, set the installed game directory and pass it to the checker:
+Run the read-only compatibility checker with Node.js 18 or newer. This checker
+has a lower minimum than the separate effective-modifier validator below,
+which requires Node.js 18.15 or newer. From the repository root, set the
+installed game directory and pass it to the checker:
 
 ```powershell
 $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
@@ -89,12 +96,14 @@ the target version changes. Use the checks below for engine behavior when needed
 Use this headless launch template for a startup smoke test. It is not a
 substitute for a fresh-campaign, feature-specific or multiplayer test.
 
-1. Keep Steam running. Set the paths and create a disposable user directory and
-   working directory. If Documents is redirected, adjust `$sourceUserDir`.
-   Copy the two settings files into the isolated directory, then edit its
-   `content_load.json` so `enabledMods` contains only the selected mod package's
-   absolute `path`. Use an empty array for Vanilla. Set `disabledDLC` and
-   `enabledUGC` to empty arrays for an all-available-DLC test with only the mod.
+1. Keep Steam running. Start Victoria 3 normally at least once, then close it;
+   this creates the user-data directory and settings files used as the template.
+   Set the paths and create a disposable user directory and working directory.
+   If Documents is redirected, adjust `$sourceUserDir`. Confirm both source
+   settings files exist before copying them. Edit the isolated `content_load.json`
+   so `enabledMods` contains only the selected mod package's absolute `path`.
+   Use an empty array for Vanilla. Set `disabledDLC` and `enabledUGC` to empty
+   arrays for an all-available-DLC test with only the mod.
 
    ```powershell
    $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
@@ -103,8 +112,13 @@ substitute for a fresh-campaign, feature-specific or multiplayer test.
    $userDir = Join-Path $env:TEMP ('vic3-kmpmp-smoke-user-' + [guid]::NewGuid())
    $scratch = Join-Path $env:TEMP ('vic3-kmpmp-smoke-work-' + [guid]::NewGuid())
    New-Item -ItemType Directory -Force -Path $userDir, $scratch | Out-Null
-   Copy-Item (Join-Path $sourceUserDir 'content_load.json') $userDir
-   Copy-Item (Join-Path $sourceUserDir 'pdx_settings.json') $userDir
+   $contentLoad = Join-Path $sourceUserDir 'content_load.json'
+   $pdxSettings = Join-Path $sourceUserDir 'pdx_settings.json'
+   if (!(Test-Path $contentLoad) -or !(Test-Path $pdxSettings)) {
+       throw 'Launch Victoria 3 once and verify its user-data settings files before continuing.'
+   }
+   Copy-Item $contentLoad $userDir
+   Copy-Item $pdxSettings $userDir
    ```
 2. Use the native `-nosounds` flag. In the profile's `pdx_settings.json`, set
    these keys under `Audio` to numeric zero. Read them back before each launch
