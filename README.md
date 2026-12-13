@@ -27,6 +27,7 @@ Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 | [Military](docs/MILITARY.md) | Forts, mobilization, supply, war support and military research |
 | [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, diplomatic actions and Society research |
 | [Power Blocs](docs/POWER_BLOCS.md) | Identities, reform, leverage, membership and principle effects |
+| [DLC compatibility](docs/DLC.md) | Optional DLC-gated content and campaign features |
 | [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
 
 <a name="installation-and-development"></a>
@@ -38,8 +39,10 @@ playset. KMPMP includes adapted versions of the bundled projects. Keep their
 separate Workshop versions out of this playset. All multiplayer participants
 should use matching game and mod versions, playset order and game rules.
 
-Check the [mod metadata](src/.metadata/metadata_kmpmp.json) for the declared game
-version. For a local checkout, follow [Development and testing](docs/DEVELOPMENT.md).
+Check the selected variant's `version` field in its mod metadata to identify the
+KMPMP build. `supported_game_version` is separate and identifies the compatible
+Victoria 3 release. All multiplayer participants should use the same build ID.
+For a local checkout, follow [Development and testing](docs/DEVELOPMENT.md).
 
 ## Contribute
 
@@ -57,9 +60,7 @@ Thanks to everyone who has helped shape and develop KMPMP:
 - Yuki
   - GUI bug fixes and testing
 - Tziplays
-  - Was here
 - Waysten
-  - Pfuscht auch den ganzen Tag
 
 See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for upstream projects,
 authors and source links.
