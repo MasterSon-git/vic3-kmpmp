@@ -4,3 +4,4 @@
  kmpmp_ngf_after_defeat_desc:0 "After losing the contest for German leadership, we can still unite the northern members of the German Confederation under a common banner."
  kmpmp_ngf_join_offer_desc:0 "[SCOPE.sCountry('german_unification_candidate').GetName] has invited us to join the North German Federation. Should we give up our independence for the sake of German unity?"
  kmpmp_ngf_join_offer_expired_desc:0 "We are no longer eligible to join the North German Federation through this offer."
+ kmpmp_ngf_postpone:0 "We will wait."

@@ -154,6 +154,31 @@ german_unification.1 = {
 		}
 	}
 
+	# kmpmp: Reopen the northern journal when confirmation is blocked at timeout.
+	option = {
+		name = kmpmp_ngf_postpone
+		default_option = yes
+		trigger = {
+			scope:german_unification_candidate ?= THIS
+			NOR = {
+				scope:kmpmp_ngf_after_defeat ?= yes
+				kmpmp_can_confirm_german_federation = yes
+			}
+		}
+
+		if = {
+			limit = {
+				NOR = {
+					has_journal_entry = je_north_german_unification
+					exists = c:NGF
+					exists = c:SGF
+					exists = c:GER
+				}
+			}
+			add_journal_entry = { type = je_north_german_unification }
+		}
+	}
+
 	after = {
 		je_north_german_unification_cleanup = yes
 		je_south_german_unification_cleanup = yes
