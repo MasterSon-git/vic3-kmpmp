@@ -8,6 +8,11 @@ german_unification.1 = {
 	title = german_unification.1.t
 	desc = {
 		first_valid = {
+			# kmpmp: Keep the regional event text accurate after a leadership defeat.
+			triggered_desc = {
+				desc = kmpmp_ngf_after_defeat_desc
+				trigger = { scope:kmpmp_ngf_after_defeat ?= yes }
+			}
 			triggered_desc = {
 				desc = german_unification.1.d1
 				trigger = {
@@ -38,68 +43,39 @@ german_unification.1 = {
 	}
 
 	immediate = {
-		set_variable = je_german_confederate_unifier
-
-		every_country_in_german_confederation = {
-			limit = {
-				country_rank < rank_value:great_power
-				OR = {
-					AND = {
-						root = { country_has_primary_culture = cu:north_german }
-						country_has_primary_culture = cu:north_german
-					}
-					AND = {
-						root = { country_has_primary_culture = cu:south_german }
-						country_has_primary_culture = cu:south_german
-					}
-				}
-				NOR = {
-					THIS = ROOT
-					is_subject_type = subject_type_colony
-					is_subject_type = subject_type_dominion
-					is_subject_type = subject_type_chartered_company
-				}
-			}
-
-			if = {
-				limit = {
-					is_ai = yes
-					OR = {
-						is_in_customs_union_with = root
-						is_supporting_unification_candidate = { who = root country_formation = GER }
-					}
-				}
-				root = { annex_with_incorporation = prev }
-			}
-			else = {
-				trigger_event = { id = german_unification.2 days = 0 popup = yes }
-			}
+		# kmpmp: The northern route applies participation after the founder takes the NGF tag.
+		if = {
+			limit = { NOT = { country_has_primary_culture = cu:north_german } }
+			set_variable = je_german_confederate_unifier
+			kmpmp_invite_german_confederates = yes
 		}
 	}
 
 	option = {
 		name = german_unification.1.a
 		default_option = yes
-		every_interest_group = {
+		# kmpmp: An already resolved northern formation cannot grant another reward.
+		if = {
 			limit = {
-				is_in_government = yes
+				OR = {
+					NOT = { country_has_primary_culture = cu:north_german }
+					kmpmp_north_german_federation_available = yes
+				}
 			}
-			leader = {
-				add_modifier = {
-					name = german_unification_popularity
-					days = long_modifier_time
+			every_interest_group = {
+				limit = {
+					is_in_government = yes
+				}
+				leader = {
+					add_modifier = {
+						name = german_unification_popularity
+						days = long_modifier_time
+					}
 				}
 			}
 		}
 		if = {
-			limit = {
-				country_has_primary_culture = cu:north_german
-				NOT = { exists = c:NGF }
-				OR = {
-					country_tier = kingdom
-					country_tier = principality
-				}
-			}
+			limit = { kmpmp_north_german_federation_available = yes } # kmpmp
 
 			# Reconcile with Austria if we didn't conquer states from them or release any crucial territories
 			hidden_effect = {
@@ -124,23 +100,12 @@ german_unification.1 = {
 				}
 			}
 
-			change_tag = NGF
-			# kmpmp
-			if = {
-				limit = {
-					NOT = {
-						has_modifier = kmpmp_ger_buff_ngf_formed_modifier
-					}
-				}
-				add_modifier = {
-					name = kmpmp_ger_buff_ngf_formed_modifier
-					years = 10
-				}
-			}
+			kmpmp_form_ngf = yes # kmpmp
 		}
 		else_if = {
 			limit = {
 				country_has_primary_culture = cu:south_german
+				NOT = { country_has_primary_culture = cu:north_german } # kmpmp: Keep a blocked northern route from taking the southern tag.
 				NOT = { exists = c:SGF }
 				OR = {
 					country_tier = kingdom
@@ -152,36 +117,27 @@ german_unification.1 = {
 	}
 	option = {
 		name = german_unification.1.b
-		add_modifier = {
-			name = partial_german_unification_influence_prestige
-			days = normal_modifier_time
-		}
+		# kmpmp: An already resolved northern formation cannot grant another reward.
 		if = {
 			limit = {
-				country_has_primary_culture = cu:north_german
-				NOT = { exists = c:NGF }
 				OR = {
-					country_tier = kingdom
-					country_tier = principality
+					NOT = { country_has_primary_culture = cu:north_german }
+					kmpmp_north_german_federation_available = yes
 				}
 			}
-			change_tag = NGF
-			# kmpmp
-			if = {
-				limit = {
-					NOT = {
-						has_modifier = kmpmp_ger_buff_ngf_formed_modifier
-					}
-				}
-				add_modifier = {
-					name = kmpmp_ger_buff_ngf_formed_modifier
-					years = 10
-				}
+			add_modifier = {
+				name = partial_german_unification_influence_prestige
+				days = normal_modifier_time
 			}
+		}
+		if = {
+			limit = { kmpmp_north_german_federation_available = yes } # kmpmp
+			kmpmp_form_ngf = yes # kmpmp
 		}
 		else_if = {
 			limit = {
 				country_has_primary_culture = cu:south_german
+				NOT = { country_has_primary_culture = cu:north_german } # kmpmp: Keep a blocked northern route from taking the southern tag.
 				NOT = { exists = c:SGF }
 				OR = {
 					NOT = { exists = c:AUS }
@@ -208,7 +164,23 @@ german_unification.2 = {
 	placement = ROOT
 
 	title = german_unification.2.t
-	desc = german_unification.2.d
+	# kmpmp: A northern founder can be disqualified from German leadership.
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					scope:kmpmp_ngf_offer ?= yes
+					kmpmp_ngf_join_offer_valid = yes
+				}
+				desc = kmpmp_ngf_join_offer_desc
+			}
+			triggered_desc = {
+				trigger = { scope:kmpmp_ngf_offer ?= yes }
+				desc = kmpmp_ngf_join_offer_expired_desc
+			}
+			desc = german_unification.2.d
+		}
+	}
 	flavor = german_unification.2.f
 
 	event_image = {
@@ -222,21 +194,41 @@ german_unification.2 = {
 	duration = 3
 
 	immediate = {
-		random_country = {
-			limit = { is_unification_candidate = GER }
-			save_scope_as = german_unification_candidate
+		# kmpmp: Northern offers use their saved founder. Keep the Vanilla lookup for southern offers.
+		if = {
+			limit = { NOT = { scope:kmpmp_ngf_offer ?= yes } }
+			random_country = {
+				limit = { is_unification_candidate = GER }
+				save_scope_as = german_unification_candidate
+			}
 		}
 	}
 
 	option = {
 		name = german_unification.2.a
 		trigger = {
-			OR = {
-				is_subject = no
-				is_subject_of = scope:german_unification_candidate
+			trigger_if = { # kmpmp
+				limit = { scope:kmpmp_ngf_offer ?= yes }
+				kmpmp_ngf_join_offer_valid = yes
+			}
+			trigger_else = {
+				OR = {
+					is_subject = no
+					is_subject_of = scope:german_unification_candidate
+				}
 			}
 		}
-		scope:german_unification_candidate = { annex_with_incorporation = root }
+
+		# kmpmp: Recheck eligibility before applying a northern offer's effects.
+		if = {
+			limit = {
+				trigger_if = {
+					limit = { scope:kmpmp_ngf_offer ?= yes }
+					kmpmp_ngf_join_offer_valid = yes
+				}
+			}
+			scope:german_unification_candidate = { annex_with_incorporation = root }
+		}
 		ai_chance = {
 			base = 9
 		}
@@ -244,191 +236,48 @@ german_unification.2 = {
 	option = {
 		name = german_unification.2.b
 		default_option = yes
-		add_radicals = {
-			value = medium_radicals
-			culture = cu:south_german
-		}
-		add_radicals = {
-			value = medium_radicals
-			culture = cu:north_german
-		}
-		change_relations = {
-			country = scope:german_unification_candidate
-			value = -50
-		}
-		every_scope_state = {
-			if = {
-				limit = {
-					NOT = { has_claim_by = scope:german_unification_candidate }
+		# kmpmp: An expired northern offer has no refusal penalties.
+		if = {
+			limit = {
+				trigger_if = {
+					limit = { scope:kmpmp_ngf_offer ?= yes }
+					kmpmp_ngf_join_offer_valid = yes
 				}
 			}
-			state_region = {
-				add_claim = scope:german_unification_candidate
+			add_radicals = {
+				value = medium_radicals
+				culture = cu:south_german
 			}
-		}
-		hidden_effect = {
-			scope:german_unification_candidate = {
-				set_secret_goal = {
-					country = root
-					secret_goal = conquer
+			add_radicals = {
+				value = medium_radicals
+				culture = cu:north_german
+			}
+			change_relations = {
+				country = scope:german_unification_candidate
+				value = -50
+			}
+			every_scope_state = {
+				if = {
+					limit = {
+						NOT = { has_claim_by = scope:german_unification_candidate }
+					}
+				}
+				state_region = {
+					add_claim = scope:german_unification_candidate
+				}
+			}
+			hidden_effect = {
+				scope:german_unification_candidate = {
+					set_secret_goal = {
+						country = root
+						secret_goal = conquer
+					}
 				}
 			}
 		}
 
 		ai_chance = {
 			base = 1
-		}
-	}
-}
-
-# Bismarck
-german_unification.3 = {
-	type = country_event
-	placement = ROOT
-
-	title = german_unification.3.t
-	desc = german_unification.3.d
-	flavor = german_unification.3.f
-
-	gui_window = event_window_1char_tabloid
-
-	left_icon = scope:bismarck_scope
-
-	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
-	on_opened_soundeffect = "event:/SFX/Events/misc/1Character_Banner"
-
-	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
-
-
-
-	duration = 3
-
-	trigger = {
-		# triggered by character spawn
-	}
-
-	immediate = {
-		ig:ig_landowners ?= {
-			save_scope_as = junkers
-			leader = {
-				save_scope_as = bismarck_scope
-				set_temporary_event_immortality = { DURATION = 3 }
-			}
-		}
-	}
-
-	option = {
-		name = german_unification.3.a
-		default_option = yes
-		show_as_tooltip = {
-			create_character = {
-				template = PRU_otto_von_bismarck
-			}
-		}
-		scope:bismarck_scope = {
-			add_modifier = {
-				name = bismarck_popular
-			}
-			set_career_length = {
-				years = 30
-				random_range = { 1.0 1.5 } # 30-45 years
-			}
-		}
-		add_modifier = {
-			name = realpolitik
-			days = long_modifier_time
-		}
-
-		ai_chance = {
-			base = 95
-		}
-	}
-	option = {
-		name = german_unification.3.b
-		show_as_tooltip = {
-			create_character = {
-				template = PRU_otto_von_bismarck
-			}
-		}
-		scope:bismarck_scope = {
-			add_modifier = {
-				name = bismarck_unpopular
-			}
-		}
-		add_modifier = {
-			name = germany_aggressive_expansion
-			days = long_modifier_time
-		}
-
-		ai_chance = {
-			base = 5
-		}
-	}
-
-	fire_only_once = yes
-	after = {
-		revoke_temporary_event_immortality = { CHARACTER = scope:bismarck_scope }
-	}
-}
-
-# German Unification
-german_unification.4 = {
-	type = country_event
-	placement = ROOT
-
-	title = german_unification.4.t
-	desc = german_unification.4.d
-	flavor = german_unification.4.f
-
-	event_image = {
-		video = "unspecific_military_parade"
-	}
-
-	on_created_soundeffect = "event:/SFX/UI/Alerts/event_appear"
-
-	icon = "gfx/interface/icons/event_icons/event_portrait.dds"
-
-	duration = 3
-
-	immediate = {
-		if = {
-			limit = {
-				has_global_variable = bismarck_variable
-			}
-			s:STATE_NORTH_DAKOTA = {
-				random_scope_state = {
-					set_hub_name = {
-						type = city
-						name = HUB_NAME_STATE_NORTH_DAKOTA_city_bismarck
-					}
-				}
-			}
-		}
-	}
-
-	trigger = {
-		# triggered by on_action - on_country_formed
-		c:GER ?= this
-	}
-
-	option = {
-		name = german_unification.4.a
-		default_option = yes
-		give_claims_on_germany = yes
-		ruler = {
-			add_trait = special_character_german_unifier_ruler
-		}
-	}
-	option = {
-		name = german_unification.4.b
-		give_claims_on_germany = yes
-		add_loyalists = {
-			value = 0.1
-			culture = cu:north_german
-		}
-		add_loyalists = {
-			value = 0.1
-			culture = cu:south_german
 		}
 	}
 }
@@ -631,7 +480,6 @@ german_unification.100 = {
 		ai_chance = {
 			base = 1
 		}
-		set_global_variable = aggressive_austria_var
 		add_modifier = {
 			name = partial_german_unification_influence_prestige
 			days = normal_modifier_time # kmpmp: Use days for the modifier duration. Victoria Tweaks Mod used months.
@@ -749,7 +597,11 @@ german_unification.101 = {
 					country_has_primary_culture = cu:south_german
 				}		
 				OR = {
-					is_subject_of = c:PRU
+					# kmpmp: Prussia may have become NGF while Austria's offer was pending.
+					AND = {
+						exists = c:PRU
+						is_subject_of = c:PRU
+					}
 					is_subject = no
 					is_subject_of = scope:sgf_unifier_god
 				}					

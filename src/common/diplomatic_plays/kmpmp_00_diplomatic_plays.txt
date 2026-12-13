@@ -164,3 +164,15 @@ REPLACE:dp_leadership_scandinavia = {
 
 	ai_acceptance_max = 75
 }
+
+INJECT:dp_leadership_germany = {
+	on_demand_accepted = {
+		# Direct acceptance enforces German leadership before any diplomatic play exists.
+		scope:target_country ?= {
+			if = {
+				limit = { c:PRU ?= THIS }
+				set_variable = kmpmp_lost_german_leadership
+			}
+		}
+	}
+}

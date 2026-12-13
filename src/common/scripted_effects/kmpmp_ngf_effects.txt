@@ -1,0 +1,58 @@
+﻿# kmpmp: Participation effect adapted from Vanilla german_unification.1.
+kmpmp_invite_german_confederates = {
+	every_country_in_german_confederation = {
+		limit = {
+			trigger_if = {
+				limit = { scope:kmpmp_ngf_offer ?= yes }
+				kmpmp_can_join_ngf = { FOUNDER = root }
+			}
+			trigger_else = {
+				country_rank < rank_value:great_power
+				root = { country_has_primary_culture = cu:south_german }
+				country_has_primary_culture = cu:south_german
+				NOR = {
+					THIS = ROOT
+					is_subject_type = subject_type_colony
+					is_subject_type = subject_type_dominion
+					is_subject_type = subject_type_chartered_company
+				}
+			}
+		}
+
+		if = {
+			limit = {
+				is_ai = yes
+				OR = {
+					is_in_customs_union_with = root
+					is_supporting_unification_candidate = { who = root country_formation = GER }
+				}
+			}
+			root = { annex_with_incorporation = prev }
+		}
+		else = {
+			trigger_event = { id = german_unification.2 days = 0 popup = yes }
+		}
+	}
+}
+
+# kmpmp: Shared northern formation effect adapted from Vanilla german_unification.1.
+kmpmp_form_ngf = {
+	if = {
+		limit = { NOT = { scope:kmpmp_ngf_after_defeat ?= yes } }
+		set_variable = je_german_confederate_unifier
+	}
+	remove_variable = kmpmp_lost_german_leadership
+
+	# Claim the tag before annexing or sending offers, even if another event is open.
+	change_tag = NGF
+	if = {
+		limit = { NOT = { has_modifier = kmpmp_ger_buff_ngf_formed_modifier } }
+		add_modifier = {
+			name = kmpmp_ger_buff_ngf_formed_modifier
+			years = 10
+		}
+	}
+	save_scope_as = german_unification_candidate
+	save_scope_value_as = { name = kmpmp_ngf_offer value = yes }
+	kmpmp_invite_german_confederates = yes
+}
