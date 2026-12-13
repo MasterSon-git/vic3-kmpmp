@@ -45,16 +45,16 @@ and playset before joining.
 Check the selected variant's `version` field in its mod metadata to identify the
 KMPMP build. `supported_game_version` is separate and identifies the compatible
 Victoria 3 release. All multiplayer participants should use the same build ID.
-The repository also provides a local single-player variant. Its internal label
-is **KSPMP**, its metadata name is *Karesak Community Mod Pack*, and the
-`copy-to-vic3-kspmp.ps1` script deploys it as `vic3-kspmp`. See [Development and
-testing](docs/DEVELOPMENT.md#source-and-variants) for local setup.
+
 
 ## For contributors
 
 Bug reports, translations and focused improvements are welcome. Read
 [CONTRIBUTING.md](CONTRIBUTING.md) for the development policy and
-[Development and testing](docs/DEVELOPMENT.md) for local setup and validation.
+[Development and testing](docs/DEVELOPMENT.md) for local setup, variant details
+and validation. The guide defines **KSPMP** as the repository's internal label
+for the single-player variant; its metadata display name is *Karesak Community
+Mod Pack*.
 Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues) for
 reproducible bugs and proposals.
 
