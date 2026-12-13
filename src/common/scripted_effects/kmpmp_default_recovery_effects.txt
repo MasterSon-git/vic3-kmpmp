@@ -1,0 +1,43 @@
+﻿# kmpmp
+kmpmp_start_default_carry = {
+	kmpmp_remove_default_carry_modifiers = yes
+
+	# The native ramp and this decaying penalty sum to full strength. The
+	# shorter adjustment cancels the portion not yet needed to carry severity.
+	add_modifier = {
+		name = kmpmp_default_carry
+		multiplier = kmpmp_default_carry_headroom
+		days = kmpmp_default_ramp_days
+		is_decaying = yes
+	}
+	if = {
+		limit = { kmpmp_default_carry_adjustment_days > 0 }
+		add_modifier = {
+			name = kmpmp_default_carry_adjustment
+			multiplier = kmpmp_default_carry_adjustment_initial
+			days = kmpmp_default_carry_adjustment_days
+			is_decaying = yes
+		}
+	}
+}
+
+# kmpmp
+kmpmp_remove_default_carry_modifiers = {
+	if = {
+		limit = { has_modifier = kmpmp_default_carry }
+		remove_modifier = kmpmp_default_carry
+	}
+	if = {
+		limit = { has_modifier = kmpmp_default_carry_adjustment }
+		remove_modifier = kmpmp_default_carry_adjustment
+	}
+}
+
+# kmpmp
+kmpmp_clear_default_carry = {
+	kmpmp_remove_default_carry_modifiers = yes
+	if = {
+		limit = { has_variable = kmpmp_default_carry_offset }
+		remove_variable = kmpmp_default_carry_offset
+	}
+}

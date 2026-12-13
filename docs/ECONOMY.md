@@ -54,9 +54,19 @@ Across the production, society and military trees, KMPMP changes 33 existing tec
 | Power Bloc statues | At full workforce, Sovereign Empire changes prestige +3 → +5 and state decree cost −25% → −20%. Ideological Union changes influence +5 → +7 and state pop political strength +25% → 0%, adding +15% tax capacity, +5% tax collection and +10% government-administration throughput. Military Treaty replaces +3 prestige with +3 diplomatic maneuvers and +1% state birth rate. Trade League switches +10% population-based infrastructure to +10% total infrastructure. Religious Convocation raises conversion from +25% to +100% and adds 1 percentage point of education access. The Cultural Commonwealth method employs 500 clerks per level and gives +3 country prestige per level. Each fully staffed level adds +10% migration attraction and +15% assimilation in the host state. The Prestige Only and No Effects monument rules use their usual fallback methods. [Statue methods](../src/common/production_methods/kmpmp_08_monuments.txt) |
 | Railways and canals | Choose between alternative infrastructure, transportation, staffing and upkeep profiles. See [Railways](#railway-production-methods) and [Canals](#canal-production-methods). |
 
-**Market access and finance.** The effect of market access on state prices starts at 65% instead of 75%, and unincorporated states subtract 5 points instead of 10. Defaulting on loans reduces throughput by 40% instead of 50% and adds −200% training rate. Bankruptcy starts at −50% prestige instead of −75%, and its penalties fully decay after four years instead of ten. In default, debt can exceed the credit limit by up to 10% of that limit, up from 1%. Government-owned debt adds 50% government-dividend waste instead of 100%. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
+**Market access and finance.** The effect of market access on state prices starts at 65% instead of 75%, and unincorporated states subtract 5 points instead of 10. At full strength, Default reduces throughput by 40% instead of 50% and adds −200% training rate. See [Default recovery and re-entry](#default-recovery-and-re-entry). Bankruptcy starts at −50% prestige instead of −75%, and its penalties fully decay after four years instead of ten. In default, debt can exceed the credit limit by up to 10% of that limit, up from 1%. Government-owned debt adds 50% government-dividend waste instead of 100%. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
 
 **Nationalization.** When a production building is nationalized, it keeps its economies-of-scale bonus under the current settings.
+
+## Default recovery and re-entry
+
+The four Default penalties start at 10% of full strength and increase toward full strength over 365 days. At full strength they give −40% building throughput, −200% training rate, −50% unit offense, and −50% unit defense.
+
+After you leave Default, the **Recovery from Default** modifier starts at the severity you reached and fades linearly over 90 days. The Recovery alert shows the active effects and time remaining. Borrowing rules follow your native Default status.
+
+The game remembers your exit severity in full for 30 days, then fades that memory to zero over the next 60 days. If you enter Default again during recovery, progression resumes from the higher of the remembered severity and the usual 10% entry strength. **Carried Default Penalties** and **Default Carry Adjustment** together show the extra contribution in the country modifiers panel. The combined Default penalties are capped at full strength. Each exit starts a new recovery from the severity reached in that episode. Bankruptcy clears recovery and remembered severity.
+
+[Default hooks](../src/common/on_actions/kmpmp_default_recovery_on_actions.txt) · [Scaling](../src/common/script_values/kmpmp_default_recovery_values.txt) · [Recovery and carry modifiers](../src/common/static_modifiers/kmpmp_default_recovery_modifiers.txt)
 
 ## Railway production methods
 

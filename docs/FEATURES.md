@@ -18,6 +18,8 @@ KMPMP adapts Victoria 3 **1.15.3** for multiplayer. Use the [country profiles](C
 - **Companies.** Compare changed industries, founding requirements and prosperity effects. Several companies can develop prestige brands through sustained top-three production while prosperous. [Company comparison](COMPANIES.md) · [Prestige goods](COMPANIES.md#kmpmp-premium-prestige-goods-exact-additions-and-effects)
 - **State development.** Regional resources and traits change where you can specialize. The Emmigration Edict suppresses immigration and turmoil effects at a living-standard cost, and the Public Health Program raises births and lowers mortality. [Regional changes](STATE_REGIONS.md) · [Decrees](STATE_REGIONS.md#state-decrees)
 
+- **Default recovery.** Accrued economic and military penalties fade over 90 days after leaving Default. Re-entry can restore remembered severity; the recovery alert shows the active effects and remaining time. [Default recovery and re-entry](ECONOMY.md#default-recovery-and-re-entry)
+
 ## Politics and diplomacy
 
 - **Money and obligations.** Send a lump sum through the transfer interface, subject to wartime eligibility and a two-year cooldown per recipient. Redeeming obligations gives a relations boost and has its own six-month cooldown. [Eligibility](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)

@@ -12,6 +12,7 @@ INJECT:in_default = {
 
 INJECT:declared_bankruptcy = {
 	country_prestige_mult = 0.25 # kmpmp: total = -0.5
+	country_kmpmp_bankruptcy_freshness_add = 1
 }
 
 INJECT:unincorporated_state = {
