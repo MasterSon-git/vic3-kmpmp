@@ -28,7 +28,7 @@ policy. These safeguards apply to automated work:
   does not establish ownership of everything it contains.
 - Deployment scripts mirror directories and may delete existing destination
   files. Verify the destination path and use disposable folders for testing.
-  Do not run the branch-deletion utility as part of routine setup.
+  Do not run the [branch-deletion utility](scripts/git-delete-local-branches-not-on-remote.ps1) as part of routine setup.
 - Follow CONTRIBUTING.md's validation policy and review the final diff. Report
   what each check established and any material gaps.
 - Follow CONTRIBUTING.md's source-comment convention and verify actual
