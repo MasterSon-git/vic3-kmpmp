@@ -67,9 +67,6 @@ ase_perform_effect_for_every_market_goods = {
         goods = iron
     }
     $effect$ = {
-        goods = ironclads
-    }
-    $effect$ = {
         goods = lead
     }
     # kmpmp: Stockpile copper using the existing lead settings (#658).
@@ -84,9 +81,6 @@ ase_perform_effect_for_every_market_goods = {
     }
     $effect$ = {
         goods = luxury_furniture
-    }
-    $effect$ = {
-        goods = manowars
     }
     $effect$ = {
         goods = meat

@@ -23,13 +23,11 @@ ase_stockpile_input_mult_all_goods = {
     goods_input_groceries_mult = -1
     goods_input_hardwood_mult = -1
     goods_input_iron_mult = -1
-    goods_input_ironclads_mult = -1
     goods_input_lead_mult = -1
     goods_input_copper_mult = -1 # kmpmp: Stockpile copper using the existing lead settings (#658).
     goods_input_liquor_mult = -1
     goods_input_luxury_clothes_mult = -1
     goods_input_luxury_furniture_mult = -1
-    goods_input_manowars_mult = -1
     goods_input_meat_mult = -1
     goods_input_oil_mult = -1
     goods_input_opium_mult = -1
@@ -162,10 +160,6 @@ ase_stockpile_input_mult_iron = {
     goods_input_iron_mult = 1
 }
 
-ase_stockpile_input_mult_ironclads = {
-    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
-    goods_input_ironclads_mult = 1
-}
 
 ase_stockpile_input_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
@@ -193,10 +187,6 @@ ase_stockpile_input_mult_luxury_furniture = {
     goods_input_luxury_furniture_mult = 1
 }
 
-ase_stockpile_input_mult_manowars = {
-    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
-    goods_input_manowars_mult = 1
-}
 
 ase_stockpile_input_mult_meat = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
@@ -322,13 +312,11 @@ ase_stockpile_output_mult_all_goods = {
     goods_output_groceries_mult = -1
     goods_output_hardwood_mult = -1
     goods_output_iron_mult = -1
-    goods_output_ironclads_mult = -1
     goods_output_lead_mult = -1
     goods_output_copper_mult = -1 # kmpmp: Stockpile copper using the existing lead settings (#658).
     goods_output_liquor_mult = -1
     goods_output_luxury_clothes_mult = -1
     goods_output_luxury_furniture_mult = -1
-    goods_output_manowars_mult = -1
     goods_output_meat_mult = -1
     goods_output_oil_mult = -1
     goods_output_opium_mult = -1
@@ -461,10 +449,6 @@ ase_stockpile_output_mult_iron = {
     goods_output_iron_mult = 1
 }
 
-ase_stockpile_output_mult_ironclads = {
-    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
-    goods_output_ironclads_mult = 1
-}
 
 ase_stockpile_output_mult_lead = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
@@ -492,10 +476,6 @@ ase_stockpile_output_mult_luxury_furniture = {
     goods_output_luxury_furniture_mult = 1
 }
 
-ase_stockpile_output_mult_manowars = {
-    icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds
-    goods_output_manowars_mult = 1
-}
 
 ase_stockpile_output_mult_meat = {
     icon = gfx/interface/icons/timed_modifier_icons/modifier_gear_positive.dds

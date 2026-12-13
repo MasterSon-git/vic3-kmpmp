@@ -237,14 +237,6 @@ REPLACE_OR_CREATE:goods_input_iron_mult = {
 	}
 }
 
-REPLACE_OR_CREATE:goods_input_ironclads_mult = {
-    decimals=0
-	color=bad
-	percent=yes
-	game_data={
-		ai_value=0
-	}
-}
 
 REPLACE_OR_CREATE:goods_input_lead_mult = {
     decimals=0
@@ -292,14 +284,6 @@ REPLACE_OR_CREATE:goods_input_luxury_furniture_mult = {
 	}
 }
 
-REPLACE_OR_CREATE:goods_input_manowars_mult = {
-    decimals=0
-	color=bad
-	percent=yes
-	game_data={
-		ai_value=0
-	}
-}
 
 REPLACE_OR_CREATE:goods_input_meat_mult = {
     decimals=0

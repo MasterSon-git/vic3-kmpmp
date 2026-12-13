@@ -68,9 +68,6 @@ ase_check_trigger_for_any_market_goods = {
             goods = iron
         }
         $trigger$ = {
-            goods = ironclads
-        }
-        $trigger$ = {
             goods = lead
         }
         # kmpmp: Stockpile copper using the existing lead settings (#658).
@@ -85,9 +82,6 @@ ase_check_trigger_for_any_market_goods = {
         }
         $trigger$ = {
             goods = luxury_furniture
-        }
-        $trigger$ = {
-            goods = manowars
         }
         $trigger$ = {
             goods = meat
@@ -220,9 +214,6 @@ ase_check_trigger_for_all_market_goods = {
         goods = iron
     }
     $trigger$ = {
-        goods = ironclads
-    }
-    $trigger$ = {
         goods = lead
     }
     # kmpmp: Stockpile copper using the existing lead settings (#658).
@@ -237,9 +228,6 @@ ase_check_trigger_for_all_market_goods = {
     }
     $trigger$ = {
         goods = luxury_furniture
-    }
-    $trigger$ = {
-        goods = manowars
     }
     $trigger$ = {
         goods = meat
