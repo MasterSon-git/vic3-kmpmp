@@ -1,8 +1,7 @@
 # Feature notes
 
-These earlier feature notes may not reflect current gameplay. See
-[README.md](README.md) for the project overview and
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for credits.
+For current gameplay, see the [shared feature overview](docs/FEATURES.md).
+These historical notes are kept for reference.
 
 All Quiet On The Western Front
   - **new** Battle Conditions

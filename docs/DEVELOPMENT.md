@@ -6,10 +6,9 @@ scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for developmen
 ## Source and variants
 
 `src/` is the shared mod payload. The scripts select a variant's metadata from
-`src/.metadata/` and its matching thumbnail. `src_test/` is a test-only overlay applied after `src/`. It currently contains
-placeholder files that keep its empty directory structure in Git; deployment
-filters those placeholders out. Add intentional test overrides there rather
-than duplicating the shared payload.
+`src/.metadata/` and its matching thumbnail. The `src_test/` overlay loads after `src/`. Deployment
+skips the placeholder files that keep empty directories in Git. Add test-only
+overrides to the overlay.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
@@ -65,29 +64,19 @@ is not needed for normal development.
 Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues/new/choose)
 for reports and proposals.
 
-### Static compatibility checks for Victoria 3 1.15.3
+### Static compatibility checks
 
-The repository includes a read-only check for the current 1.15.3 target. Run
-Node.js 18 or newer from the repository root and pass the installed game's
-`game/` directory as the first argument:
+Run the read-only compatibility checker with Node.js 18 or newer. From the
+repository root, pass the installed game directory:
 
 ```powershell
 node scripts/validate-1.15.cjs "C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game"
 ```
 
-The check confirms that all three package metadata files target 1.15.3, parses
-the mod's Clausewitz scripts, checks for removed game identifiers and verifies
-selected integration assumptions. These include journal-entry structure,
-define and culture references, mobilization backgrounds, military-shortage and
-protectorate rules, scripted progress bars, state-region IDs and province
-assignments, supply-ship fields, prestige-good identities, GUI braces and
-localization syntax. It does not launch the game or establish runtime,
-campaign or multiplayer behavior; use the relevant smoke or in-game tests for
-those questions.
-
-This checker explicitly expects version 1.15.3 in the package metadata. When
-the supported game version changes, update and revalidate the checker before
-using it as evidence for the new target.
+The checker expects 1.15.3 metadata, parses the mod scripts and checks selected
+game identifiers, state and province references, journal entries, GUI syntax,
+localization and prestige-good definitions. Update and verify the checker when
+the target version changes. Use the checks below for engine behavior when needed.
 
 ### Windows engine smoke tests
 
