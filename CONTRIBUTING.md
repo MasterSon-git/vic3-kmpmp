@@ -135,6 +135,26 @@ and issues for unresolved work.
   If provenance cannot be established, preserve the existing information and
   report the uncertainty instead of inventing or deleting context.
 
+## Script semantics and historical defect investigation
+
+- Verify trigger and effect semantics against the supported game's generated
+  script documentation and known working examples before diagnosing a defect.
+  In Victoria 3 trigger blocks, multi-clause `NOT = { A B }` behaves like
+  `NOR`: neither A nor B may be true. It is not `NAND`, which negates their
+  conjunction. Use explicit logic gates for new code when grouping matters.
+- Before classifying behavior in an established mechanic as a bug, inspect
+  current effective behavior, relevant Git history, issues, PRs, balance
+  decisions and historical Vanilla sources where available. Distinguish
+  deliberate changes, disabled or obsolete code, compatibility workarounds
+  and superseded designs from genuine defects. A stale comment or unreachable
+  branch alone does not establish a gameplay bug.
+- Cite the evidence for the intended behavior and the actual discrepancy.
+  Check existing trackers before opening new issues. If intent or engine
+  semantics remain uncertain, report the uncertainty for maintainer decision;
+  do not restore historical behavior or change balance on assumption. Prefer
+  existing validation evidence and targeted static analysis before new runtime
+  tests.
+
 ## Database entry modes and modifiers
 
 - When converting `REPLACE` to `INJECT`, preserve the effective modifier unless
@@ -197,7 +217,19 @@ Report the checks performed, what they establish and any material gaps. Describe
 parsing, headless loading and in-game tests at their actual scope. Update
 documentation when behaviour or workflow changes.
 
-**Country documentation (strongly recommended)**
+**Player documentation (required for affected content)**
+
+The primary audience of player guides is players preparing for or playing a
+campaign, especially multiplayer. Explain what changes from supported Vanilla,
+who can use it, the relevant conditions, and the effective gameplay outcome.
+Use the shared feature overview (`docs/FEATURES.md`, when present) for shared
+mechanics and how players use them; the country-by-country guide for country
+starts and campaign choices; and the detailed reference for exact values,
+requirements, exceptions and supporting source links. Keep one authoritative
+location for detailed information and link from summaries instead of repeating
+tables. Keep implementation details, historical source comments and defect
+investigations in developer material or the relevant issue/PR. Do not present
+unverified script assignments as effective opening conditions.
 
 The [country-by-country guide](docs/COUNTRY_CHANGES_BY_COUNTRY.md) and
 [detailed country reference](docs/COUNTRY_CONTENT.md) document the effective
@@ -209,12 +241,14 @@ Record migration findings, including restored Vanilla behavior, in the
 corresponding PR.
 
 When a change affects covered player-facing content, review the relevant
-sections and update them in the same PR where practical. This includes country
+sections and update affected entries in the same PR. This includes country
 formations, releases, starts, national journal entries, decisions, events,
 modifiers, companies, state-region changes and shared mechanics. Keep the
 summary and detailed reference consistent. Verify claims against effective mod
 behavior and the target Vanilla or upstream sources. Scope review to the
-affected content and briefly note the documentation outcome in the PR.
+affected content. If no update is needed, state `Country docs: reviewed, no update needed`
+with a brief reason in the PR. Research-only tasks without behavior changes
+are exempt.
 
 **Documentation scope:** Keep general documentation (such as
 `docs/DEVELOPMENT.md`) focused on reusable development procedures,
