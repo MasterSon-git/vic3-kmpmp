@@ -26,6 +26,8 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 
 The full changes are in the [diplomatic actions](../src/common/diplomatic_actions), [diplomatic plays](../src/common/diplomatic_plays/kmpmp_00_diplomatic_plays.txt), and [treaty articles](../src/common/treaty_articles).
 
+**Radicals from conquest.** The base radicalization rate drops from 10% to 0% when a conquered state is both a homeland and claimed by the conqueror. It drops from 30% to 0% when only one condition applies. The default rate stays at 50% when neither condition applies. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
+
 ## Country ranks, laws, political groups, and identities
 
 | Definition group | All KMPMP changes |
@@ -41,6 +43,10 @@ The full changes are in the [diplomatic actions](../src/common/diplomatic_action
 
 [Country ranks](../src/common/country_ranks/kmpmp_00_country_ranks.txt), [laws](../src/common/laws), [interest-group traits](../src/common/interest_group_traits), [Fascist ideology](../src/common/ideologies/kmpmp_01_character_ideologies.txt), [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt), [Power Bloc principles](../src/common/power_bloc_principles/kmpmp_00_power_bloc_principles.txt).
 
+**Leadership struggles.** A successful challenge takes 36 months instead of 12. The bloc founder keeps the 0.75 duration factor, so a successful challenge by the founder takes 27 months instead of nine. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
+
+**Population and leverage resistance.** The population-based resistance modifier scales with population divided by 1.2 million instead of 1 million. The scaling factor is still capped at 100, so the population contribution reaches its cap at 120 million people instead of 100 million. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
+
 For the economic effects of bloc statues, see [production methods](ECONOMY.md#shared-technology-building-and-production-method-changes).
 
 ## Recognition
@@ -50,6 +56,8 @@ Enforcing war goals no longer grants or removes progress in **Earning Recognitio
 Each month, GDP per capita of at least 1 and average standard of living above 12 each give +1, replacing Vanilla’s top-20 rankings in those categories. GDP per capita of 0.8 or less gives −1 in place of Vanilla’s penalty for absolute GDP outside the top 30. Standard of living below 10 also gives −1. The bonus for a top-10 absolute GDP and the other Vanilla checks still apply. [Recognition progress](../src/common/scripted_progress_bars/zz_kmpmp_00_victoria_progress_bars.txt)
 
 ## What each changed law does
+
+**Assimilation and conversion.** Each base monthly rate rises from 0.2% to 0.4% of an eligible pop. Assimilation in homelands still uses a 0.75 factor, giving a base rate of 0.3% there. Conversion in unincorporated states still uses a 0.1 factor, giving a base rate of 0.04% there. Laws and other modifiers can adjust these rates. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
 
 Each value is the contribution of the enacted law in vanilla → KMPMP. Institution effects are per investment level. Only changed fields are shown. [Law definitions](../src/common/laws)
 

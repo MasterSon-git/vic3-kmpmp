@@ -2,7 +2,7 @@
 
 Plan mobilization, supply and defense in Victoria 3 **1.15.3** with KMPMP. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
-[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Commander orders](#commander-orders) · [War support and shortages](#war-support-and-subjects) · [Military technology](#technology-changes-explained)
+[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Commander orders](#commander-orders) · [Invasions and naval operations](#invasions-and-naval-operations) · [War support and shortages](#war-support-and-subjects) · [Military technology](#technology-changes-explained)
 
 ## Mobilization options
 
@@ -28,6 +28,20 @@ While defending a fortified state, a standing fort can favor the defender in bat
 ## Commander orders
 
 For Heavy Barrage, use a commander with an artillery trait and at least 20% of the formation in one eligible artillery or heavy tank type. Fort-Buster Artillery and Interwar Heavy Tanks qualify in KMPMP. Tank Assault requires an Innovative general and at least 30% of the formation in Heavy Tanks or at least 30% in Interwar Heavy Tanks. The bundled order icons distinguish the advance and defend orders in the military interface. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [Order icons](../src/common/commander_orders)
+
+A general can use **Rapid Advance (Cavalry Assault)** when any single eligible unit type makes up at least 30% of the formation. Eligible types are Cuirassiers, Hussars, Dragoons, Lancers, Light Tanks and Interwar Light Tanks. KMPMP adds the last type, displayed as **Recon Tank** in English. The order retains +7 flat general advancement speed, +10% offense, morale damage and battle occupation, and +15% casualties taken by the commander’s side. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [English unit name](../src/localization/english/kmpmp_interfaces_l_english.yml)
+
+**Commander recruitment.** The default pool size and number of candidates offered each increase from three to five. Commanders leave the recruitment pool at age 50 instead of 55. The random age roll starts at 11 years instead of 20, before the random years are added. Discarded characters are kept for six months by default before deletion, down from twelve. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
+
+## Invasions and naval operations
+
+- **Invasion preparation.** Land and naval invasions wait 30 days instead of 14 after the first army arrives at the invasion front before they can begin advancing. An enemy fleet blocking the landing can still delay a naval invasion.
+- **Occupation for war goals.** A state counts as occupied for contesting a war goal once at least 99.99% of it is occupied, up from 50%.
+- **Attrition.** When a unit suffers attrition, the base weekly manpower loss ranges from 2.4% to 7.2% of its manpower, down from 4% to 12%.
+- **Convoy defense.** Patrols reduce convoy-raiding strength by the number of patrolling ships multiplied by a defense factor of 0.25, up from 0.15.
+- **Fleet upgrades.** A mobilized fleet can upgrade up to 2.5% of its total units per week, down from 5%.
+
+[Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
 
 ## War support and subjects
 
