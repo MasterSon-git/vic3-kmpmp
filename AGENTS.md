@@ -10,6 +10,13 @@ policy. These safeguards apply to automated work:
 - Check compatibility against the target game's files and generated script
   documentation. Do not invent engine APIs or change gameplay or balance
   beyond the task's scope.
+- Follow CONTRIBUTING.md's script-semantics and historical defect-investigation
+  policy before making bugfix recommendations, including during reviews.
+  Multi-clause `NOT = { A B }` in Victoria 3 trigger blocks behaves as NOR,
+  not NAND. Check engine semantics, current behavior, historical Vanilla,
+  Git history, issues and later balance decisions. Do not equate obsolete
+  branches or compatibility code with a gameplay defect. Separate confirmed
+  defects from unresolved intent and report evidence before proposing fixes.
 - For version updates, follow CONTRIBUTING.md's vanilla-update policy: establish
   each affected override's purpose, carry over compatible vanilla changes and
   document concrete evidence for exclusions. A full replacement or a vanilla
@@ -48,7 +55,7 @@ policy. These safeguards apply to automated work:
   Investigate every new or changed `ERROR`, `REVIEW` and `DOC_MISMATCH`.
   Correct the cause or document in the PR why the result is acceptable.
   Exit code 0 can still leave `REVIEW` or `DOC_MISMATCH` findings open. Unchanged, pre-existing findings do not block independent work.
-- **Country documentation is part of implementation.** Before completing any
+- **Player documentation is part of implementation.** Before completing any
   change (including a Vanilla compatibility update) that affects player-facing
   content described in `docs/COUNTRY_CHANGES_BY_COUNTRY.md` or
   `docs/COUNTRY_CONTENT.md`, check the relevant sections and update affected
@@ -56,6 +63,10 @@ policy. These safeguards apply to automated work:
   releasables, national journal entries, decisions, events, country modifiers,
   companies, state-region content, and shared mechanics documented there.
   Keep overview and detailed reference consistent, with accurate paths/links.
+  Include the shared feature overview (docs/FEATURES.md), when present, for
+  affected shared mechanics. Follow CONTRIBUTING.md's audience and scope
+  policy: write for players, consolidate repeated details, and keep historical
+  script analysis in issues/PRs, not player guides.
   Verify claims against effective mod behavior and current Vanilla/upstream;
   never present inherited behavior as a new KMPMP change. If no update is
   needed, state `Country docs: reviewed, no update needed` with a brief
