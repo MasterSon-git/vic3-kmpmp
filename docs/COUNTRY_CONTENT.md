@@ -1,6 +1,6 @@
 # National content
 
-National starts, balance modifiers, formations and campaign choices in KMPMP for Victoria 3 **1.15.3**, compared with Vanilla 1.15.3. See [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+National starts, balance modifiers, formations and campaign choices in KMPMP for Victoria 3 **1.15.3**, compared with Vanilla 1.15.3. The [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) give short campaign summaries; this reference holds the exact formation requirements, journal conditions and reward details to avoid repeating full descriptions across profiles. See [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
 ## Contents
 
