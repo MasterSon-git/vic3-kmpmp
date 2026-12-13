@@ -1,460 +1,229 @@
-# KMPMP changes by country
+# Country profiles
 
-This guide groups KMPMP’s country-facing changes by the country they affect. It compares the supplied mod files with Victoria 3 version 1.15.3. The [complete country content reference](COUNTRY_CONTENT.md) contains the full numerical values, every law effect, all company bonuses, and the detailed journal-entry, decision, event, and state tables.
+Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [All documentation](../README.md#documentation).
 
-## How to read this guide
+Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
-- Country starts and national content are listed under the country that receives them. If a journal entry can be started by more than one country, each eligible country is named.
-- State-region changes are geographical. The owner index below uses the countries that own territory in each region at the 1836 start; a state change remains with that region if it changes hands.
-- Law effects, country-rank rules, diplomatic-action changes, technology and building changes, and shared company rules are campaign-wide systems. They are described once in [shared changes](#shared-changes-that-apply-to-countries) instead of being repeated in every country profile.
-- A company bonus belongs to the country that owns the company and applies while the company is prosperous. It can change hands during a campaign. Every changed named company, its supported buildings, and its exact bonus is in the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
-- Timing means the in-game start date or trigger when the source specifies one. The supplied files do not preserve a release history, so they cannot show the real-world mod version or date when each change was first added.
+State changes follow the region as ownership changes. Companies named in a profile are relevant examples; verify your eligibility in the [company comparison](COMPANIES.md) and check [starting states and split regions](STATE_REGIONS.md#state-region-changes-by-1836-owner).
 
-## Countries with starting or national content
+- **Europe.** [Austria](#austria) · [Belgium](#belgium) · [Denmark](#denmark) · [France](#france) · [Great Britain](#great-britain) · [Netherlands](#netherlands) · [Norway](#norway) · [Portugal](#portugal) · [Prussia and the German states](#prussia-and-the-german-states) · [Russia](#russia) · [Sardinia-Piedmont](#sardinia-piedmont) · [Scandinavia](#scandinavia) · [Spain and Carlist Spain](#spain-and-carlist-spain) · [Sweden](#sweden) · [Two Sicilies](#two-sicilies) · [Wallachia](#wallachia)
+- **Asia and Africa.** [Algeria](#algeria) · [China](#china) · [Circassia and the Circassian Imamate](#circassia-and-the-circassian-imamate) · [Dutch East Indies and Russian America](#dutch-east-indies-and-russian-america) · [Egypt](#egypt) · [Japan](#japan) · [Korea](#korea) · [Ottoman Empire](#ottoman-empire) · [Persia](#persia) · [Siam](#siam)
+- **Americas.** [Argentina](#argentina) · [Bolivia](#bolivia) · [Brazil](#brazil) · [Central America](#central-america) · [Hudson Bay Company](#hudson-bay-company) · [Mexico](#mexico) · [North and South Peru](#north-and-south-peru) · [United States of America](#united-states-of-america)
+
+## Europe
 
 ### Austria
 
-- **Start and balance:** Receives the 15-year Habsburg Legacy modifier (−15% radicals from political movements, +5 base legitimacy, +10% authority) and the medium-nation tier. The shared tier’s complete effects are in [country balance](COUNTRY_CONTENT.md#country-balance).
-- **Buildings and fleet:** Starts with 15 government administrations in Bohemia using horizontal drawer cabinets, two subsidized basic ports in Istria, and five added frigates. Venetia gains one Naval Administration level, for five total.
-- **Empire of the Three Crowns:** The entry requires Pan-Nationalism, full control of Croatia, Slovenia, Bosnia, Wallachia, Moldavia, and Dobrudja, plus one state in each Serbian region. Completion adds Serbian, Bosniak, Croat, and Romanian primary cultures, creates loyalists among them, and gives claims on unowned parts of Serbia, Kosovo, Montenegro, Volhynia, Kiev, and Cherson.
-- **Three Crowns presentation:** The flag and map color require Hungarian alongside the four cultures awarded by the journal. The name also requires a Habsburg monarchy and the script’s geographic exclusion. [Name, flag and color conditions](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities) The separate Kingdom of the Three Crowns modifier gives +2% birth rate, +5% authority, and +5% state construction efficiency.
-- **Interest Group trait:** Austrian Landowners receive Wiener Walzer: +15% prestige and +15% aristocrat investment-pool efficiency. Germany formed from Austria keeps this Landowner trait.
-- **Austro-Hungarian Agreement:** From 1845, Austria can use the one-time decision after Nationalism if Hungarian is not already a primary culture. It enacts Racial Segregation if necessary and grants a five-year decaying modifier.
-- **Diplomacy and regions:** Holy Alliance defensive pacts with Prussia and Russia change from 35 to 28 years. Guarantees of Tuscany, Parma, and Modena are removed; Austrian-Tuscan trade articles remain. Dalmatia, Lombardy, and Styria receive resource or arable-land changes, and Istria gains Natural Harbors. The owner-index and state tables give the exact region values.
-- **Companies:** Changed firms headquartered in Austria and its crown lands are listed in [the headquarters index](#named-companies-by-1836-headquarters); prosperity effects are in the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
+- **Opening.** Medium Nation and 15 years of Habsburg Legacy, with −15% radicals from political movements, +5 base legitimacy and +10% authority. Bohemia gains administration levels, Istria’s port falls from level 4 to 2, and Venetia’s Naval Administration rises to level 5. Five extra frigates bring the fleet to 10. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Diplomacy.** The Prussian and Russian defensive pacts are binding for 28 years instead of 35. Guarantees of Tuscany, Parma and Modena are removed. Austrian–Tuscan trade articles remain. [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Three Crowns.** Nationalism opens the Austro-Hungarian Agreement from 1845. With Pan-Nationalism, hold Croatia, Slovenia, Bosnia, Wallachia, Moldavia and Dobrudja and a share of each Serbian region to earn the Three Crowns reward, four primary cultures and claims farther east. Hungarian plus those four cultures also qualifies Austria for the flag and map color. [Agreement](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Campaign economy.** Wiener Walzer adds +15% aristocrat investment-pool efficiency to the Landowners’ prestige bonus. Styria gains sulfur, and Istria and Dalmatia gain Natural Harbors. Österreichische Waffenfabriks-Gesellschaft and Škoda Works are among the changed firms in the starting market. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+- **Other routes.** Austria can sponsor a South German Federation from an empire-tier southern unifier or compete for Adriatic Empire by holding nine of its ten regions. [German routes](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) · [Adriatic objective](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 
 ### Belgium
 
-- **Start and balance:** Receives the small-nation modifier. France’s starting guarantee of Belgium is removed.
-- **United Netherlands formation.** Nationalism and control of Holland, Flanders, Wallonia, Friesland and Gelre unlock the formation. The event grants 25% loyalists each among Flemish and Wallonian pops, prestige and claims in Europe and southern Africa. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Belgium and the Netherlands share Gelre. The Netherlands also owns a slice of the West Indies. The company index lists Société Franco-Belge and Philips under their headquarters markets, and the full company table gives each bonus.
-
-### Brazil
-
-- **Start and balance:** Receives the small-nation modifier. A player-controlled Brazil gets a hidden start event that resolves its initial Brazil-initiated diplomatic plays. Bolivia loses 30 infamy at game start; if Brazil and Bolivia are both player-controlled, North and South Peru are set to 25 liberty desire.
-- **Reino Unido union.** Brazil and Portugal can start the union while both exist. The normal route annexes the partner as a direct puppet or dominion after Nationalism and Egalitarianism. Brazil also has a fallback if Portugal became Iberia. [Requirements, claims and cultures](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
-- **Interest Group traits:** When the relevant content is active, Brazilian Intelligentsia receive Bacharéis: +10% Society research speed and 10% less radical growth from standard-of-living changes at every acceptance level, alongside the existing reduction in political-movement radicals. Brazilian Industrialists receive The Goods Must Flow: +10% production research speed alongside +10% infrastructure.
-- **Brazilian events:** KMPMP also changes the events for Brazilian breakaway states and the slavery chain; the [country-event inventory](COUNTRY_CONTENT.md#player-facing-country-events) identifies their source group.
-- **Regions and companies:** Bahia and Ceará have changed resource values. Brazilian-market companies and their exact prosperous effects are listed in the company index and full company table.
-
-### Argentina
-
-- **Start and balance:** Receives the small-nation modifier.
-- **State change:** Corrientes loses the Paraná River trait, which removes that trait’s state effect.
-- **Companies and prestige goods:** KMPMP changes Argentine and La Plata companies, including the Premium Wine development entry for Centro Vitivinícola Nacional. Premium Wine becomes available after the company meets its prosperity and wine-production conditions for 36 qualifying months; producing it grants +10% prestige. See the [prestige-good rules](COUNTRY_CONTENT.md#kmpmp-premium-prestige-goods-exact-additions-and-effects) and [company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
-
-### Bolivia
-
-- **Start and balance:** Receives the small-nation modifier and four government administrations in La Paz using simple organization. KMPMP adds 1,438,262 people across Antofagasta and La Paz: South Andean, Aimara, Quechua, Amazonian, and Afro-Caribeno populations, including the exact state-by-state additions in the [starting-population table](COUNTRY_CONTENT.md#added-starting-population).
-- **Brazil start event:** Bolivia loses 30 infamy. If both Bolivia and Brazil are player-controlled, North and South Peru are set to 25 liberty desire.
-- **Culture integration:** When eligible, Bolivia can take the Amazonian integration decision. It changes primary culture, loyalists, radicals, and country modifiers; the [decision table](COUNTRY_CONTENT.md#player-facing-country-decisions) and modifier table list the exact outcomes.
-- **Regions and companies:** Antofagasta’s arable and resource values change. The company index lists the Bolivian mining firms, with their exact prosperity bonuses in the company table.
-
-### China
-
-- **Start and balance.** The day-one event records whether Qing has a player. A separate journal grants +50% unit offense and defense and −50% morale loss. Its invalidation removes the bonus when the China-is-player flag is set. [China journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
-- **Interest Group trait:** With Confucian state religion, the Devout receive Asceticism: +1% birth rate, 15% less radical growth from standard-of-living changes at every acceptance level, and the existing 15% reduction in political-movement radicals.
-- **Opium Wars:** KMPMP replaces the Opium Wars journal content shared with Great Britain, changing the conflict’s progress and outcomes. See the national journal and event inventories for the full chain.
-- **Regions and companies:** Shengjing and Northern Jilin (Outer Manchuria) receive changed resource values. Mantetsu is listed under the China headquarters market; its prosperous bonus is in the complete company table.
-
-### Egypt
-
-- **Start and balance:** Receives the small-nation modifier. Adds 762,245 people to Upper Egypt and Palestine, including Misri, Mashriqi, Bedouin, Sephardic, Armenian, Turkish, Sudanese, Dagestani, and Lacustrine Bantu populations. The exact counts and religions are in the [starting-population table](COUNTRY_CONTENT.md#added-starting-population).
-- **Buildings:** Lower Egypt receives 10 government administrations with horizontal drawer cabinets, 5 paper mills, 4 textile mills, 11 cotton plantations, and 2 logging camps; Palestine gets a tooling workshop.
-- **Interest Group trait:** With Sunni state religion, the Devout receive Da’wat: +20% conversion and +5 percentage points education access.
-- **Arabia formation.** Egypt’s Misri primary culture qualifies it to form Arabia with Nationalism and the territorial threshold. [Formation and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
-- **Ottoman claims:** At the start, Egypt gives Turkey a claim on every state region containing territory Egypt owns, including its pieces of split regions.
-- **Regions and companies:** Lower, Middle, and Upper Egypt have changed resource values; Palestine and Lebanon also change, as does the Adana region shared with Turkey. Egyptian companies and their prosperity effects are in the company index and full table.
-
-### France
-
-- **Historical character.** Ferdinand Philippe starts with the Industrialists and gains Imperious. [Character changes](COUNTRY_CONTENT.md#start-setup)
-- **Start and balance:** Starts with Mercantilism and receives the massive-empire penalty: +5% military-goods costs and military wages, −5% unit offense and defense, +5% ammunition, artillery, and small-arms input costs, and −20% Power Bloc mandate progress.
-- **Buildings:** Adds 3 government administrations in Languedoc using vertical filing cabinets.
-- **Diplomacy:** Removes the France–Spain and France–Portugal Quadruple Alliance treaties and France’s guarantee of Belgium. Adds a 12-month truce with Sardinia-Piedmont and a 24-month truce with Spain.
-- **Algeria and natural borders.** French Algerian events use Misri in the merged-culture checks. Completing Natural Borders offers a defense, birth-rate and legitimacy bonus tied to the Rhine, a loyalist and influence reward, or five primary cultures including Alemannic. [Event choices](COUNTRY_CONTENT.md#player-facing-country-events)
-- **Humiliated by the Germans:** France gets the recovery journal when a country with North German or South German primary culture owns part of Alsace-Lorraine. [Journal outcomes](COUNTRY_CONTENT.md#complete-national-journal-entry-inventory)
-- **Interest Group trait:** French Armed Forces receive Élan Vital: the existing +15% army offense now also gives +5% army defense. The same assignment follows any country with French as a primary culture.
-- **Regions and companies:** Changes resources in Auvergne-Limousin, Burgundy, Lorraine, and Normandy, plus French-held slices of the West Indies; its Caribbean states gain the Caribbean Sea trait. French and Algerian-headquartered firms are in the [company index](#named-companies-by-1836-headquarters) and full table.
-
-### Great Britain
-
-- **Start and balance:** Starts with Mercantilism and receives the massive-empire penalty. A separate 50-year decaying Global Empire modifier reduces government-administration throughput and construction efficiency by 10%, university throughput, migration pull, and qualifications by 15%, raises expected standard of living by 1 for each strata, and reduces Power Bloc mandate progress by 10%.
-- **Buildings:** Midlands receives 7 government administrations using vertical filing cabinets.
-- **Diplomacy and events:** The binding period of the Great Britain–Portugal Quadruple Alliance changes from 10 years to 1 year. Great Britain shares the Opium Wars chain with China and can receive the American Oregon settlement event. [National journals](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
-- **Interest Group trait:** With Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **Regions and companies:** Resource values change in the Bahamas and British-owned West Indies states; those Caribbean states gain the Caribbean Sea trait. British companies, including eligible Great Western Railway, are listed by headquarters and in the full prosperity table.
-
-### Japan
-
-- **Start and balance:** Receives the small-nation modifier. Seven days after the start, a player can opt into Japan’s bonuses. Accepting grants a 12-year modifier with +15 percentage points to law-enactment success, +15% law-enactment speed, +30% university throughput, +30,000 minting, and +2 Power Bloc mandate progress, plus a 50-year decaying modifier that gives +50% prestige. The Meiji success event sets the global completion flag. The next monthly check removes Japan’s small- and medium-nation modifiers. The medium tier requires a local completion flag with the global flag absent.
-- **Claims and later choice:** The opt-in adds claims on Korea and Shengjing and Formosa, and changes the Shogunate leader to the Jingoist ideology. Meiji schedules the opted-in follow-up seven days later. Japan can choose one claim package, either Siam and Java or Borneo and Dai Nam.
-- **Meiji:** KMPMP changes the Meiji Restoration entry. For an opted-in Japan the follow-up adds Battotai and Banzai traits to the Armed Forces. If the follow-up fires before 1885, it also grants a 15-year modifier with +15% technology spread, −10% infamy generation, +15% infamy decay, +20% offense and defense, +30% battle occupation, and +2 mandate progress for the Power Bloc Japan leads.
-- **Other Interest Group traits:** Japan’s Shinto Devout receive Secular Shrine Theory, whose conversion bonus rises from +15% to +20% and which gains +2.5% birth rate. Industrialists receive Zaibatsu Cooperation: manufacturing-building tax changes from +10% to 0%, with +10% tax dividends, +5% construction, and +5% authority. The Japan-only Meiji traits are described above.
-- **Question of Honor:** From 1860, Japan receives “Grow some Balls” while it is a junior in a customs union. While active, it adds 10% tax waste, raises radicalism growth by 10% and lowers loyalist growth by 10% under every discrimination level, lowers legitimacy by 15, and reduces Interest Group approval by 2. The modifier is removed once Japan is no longer a junior.
-- **Buildings:** Adds ports, shipyards, mines, plantations, government administrations, paper mills, a construction sector, logging camps, fishing wharves, and universities across Hokkaido, Tohoku, Kanto, Tokai, Kansai, Chugoku, and Shikoku. The [starting-building table](COUNTRY_CONTENT.md#added-starting-buildings) names each building, level, and selected production method.
-- **Regions and companies:** Resource values change in Hokkaido, Tohoku, Kanto, and Shikoku, plus the Ezochi-owned part of Hokkaido. Japanese-headquartered companies and their full bonuses are in the company index and table.
-
-### Mexico
-
-- **Start and balance:** Receives the small-nation modifier and starts with Paddle Steamer and Napoleonic Warfare researched. A player-only start event gives Mexico a 15-year decaying Defend the Homeland modifier with +15% army defense. When a matching lobby exists, KMPMP assigns an anti-United-States lobby to the Devout and Landowners.
-- **Buildings:** In Mexico, adds a crude-tools workshop, 3 wooden construction sectors, and 3 iron mines using picks and shovels. In Bajio, adds 4 gold mines using picks and shovels. In Jalisco, adds 6 government administrations with simple organization, a crude-tools workshop, and an arms industry making muskets.
-- **Culture and national entries:** After Nationalism, a one-time decision can integrate Mayan culture, adding it as primary culture and changing loyalists, radicals, and country modifiers. The journal chain includes Successor of Gran Colombia, A True Gran Colombia, United States of Latin America, Manifest Mexico, and Consolidate California. Successor of Gran Colombia completes after Mexico owns and incorporates Guatemala, San Salvador, Honduras, Nicaragua, and Costa Rica; it claims Panama, Cundinamarca, Guaviare, Cauca, Ecuador, and Pastaza. A True Gran Colombia then completes when Mexico owns and incorporates at least four of those six regions. It adds 5% loyalists, grants the five-year Glory in Latin America modifier (+10% minting, +15% weekly innovation, −15% loan interest, +100% mass-migration attraction, and +20% migration quota), and claims Cajamarca, Arequipa, Lima, Ica, La Paz, Tarapaca, Potosi, Antofagasta, Santa Cruz, and Jujuy. Mexico’s displayed country name changes to Gran Colombia and its monthly rank update switches it from the small-nation to the medium-nation bonus.
-- **Interest Group trait:** If its primary-culture condition is met, the Armed Forces receive El Buen Jefe: +10% army offense and defense in addition to +10% authority. This assignment also applies to qualifying Spanish-speaking American countries listed below.
-- **Spain deal:** KMPMP changes Regain Influence in America and Spain’s one-time offer to Mexico. Mexico may claim Central America while Spain claims Mexico’s starting states and Texas; accept ten years of economic cooperation; or return to the Spanish Empire, become Spain’s protectorate, gain the permanent modifier, and add radicals and loyalists. The exact choices, conditions, and Spain’s 30-infamy cost are in the national-content table.
-- **Regions and companies:** Resource values change in Mexico, Jalisco, and Veracruz. Mexican companies and the El Águila eligibility are listed in the company index and full table.
-
-### Netherlands
-
-- **Start and balance:** Receives the small-nation modifier and starts with Atmospheric Engine, Dialectics, General Staff, and Power of the Purse researched. Holland gets 4 government administrations with horizontal drawer cabinets.
-- **United Netherlands formation.** Nationalism and control of Holland, Flanders, Wallonia, Friesland and Gelre unlock the formation. The event grants 25% loyalists each among Flemish and Wallonian pops, prestige and claims in Europe and southern Africa. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Interest Group trait:** With Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **Regions and companies:** The Netherlands and Belgium share Gelre. A separate Dutch slice of the West Indies receives the Caribbean Sea trait. Philips and other eligible Netherlands-market companies are in the company index; full bonuses are in the prosperity table.
-
-### North Peru
-
-- **Starting population:** Adds 50,410 people to Lima: South Andean, Quechua, Afro-Caribeno, and Amazonian populations, including an enslaved Afro-Caribeno group. Exact counts are in the [starting-population table](COUNTRY_CONTENT.md#added-starting-population).
-- **National content:** North Peru is included in the Peru-Bolivia confederation and South American migration entries. The Amazonian integration decision can also be taken by eligible Peru, Federation of the Andes, or Peru-Bolivia Confederation countries.
-- **Regions and companies:** Lima’s arable and resource values change. Companies headquartered in North Peru and Ecuador are listed in the company index and the full bonus table.
-
-### Hudson Bay Company
-
-- **Start and balance:** Receives the small-nation modifier; its exact shared tier effects are in [country balance](COUNTRY_CONTENT.md#country-balance).
-- **Other unique content:** The start, population, and building tables assign it no separate starting technology, added population, starting building, or unique journal chain. Its Protestant Devout receive Work Ethic (+5% company throughput and −2.5% mortality). It remains affected by the shared systems and any regional changes listed under its 1836 state ownership.
-
-### Ottoman Empire
-
-- **Starting country:** Starts with Paddle Steamer and Cotton Gin researched and receives the small-nation modifier. The monthly update keeps this tier until “A Proud Nation” completes, then switches the Ottomans to the medium-nation modifier. The exact shared tier values are in the [country-balance table](COUNTRY_CONTENT.md#country-balance).
-- **Starting buildings:** Ankara gets 6 government administrations with horizontal filing cabinets; Konya gets 1 with the same method. Aydin gets 2 iron-frame construction sectors, 3 iron mines using picks and shovels, no explosives or steam automation, and road carts, plus a tooling workshop. Eastern Thrace gets 2 mines with the same methods, a logging camp, and 2 arms industries making muskets. No added starting populations are assigned to Ottoman-owned states.
-- **Starting setup and diplomacy:** Egypt gives Turkey claims on every state region containing Egyptian-owned territory, including split states. KMPMP removes the 15-year Prussian military-assistance treaty to Turkey, so it is absent in 1836. See [the complete Ottoman inventory](COUNTRY_CONTENT.md#ottoman-empire-complete-change-inventory).
-- **Characters:** Abdulmecid keeps his vanilla Intelligentsia affiliation and modernizer ideology and exchanges Aesthete for Imperious. Abdulhamid II is moved from the Landowners to the Intelligentsia, gets imperious instead of persistent, and can appear as Intelligentsia leader in a monarchy from 1870 until 1 January 1900 if the group is non-marginal (script chance 50).
-- **Interest Group trait:** The Devout’s Da’wat trait keeps +20% conversion and adds +5 percentage points to education access.
-- **Sick Man of Europe:** The start event gives +150 Authority and −10% decree cost for 20 years, plus +20% defense for 20 years with decay. Continuing adds the Syria, Economy, Education, Separatism, Army, and Bureaucracy entries. The main entry has a 10,950-day timer and a 4-point progress target. Education completion requires at least one university at level 5 or more with over 90% occupancy, and literacy 20 percentage points above its starting value; completion advances the main entry by 1. KMPMP scales the displayed literacy progress by 100 for readability without changing the literacy goal.
-- **Sick Man rewards:** Completion grants 7% loyalists and permanent Restored Fame: +5% army and navy offense and defense, +5% plantation and mine throughput, +5% technology spread and tax capacity, +5 percentage points education access, +5% training rate, and +1 percentage point conscription. The success event offers three choices: **Path to Westernization** adds Greek, Bulgarian, Serbian, and Albanian as primary cultures, claims unowned Balkan, Transylvanian, Crimean, and southern Russian states, and boosts production research, political strength of the Armed Forces and Industrialists, technology spread, capitalist investment, construction, and decree cost for 20 years; **Leader of Islam** adds Kurdish, Bedouin, Persian, Misri, Mashriqi, and Maghrebi as primary cultures, claims unowned Persian, Iranian, Arab, and North African states, and boosts birth rate, military costs, training, army offense, conversion, military research, and technology spread for 25 years; **The Reform Goes On** boosts birth rate, construction, technology spread, minting, all three research categories, and education access for 15 years. Exact state lists and modifier values are in the [Ottoman change inventory](COUNTRY_CONTENT.md#ottoman-empire-complete-change-inventory).
-- **Failure and partial progress:** Timeout applies the decaying Dead Man of Europe penalty, marks Tanzimat failure for 20 years, removes Rumelian tradition from Albanian, Bosniak, and Sephardic cultures, and can start the Great Eastern Crisis when its DLC is active. KMPMP prevents the vanilla outcome that made Turkey unrecognized. Failure with progress above zero can grant “A Little Honor”; failure above 1 progress offers the same three reward paths. Modifier strength scales with progress divided by four. Claims, cultures and durations follow the success choices.
-- **A Proud Nation:** Appears after the Sick Man chain is marked complete. The player can press “We are ready” to complete it at once; otherwise it completes automatically from 1887 and changes the Ottoman tier from small to medium.
-- **Arabia and Adriatic Empire.** The Ottoman Leader of Islam reward opens the half-strength, ten-year Unified Arabia path and adds Persian, Turkish, Kurdish and Maghrebi at formation. Adriatic Empire is a separate territorial journal reward. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Conditional events:** In Circassia’s Caucasus sequence, Turkey receives “The Circassian Call,” where it can seek recognition and improve relations by 20 or refuse and lose 10 relations. In the Algerian restoration event, a monarchy can back restored Algeria if Turkey is also a monarchy; Algeria then adds Turkish as a primary culture, becomes Turkey’s puppet if Turkey is recognized or its vassal if not, and receives Turkish loyalists.
-- **Companies:** The Turkey market is the fixed or preferred headquarters for Allatini Mills, Chemins de fer Orientaux, Tersâne-i Âmire, Turkish Petroleum Company, and Zastava oružje. KMPMP displays the Ottoman Tobacco Regie as Ottoman Consumer Company and gives it +15% Society technology spread while prosperous. The exact bonuses, along with the other Turkish-market companies, are in the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
-- **Changed regions:** Resource changes affect the Ottoman slice of Adana, as well as Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, and Trabzon. Basra and Baghdad lose the Euphrates River trait; Diyarbakir loses the Tigris River trait. The [state-region table](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes) gives every changed resource value.
-- **Shared changes:** Ottoman campaigns also use the changed laws, country ranks, diplomatic rules, and all 33 revised and 22 new technologies. The complete reference explains the [law effects](COUNTRY_CONTENT.md#what-each-changed-law-does), [diplomatic changes](COUNTRY_CONTENT.md#country-to-country-diplomatic-actions), and [every technology effect and unlock](COUNTRY_CONTENT.md#technology-changes-explained).
-
-### Persia
-
-- **Start and balance:** Receives the small-nation modifier. Starts with Tenant Farmers and Interventionism enacted, Paddle Steamer, Mandatory Service, Cotton Gin, and Academia researched, and the Unite the Homelands journal entry.
-- **Parthia formation.** New Persian and Azerbaijani hegemony. Nationalism, all 17 core regions and at least four of seven additional regions fully owned and incorporated. Both event options grant prestige, conditional claims on Punjab and Sindh, and United Parthia. Conversion to Zoroastrianism is optional. Medium balance applies. A monarchical Parthia can use the hereditary Shahdom. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Starting territory and claims:** Persia receives the non-Persian slices of Laristan at game start and claims unowned state regions across Greater Persia.
-- **Interest Group trait:** Persia’s Muslim Devout receive Da’wat: +20% conversion plus 5 percentage points to education access.
-- **Unite the Homelands:** Persia or its subjects must control all of Herat and Sistan. Completion annexes subjects in Persian regions, then gives claims on unowned Pashtunistan, Tajikistan, Kirghizia, Uzbekia, Turkmenia, Merz, Khiva, Tianshan, Dzungaria, Jetisu, Semireche, and Kashmir. The completion event adds loyalists among Baluchi, Pashtun, Tajik, and Hazara cultures.
-- **Buildings:** Irakajemi gets a logging camp with simple forestry and road carts, plus a paper mill using pulp pressing with automation disabled. Tabriz gets 6 government administrations, 3 logging camps, a tooling workshop, 3 iron mines, 2 iron-frame construction sectors, and a paper mill; the exact production methods are in the [starting-building table](COUNTRY_CONTENT.md#added-starting-buildings).
-- **Regions and companies:** Resource values change in Fars, Irak-i-Ajami, Luristan, Mazandaran, Persian Kurdistan, Semnan, Tabriz and Urmia. The [company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects) includes the Imperial Dye Corporation of Persia.
-
-### Portugal
-
-- **Start and balance:** Receives the small-nation modifier. Adds 1 government administration in Alentejo using horizontal drawer cabinets and 4 frigates to its largest fleet.
-- **Starting population:** Adds 1,233,304 Portuguese people: 372,508 in Alentejo and 860,796 in Estremadura.
-- **Diplomacy:** The Great Britain–Portugal Quadruple Alliance changes from 10 years to 1 year. The French and Spanish Quadruple Alliance treaties with Portugal are removed. Portugal starts with a five-year truce with Spain and a seven-year truce with Brazil.
-- **National content.** Portugal can start Reino Unido and claim Minas Gerais, Rio de Janeiro and Bahia. A player-controlled Portugal can also receive a truce from Spain’s postwar rebuild choice. [Union and Spanish entries](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
-- **Iberia formation.** Nationalism and 90% of the culture homelands are required. Iberian subjects may also have to be below 75 liberty desire. Winning Reino Unido blocks that country’s Iberia route. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Cape Verde has 6 arable land, up from 4 in Vanilla. Alentejo has changed resource values. Portuguese and Mozambique-headquartered companies are listed in the company index and full prosperity table.
-
-### Prussia and the German states
-
-- **Prussia’s start:** Receives the 15-year Rising Great Power modifier (+3% birth rate, +5% construction efficiency, and +5% production and military technology spread), adds 9 frigates, and starts with 3 basic ports and a basic shipyard in West Prussia, a basic port in East Prussia, and 2 government administrations in Lower Silesia. Pomerania gains three Naval Administration levels, for five total.
-- **Prussian and North German decisions:** Prussia’s North German Federation formation decision is modified and remains usable when its conditions are met. The North German Federation can use Turn Your Eye on the South to claim Franconia, Bavaria, Württemberg, Baden, and Rhineland. Its one-use Emser Depeche decision requires Nationalism, a war with France, the year 1871 or earlier, no Germany, no German unification candidacy, and incomplete ownership of Alsace-Lorraine; it gives 8% North German loyalists and a four-year military modifier.
-- **North German Federation formation.** Prussia has a peacetime formation decision gated by SGF or the aggressive-Austria flag. It can annex eligible AI minors and earn a ten-year bonus. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **South German Federation and Germany.** The regional journals require a sole German candidate in the Confederation. An empire-tier southern unifier can sponsor SGF. Germany itself requires 78% of Greater Germany. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Interest Group traits:** Prussia, the North German Federation, and Germany receive An Army with a State in the Armed Forces (+10% army offense and defense; −2.5% military-goods cost) and Made in Germany in the Industrialists (+2.5% manufacturing-building tax, +2.5% tax dividends, +10% capitalist investment-pool efficiency). Their Protestant Devout also receive Work Ethic (+5% company throughput and −2.5% mortality). The Landowners’ Wiener Walzer trait applies when Germany forms from Austria.
-- **Regions and companies:** Prussia owns affected land in Anhalt, Brandenburg, Brunswick, East Prussia, North Rhine, Pomerania, Posen, Rhineland, Ruhr and West Prussia. Other German states own affected parts of Elbe, Hanover, Saxony, Hesse, Schleswig-Holstein and southern Germany. The [owner index](#state-region-changes-by-1836-owner) identifies each minor state’s starting owner; Prussian firms and the full company effects are in the company tables.
-
-### Sardinia-Piedmont
-
-- **Historical character.** General Chiodo starts five years younger. [Character changes](COUNTRY_CONTENT.md#start-setup)
-- **Start and balance:** Receives the small-nation modifier and adds 5 frigates to its largest existing fleet.
-- **Buildings:** Piedmont receives 6 government administrations using horizontal drawer cabinets.
-- **Seven-day start event:** For a player-controlled Sardinia-Piedmont, Lucca annexes Parma and Modena and Sardinia-Piedmont receives claims on Emilia and Tuscany.
-- **Italy formation.** Eligible for Italian major unification. KMPMP adds a temporary defense bonus during the Risorgimento and grants the formed country three cultures, additional Mediterranean claims, Risorgimento and medium balance. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Lombardy starts in Austrian hands. The [company index](#named-companies-by-1836-headquarters) includes firms with preferred headquarters in Sardinia-Piedmont.
-
-### Siam
-
-- **Starting buildings:** Bangkok receives 5 government administrations using simple organization.
-- **Interest Group trait:** If Siam has Theravada state religion, the Devout receive Asceticism: +1% birth rate, 15% less radical growth from standard-of-living changes at every cultural acceptance level, and 15% fewer radicals from political movements.
-- **Events and companies:** Japan’s later claims event can target Siam and Java. B.Grimm is headquartered in Siam; the company table lists its eligible buildings and prosperity bonuses.
-
-### Spain and Carlist Spain
-
-- **Spain’s start and balance:** Receives the medium-nation modifier, starts with claims on Sardinia and Sicily, and begins Regain Influence in America. Valencia receives 7 government administrations with horizontal drawer cabinets; 14 frigates are added to Spain’s largest existing fleet. Valencia gains two Naval Administration levels, for twelve total.
-- **Spain’s diplomacy:** Adds a 24-month truce with France and a five-year truce with Portugal. The France–Spain Quadruple Alliance is removed.
-- **Iberia formation.** Nationalism and 90% of the culture homelands are required. Iberian subjects may also have to be below 75 liberty desire. Winning Reino Unido blocks that country’s Iberia route. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Latin Empire.** Spanish primary culture qualifies Spain for the Latin Empire. Pan-Nationalism and the separate 32-region ownership and incorporation test apply. [Territory and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
-- **Regain Influence in America and Mexico deal:** Cordial relations with Central America complete the entry and establish a Spanish protectorate. Spain can then offer Mexico a one-time deal. Mexico may claim Central America while Spain claims Mexico’s starting states and Texas; take ten years of economic cooperation, allowing Spain to invite Mexico into its Power Bloc and make Central America a puppet; or return to the Spanish Empire, annex Central America if present, become Spain’s protectorate, gain a permanent modifier, and add radicals and loyalists. Spain receives 30 infamy for the last choice. The entry can fail if Central America disappears or becomes another country’s subject.
-- **Carlist content:** KMPMP changes the First Carlist War and Aragon’s Legacy. Accepting the government-side Spanish rebuild option grants a ten-year modifier; if Portugal is player-controlled, Spain also creates a 30-year one-way truce toward it.
-- **Starting Carlist buildings:** Basque Country receives 4 arms industries making muskets, with automation disabled.
-- **Regions and companies:** Resource values change in Asturias, Aragon, Catalonia, Galicia, Lower Andalusia, and Valencia. Aragon and Catalonia are split with Carlist Spain at the start. Spain and Carlist Spain company effects are listed in the company table.
-
-### Sweden
-
-- **Start and balance:** Receives the small-nation modifier and adds 5 frigates to its largest existing fleet.
-- **Scandinavia formation.** A qualifying Scandinavian country needs 70% of the region and one additional gate involving Zealand, the four Finnish regions or Finland as a direct subject. Candidates need Minor Power rank and Nationalism throughout the regional iterator. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Resource values change in Götaland, Scania, and Svealand. Ericsson and LKAB are Swedish-headquartered companies; their bonuses appear in the company table.
-- **Interest Group traits:** Protestant Devout receive Work Ethic: +5% company throughput and −2.5% mortality. Swedish Industrialists receive Kommerskollegium: +5% capitalist investment-pool efficiency, +10% mining-building tax, and +5% tax dividends.
-
-### Norway
-
-- **Scandinavia formation.** A qualifying Scandinavian country needs 70% of the region and one additional gate involving Zealand, the four Finnish regions or Finland as a direct subject. Candidates need Minor Power rank and Nationalism throughout the regional iterator. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Regions and companies:** Resource values change in Eastern, Western, and Northern Norway. Norwegian companies including Agers Mechaniske Værksted and Norsk Hydroelektrisk Kvælstofaktieselskap are listed in the company index and full table.
-- **Interest Group trait:** With Protestant state religion, Norway’s Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
+- **Opening.** Small Nation supports construction and government. France’s starting guarantee is removed. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **United Netherlands.** With Nationalism, secure Holland, Flanders, Wallonia, Friesland and Gelre. The formation grants Flemish and Wallonian loyalists, prestige and claims in Europe and southern Africa. Gelre starts split with the Netherlands. [Requirements and claims](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **Companies.** Société Franco-Belge has a Belgian preferred headquarters. Use the industry and prosperity comparison when planning a railway economy. [Company details](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
 ### Denmark
 
-- **Scandinavia formation.** A qualifying Scandinavian country needs 70% of the region and one additional gate involving Zealand, the four Finnish regions or Finland as a direct subject. Candidates need Minor Power rank and Nationalism throughout the regional iterator. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Interest Group trait:** With Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **Regions and companies:** Danish-owned parts of the West Indies receive the Caribbean Sea state trait. A.P. Møller and Chr. Hansen are Denmark-headquartered companies; the full table gives their prosperity bonuses.
+- **Campaign.** Denmark holds Zealand at the start, satisfying one gate for [Scandinavia](#scandinavia). Protestant Devout get the Work Ethic mortality reduction. Danish West Indies holdings share the Caribbean Sea plantation bonus. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [State traits](STATE_REGIONS.md#state-traits)
+- **Companies.** A.P. Møller and Chr. Hansen are among the companies with Danish preferred headquarters. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
-### Scandinavia
+### France
 
-- **Formation and balance.** Swedish, Danish or Norwegian primary culture, 70% of the geographic region and full ownership of Zealand or the four named Finnish regions, or direct overlordship of Finland. Formation adds four primary cultures, Baltic claims, Lion of the North and medium balance. A direct-subject Finland can be annexed. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Interest Group trait:** If Scandinavia has Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **United Scandinavia:** Once Scandinavia has formed, fully owning every region on the Swedish, Danish and Norwegian homeland list completes this entry and grants Greater Scandinavia: +5% army offense and defense, +1% birth rate, −5% military-goods cost, +15% migration attraction, +1 standard of living, +5% state construction efficiency, and −10% radicals from conquest. The entry is invalid if another country formed Scandinavia.
-- **Baltic Empire:** After United Scandinavia is complete, fully owning Ingria, Kola, Pomerania, Lithuania, Riga, Tartu, Tallinn, and West Prussia grants the Baltic Empire modifier: +4% birth rate, −5% military-goods cost, +10% migration attraction, +1 standard of living, +5% state construction efficiency, and −5% radicals from conquest. Losing any one region removes the modifier and reopens the entry.
-- **Shared regional changes:** The state owner index identifies changes in the Scandinavian regions and the affected Danish West Indies states.
+- **Opening.** Mercantilism replaces Protectionism. Massive Empire increases military costs and reduces army effectiveness and mandate progress. Languedoc gains three government administration levels. Ferdinand Philippe joins the Industrialists and gains Imperious. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Diplomacy.** France loses the guarantee of Belgium and the Quadruple Alliance treaties with Spain and Portugal. It starts with a one-year truce with Sardinia-Piedmont and a two-year truce with Spain. [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Borders and Algeria.** Natural Borders offers a Rhine defense reward, a loyalist and influence reward, or five primary cultures including Alemannic. German ownership in Alsace-Lorraine can trigger Humiliated by the Germans. Algerian restoration and resistance branches use KMPMP’s consolidated cultures. [Natural Borders and Algeria](COUNTRY_CONTENT.md#player-facing-country-events) · [Alsace-Lorraine](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Economy and army.** Élan Vital adds +5% army defense. Burgundy, Lorraine and Normandy gain coal deposits, and the West Indies gain arable land. Compagnie des mines d’Anzin and Dollfus-Mieg et Cie are among the changed companies with French headquarters. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
-### Two Sicilies
+### Great Britain
 
-- **Start and balance:** Receives the small-nation modifier. Starts with Interventionism enacted and Napoleonic Warfare and Paddle Steamer researched. Adds 2 frigates to its largest fleet.
-- **Buildings:** Campania receives 8 government administrations with horizontal drawer cabinets.
-- **Italy formation.** Eligible for Italian major unification. KMPMP adds a temporary defense bonus during the Risorgimento and grants the formed country three cultures, additional Mediterranean claims, Risorgimento and medium balance. See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries).
-- **Latin Empire.** Its South Italian primary culture also qualifies Two Sicilies for the Latin Empire. [Requirements and territory](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **Opening.** Mercantilism replaces Protectionism. Massive Empire raises military costs. The separate Global Empire modifier weakens administration, universities, construction and migration attraction and fades over 50 years in a fresh campaign. The Midlands administration grows from level 5 to 7 with the Standardized Filing System. [Exact effects](COUNTRY_CONTENT.md#country-balance) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Diplomacy.** The Quadruple Alliance with Portugal is binding for one year instead of ten. Losing or timing out the Opium Wars entry raises liberty desire across the journal owner’s subjects. Britain can also receive the Oregon settlement offer. [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Journals](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Companies and colonies.** Protestant Devout gain −2.5% mortality from Work Ethic alongside its company-throughput bonus. Great Western Railway is among the changed companies. British-owned Caribbean holdings can benefit from the Caribbean Sea trait, and the Bahamas gains arable land and can grow tobacco. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner)
 
-### Wallachia
+### Netherlands
 
-- **Start and balance:** Receives the small-nation modifier.
-- **Diplomacy:** The Russia–Wallachia Treaty of Adrianople defensive pact changes from a 30-year to a 17-year binding period.
-- **Company and regions:** Steaua Română is headquartered in Wallachia; its buildings and oil-extraction bonus are in the company table. The state owner index identifies any affected Wallachian state regions.
+- **Opening.** Small Nation, General Staff and Power of the Purse. Holland’s administration uses Horizontal Drawer Cabinets. Look for Hendrik Frederik in the commander pool before 1850. With Protestant state religion, Work Ethic gives the Devout an added mortality reduction. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **United Netherlands.** Nationalism and control of the five Low Countries regions open the same formation available to Belgium. It yields prestige, loyalists and claims in Europe and southern Africa. Pharmaceuticals and average standard of living 10 unlock the Baby Boom reward. [Formation](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Baby Boom](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Companies and colonies.** Shell and Heineken have different founding rules and industries. Heineken can unlock the existing Designer Clothes brand. Gelre is split with Belgium, and the Dutch West Indies holding shares the Caribbean Sea trait. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [State traits](STATE_REGIONS.md#state-traits)
+
+### Norway
+
+- **Campaign.** All three Norwegian regions gain arable land. Western Norway also gains undiscovered oil. Protestant Devout get Work Ethic’s mortality reduction. Follow the [Scandinavian route](#scandinavia) for the leadership and formation requirements. [State values](STATE_REGIONS.md#country-facing-state-region-economic-changes) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Companies.** Agers Mechaniske Værksted and Norsk Hydroelektrisk Kvælstofaktieselskap have Norwegian preferred headquarters. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Portugal
+
+- **Opening.** Small Nation, 1,233,304 added people across Alentejo and Estremadura, and four extra frigates for 13 ships. The British treaty lasts one year. The French and Spanish Quadruple Alliance treaties are removed, and truces with Spain and Brazil last five and seven years. [Population](COUNTRY_CONTENT.md#added-starting-population) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Union choices.** Iberia needs Nationalism and 90% of the culture homelands. Reino Unido offers claims on Minas Gerais, Rio de Janeiro and Bahia and a route to union with Brazil. A Reino Unido victory blocks Iberian formation. A player Portugal may receive a long one-way truce from Spain’s postwar rebuild choice. [Iberia](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Reino Unido](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Spain’s rebuild choice](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Economy.** Cape Verde gains arable land. Alentejo gains coal, iron and logging capacity. Companhia de Moçambique is among the changed companies headquartered in Portuguese holdings. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Prussia and the German states
+
+- **Opening.** Rising Great Power gives Prussia +3% birth rate, +5% construction efficiency and +5% production and military technology spread for 15 years. Nine extra frigates bring the fleet to 10; Pomerania’s Naval Administration rises to level 5. East Prussia gains a port and Lower Silesia gains administration. The Holy Alliance pacts shorten to 28 years and the Ottoman military mission is removed. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Unification.** Prussia has a peacetime decision to form the North German Federation, gated by the South German Federation or the aggressive Austria route. An empire-tier southern unifier can sponsor the South German Federation. Germany needs 78% of Greater Germany, up from 73%. All three formed tags use Massive Empire. [Formation routes](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) · [Germany](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **After forming.** The North German Federation can use Emser Depeche for a temporary wartime boost against France or claim five southern regions after gaining a share of Alsace-Lorraine. The eastern journals reward expansion into Poland and neighboring regions. [Decisions](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Eastern journals](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Military and industry.** An Army with a State gives +10% army offense and defense and lowers military-goods costs. Made in Germany improves industrial tax and capitalist investment. The Ruhr gains iron and logging capacity. Pomerania gains arable land and fishing capacity. F. Schichau and Rheinmetall are among the changed firms in the starting Prussian market. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
 ### Russia
 
-- **Start and balance:** Receives the massive-empire penalty: +5% military-goods costs and military wages, −5% unit offense and defense, +5% ammunition, artillery, and small-arms input costs, and −20% Power Bloc mandate progress.
-- **Great Reforms: Military Reform:** The replaced entry advances when Russia has researched Rifling, enacted Mass Conscription, uses qualifying modern infantry for at least half its army (depending on researched technologies), has no barracks with a goods shortage or no-organization method, and has a munition plant at level 3 or higher. Completion advances reform progress by 1. The entry is cleaned up if Alexander II is no longer ruler.
-- **Diplomacy:** Holy Alliance pacts with Austria and Prussia change from 35 to 28 years. Russia’s guarantee of Montenegro changes from 35 to 18 years; its Treaty of Adrianople pacts with Wallachia and Moldavia change from 30 to 17 years. Adds a 12-month truce with Persia.
-- **Regions and companies:** Affected holdings include Volhynia, East Karelia, parts of Lithuania and South Livonia, Hrodna (Brest), Tiflis (Greater Caucasus) and Płock (Mazovia). Elizavetpol also gains undiscovered oil. The state table lists each value. Russian companies and the Russian-American Company appear in the company index and full prosperity table.
+- **Opening.** Massive Empire raises military costs. The Holy Alliance pacts with Austria and Prussia last 28 years; the Wallachia and Moldavia pacts last 17, and the Montenegro guarantee lasts 18. Russia and Persia start with a one-year truce. Kuban loses its Ukrainian homeland. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Homeland change](COUNTRY_CONTENT.md#start-setup)
+- **Military Reform.** While Alexander II rules, research Rifling, enact Mass Conscription, build at least a level-3 munitions plant and field one eligible infantry type in at least half the army. Skirmish Infantry qualifies even after researching a newer type. Barracks must also avoid shortages and the No Organization method. [Great Reforms](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Eastern campaign.** Russia and Japan compete for Ruler of the East through ownership in Manchuria, Korea and neighboring regions. Seven of the thirteen gives Hegemony; all thirteen gives Domination. Both tiers penalize the rival. [Objective and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Regional industry.** East Karelia and Volhynia gain arable land, and Elizavetpol gains undiscovered oil. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company headquarters in Russia and Russian America](COMPANIES.md#named-companies-by-1836-headquarters)
 
-### United States
+### Sardinia-Piedmont
 
-- **Start and fleet:** Starts with Mercantilism and adds 6 frigates to its largest existing fleet.
-- **Interest Group trait:** With Protestant state religion, the Devout receive Work Ethic: +5% company throughput and −2.5% mortality.
-- **National content:** KMPMP changes the Seminole Wars and the Oregon Border Dispute/Annex Oregon entries, and includes the United States in migration and Indigenous resettlement events. The journal and event inventories link the full conditions and outcomes.
-- **Companies and regions:** Ford Motor Company and United Fruit Company are headquartered in the United States; Standard Oil is conditionally eligible. The company table gives their effects. The owner index lists any changed regions held by the United States at the start.
+- **Opening.** Small Nation, five extra frigates for a total of 10, and revised Piedmont administration. General Chiodo is five years younger. France starts with a one-year truce. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Risorgimento.** After seven days, a player Sardinia-Piedmont gains claims on Emilia and Tuscany while Lucca annexes Parma and Modena. The Risorgimento adds a decaying defense bonus. Italian unification awards more primary cultures, Medium Nation and Mediterranean claims. [Italy](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **Market and expansion.** Ansaldo has a preferred headquarters in the starting market. For a route across the Adriatic, qualifying Italian countries can pursue the Adriatic Empire journal after Pan-Nationalism. [Company details](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [Adriatic objective](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 
-## Interest Group traits by affected country and condition
+### Scandinavia
 
-These entries describe the other country groups receiving the trait changes. The full effects are also listed in the [trait table](COUNTRY_CONTENT.md#interest-group-trait-effects-and-country-assignments).
+- **Formation.** A qualifying Swedish, Danish or Norwegian country needs 70% of the region and either all of Zealand, all four listed Finnish regions or Finland as a direct subject. Nationalism replaces Pan-Nationalism for the candidacy and plays. Formation awards Medium Nation, Lion of the North, four primary cultures and Baltic claims. There is a choice to annex direct-subject Finland. [Requirements and Finland choice](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **After unification.** Fully own the Swedish, Danish and Norwegian homeland regions to gain Greater Scandinavia, with military, living-standard and construction bonuses. Owning the eight required Baltic regions then gives a further bonus that lasts while you hold them all. [Regional objectives](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Lion of the North](COUNTRY_CONTENT.md#country-bonuses-and-penalties)
 
-| Country or group | Changed Interest Group trait and effect |
-| --- | --- |
-| Austria and Germany formed from Austria | Landowners get Wiener Walzer: +15% prestige and +15% aristocrat investment-pool efficiency. |
-| Brazil | With the relevant content active, Intelligentsia get Bacharéis (+10% Society research; 10% less radical growth from standard-of-living changes at all acceptance levels) and Industrialists get The Goods Must Flow (+10% production research, in addition to +10% infrastructure). |
-| China, Korea, Siam, and other Confucian, Hindu, Mahayana, or Theravada countries | Devout get Asceticism: +1% birth rate, 15% less standard-of-living radical growth at every acceptance level, and −15% political-movement radicals. |
-| France and countries with French primary culture | Armed Forces get Élan Vital: +15% offense and an added +5% defense. |
-| Mexico and Spanish-American countries using qualifying primary cultures | Armed Forces get El Buen Jefe: +10% army offense and defense, alongside +10% authority. The script requires a Hispanophone primary culture in the European heritage group and excludes Iberian heritage; this covers the Spanish-speaking American cultures, but not Spain. |
-| Egypt, Ottoman Empire, Persia, and countries with Sunni, Shiite, or Ibadi state religion | Devout get Da’wat: +20% conversion and an added +5 percentage points to education access. |
-| Japan | Devout get Secular Shrine Theory (+20% conversion, up from +15%, plus +2.5% birth rate); Industrialists get Zaibatsu Cooperation (0% manufacturing-building tax, +10% dividends, +5% construction, +5% authority); opted-in Meiji Japan gives the Armed Forces Battotai and Banzai. |
-| Prussia, North German Federation, and Germany | Armed Forces get An Army with a State (+10% offense and defense, −2.5% military-goods cost); Industrialists get Made in Germany (+2.5% manufacturing-building tax and dividends, +10% capitalist investment efficiency). |
-| Great Britain, Hudson Bay Company, Netherlands, Prussia and the German successor states, Sweden, Norway, Denmark, United States, and any other country with Protestant state religion except the British East India Company | Devout get Work Ethic: +5% company throughput and −2.5% mortality. Sweden’s Industrialists additionally get Kommerskollegium: +5% capitalist investment efficiency, +10% mining-building tax, and +5% tax dividends. |
+### Spain and Carlist Spain
 
-## Countries created or changed through formation
+- **Opening.** Spain gets Medium Nation, claims on Sardinia and Sicily and 14 extra frigates for 23 ships. Valencia’s Naval Administration rises to 12. Spain starts with a two-year truce with France and a five-year truce with Portugal. Carlist Spain’s Basque arms industries make muskets. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Carlist War.** Both victory paths get a 20-year decaying reward. A government victory offers ten years of rebuilding with +50% state construction efficiency, +5,000 minting and +10% army defense at an authority, bureaucracy and influence cost. Accepting also creates a 30-year one-way truce toward Portugal if Portugal has a player. [War and reward](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Expansion.** Cordial relations with Central America can make it a protectorate and open a deal with Mexico. Spain can also pursue Iberia with Nationalism and 90% of its homelands, or the Latin Empire with Pan-Nationalism. Aragon’s Legacy turns ownership and incorporation of Sardinia and Sicily into claims in southern Italy. [Mexico deal](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Formations](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Aragon’s Legacy](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Regional economy.** Aragon gains coal and iron capacity, Valencia gains sulfur, and Lower Andalusia gains arable land. Aragon and Catalonia start split with Carlist Spain. [State ownership and changes](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
-See the [formation reference](COUNTRY_CONTENT.md#formable-and-releasable-countries) for territory lists, candidate rules, event choices and monthly checks.
+### Sweden
 
-| Country | What changes |
-| --- | --- |
-| Arabia | Existing formable raised to hegemony. Nationalism and 75% of 21 regions. Medium balance, extra claims and ten years of Unified Arabia. Leader of Islam halves its strength and adds four cultures. Other formers also receive the lasting Arabia modifier. |
-| Germany | The Greater Germany threshold rises from 73% to 78%. The leadership and unification plays retain their vanilla requirements. GER receives massive-empire balance. |
-| Iberia | Nationalism, 90% of culture homelands and the conditional subject liberty-desire test. A country that won Reino Unido is ineligible. The ordinary event adds Mediterranean and Moroccan claims. United Iberia depends on holding the mainland. |
-| Italy | The vanilla 70% major formation gains three primary cultures, extra claims, Risorgimento and medium balance. The earlier stance event gives a separate decaying army-defense bonus. |
-| Latin Empire | New hegemony. A South Italian- or Spanish-primary country needs Pan-Nationalism, the 60.4% formation threshold and at least 32 of the same 53 regions fully owned and incorporated. The first event gives prestige and remaining claims, or 5% loyalists if none qualify. Medium balance applies. |
-| North German Federation and South German Federation | Both receive massive-empire balance. Prussia has a separate decision. An empire-tier southern unifier can sponsor a puppet SGF. Forming NGF through the regional event or the Prussian decision grants a ten-year national bonus. |
-| Parthia | New Persian and Azerbaijani hegemony. Nationalism, all 17 core regions and at least four of seven additional regions fully owned and incorporated. Both event options grant prestige, conditional claims on Punjab and Sindh, and United Parthia. Conversion to Zoroastrianism is optional. Medium balance applies. A monarchical Parthia can use the hereditary Shahdom. |
-| Scandinavia | Swedish, Danish or Norwegian primary culture, 70% of the geographic region and full ownership of Zealand or the four named Finnish regions, or direct overlordship of Finland. Formation adds four primary cultures, Baltic claims, Lion of the North and medium balance. A direct-subject Finland can be annexed. |
-| United Netherlands | Nationalism and all five Low Countries regions. Gains prestige, Flemish and Wallonian loyalists, claims in the French Low Countries and southern Africa, medium balance and a national bonus maintained by holding the five regions. |
-| Reino Unido | A Brazil–Portugal journal union. The winner normally annexes the other partner, gains primary cultures and moves to medium balance. A Brazil-led fallback gives the union bonus when Portugal has disappeared after Iberia forms. |
-| Indonesia and Athabaska | The Dutch East Indies and Russian America have optional independence-event routes to IDN and ATB. The adapted outcomes use Javan and Cherokee respectively. |
-| Spain and Peru-Bolivia | Carlist victory changes SPC to SPA. The Peru-Bolivia confederation route uses the merged Amazonian culture in its journal checks. |
+- **Opening.** Small Nation and five extra frigates for 23 ships. Gotland starts unincorporated. Götaland and Scania gain arable land and iron. Svealand gains arable land and coal. [Fleet](COUNTRY_CONTENT.md#starting-fleets) · [Gotland](COUNTRY_CONTENT.md#start-setup) · [Resources](STATE_REGIONS.md#country-facing-state-region-economic-changes)
+- **Industry and politics.** Kommerskollegium adds +5% dividend tax to the Industrialists’ investment and mining-tax bonuses. Work Ethic adds a mortality reduction for Protestant Devout. Ericsson and LKAB have preferred headquarters in Sweden. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+- **Campaign.** Pursue [Scandinavia](#scandinavia). Pharmaceuticals and an average standard of living of 10 meet the Baby Boom requirements. [Baby Boom](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 
-Starting culture mergers can also change vanilla formation eligibility. For example, countries gaining Bambara can share Mali’s primary culture, while countries losing Amhara, Oromo or Tigray can lose their match for Ethiopia. The reference lists the [affected culture and homeland checks](COUNTRY_CONTENT.md#indirect-effects-of-the-starting-culture-mergers).
+### Two Sicilies
 
-KMPMP also changes release eligibility. **Amazonia** uses Mato Grosso, Amazonas, Guayana, Bolívar, Guaviare, Pastaza, Acre, and La Paz; **Cherokee** uses Arkansas and Oklahoma; **Egypt** uses Sinai, Egyptian Desert, Matruh, Middle Egypt, Lower Egypt, and Upper Egypt, with three states required; **Occitania** uses Provence, Languedoc, Guyenne, Auvergne-Limousin, and Aquitaine, removing Rhône from vanilla’s list. AI release is disabled for all four. The same lists are in the [formable and releasable country table](COUNTRY_CONTENT.md#formable-and-releasable-countries).
+- **Opening.** Small Nation, Interventionism, Napoleonic Warfare and Paddle Steamer. Two extra frigates bring the fleet to 13. Campania’s administration uses Horizontal Drawer Cabinets. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Campaign routes.** The Risorgimento gives a temporary defense boost and leads to Italian unification. South Italian primary culture also qualifies for the Latin Empire after Pan-Nationalism and the territory test. Adriatic Empire offers naval, port and trade bonuses. [Italy and Latin Empire](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Adriatic objective](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Local economy.** Calabria gains coal and iron capacity, and Sicily gains iron. Anglo-Sicilian Sulphur Company adds iron and lead mining charters and gets explosives throughput at prosperity. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner)
 
-## Other countries reached by national content or diplomacy
+### Wallachia
 
-| Country or group | KMPMP content that can affect it |
-| --- | --- |
-| Algeria | A monarchical Constantine restoration grants Turkish loyalists and Saharan claims. The Ottoman-backed alternative also adds Turkish as a primary culture and makes Algeria an Ottoman subject. The French department events use the merged Misri culture. [Algerian events and choices](COUNTRY_CONTENT.md#player-facing-country-events) |
-| Belgium | France’s guarantee is removed. Belgium owns part of Gelre at the start; it can itself form United Netherlands after meeting the state and Nationalism requirements. Gelre is in the owner index. |
-| Central America | Spain’s Regain Influence in America entry can establish a Spanish protectorate. Spain’s deal with Mexico can give Mexico claims, make Central America a puppet, or annex it if the Spanish Empire option is chosen and Central America still exists. |
-| Korea | Japan’s opt-in start event can give Japan claims on Korea. Korean companies, including Hanseong Jeongi Hoesa, Oriental Development Company, and Sunhwaguk, have changed scopes or prosperity bonuses in the company index and table. |
-| Montenegro and Moldavia | Russia’s guarantee of Montenegro changes from 35 to 18 years. Russia’s Treaty of Adrianople pacts with Moldavia and Wallachia change from 30 to 17 years. The state owner index lists affected Balkan and Carpathian regions. |
-| Oman | Removes the Oman–Persia treaty-port and money-transfer treaty. Oman’s starting slices in Baluchistan and Bampur are affected by the regional resource definitions; exact values are in the state table. |
-| Andean countries | Bolivia and North Peru receive the start, population, migration, Peru-Bolivia, and culture-integration changes listed in their profiles. Eligible Peru, Federation of the Andes, and Peru-Bolivia Confederation countries can also use the Amazonian integration decision. |
-| Dutch East Indies and Russian America | Independent DEI can become Indonesia with Pan-Nationalism. Russian America can choose Athabaska under Nationalism and qualifying laws. [Independence choices](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) |
-| Indigenous North American countries | KMPMP changes resettlement events involving eligible Indigenous countries and neighboring states; full event triggers and outcomes are in the [country-event table](COUNTRY_CONTENT.md#player-facing-country-events). |
-| Circassia, the Circassian Imamate, Russia, Turkey, and interested powers | KMPMP changes the Caucasus war, appeals for foreign backing, and end-state events. Circassia’s choice can send “The Circassian Call” to qualifying major powers and, through its Imamate alliance choice, to Turkey. The event lets recipients improve relations and pursue recognition or decline involvement. |
+- **Opening.** Small Nation supports construction and government. The Russian defensive pact binds for 17 years instead of 30. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Rail and oil.** Steaua Română requires a Wallachian oil rig and qualifying railways in four incorporated Romanian-homeland states. Its prosperity raises oil throughput, and its journal can develop Premium Oil. Căile Ferate Române can develop Premium Silk. [Founding and prosperity](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [Prestige goods](COMPANIES.md#kmpmp-premium-prestige-goods-exact-additions-and-effects)
 
-## State-region changes by 1836 owner
+## Asia and Africa
 
-The state changes listed here are the same changes detailed in the [state-region table](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes). They raise or lower arable land, add or remove resource caps, or change undiscovered resources and arable crop eligibility. If a state is split between countries in 1836, every owner of a starting slice is listed.
+### Algeria
 
-| Country at start | State regions with changed resources or arable values |
-| --- | --- |
-| Abkhazia, Mingrelia, Svaneti | Tiflis (part) |
-| Anangu, Ngumpin-Yapa, Worrorra | Northern Territory (part), Western Australia (part) |
-| Anhalt | Anhalt (part) |
-| Arnhem, Larrakia, Yolngu | Northern Territory (part) |
-| Arrernte, Garawa | Northern Territory (part), Queensland (part) |
-| Austria | Dalmatia, Lombardy, Styria |
-| Baden | Baden |
-| Bavaria | Bavaria, Franconia, Rhineland (part) |
-| Belgium | Gelre (part) |
-| Bolivia | Antofagasta |
-| Brazil | Bahia, Ceará |
-| Bremen, Hamburg | Elbe (part) |
-| Brunswick | Brunswick (part) |
-| Bukhara, Khiva, Turkmenia | Merv (part) |
-| Carlist Spain | Aragon (part), Basque Country, Catalonia (part) |
-| China | Northern Jilin, Shengjing |
-| Croatia | Croatia |
-| Denmark, Venezuela | West Indies (part) |
-| Douriango, Kulin, Yura | New South Wales (part) |
-| Dutch East Indies | South Sumatra |
-| Egypt | Adana (part), Lebanon, Lower Egypt, Middle Egypt, Palestine, Upper Egypt |
-| Ezochi | Yezo (part) |
-| Finland | Kuopio, Ostrobothnia, Oulu, Uusimaa, West Karelia |
-| France | Auvergne-Limousin, Burgundy, Lorraine, Normandy, West Indies (part) |
-| Frankfurt, Hesse, Hesse-Kassel, Nassau, Waldeck | Hesse (part) |
-| Great Britain | Bahamas, West Indies (part) |
-| Haiti | Santo Domingo |
-| Hanover | Brunswick (part), Elbe (part), Hanover (part) |
-| Herat | Herat |
-| Holstein, Lübeck, Schleswig | Schleswig-Holstein (part) |
-| Hungary | Great Hungarian Plain, Ruthenia |
-| Japan | Kanto, Shikoku, Tohoku, Yezo (part) |
-| Kabul, Kafiristan | Kabulistan (part) |
-| Kalat | Baluchistan (part) |
-| Kandahar | Baluchistan (part), Bampur (part), Kandahar |
-| Karna | New South Wales (part), Northern Territory (part), Queensland (part) |
-| Kartu, Mirning, Noongar, Pilbara, Western Australia | Western Australia (part) |
-| Makran, Oman | Baluchistan (part), Bampur (part) |
-| Mara, Pama, Waka-Gabi | Queensland (part) |
-| Mexico | Jalisco, México, Veracruz |
-| Netherlands | Gelre (part), West Indies (part) |
-| New South Wales | New South Wales (part), North Island (part), Northern Territory (part), Queensland (part) |
-| Ngāi Tahu | South Island (part) |
-| Ngāti Toa | North Island (part), South Island (part) |
-| North Peru | Lima |
-| Norway | Eastern Norway, Northern Norway, Western Norway |
-| Oldenburg | Hanover (part) |
-| Ottoman Empire | Adana (part), Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, Trabzon |
-| Paakintyi, Wiradjuri | New South Wales (part), Queensland (part) |
-| Persia | Fars, Irak-i-Ajami, Luristan, Mazandaran, Persian Kurdistan, Semnan, Tabriz, Urmia |
-| Poland | Lithuania (part), Płock (part), Warszawa |
-| Portugal | Alentejo, Cape Verde |
-| Prussia | Anhalt (part), Brandenburg, Brunswick (part), East Prussia, North Rhine, Pomerania, Posen, Rhineland (part), Ruhr, West Prussia |
-| Russia | Baku, East Karelia, Elizavetpol, Hrodna, Kola, Lithuania (part), Płock (part), South Livonia (part), Tiflis (part), Volhynia |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Saxony (part) |
-| Spain | Aragon (part), Asturias, Catalonia (part), Galicia, Lower Andalusia, Valencia |
-| Sweden | Götaland, Scania, Svealand |
-| Tasmania | Tasmania |
-| Transylvania | Northern Transylvania |
-| Two Sicilies | Calabria, Sicily |
-| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Talinn |
-| United Tribes | North Island (part) |
+- **Campaign.** Eligible Algeria can seek the backing of an Ottoman monarchy in the restoration event. The option adds Turkish as a primary culture and makes Algeria a puppet of a recognized Ottoman Empire or a vassal if unrecognized. [Restoration choices](COUNTRY_CONTENT.md#changed-event-branches) · [State regions](STATE_REGIONS.md#state-region-changes-by-1836-owner)
 
-Other state-trait changes are attached to these regions and their starting owners: Croatia (Croatia), Dalmatia and Istria (Austria), and Montenegro gain Natural Harbors; Western Cuba and Puerto Rico (Spain), the Bahamas and Jamaica (Great Britain), the West Indies (shared among several countries), and Haiti gain the Caribbean Sea trait. Corrientes (Argentina) loses Paraná River; Basra and Baghdad (Turkey) lose Euphrates River; Diyarbakir (Turkey) loses Tigris River. The trait bonuses and full affected-state list are in the [state-trait changes](COUNTRY_CONTENT.md#country-facing-state-region-economic-changes).
+### China
 
-## Named companies by 1836 headquarters
+- **Treaty restrictions.** When Qing starts AI-controlled, alliances, defensive pacts and foreign investment rights require a player on one side and a country outside the Chinese-country group on the other. [Treaty articles](POLITICS_AND_DIPLOMACY.md#treaty-articles)
+- **Opening and war.** The AI-oriented Qing journal gives +50% unit offense and defense and −50% morale loss where its culture and capital tests apply. A player-controlled Qing loses the modifier under the day-one rule. The Opium Wars entry still reads trade and treaty-port conditions; its failure or timeout raises subject liberty desire. [China journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Opium Wars](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Politics and industry.** With Confucian state religion, the Devout’s Asceticism adds +1% birth rate and reduces radical growth from living-standard changes by 15%. Shengjing and Outer Manchuria have larger undiscovered oil deposits, and Mantetsu has its preferred headquarters in Shengjing. An opted-in Japan gains claims on Shengjing and Formosa. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
-Each entry gives the preferred headquarters regions and their 1836 owners. Several countries can own parts of one region. Headquarters preferences do not establish a company or identify its eventual owner. See the [industry charters and prosperity effects](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects).
+### Circassia and the Circassian Imamate
 
-| Starting owners | Company and preferred regions |
-| --- | --- |
-| Ait Abbas, Constantine, France | Société Mokta El Hadid (Constantine) |
-| Angoche, Gaza, Manica, Maravi, Maseko, Mutapa, Portugal, Tungi | Companhia de Moçambique (Mocambique, Zambezia, Lourenço Marques) |
-| Argentina | Ferrocarril Central Córdoba (Córdoba) |
-| Argentina, Mapuche | Compañía Sansinena de Carnes Congeladas (Buenos Aires) |
-| Austria | G. Ricordi & C. (Lombardy)<br>Gebrüder Thonet (Austria)<br>Glasfabrik Ludwig Moser & Söhne (Bohemia)<br>Stabilimento Tecnico Triestino (Istria)<br>Österreichische Waffenfabriks-Gesellschaft (Austria)<br>Škoda Works (Bohemia) |
-| Austria, Krakow | Galician Carpathian Petroleum Company (East Galicia, West Galicia) |
-| Baden | BASF (Baden) |
-| Banjar, Brunei, Bulungan, Dutch East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
-| Belgium, Luxembourg | Société Franco-Belge (Flanders, Wallonia) |
-| Belgium, Netherlands | Philips (Holland, Gelre) |
-| Bolivia | Compañía Estañífera de Llallagua (Potosí)<br>Compañía de Salitres y Ferrocarril de Antofagasta (Antofagasta) |
-| Brazil | Companhia Fiação e Tecidos de Pernambuco (Pernambuco)<br>Estaleiro Mauá (Rio de Janeiro) |
-| Bukhara, Kunduz, Maimana | Da Afghan Nassaji Sherkat (Southern Turkestan) |
-| Carlist Spain | Altos Hornos de Vizcaya (Basque Country) |
-| Carlist Spain, Spain | La España Industrial (Catalonia) |
-| Chile | La Plata Mining (Los Ríos) |
-| China | Mantetsu (Shengjing)<br>Taiwanese Tea Company (Formosa) |
-| Colombia | Panama Canal Company (Panama) |
-| Dai Nam, Sip Song Chau Tai | Nam Định Textile Factory (Tonkin) |
-| Denmark | A.P. Møller (Zealand)<br>Chr. Hansen (Zealand) |
-| Ecuador, North Peru | Peruvian Amazon Company (Pastaza) |
-| Egypt | MM. Nicolas Portalis et Cie. (Lebanon)<br>Misr Spinning and Weaving Company (Lower Egypt)<br>Suez Canal Company (Sinai) |
-| Finland | Nokia (Uusimaa) |
-| France | Compagnie des mines d'Anzin (French Low Countries)<br>Confédération générale des vignerons (Champagne)<br>Dollfus-Mieg et Cie (Burgundy) |
-| France, Sardinia-Piedmont | Forges et Chantiers de la Méditerranée (Provence) |
-| Great Britain | Arthur Guinness Son & Co. Ltd (Leinster)<br>John Brown & Company (Lowlands)<br>Maple & Co. (Home Counties)<br>Sir W. G. Armstrong Whitworth & Co. (Yorkshire) |
-| Great Britain, Johore, Perak, Selangor, Siam | Great Rubber Corporation of Indochina (Malaya) |
-| Greece | Basileiades (Attica)<br>Kouppas (Attica) |
-| Hungary | Manfréd Weiss Steel and Metal Works (Great Hungarian Plain)<br>MÁVAG (Great Hungarian Plain) |
-| Japan | Genda Shigyo (Chugoku)<br>Imperial Arsenal Factory (Tohoku)<br>Kinkozan Sobei (Osaka)<br>Mitsubishi (Kanto) |
-| Korea | Hanseong Jeongi Hoesa (Gyeonggi)<br>Korean Tungsten Company (Gyeonggi)<br>Oriental Development Company (Gyeonggi) |
-| Mexico | Fundidora de Fierro y Acero de Monterrey (Río Grande) |
-| Netherlands | Heineken International (Holland)<br>Shell (Holland, Friesland) |
-| North Peru | Empresas Eléctricas Asociadas (Lima) |
-| Norway | Agers Mechaniske Værksted (Eastern Norway)<br>Norsk Hydroelektrisk Kvælstofaktieselskap (Western Norway) |
-| Orta Zhuz, Russia | Kirgizian Mining Joint Stock Company (Semipalatinsk) |
-| Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
-| Ottoman Empire, Serbia | Zastava oružje (Western Serbia) |
-| Paraguay | La Rosada (Bajo Paraguay) |
-| Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
-| Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
-| Poland | Ursus (Warszawa) |
-| Poland, Russia | Lilpop, Rau i Loewenstein (Płock, Warszawa) |
-| Prussia | F. Schichau (West Prussia)<br>Rheinmetall (Ruhr, North Rhine)<br>Siemens & Halske (Brandenburg) |
-| Russia | Abrau-Dyurso (Ingria, Moscow)<br>Branobel (Baku)<br>Imperial Porcelan Factory (Ingria)<br>Izhevsk Arms Plant (Perm)<br>Savva Morozov & Sons (Moscow)<br>Society of Putilov Factories (Ingria) |
-| Sardinia-Piedmont | FIAT (Piedmont)<br>Gio. Ansaldo & C. (Piedmont)<br>Ilva (Piedmont) |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Königliche Porzellan-Manufaktur Meissen (Saxony) |
-| Siam | B.Grimm (Bangkok) |
-| Spain | Fábrica de Armas de Trubia (Asturias) |
-| Sweden | Ericsson (Svealand)<br>LKAB (Norrland) |
-| Two Sicilies | Anglo-Sicilian Sulphur Company (Sicily) |
-| United States | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
-| Venezuela | Caribbean Petroleum Company (Zulia, Miranda) |
-| Wallachia | Steaua Română (Wallachia) |
+- **Campaign.** Circassia can make a last stand, appeal to interested major powers or, under a Devout ruler, ally with the Imamate and involve the Ottoman Empire. The adapted chain uses Georgian culture. [Caucasus choices](COUNTRY_CONTENT.md#changed-event-branches)
 
-The following named companies have no fixed headquarters preference. Their founding conditions are in the linked company definitions.
+### Dutch East Indies and Russian America
 
-Bunge & Born, Centro Vitivinícola Nacional, Compagnie du Congo, Căile Ferate Române, Egyptian State Railways, El Águila, Great Western Railway, Imperial Dye Corporation of Persia, Imperial Ethiopian Railway Company, John Holt and Company, Klabin Irmãos & Cia., Nederlandse Petroleum Maatschappij, Ottoman Consumer Company, Preußische Staatseisenbahnen, Russian-American Company, San Miguel, Standard Oil, Sunhwaguk, United Construction Conglomerate.
+- **Politics and independence.** Company-country Industrialists use Colonialist in place of Laissez-Faire. Independent countries can use the breakup events; the Indonesia and Athabaska paths use KMPMP’s merged cultures. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Independence paths](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) · [Starting regions](STATE_REGIONS.md#state-region-changes-by-1836-owner)
 
-## Shared changes that apply to countries
+### Egypt
 
-These systems are described once in the complete reference because they are not exclusive to a single country:
+- **Opening.** Small Nation and 762,245 added people in Upper Egypt and Palestine. Lower Egypt expands administration and paper production. Its textile mill starts at level 7 and its cotton plantation at level 19, with both government and private owners. It also gains two logging levels. Palestine gains a tooling workshop. The Ottomans start with claims on all state regions where Egypt holds territory. [Claims and opening](COUNTRY_CONTENT.md#start-setup) · [Population](COUNTRY_CONTENT.md#added-starting-population) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Campaign.** Egypt’s Misri culture qualifies it for Arabia with Nationalism and the territory threshold. Sunni Devout gain +5 percentage points education access alongside the conversion bonus. Egypt can also pursue the Mediterranean naval and trade objective. [Arabia](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Mediterranean objective](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Regional industry.** Lower Egypt gains sulfur and logging capacity. Middle and Upper Egypt gain arable land, and Palestine gains coal. Egyptian State Railways supports opium and requires an Arabic-graphics primary culture, Corporate Charters and qualifying railways in at least two incorporated Nile Basin states. The Suez company requires an operating canal and a level-5 port or trade center. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Founding and prosperity](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
-- **Laws:** the detailed [plain-language law table](COUNTRY_CONTENT.md#what-each-changed-law-does) gives the effective changes for each law. A law bonus applies only while that law is enacted. KMPMP does not enact every listed law at the start. Anarchy gives +10% qualifications, +5 percentage points of education access, and a 25-point minimum legitimacy floor. The floor reaches 50 points with Ideological Truth III.
-- **Country ranks and balance:** the [rank and country-balance tables](COUNTRY_CONTENT.md#country-balance) show the starting tiers, monthly reassignment rules, and effects of Great, Major, Minor, Unrecognized, and Decentralized Power ranks.
-- **Old Age Pension:** −1% mortality per Social Security level in incorporated states. The [law table](COUNTRY_CONTENT.md#what-each-changed-law-does) describes the pension tradeoffs.
-- **Shared modifiers and player bonuses:** the [country modifier table](COUNTRY_CONTENT.md#country-bonuses-and-penalties) explains the direct effects, and the [player decisions](COUNTRY_CONTENT.md#player-facing-country-decisions) list explains how the selectable bonuses are activated.
-- **Default recovery** keeps the accrued throughput, training, offense, and defense penalties after leaving Default and fades them out over 90 days. Returning to Default can restore remembered severity and resume progression from there. The Recovery alert shows the current effects and time remaining. [Default recovery and re-entry](COUNTRY_CONTENT.md#default-recovery-and-re-entry)
-- **Age of Warfare:** By default, each player country receives this 25-year decaying modifier at game start. It can be turned off or applied to every country instead. It gives +60% throughput to Arms Industries, Artillery Foundries, and Munitions Plants; reduces battalion mobilization-goods requirements by 30%; and reduces Small Arms, Ammunition, and Artillery input by 15%. The [option summary](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities) covers the other start-of-game options.
-- **Power Blocs.** Cultural Commonwealth grants +2.5% birth rate to every member, including the leader. Shared Canon II and III each give +25% assimilation, up from +10%. With monument effects enabled, the Cultural Commonwealth statue adds +10% local migration attraction and +15% local assimilation per fully staffed level, plus +3 country prestige per level. [Power Bloc identities and principles](COUNTRY_CONTENT.md#country-ranks-laws-political-groups-and-identities)
-- **Companies:** the [complete company table](COUNTRY_CONTENT.md#company-building-scopes-and-prosperity-effects) names each affected company, its allowed buildings, and its bonus while prosperous. The bonus belongs to the country that owns the company at that point in the campaign.
-- **Diplomacy:** KMPMP revises shared diplomatic actions, subject actions, treaty articles, and diplomatic plays. The exact differences are in the [country-to-country diplomatic action table](COUNTRY_CONTENT.md#country-to-country-diplomatic-actions) and [historical diplomacy table](COUNTRY_CONTENT.md#historical-diplomacy-differences).
-- **Technology, buildings, and production:** shared additions and replacements are listed in [shared technology, building, and production-method changes](COUNTRY_CONTENT.md#shared-technology-building-and-production-method-changes).
-- **Shipyards:** Metal and Arc-Welding Shipbuilding use and produce 20% fewer ordinary goods and keep their ship construction capacity. [Shipyard recipes](COUNTRY_CONTENT.md#shared-technology-building-and-production-method-changes)
-- **Fortifications:** the first completed fort gets a fresh 52-week reconstruction timer. [Fortification methods and modifiers](COUNTRY_CONTENT.md#shared-technology-building-and-production-method-changes)
-- **Incorporation:** KMPMP uses a ten-year base for unrelated homelands and for shared-tradition or shared-trait-group matches. Small Nation, Medium Nation, and Massive Empire grant +15%, +10%, and +5% incorporation speed respectively. [Incorporation](COUNTRY_CONTENT.md#incorporation)
-- **Government construction:** pausing the last active completed sector pauses the government queue. Resuming the queue reactivates all paused sectors when every completed sector is paused. Countries without a completed sector retain the free bootstrap. [Government construction pauses](COUNTRY_CONTENT.md#government-construction-pauses)
-- **Private construction:** the resource filters and Mines toggle cover copper mines. The reset clears their ban alongside other building restrictions. [Private construction controls](COUNTRY_CONTENT.md#private-construction-controls)
-- **Other dynamic country systems:** culture integration, country formation checks, military shortages, war-end updates, and monthly updates are listed under [country systems that update during play](COUNTRY_CONTENT.md#country-systems-that-update-during-play).
-- **Global start effects:** a day-one event applies the selected game options to every country, all railways start subsidized, Central American states receive a one-time −100% adjustment to each pop’s radical share, Gotland starts unincorporated, and Kuban loses the Ukrainian homeland. Brazil’s player-only start event, Bolivia’s start adjustment, Persia’s territorial setup, and Egypt’s Ottoman claims are listed in the [additional start and diplomacy table](COUNTRY_CONTENT.md#additional-start-and-diplomacy-changes).
+### Japan
+
+- **Opening choice.** Small Nation applies at the start. On day seven, the player can opt into 12 years of better enactment, university output and minting, +2 mandate progress while leading a bloc, and 50 years of decaying +50% prestige. The offer also gives claims in Korea, Shengjing and Formosa and changes the Shogunate leader to Jingoist. [Starting sequence](COUNTRY_CONTENT.md#start-setup) · [Exact effects](COUNTRY_CONTENT.md#country-bonuses-and-penalties)
+- **Meiji.** Earn three progress points within 12 years. Japan loses its nation-size modifier at the first monthly update after Meiji success. An opted-in Japan gets Battotai and Banzai and a choice of claims on Siam and Java or Borneo and Dai Nam seven days later. A follow-up before 1885 also grants 15 years of military, technology and mandate bonuses. [Meiji](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries) · [Armed Forces traits](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Foreign policy.** From 1860, being a junior customs-union member adds a legitimacy, tax and approval penalty until you leave that status. Russia can compete with Japan for Ruler of the East through ownership in Manchuria, Korea and neighboring regions. [Question of Honor and Ruler of the East](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Domestic development.** The Devout get more conversion and birth rate from Secular Shrine Theory. Zaibatsu Cooperation shifts the Industrialists’ benefits toward dividend tax, construction and authority. The opening adds ports across the home islands, two shipyard levels in Kanto and five university levels in Kansai. Kanto’s administration drops from level 6 to 4, while Tohoku and Kansai gain administration levels. Imperial Arsenal Factory can use incorporated Tohoku, and Genda Shigyo can use incorporated Chugoku. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Company requirements](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+- **Resources.** Hokkaido (Yezo) gains iron, lead, sulfur and logging capacity, while its coal cap falls slightly. Tohoku gains coal and arable land, Shikoku gains coal and iron, and Kanto gains undiscovered oil. [State resources](STATE_REGIONS.md#country-facing-state-region-economic-changes)
+
+### Korea
+
+- **Regional stakes.** An opted-in Japan claims Korean regions, and those regions count toward the Japanese–Russian Ruler of the East objective. [Japan’s opening](COUNTRY_CONTENT.md#start-setup) · [Ruler of the East](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Companies.** Sunhwaguk now requires Mutual Funds. Korean Tungsten Company offers a new route in incorporated Seoul. [Company comparison](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Ottoman Empire
+
+- **Opening.** Small Nation, Paddle Steamer and Cotton Gin. Ottoman claims cover every region in which Egypt starts with land. The Prussian military mission is removed. Aydin gains iron mines, construction sectors and a tooling workshop; Eastern Thrace gains mines, logging and arms industries. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Tanzimat.** The Sick Man start grants authority, cheaper decrees and temporary defense. The four-point, 30-year chain offers Westernization for Balkan cultures and industrial development, Leader of Islam for eastern and southern cultures and military bonuses, or continued reform for construction, education and research. Failure keeps recognition and partial progress can earn scaled rewards. When the chain ends, choose Medium Nation immediately through A Proud Nation or wait until 1887. [Full Tanzimat paths](COUNTRY_CONTENT.md#ottoman-tanzimat-and-a-proud-nation)
+- **Characters and religion.** Abdulmecid trades Aesthete for Imperious. Abdulhamid II moves to the Intelligentsia and gains Imperious, with possible group leadership under an Ottoman monarchy in the 1870–1900 window. The Devout gain +5 percentage points education access from Da’wat. [Characters](COUNTRY_CONTENT.md#start-setup) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Expansion.** Leader of Islam unlocks a special Arabia reward. The Adriatic Empire journal offers a separate naval and trade bonus at nine of ten regions. The Caucasus chain can bring a Circassian appeal to the Ottomans, and an eligible Algeria can seek Ottoman backing and become a subject. [Arabia](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Adriatic Empire](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Algeria and the Caucasus](COUNTRY_CONTENT.md#changed-event-branches)
+- **Regional industry.** Basra and Baghdad lose Euphrates River, and Diyarbakir loses Tigris River. Aydin and Mosul gain iron deposits. Ankara gains arable land and loses the ability to grow opium. Tersâne-i Âmire and Turkish Petroleum Company have Ottoman preferred headquarters; the renamed Ottoman Consumer Company gains Society technology spread at prosperity. [Resources](STATE_REGIONS.md#country-facing-state-region-economic-changes) · [State traits](STATE_REGIONS.md#state-traits) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Persia
+
+- **Opening.** Small Nation, Tenant Farmers and Interventionism, plus Paddle Steamer, Mandatory Service, Cotton Gin and Academia. Persia gains non-Persian slices of Laristan and claims across Greater Persia. The Hormuz treaty with Oman is removed; Russia and Persia have a one-year truce. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Unite the Homelands.** Secure all Herat and Sistan directly or through subjects to annex eligible subjects and gain claims toward Central Asia and Kashmir. The event adds 20% loyalists among Baluchi, Pashtun, Tajik and Hazara pops. [Journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Parthia.** Nationalism opens the new hegemony after full ownership and incorporation of the core regions and enough additional regions. Both outcomes award a bonus and conditional claims on Punjab and Sindh. Conversion to Zoroastrianism is optional. [Formation and religion choice](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **Regional industry.** Tabriz gains iron mines, a tooling workshop, construction sectors and a paper mill. Irak-i-Ajami gains logging and paper. Imperial Dye Corporation of Persia now builds dye plantations and sulfur mines, and founding calls for dye plantations in four incorporated Greater Persia states. Muslim Devout gain added education access through Da’wat. [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+
+### Siam
+
+- **Opening.** Bangkok’s administration uses Simple Organization. With Theravada state religion, Asceticism gives the Devout +1% birth rate and 15% less radical growth from living-standard changes. [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Campaign.** B.Grimm can meet its Bangkok founding requirement with an opium plantation or a rice farm. An opted-in Japan may gain claims on Siam and Java after Meiji. [Company](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [Japan](#japan)
+
+## Americas
+
+### Argentina
+
+- **Opening.** Small Nation. Corrientes loses the Paraná River trait. [Balance](COUNTRY_CONTENT.md#country-balance) · [State traits](STATE_REGIONS.md#state-traits)
+- **Campaign economy.** Centro Vitivinícola Nacional can develop Premium Wine after 36 qualifying prosperous months as a top-three wine producer. La Plata Mining is a separate cross-border sulfur company. [Premium Wine](COMPANIES.md#kmpmp-premium-prestige-goods-exact-additions-and-effects) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Bolivia
+
+- **Opening.** Small Nation and 30 less infamy. Antofagasta and La Paz gain 1,438,262 people together. La Paz’s government administration uses Simple Organization. If both Brazil and Bolivia have players, the two Peruvian subjects start at 25 liberty desire. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Population](COUNTRY_CONTENT.md#added-starting-population) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Campaign.** Nationalism opens the decision to add Amazonian as a primary culture. The Peru-Bolivian Confederation uses Amazonian in its qualifying culture checks. Bolivia qualifies for the Baby Boom and Leader of Latin America entries. [Integration](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Confederation](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) · [Regional journals](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Local economy.** Antofagasta gains arable land and a coal deposit. Compañía Estañífera de Llallagua and Compañía de Salitres y Ferrocarril de Antofagasta are among the changed companies with Bolivian preferred headquarters. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Brazil
+
+- **Opening.** Small Nation. A player Brazil’s opening Brazil-initiated plays are resolved. Bolivia loses 30 infamy, and if both countries have players, North and South Peru begin with 25 liberty desire. [Starting setup](COUNTRY_CONTENT.md#start-setup)
+- **Reino Unido.** Brazil can claim mainland Portuguese regions and gain a protectorate route. Nationalism and Egalitarianism open annexation of a direct Portuguese puppet or dominion. Brazil has a fallback under particular conditions if Portugal formed Iberia. Winning grants Medium Nation and an economic and military modifier. [Union requirements](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Decision and bonus](COUNTRY_CONTENT.md#player-facing-country-decisions)
+- **Politics and development.** With the relevant DLC, Bacharéis adds +10% Society research speed and reduces radical growth from living-standard changes; The Goods Must Flow adds +10% production research speed. Check Baby Boom and migration targets for a population-led campaign. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Baby Boom](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Migration](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Local economy.** Bahia and Ceará gain coal deposits and more iron capacity. Companhia Fiação e Tecidos de Pernambuco and Estaleiro Mauá have Brazilian preferred headquarters. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Central America
+
+- **Opening.** Central American states get a one-time reduction in radical share. Eligible countries can pursue the regional population campaign with Quinine, open migration and the other entry requirements. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Migration](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **External pressure.** Spain’s Regain Influence in America can turn cordial relations into a protectorate. Spain’s deal with Mexico can lead to Mexican claims, puppet status under Spain or annexation into Mexico. [Spanish objective](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Mexico deal](COUNTRY_CONTENT.md#player-facing-country-decisions)
+
+### Hudson Bay Company
+
+- **Opening.** Small Nation gives minting, administrative and construction support. With Protestant state religion, the Devout gain Work Ethic’s mortality reduction. Company-country Industrialists use Colonialist in place of Laissez-Faire. [Balance](COUNTRY_CONTENT.md#country-balance) · [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Regional economy.** Northern Canadian Terrain loses its construction penalty, easing construction in the Northwest Territories and Nunavut. [State traits](STATE_REGIONS.md#state-traits)
+
+### Mexico
+
+- **Opening.** Small Nation, Paddle Steamer and Napoleonic Warfare. Player Mexico gets +15% army defense, decaying over 15 years. An existing anti-US lobby is assigned to the Devout and Landowners. Mexico and Jalisco gain tooling workshops and Jalisco gains an arms industry. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings)
+- **Gran Colombia.** Nationalism opens Mayan integration. Incorporating all five Central American states opens claims on six regions farther south; holding and incorporating four of those six earns the Gran Colombia name, Medium Nation, a five-year bonus and a new objective toward the Andes. [Integration](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Gran Colombia chain](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Northern route.** After 1860, complete Manifest Mexico by owning and incorporating all of California while outside a US subject, customs-union or Power Bloc relationship. Consolidate California can lead to claims on California, Texas, Arizona and New Mexico and eventually add Mexican homelands farther north. [Manifest Mexico and Consolidate California](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Spain’s offer.** Choose reciprocal claims, ten years of economic cooperation, or a return to the Spanish Empire as a protectorate. Mexico receives its economic modifier immediately on choosing cooperation. Spain separately decides on the political terms. [All three options](COUNTRY_CONTENT.md#player-facing-country-decisions)
+- **Military and industry.** The Armed Forces’ El Buen Jefe adds +10% army offense and defense. México gains coal and more iron capacity. Fundidora de Fierro y Acero de Monterrey and El Águila are among the changed firms. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner)
+
+<a name="north-peru"></a>
+
+### North and South Peru
+
+- **Opening.** North Peru gains 50,410 people in Lima. Both Peruvian countries begin with 25 liberty desire if Brazil and Bolivia both have players. [Population](COUNTRY_CONTENT.md#added-starting-population) · [Liberty desire](COUNTRY_CONTENT.md#start-setup)
+- **Campaign.** The Peru-Bolivia chain uses Amazonian for its adapted culture checks. A qualifying Peru, the Federation of the Andes or the Peru-Bolivia Confederation can integrate Amazonian after Nationalism and pursue the Baby Boom reward. [Confederation](COUNTRY_CONTENT.md#formations-through-decisions-journals-and-events) · [Integration](COUNTRY_CONTENT.md#player-facing-country-decisions) · [Baby Boom](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+
+<a name="united-states"></a>
+
+### United States of America
+
+- **Opening.** Mercantilism replaces Protectionism. Six extra frigates bring the fleet to 27. Protestant Devout gain the Work Ethic mortality reduction and keep their company-throughput bonus. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Fleet](COUNTRY_CONTENT.md#starting-fleets) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Expansion.** The Seminole War resettlement moves Cherokee pops to Oklahoma when the Cherokee Nation is an eligible subject there. KMPMP also adjusts the Oregon agreement and annexation routes and sets a population target for the American West migration entry. [Seminoles, Oregon and migration](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Companies.** Ford Motor Company, Standard Oil and United Fruit Company have changed effects or options. Use the company comparison for requirements and prosperity. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+## Other starting or formation changes
+
+- **British East India Company.** Its Industrialists use a separate company-country assignment. It is excluded from the Protestant Work Ethic trait rule. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Moldavia, Montenegro and Oman.** Russia’s commitments to Moldavia and Montenegro are shorter. The Oman–Persia treaty port and money-transfer treaty at Hormuz is removed. [Starting treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Releasables and culture mergers.** Starting culture mergers can change access to Vanilla formables. KMPMP also changes the region requirements for releasing Amazonia, Cherokee, Egypt and Occitania. [Culture and homeland checks](COUNTRY_CONTENT.md#indirect-effects-of-the-starting-culture-mergers) · [Release requirements](COUNTRY_CONTENT.md#releasing-countries)

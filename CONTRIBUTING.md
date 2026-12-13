@@ -109,8 +109,9 @@ and issues for unresolved work.
   If a modifier is entirely new at that path, do not add a redundant total.
   If the result varies by supported variant or condition, document the
   verified scope or explain the uncertainty; never invent one universal total.
-  The code before `#` is always the actual assigned value. These annotations
-  describe the checked source version; they are not immutable balance targets.
+  The code before `#` is always the actual assigned value. Unless explicitly
+  stated otherwise, `vanilla`, `upstream` and `total` refer to the currently
+  supported baseline; they are not immutable balance targets.
   Address or justify new/changed `DOC_MISMATCH` findings independently of
   technical `ERROR` and balance `REVIEW` findings. The validator does not infer
   design intent from historical numeric values.
@@ -121,6 +122,14 @@ and issues for unresolved work.
   Do not guess a Vanilla value or total, or present a context-dependent result
   as unconditional. For an existing modifier with an unverified total, retain
   useful context and explain the uncertainty instead of supplying a number.
+- Include version numbers in KMPMP source comments only when a specific version
+  introduced a relevant behavioral change, compatibility requirement or technical
+  constraint that explains the current implementation. Do not record a version
+  merely to identify the last verified upstream baseline. Update comments when
+  the referenced behavior or values change, not simply because a new version is
+  released. Keep historical values, verification records and migration details
+  in Git history, issues or PRs unless they remain necessary to understand the
+  current implementation. Preserve upstream attribution and license notices.
 - Preserve original upstream comments, technical explanations and verified
   reference values when normalizing. Keep unchanged third-party source files
   untouched where practical for later upstream diffs; annotate only actual
@@ -134,6 +143,26 @@ and issues for unresolved work.
   only after verifying the actual meaning and provenance of each comment.
   If provenance cannot be established, preserve the existing information and
   report the uncertainty instead of inventing or deleting context.
+
+## Script semantics and historical defect investigation
+
+- Verify trigger and effect semantics against the supported game's generated
+  script documentation and known working examples before diagnosing a defect.
+  In Victoria 3 trigger blocks, multi-clause `NOT = { A B }` behaves like
+  `NOR`: neither A nor B may be true. It is not `NAND`, which negates their
+  conjunction. Use explicit logic gates for new code when grouping matters.
+- Before classifying behavior in an established mechanic as a bug, inspect
+  current effective behavior, relevant Git history, issues, PRs, balance
+  decisions and historical Vanilla sources where available. Distinguish
+  deliberate changes, disabled or obsolete code, compatibility workarounds
+  and superseded designs from genuine defects. A stale comment or unreachable
+  branch alone does not establish a gameplay bug.
+- Cite the evidence for the intended behavior and the actual discrepancy.
+  Check existing trackers before opening new issues. If intent or engine
+  semantics remain uncertain, report the uncertainty for maintainer decision;
+  do not restore historical behavior or change balance on assumption. Prefer
+  existing validation evidence and targeted static analysis before new runtime
+  tests.
 
 ## Database entry modes and modifiers
 
@@ -197,24 +226,34 @@ Report the checks performed, what they establish and any material gaps. Describe
 parsing, headless loading and in-game tests at their actual scope. Update
 documentation when behaviour or workflow changes.
 
-**Country documentation (strongly recommended)**
+**Player documentation (required for affected content)**
 
-The [country-by-country guide](docs/COUNTRY_CHANGES_BY_COUNTRY.md) and
-[detailed country reference](docs/COUNTRY_CONTENT.md) document the effective
-differences between KMPMP, including its bundled mods, and the currently
-supported Vanilla version. Include unchanged Vanilla mechanics only where they
-explain a mod-specific change, requirement or interaction. For version updates,
-refresh the comparison baseline and remove differences that no longer exist.
-Record migration findings, including restored Vanilla behavior, in the
-corresponding PR.
+Write for players preparing for or playing a campaign, especially multiplayer.
+Explain the effective difference from supported Vanilla, who can use it, and
+the conditions and effects. Include inherited mechanics when they explain a
+mod-specific change. Verify opening conditions and outcomes against the
+effective mod and the target Vanilla or upstream source.
 
-When a change affects covered player-facing content, review the relevant
-sections and update them in the same PR where practical. This includes country
-formations, releases, starts, national journal entries, decisions, events,
-modifiers, companies, state-region changes and shared mechanics. Keep the
-summary and detailed reference consistent. Verify claims against effective mod
-behavior and the target Vanilla or upstream sources. Scope review to the
-affected content and briefly note the documentation outcome in the PR.
+Use the [shared overview](docs/FEATURES.md) for systems players share and the
+[country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) for openings and campaign
+choices. Keep exact requirements, effects and tables in
+[national content](docs/COUNTRY_CONTENT.md) or the relevant
+[thematic reference](README.md#documentation). Summarize country-relevant facts
+in profiles and link to the detailed entry. Keep source links that help verify
+claims. Use developer docs, issues or PRs for implementation and history.
+
+Player documentation describes verified gameplay behavior and relevant
+gameplay restrictions. Do not maintain lists of known bugs, pending fixes,
+validation gaps or unresolved technical questions in player guides. Track these
+in GitHub issues or pull requests instead. Omit unverified claims rather than
+documenting their verification status. Include known limitations or workarounds
+only where they directly affect player decisions.
+
+Update affected profiles, overview and reference sections in the same PR as
+player-facing changes. For Vanilla updates, refresh the comparison baseline
+and record migration findings in the PR.
+If no update is needed, state `Country docs: reviewed, no update needed`
+with a brief reason. Research-only tasks without behavior changes are exempt.
 
 **Documentation scope:** Keep general documentation (such as
 `docs/DEVELOPMENT.md`) focused on reusable development procedures,

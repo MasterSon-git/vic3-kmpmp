@@ -6,10 +6,9 @@ scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for developmen
 ## Source and variants
 
 `src/` is the shared mod payload. The scripts select a variant's metadata from
-`src/.metadata/` and its matching thumbnail. `src_test/` is an overlay applied
-after `src/`; it currently holds directory placeholders, which are excluded
-from deployment. Add intentional test overrides there rather than duplicating
-the whole mod.
+`src/.metadata/` and its matching thumbnail. The `src_test/` overlay loads after `src/`. Deployment
+skips the placeholder files that keep empty directories in Git. Add test-only
+overrides to the overlay.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
@@ -64,6 +63,20 @@ is not needed for normal development.
 
 Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues/new/choose)
 for reports and proposals.
+
+### Static compatibility checks
+
+Run the read-only compatibility checker with Node.js 18 or newer. From the
+repository root, pass the installed game directory:
+
+```powershell
+node scripts/validate-1.15.cjs "C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game"
+```
+
+The checker expects 1.15.3 metadata, parses the mod scripts and checks selected
+game identifiers, state and province references, journal entries, GUI syntax,
+localization and prestige-good definitions. Update and verify the checker when
+the target version changes. Use the checks below for engine behavior when needed.
 
 ### Windows engine smoke tests
 

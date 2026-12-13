@@ -12,7 +12,10 @@ use discussion comments for relevant interim findings or progress, in moderation
 
 ## Changes
 
-<!-- Summarize the focused changes, including documentation and upstream credits. -->
+<!-- Summarize the focused changes, including documentation and upstream credits.
+For changes affecting player-facing content, update the relevant player guides
+in this PR. Otherwise state: Country docs: reviewed, no update needed, with a
+brief reason. Research-only tasks without behavior changes are exempt. -->
 
 ## Compatibility implications
 
