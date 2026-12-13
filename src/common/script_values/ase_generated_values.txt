@@ -21,13 +21,11 @@ ase_stockpile_goods_priority_grain = 4
 ase_stockpile_goods_priority_groceries = 4
 ase_stockpile_goods_priority_hardwood = 6
 ase_stockpile_goods_priority_iron = 9
-ase_stockpile_goods_priority_ironclads = 11
 ase_stockpile_goods_priority_lead = 8
 ase_stockpile_goods_priority_copper = 8 # kmpmp: Stockpile copper using the existing lead settings (#658).
 ase_stockpile_goods_priority_liquor = 3
 ase_stockpile_goods_priority_luxury_clothes = 1
 ase_stockpile_goods_priority_luxury_furniture = 1
-ase_stockpile_goods_priority_manowars = 11
 ase_stockpile_goods_priority_meat = 3
 ase_stockpile_goods_priority_oil = {
     value = 10
@@ -81,13 +79,11 @@ ase_stockpile_goods_reserve_max_factor_grain = 1
 ase_stockpile_goods_reserve_max_factor_groceries = 1
 ase_stockpile_goods_reserve_max_factor_hardwood = 1
 ase_stockpile_goods_reserve_max_factor_iron = 1
-ase_stockpile_goods_reserve_max_factor_ironclads = 1
 ase_stockpile_goods_reserve_max_factor_lead = 1
 ase_stockpile_goods_reserve_max_factor_copper = 1 # kmpmp: Stockpile copper using the existing lead settings (#658).
 ase_stockpile_goods_reserve_max_factor_liquor = 1
 ase_stockpile_goods_reserve_max_factor_luxury_clothes = 1
 ase_stockpile_goods_reserve_max_factor_luxury_furniture = 1
-ase_stockpile_goods_reserve_max_factor_manowars = 1
 ase_stockpile_goods_reserve_max_factor_meat = 0.25
 ase_stockpile_goods_reserve_max_factor_oil = 1
 ase_stockpile_goods_reserve_max_factor_opium = 1
@@ -1297,60 +1293,6 @@ ase_stockpile_market_volume_average_iron = {
     }
 }
 
-ase_stockpile_market_volume_records_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_volume_ironclads
-        }
-        value = var:ase_stockpile_market_volume_ironclads
-        if = {
-            limit = {
-                var:ase_stockpile_market_volume_ironclads >= 0.10
-            }
-            modulo = {
-                value = var:ase_stockpile_market_volume_ironclads
-                multiply = 10
-                floor = yes
-                divide = 10
-            }
-        }
-        multiply = 100
-        add = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_market_volume_average_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_volume_ironclads
-        }
-        value = var:ase_stockpile_market_volume_ironclads
-        if = {
-            limit = {
-                has_local_variable = ase_stockpile_market_volume_records
-            }
-            divide = local_var:ase_stockpile_market_volume_records
-        }
-        else = {
-            divide = ase_stockpile_market_volume_records_ironclads
-        }
-        multiply = 10
-        round = yes
-        divide = 10
-    }
-    else = {
-        value = market.mg:ironclads.market_goods_sell_orders
-        multiply = ase_stockpile_reserve_target_sell_factor
-        add = {
-            value = market.mg:ironclads.market_goods_buy_orders
-            multiply = ase_stockpile_reserve_target_buy_factor
-        }
-    }
-}
-
 ase_stockpile_market_volume_records_lead = {
     if = {
         limit = {
@@ -1617,60 +1559,6 @@ ase_stockpile_market_volume_average_luxury_furniture = {
         multiply = ase_stockpile_reserve_target_sell_factor
         add = {
             value = market.mg:luxury_furniture.market_goods_buy_orders
-            multiply = ase_stockpile_reserve_target_buy_factor
-        }
-    }
-}
-
-ase_stockpile_market_volume_records_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_volume_manowars
-        }
-        value = var:ase_stockpile_market_volume_manowars
-        if = {
-            limit = {
-                var:ase_stockpile_market_volume_manowars >= 0.10
-            }
-            modulo = {
-                value = var:ase_stockpile_market_volume_manowars
-                multiply = 10
-                floor = yes
-                divide = 10
-            }
-        }
-        multiply = 100
-        add = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_market_volume_average_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_volume_manowars
-        }
-        value = var:ase_stockpile_market_volume_manowars
-        if = {
-            limit = {
-                has_local_variable = ase_stockpile_market_volume_records
-            }
-            divide = local_var:ase_stockpile_market_volume_records
-        }
-        else = {
-            divide = ase_stockpile_market_volume_records_manowars
-        }
-        multiply = 10
-        round = yes
-        divide = 10
-    }
-    else = {
-        value = market.mg:manowars.market_goods_sell_orders
-        multiply = ase_stockpile_reserve_target_sell_factor
-        add = {
-            value = market.mg:manowars.market_goods_buy_orders
             multiply = ase_stockpile_reserve_target_buy_factor
         }
     }
@@ -3768,52 +3656,6 @@ ase_stockpile_country_price_target_spending_iron = {
     max = ase_stockpile_country_price_target_spending_max
 }
 
-ase_stockpile_country_price_target_saving_ironclads = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_price_target_saving_ironclads
-            }
-            value = var:ase_stockpile_country_price_target_saving_ironclads
-        }
-        else = {
-            value = ase_stockpile_price_target_saving_default
-        }
-    }
-    else = {
-        value = -0.1
-    }
-
-    min = ase_stockpile_country_price_target_saving_min
-    max = ase_stockpile_country_price_target_saving_max
-}
-
-ase_stockpile_country_price_target_spending_ironclads = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_price_target_spending_ironclads
-            }
-            value = var:ase_stockpile_country_price_target_spending_ironclads
-        }
-        else = {
-            value = ase_stockpile_price_target_spending_default
-        }
-    }
-    else = {
-        value = 0.1
-    }
-
-    min = ase_stockpile_country_price_target_spending_min
-    max = ase_stockpile_country_price_target_spending_max
-}
-
 ase_stockpile_country_price_target_saving_lead = {
     if = {
         limit = {
@@ -4039,52 +3881,6 @@ ase_stockpile_country_price_target_spending_luxury_furniture = {
     }
     else = {
         value = 0.2
-    }
-
-    min = ase_stockpile_country_price_target_spending_min
-    max = ase_stockpile_country_price_target_spending_max
-}
-
-ase_stockpile_country_price_target_saving_manowars = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_price_target_saving_manowars
-            }
-            value = var:ase_stockpile_country_price_target_saving_manowars
-        }
-        else = {
-            value = ase_stockpile_price_target_saving_default
-        }
-    }
-    else = {
-        value = -0.1
-    }
-
-    min = ase_stockpile_country_price_target_saving_min
-    max = ase_stockpile_country_price_target_saving_max
-}
-
-ase_stockpile_country_price_target_spending_manowars = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_price_target_spending_manowars
-            }
-            value = var:ase_stockpile_country_price_target_spending_manowars
-        }
-        else = {
-            value = ase_stockpile_price_target_spending_default
-        }
-    }
-    else = {
-        value = 0.1
     }
 
     min = ase_stockpile_country_price_target_spending_min
@@ -6220,59 +6016,6 @@ ase_stockpile_market_reserve_limit_iron = {
     min = 20
 }
 
-ase_stockpile_market_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_reserve_ironclads
-        }
-        value = var:ase_stockpile_market_reserve_ironclads
-    }
-    else_if = {
-        limit = {
-            this = market.owner
-        }
-        value = ase_stockpile_country_reserve_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_market_reserve_target_ironclads = {
-    value = ase_stockpile_market_volume_average_ironclads
-    divide = 10
-    multiply = ase_stockpile_country_reserve_weeks_target_ironclads
-}
-
-ase_stockpile_market_to_max_reserve_ironclads = {
-    if = {
-        limit = {
-            ase_stockpile_market_reserve_ironclads = 0
-        }
-        value = 0
-    }
-    else_if = {
-        limit = {
-            ase_stockpile_market_reserve_target_ironclads = 0
-        }
-        value = 1
-    }
-    else = {
-        value = ase_stockpile_market_reserve_ironclads
-        divide = ase_stockpile_market_reserve_target_ironclads
-        min = 0
-    }
-}
-
-ase_stockpile_market_reserve_limit_ironclads = {
-    value = ase_stockpile_market_volume_average_ironclads
-    divide = 10
-    multiply = 52
-    multiply = ase_stockpile_country_reserve_weeks_max_factor_ironclads
-    multiply = 2.00
-    min = 20
-}
-
 ase_stockpile_market_reserve_lead = {
     if = {
         limit = {
@@ -6535,59 +6278,6 @@ ase_stockpile_market_reserve_limit_luxury_furniture = {
     divide = 10
     multiply = 52
     multiply = ase_stockpile_country_reserve_weeks_max_factor_luxury_furniture
-    multiply = 2.00
-    min = 20
-}
-
-ase_stockpile_market_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_reserve_manowars
-        }
-        value = var:ase_stockpile_market_reserve_manowars
-    }
-    else_if = {
-        limit = {
-            this = market.owner
-        }
-        value = ase_stockpile_country_reserve_manowars
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_market_reserve_target_manowars = {
-    value = ase_stockpile_market_volume_average_manowars
-    divide = 10
-    multiply = ase_stockpile_country_reserve_weeks_target_manowars
-}
-
-ase_stockpile_market_to_max_reserve_manowars = {
-    if = {
-        limit = {
-            ase_stockpile_market_reserve_manowars = 0
-        }
-        value = 0
-    }
-    else_if = {
-        limit = {
-            ase_stockpile_market_reserve_target_manowars = 0
-        }
-        value = 1
-    }
-    else = {
-        value = ase_stockpile_market_reserve_manowars
-        divide = ase_stockpile_market_reserve_target_manowars
-        min = 0
-    }
-}
-
-ase_stockpile_market_reserve_limit_manowars = {
-    value = ase_stockpile_market_volume_average_manowars
-    divide = 10
-    multiply = 52
-    multiply = ase_stockpile_country_reserve_weeks_max_factor_manowars
     multiply = 2.00
     min = 20
 }
@@ -8048,24 +7738,6 @@ ase_stockpile_market_transfer_iron = {
     }
 }
 
-ase_stockpile_market_transfer_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_transfer_ironclads
-        }
-        value = var:ase_stockpile_market_transfer_ironclads
-    }
-    else_if = {
-        limit = {
-            this = market.owner
-        }
-        value = ase_stockpile_country_transfer_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_stockpile_market_transfer_lead = {
     if = {
         limit = {
@@ -8151,24 +7823,6 @@ ase_stockpile_market_transfer_luxury_furniture = {
             this = market.owner
         }
         value = ase_stockpile_country_transfer_luxury_furniture
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_market_transfer_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_market_transfer_manowars
-        }
-        value = var:ase_stockpile_market_transfer_manowars
-    }
-    else_if = {
-        limit = {
-            this = market.owner
-        }
-        value = ase_stockpile_country_transfer_manowars
     }
     else = {
         value = 0
@@ -9151,34 +8805,6 @@ ase_stockpile_country_to_market_reserve_iron = {
     }
 }
 
-ase_stockpile_country_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_reserve_ironclads
-        }
-        value = var:ase_stockpile_country_reserve_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_country_to_market_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_reserve_ironclads
-            market.owner.ase_stockpile_market_reserve_ironclads > 0
-        }
-        value = var:ase_stockpile_country_reserve_ironclads
-        divide = market.owner.ase_stockpile_market_reserve_ironclads
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_stockpile_country_reserve_lead = {
     if = {
         limit = {
@@ -9312,34 +8938,6 @@ ase_stockpile_country_to_market_reserve_luxury_furniture = {
         }
         value = var:ase_stockpile_country_reserve_luxury_furniture
         divide = market.owner.ase_stockpile_market_reserve_luxury_furniture
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_country_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_reserve_manowars
-        }
-        value = var:ase_stockpile_country_reserve_manowars
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_country_to_market_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_reserve_manowars
-            market.owner.ase_stockpile_market_reserve_manowars > 0
-        }
-        value = var:ase_stockpile_country_reserve_manowars
-        divide = market.owner.ase_stockpile_market_reserve_manowars
         min = 0
         max = 1
     }
@@ -10172,18 +9770,6 @@ ase_stockpile_country_transfer_iron = {
     }
 }
 
-ase_stockpile_country_transfer_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_transfer_ironclads
-        }
-        value = var:ase_stockpile_country_transfer_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_stockpile_country_transfer_lead = {
     if = {
         limit = {
@@ -10239,18 +9825,6 @@ ase_stockpile_country_transfer_luxury_furniture = {
             has_variable = ase_stockpile_country_transfer_luxury_furniture
         }
         value = var:ase_stockpile_country_transfer_luxury_furniture
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_country_transfer_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_country_transfer_manowars
-        }
-        value = var:ase_stockpile_country_transfer_manowars
     }
     else = {
         value = 0
@@ -11465,50 +11039,6 @@ ase_stockpile_state_to_market_reserve_iron = {
     }
 }
 
-ase_stockpile_state_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_ironclads
-        }
-        value = var:ase_stockpile_state_reserve_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_to_country_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_ironclads
-            owner.ase_stockpile_country_reserve_ironclads > 0
-        }
-        value = var:ase_stockpile_state_reserve_ironclads
-        divide =  owner.ase_stockpile_country_reserve_ironclads
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_to_market_reserve_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_ironclads
-            owner.market.owner.ase_stockpile_market_reserve_ironclads > 0
-        }
-        value = var:ase_stockpile_state_reserve_ironclads
-        divide = owner.market.owner.ase_stockpile_market_reserve_ironclads
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_stockpile_state_reserve_lead = {
     if = {
         limit = {
@@ -11722,50 +11252,6 @@ ase_stockpile_state_to_market_reserve_luxury_furniture = {
         }
         value = var:ase_stockpile_state_reserve_luxury_furniture
         divide = owner.market.owner.ase_stockpile_market_reserve_luxury_furniture
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_manowars
-        }
-        value = var:ase_stockpile_state_reserve_manowars
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_to_country_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_manowars
-            owner.ase_stockpile_country_reserve_manowars > 0
-        }
-        value = var:ase_stockpile_state_reserve_manowars
-        divide =  owner.ase_stockpile_country_reserve_manowars
-        min = 0
-        max = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_to_market_reserve_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_reserve_manowars
-            owner.market.owner.ase_stockpile_market_reserve_manowars > 0
-        }
-        value = var:ase_stockpile_state_reserve_manowars
-        divide = owner.market.owner.ase_stockpile_market_reserve_manowars
         min = 0
         max = 1
     }
@@ -12918,18 +12404,6 @@ ase_stockpile_state_transfer_iron = {
     }
 }
 
-ase_stockpile_state_transfer_ironclads = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_transfer_ironclads
-        }
-        value = var:ase_stockpile_state_transfer_ironclads
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_stockpile_state_transfer_lead = {
     if = {
         limit = {
@@ -12985,18 +12459,6 @@ ase_stockpile_state_transfer_luxury_furniture = {
             has_variable = ase_stockpile_state_transfer_luxury_furniture
         }
         value = var:ase_stockpile_state_transfer_luxury_furniture
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_stockpile_state_transfer_manowars = {
-    if = {
-        limit = {
-            has_variable = ase_stockpile_state_transfer_manowars
-        }
-        value = var:ase_stockpile_state_transfer_manowars
     }
     else = {
         value = 0
@@ -13573,21 +13035,6 @@ ase_will_country_stockpile_iron = {
     }
 }
 
-ase_will_country_stockpile_ironclads = {
-    if = {
-        limit = {
-            ase_is_country_allowed_to_stockpile = yes
-            ase_should_country_stockpile_goods = {
-                goods = ironclads
-            }
-        }
-        value = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
 ase_will_country_stockpile_lead = {
     if = {
         limit = {
@@ -13655,21 +13102,6 @@ ase_will_country_stockpile_luxury_furniture = {
             ase_is_country_allowed_to_stockpile = yes
             ase_should_country_stockpile_goods = {
                 goods = luxury_furniture
-            }
-        }
-        value = 1
-    }
-    else = {
-        value = 0
-    }
-}
-
-ase_will_country_stockpile_manowars = {
-    if = {
-        limit = {
-            ase_is_country_allowed_to_stockpile = yes
-            ase_should_country_stockpile_goods = {
-                goods = manowars
             }
         }
         value = 1
@@ -15167,60 +14599,6 @@ ase_stockpile_country_reserve_weeks_max_factor_iron = {
     }
 }
 
-ase_stockpile_country_reserve_weeks_target_ironclads = {
-    value = 52
-    multiply = ase_stockpile_country_reserve_weeks_target_factor_ironclads
-}
-
-ase_stockpile_country_reserve_weeks_target_factor_ironclads = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_reserve_weeks_target_factor_ironclads
-            }
-            value = var:ase_stockpile_country_reserve_weeks_target_factor_ironclads
-        }
-        else = {
-            value = ase_stockpile_goods_reserve_max_factor_ironclads
-            multiply = ase_stockpile_reserve_weeks_target_factor_default
-        }
-    }
-    else = {
-        value = 1
-        multiply = ase_stockpile_goods_reserve_weeks_max_factor
-    }
-
-    multiply = 4
-    round = yes
-    divide = 4
-
-    min = 0.25
-    max = ase_stockpile_country_reserve_weeks_max_factor_ironclads
-}
-
-ase_stockpile_country_reserve_weeks_max_factor_ironclads = {
-    if = {
-        limit = {
-            ase_stockpile_goods_reserve_max_factor_ironclads = 1
-        }
-        value = ase_stockpile_goods_reserve_weeks_max_factor
-    }
-    else = {
-        value = ase_stockpile_goods_reserve_max_factor_ironclads
-        multiply = ase_stockpile_goods_reserve_weeks_max_factor
-
-        multiply = 4
-        round = yes
-        divide = 4
-
-        min = 0.25
-        max = 2.00
-    }
-}
-
 ase_stockpile_country_reserve_weeks_target_lead = {
     value = 52
     multiply = ase_stockpile_country_reserve_weeks_target_factor_lead
@@ -15481,60 +14859,6 @@ ase_stockpile_country_reserve_weeks_max_factor_luxury_furniture = {
     }
     else = {
         value = ase_stockpile_goods_reserve_max_factor_luxury_furniture
-        multiply = ase_stockpile_goods_reserve_weeks_max_factor
-
-        multiply = 4
-        round = yes
-        divide = 4
-
-        min = 0.25
-        max = 2.00
-    }
-}
-
-ase_stockpile_country_reserve_weeks_target_manowars = {
-    value = 52
-    multiply = ase_stockpile_country_reserve_weeks_target_factor_manowars
-}
-
-ase_stockpile_country_reserve_weeks_target_factor_manowars = {
-    if = {
-        limit = {
-            is_player = yes
-        }
-        if = {
-            limit = {
-                has_variable = ase_stockpile_country_reserve_weeks_target_factor_manowars
-            }
-            value = var:ase_stockpile_country_reserve_weeks_target_factor_manowars
-        }
-        else = {
-            value = ase_stockpile_goods_reserve_max_factor_manowars
-            multiply = ase_stockpile_reserve_weeks_target_factor_default
-        }
-    }
-    else = {
-        value = 1
-        multiply = ase_stockpile_goods_reserve_weeks_max_factor
-    }
-
-    multiply = 4
-    round = yes
-    divide = 4
-
-    min = 0.25
-    max = ase_stockpile_country_reserve_weeks_max_factor_manowars
-}
-
-ase_stockpile_country_reserve_weeks_max_factor_manowars = {
-    if = {
-        limit = {
-            ase_stockpile_goods_reserve_max_factor_manowars = 1
-        }
-        value = ase_stockpile_goods_reserve_weeks_max_factor
-    }
-    else = {
-        value = ase_stockpile_goods_reserve_max_factor_manowars
         multiply = ase_stockpile_goods_reserve_weeks_max_factor
 
         multiply = 4

@@ -118,10 +118,6 @@
  modifier_goods_output_iron_mult_desc:0 "Ein Bonus oder Abzug auf die von Gebäuden produzierte @iron!" # kmpmp
  ase_stockpile_input_mult_iron:0 "$ASE_STOCKPILE_WORD$ $iron$ $ASE_INPUT_WORD$"
  ase_stockpile_output_mult_iron:0 "$ASE_STOCKPILE_WORD$ $iron$ $ASE_OUTPUT_WORD$"
- modifier_goods_input_ironclads_mult: "@ironclads![Nbsp]$ironclads$-Zufuhr" # kmpmp
- modifier_goods_input_ironclads_mult_desc: "Die Menge an @ironclads![Nbsp]$ironclads$, die das Gebäude verbraucht." # kmpmp
- ase_stockpile_input_mult_ironclads:0 "$ASE_STOCKPILE_WORD$ $ironclads$ $ASE_INPUT_WORD$"
- ase_stockpile_output_mult_ironclads:0 "$ASE_STOCKPILE_WORD$ $ironclads$ $ASE_OUTPUT_WORD$"
  modifier_goods_input_lead_mult: "@lead![Nbsp]$lead$-Zufuhr" # kmpmp
  modifier_goods_input_lead_mult_desc: "Die Menge an @lead![Nbsp]$lead$, die das Gebäude verbraucht." # kmpmp
  modifier_goods_output_lead_mult:0 "@lead! $lead$-Ausstoß von Gebäuden" # kmpmp
@@ -155,10 +151,6 @@
  modifier_goods_output_luxury_furniture_mult_desc:0 "Ein Bonus oder Abzug auf die von Gebäuden produzierte @luxury_furniture!" # kmpmp
  ase_stockpile_input_mult_luxury_furniture:0 "$ASE_STOCKPILE_WORD$ $luxury_furniture$ $ASE_INPUT_WORD$"
  ase_stockpile_output_mult_luxury_furniture:0 "$ASE_STOCKPILE_WORD$ $luxury_furniture$ $ASE_OUTPUT_WORD$"
- modifier_goods_input_manowars_mult: "@manowars![Nbsp]$manowars$-Zufuhr" # kmpmp
- modifier_goods_input_manowars_mult_desc: "Die Menge an @manowars![Nbsp]$manowars$, die das Gebäude verbraucht." # kmpmp
- ase_stockpile_input_mult_manowars:0 "$ASE_STOCKPILE_WORD$ $manowars$ $ASE_INPUT_WORD$"
- ase_stockpile_output_mult_manowars:0 "$ASE_STOCKPILE_WORD$ $manowars$ $ASE_OUTPUT_WORD$"
  modifier_goods_input_meat_mult: "@meat![Nbsp]$meat$-Zufuhr" # kmpmp
  modifier_goods_input_meat_mult_desc: "Die Menge an @meat![Nbsp]$meat$, die das Gebäude verbraucht." # kmpmp
  modifier_goods_output_meat_mult:0 "@meat! $meat$-Ausstoß von Gebäuden" # kmpmp
