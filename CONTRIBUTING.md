@@ -109,8 +109,9 @@ and issues for unresolved work.
   If a modifier is entirely new at that path, do not add a redundant total.
   If the result varies by supported variant or condition, document the
   verified scope or explain the uncertainty; never invent one universal total.
-  The code before `#` is always the actual assigned value. These annotations
-  describe the checked source version; they are not immutable balance targets.
+  The code before `#` is always the actual assigned value. Unless explicitly
+  stated otherwise, `vanilla`, `upstream` and `total` refer to the currently
+  supported baseline; they are not immutable balance targets.
   Address or justify new/changed `DOC_MISMATCH` findings independently of
   technical `ERROR` and balance `REVIEW` findings. The validator does not infer
   design intent from historical numeric values.
@@ -121,6 +122,14 @@ and issues for unresolved work.
   Do not guess a Vanilla value or total, or present a context-dependent result
   as unconditional. For an existing modifier with an unverified total, retain
   useful context and explain the uncertainty instead of supplying a number.
+- Include version numbers in KMPMP source comments only when a specific version
+  introduced a relevant behavioral change, compatibility requirement or technical
+  constraint that explains the current implementation. Do not record a version
+  merely to identify the last verified upstream baseline. Update comments when
+  the referenced behavior or values change, not simply because a new version is
+  released. Keep historical values, verification records and migration details
+  in Git history, issues or PRs unless they remain necessary to understand the
+  current implementation. Preserve upstream attribution and license notices.
 - Preserve original upstream comments, technical explanations and verified
   reference values when normalizing. Keep unchanged third-party source files
   untouched where practical for later upstream diffs; annotate only actual
