@@ -242,6 +242,13 @@ choices. Keep exact requirements, effects and tables in
 in profiles and link to the detailed entry. Keep source links that help verify
 claims. Use developer docs, issues or PRs for implementation and history.
 
+Player documentation describes verified gameplay behavior and relevant
+gameplay restrictions. Do not maintain lists of known bugs, pending fixes,
+validation gaps or unresolved technical questions in player guides. Track these
+in GitHub issues or pull requests instead. Omit unverified claims rather than
+documenting their verification status. Include known limitations or workarounds
+only where they directly affect player decisions.
+
 Update affected profiles, overview and reference sections in the same PR as
 player-facing changes. For Vanilla updates, refresh the comparison baseline
 and record migration findings in the PR.
