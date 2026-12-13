@@ -30,7 +30,7 @@
  prestige_good_generic_kmpmp_premium_silk: "Premium Silk"
 
  je_prestige_good_generic_kmpmp_premium_silk: "$prestige_good_generic_kmpmp_premium_silk$"
- je_prestige_good_generic_kmpmp_premium_silk_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_silk! #b $prestige_good_generic_kmpmp_premium_silk$#!. If successful, it will be able to expand its competitiveness within the global @engines! #b $engines$#! market."
+ je_prestige_good_generic_kmpmp_premium_silk_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_silk! #b $prestige_good_generic_kmpmp_premium_silk$#!. If successful, it will be able to expand its competitiveness within the global @silk! #b $silk$#! market."
  je_prestige_good_generic_kmpmp_premium_silk_goal: "Maintain the following for #v [GetPlayer.MakeScope.ScriptValue('prestige_good_journal_entry_months')] months#! (currently #v [ROOT.GetCountry.MakeScope.Var('prestige_good_generic_kmpmp_premium_silk_timer_var').GetValue]#!): #indent_newline:3 "
 
  je_prestige_good_generic_kmpmp_premium_silk_complete_tt: "Has completed the #b $je_prestige_good_generic_kmpmp_premium_silk$#! [concept_journal_entry]"
@@ -46,7 +46,7 @@
  prestige_good_generic_kmpmp_premium_oil: "Premium Oil"
 
  je_prestige_good_generic_kmpmp_premium_oil: "$prestige_good_generic_kmpmp_premium_oil$"
- je_prestige_good_generic_kmpmp_premium_oil_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_oil! #b $prestige_good_generic_kmpmp_premium_oil$#!. If successful, it will be able to expand its competitiveness within the global @engines! #b $engines$#! market."
+ je_prestige_good_generic_kmpmp_premium_oil_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_oil! #b $prestige_good_generic_kmpmp_premium_oil$#!. If successful, it will be able to expand its competitiveness within the global @oil! #b $oil$#! market."
  je_prestige_good_generic_kmpmp_premium_oil_goal: "Maintain the following for #v [GetPlayer.MakeScope.ScriptValue('prestige_good_journal_entry_months')] months#! (currently #v [ROOT.GetCountry.MakeScope.Var('prestige_good_generic_kmpmp_premium_oil_timer_var').GetValue]#!): #indent_newline:3 "
 
  je_prestige_good_generic_kmpmp_premium_oil_complete_tt: "Has completed the #b $je_prestige_good_generic_kmpmp_premium_oil$#! [concept_journal_entry]"
@@ -65,7 +65,7 @@
  prestige_good_generic_kmpmp_premium_wine: "Premium Wine"
 
  je_prestige_good_generic_kmpmp_premium_wine: "$prestige_good_generic_kmpmp_premium_wine$"
- je_prestige_good_generic_kmpmp_premium_wine_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_wine! #b $prestige_good_generic_kmpmp_premium_wine$#!. If successful, it will be able to expand its competitiveness within the global @engines! #b $engines$#! market."
+ je_prestige_good_generic_kmpmp_premium_wine_reason: "[SCOPE.sCompany('relevant_company').GetName] has established itself as an important actor within our economy. The company seeks to leverage its current prosperity to develop its own brand of @prestige_good_generic_kmpmp_premium_wine! #b $prestige_good_generic_kmpmp_premium_wine$#!. If successful, it will be able to expand its competitiveness within the global @wine! #b $wine$#! market."
  je_prestige_good_generic_kmpmp_premium_wine_goal: "Maintain the following for #v [GetPlayer.MakeScope.ScriptValue('prestige_good_journal_entry_months')] months#! (currently #v [ROOT.GetCountry.MakeScope.Var('prestige_good_generic_kmpmp_premium_wine_timer_var').GetValue]#!): #indent_newline:3 "
 
  je_prestige_good_generic_kmpmp_premium_wine_complete_tt: "Has completed the #b $je_prestige_good_generic_kmpmp_premium_wine$#! [concept_journal_entry]"
