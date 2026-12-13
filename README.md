@@ -39,8 +39,9 @@ playset. Enable only one KMPMP variant in a playset. KMPMP includes adapted
 versions of the projects listed in [third-party notices](THIRD_PARTY_NOTICES.md);
 keep their separate Workshop versions out of this playset. All multiplayer
 participants should use matching game and mod versions, playset order and game
-rules. The host should share the selected build ID, load order and game rules
-with participants before the campaign starts.
+rules. The host creates the campaign with the selected playset and shares the
+build ID, load order and game rules. Clients should select the matching build
+and playset before joining.
 
 Check the selected variant's `version` field in its mod metadata to identify the
 KMPMP build. `supported_game_version` is separate and identifies the compatible
