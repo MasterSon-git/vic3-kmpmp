@@ -25,7 +25,8 @@ Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 | [State regions](docs/STATE_REGIONS.md) | Resources, state traits, 1836 ownership, incorporation and decrees |
 | [Economy](docs/ECONOMY.md) | Construction, stockpiles, production methods and production research |
 | [Military](docs/MILITARY.md) | Forts, mobilization, supply, war support and military research |
-| [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, Power Blocs, diplomatic actions and Society research |
+| [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, diplomatic actions and Society research |
+| [Power Blocs](docs/POWER_BLOCS.md) | Identities, reform, leverage, membership and principle effects |
 | [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
 
 <a name="installation-and-development"></a>

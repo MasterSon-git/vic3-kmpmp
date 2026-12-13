@@ -223,11 +223,21 @@ KMPMP reduces base incorporation time from 25 to 10 years for unrelated homeland
 
 ## State decrees
 
-Each added state decree costs **100 Authority**.
+Emmigration Edict and Public Health Program each cost **100 Authority**. The private construction ban has its own cost and eligibility. [Private construction controls](ECONOMY.md#private-construction-controls)
 
 | Decree | Unlock and effects |
 | --- | --- |
 | Emmigration Edict | Romanticism. In a state connected to its market without Greener Grass Campaign, gives −1 standard of living, −25% turmoil effects and −75% migration attraction. |
 | Public Health Program | Unlocks with Centralization and gives +9% birth rate and −5% mortality in the state. |
 
-[Decree definitions](../src/common/decrees/kmpmp_new_decrees.txt)
+| Changed decree | KMPMP change |
+| --- | --- |
+| Road Maintenance | Adds +10% construction-sector throughput in the state. |
+| Emergency Relief | Adds −35% radical growth from standard-of-living changes at each acceptance level, +10 percentage points peasant education access and +15% population-based bureaucracy cost. |
+| Promote Social Mobility | Adds +10% university and arts-academy throughput. Also applies to the Tsar variant. |
+| Promote National Values | Requires Centralization instead of Nationalism. Assimilation and conversion each rise from +50% to +200%. The Tsar variant raises both from +65% to +250%. Both add +25% loyalist growth under Full Acceptance and Second-class Citizen. |
+| Encourage Manufacturing Industry | Adds +5% state construction efficiency. Also applies to the Tsar variant. |
+| Greener Grass Campaign | Excludes states with the Emmigration Edict, including under the Tsar variant. Its contribution to the monthly cultural-community creation chance rises from 0.5 to 1.5 percentage points before other modifiers and caps. [Community calculation](../src/common/script_values/kmpmp_cultural_community_values.txt) |
+| Enlistment Efforts | Training rate +25% → +35%, or +30% → +40% under the Tsar variant. |
+
+[New decrees](../src/common/decrees/kmpmp_new_decrees.txt) · [Changed decrees](../src/common/decrees/kmpmp_00_decrees.txt) · [Tsar variants](../src/common/decrees/kmpmp_tsarpoints_decrees.txt)

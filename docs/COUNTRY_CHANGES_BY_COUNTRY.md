@@ -1,6 +1,6 @@
 # Country profiles
 
-Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [All documentation](../README.md#documentation).
+Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [All documentation](../README.md#documentation).
 
 Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
@@ -46,7 +46,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### Netherlands
 
-- **Opening.** Small Nation, General Staff and Power of the Purse. Holland’s administration uses Horizontal Drawer Cabinets. With Protestant state religion, Work Ethic gives the Devout an added mortality reduction. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
+- **Opening.** Small Nation, General Staff and Power of the Purse. Holland’s administration uses Horizontal Drawer Cabinets. Look for Hendrik Frederik in the commander pool before 1850. With Protestant state religion, Work Ethic gives the Devout an added mortality reduction. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
 - **United Netherlands.** Nationalism and control of the five Low Countries regions open the same formation available to Belgium. It yields prestige, loyalists and claims in Europe and southern Africa. Pharmaceuticals and average standard of living 10 unlock the Baby Boom reward. [Formation](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Baby Boom](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Companies and colonies.** Shell and Heineken have different founding rules and industries. Heineken can unlock the existing Designer Clothes brand. Gelre is split with Belgium, and the Dutch West Indies holding shares the Caribbean Sea trait. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects) · [State traits](STATE_REGIONS.md#state-traits)
 
@@ -71,7 +71,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 ### Russia
 
 - **Opening.** Massive Empire raises military costs. The Holy Alliance pacts with Austria and Prussia last 28 years; the Wallachia and Moldavia pacts last 17, and the Montenegro guarantee lasts 18. Russia and Persia start with a one-year truce. Kuban loses its Ukrainian homeland. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Homeland change](COUNTRY_CONTENT.md#start-setup)
-- **Military Reform.** While Alexander II rules, research Rifling, enact Mass Conscription, build at least a level-3 munitions plant and field the best infantry available to Russia in at least half the army. Barracks must also avoid shortages and no-organization methods. [Great Reforms](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Military Reform.** While Alexander II rules, research Rifling, enact Mass Conscription, build at least a level-3 munitions plant and field one eligible infantry type in at least half the army. Skirmish Infantry qualifies even after researching a newer type. Barracks must also avoid shortages and the No Organization method. [Great Reforms](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
 - **Eastern campaign.** Russia and Japan compete for Ruler of the East through ownership in Manchuria, Korea and neighboring regions. Seven of the thirteen gives Hegemony; all thirteen gives Domination. Both tiers penalize the rival. [Objective and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Regional industry.** East Karelia and Volhynia gain arable land, and Elizavetpol gains undiscovered oil. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company headquarters in Russia and Russian America](COMPANIES.md#named-companies-by-1836-headquarters)
 
@@ -118,6 +118,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### China
 
+- **Treaty restrictions.** When Qing starts AI-controlled, alliances, defensive pacts and foreign investment rights require a player on one side and a country outside the Chinese-country group on the other. [Treaty articles](POLITICS_AND_DIPLOMACY.md#treaty-articles)
 - **Opening and war.** The AI-oriented Qing journal gives +50% unit offense and defense and −50% morale loss where its culture and capital tests apply. A player-controlled Qing loses the modifier under the day-one rule. The Opium Wars entry still reads trade and treaty-port conditions; its failure or timeout raises subject liberty desire. [China journal](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing) · [Opium Wars](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
 - **Politics and industry.** With Confucian state religion, the Devout’s Asceticism adds +1% birth rate and reduces radical growth from living-standard changes by 15%. Shengjing and Outer Manchuria have larger undiscovered oil deposits, and Mantetsu has its preferred headquarters in Shengjing. An opted-in Japan gains claims on Shengjing and Formosa. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 

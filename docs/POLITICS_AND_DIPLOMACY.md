@@ -2,11 +2,22 @@
 
 Game rules, power and recognition, domestic politics, Power Blocs and diplomacy in Victoria 3 **1.15.3** with KMPMP. For individual countries, see [starting conditions](COUNTRY_CONTENT.md#start-setup) and [treaties and truces](COUNTRY_CONTENT.md#historical-diplomacy-differences). [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
-[Game rules](#game-rules) · [Diplomatic actions](#country-to-country-diplomatic-actions) · [Recognition](#recognition) · [Laws](#what-each-changed-law-does) · [Interest Groups](#interest-group-trait-effects-and-country-assignments) · [Player bonuses](#thirteen-selectable-player-bonuses) · [Society technologies](#society-technologies)
+[Game rules](#game-rules) · [Diplomatic actions](#country-to-country-diplomatic-actions) · [Power Blocs](POWER_BLOCS.md) · [Recognition](#recognition) · [Laws](#what-each-changed-law-does) · [Interest Groups](#interest-group-trait-effects-and-country-assignments) · [Player bonuses](#thirteen-selectable-player-bonuses) · [Society technologies](#society-technologies)
 
 ## Game rules
 
-KMPMP adds four game rules. **Age of Warfare** is player-only by default; it can be disabled or applied to every country. Each affected country gets a 25-year decaying modifier that raises Arms Industries, Artillery Foundries, and Munitions Plants throughput by 60%, lowers battalion mobilization-goods requirements by 30%, and lowers Small Arms, Ammunition, and Artillery input by 15%. **Trading States relations** defaults to ignoring relations. Both settings currently behave the same in [direct trades and Transfer State treaties](#country-to-country-diplomatic-actions). **Multiculturalism** is allowed by default; the other option bans the law. **Protectorate markets** follow vanilla rules by default; the player-only option keeps protectorates of a player in their own markets until the Power Bloc adopts Market Unification III. The selected options are applied at game start. Details are in the [game options](../src/common/game_rules/kmpmp_game_rules.txt) and [protectorate market option](../src/common/game_rules/kmpmp_player_protectorate_game_rules.txt).
+| Rule | Default | Other settings or conditions |
+| --- | --- | --- |
+| Age of Warfare | Player countries get a 25-year decaying modifier with +60% Arms Industries, Artillery Foundries and Munitions Plants throughput, −30% mobilization goods requirements, and −15% Small Arms, Ammunition and Artillery input. | Disable the modifier or apply it to all countries. |
+| Multiculturalism | The law is available. | The host can ban the law. |
+| Protectorate markets | Vanilla market rules. | The host can keep player-controlled protectorates in their own markets. The monthly rule exempts Trade League members and members of blocs with Market Unification III. |
+| Trading States relations | Ignore relations. | Direct trades and Transfer State treaties use the same relations eligibility in either setting. |
+| Monument effects | Full effects. | Prestige Only and No Effects also apply to Cultural Commonwealth statues. |
+| Power Bloc identity switch and saved mandates | Switch enabled, nine saved mandates. | The host can disable switching and change the limit. [Bloc rules](POWER_BLOCS.md#identities-and-membership) |
+| AI siege bonus | No extra siege multiplier for the AI. | Forts & Engineers offers Low, Medium, High, Very High and Extreme settings. [Fortifications](MILITARY.md#fortifications) |
+| Stockpiling | Military goods are enabled for players initially. | Configure price targets, reserve sizes, coverage, favored states and which AI countries and goods participate. [Stockpile rules](ECONOMY.md#stockpiling) |
+
+[Game options](../src/common/game_rules) · [Starting rule effects](../src/events/kmpmp_apply_game_rules.txt)
 
 ## Country-to-country diplomatic actions
 
@@ -15,14 +26,40 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 | Replaced or added action | KMPMP change |
 | --- | --- |
 | Increase/damage relations | Influence cost falls from 150 to 50 for improving relations and from 100 to 50 for damaging them. Progress and caps are inherited. |
-| Break truce | Adds a per-target restriction against repeated use, a scaled diplomatic incident, +10% radicals multiplied by the penalty scale, and a five-year penalty modifier. AI will not propose it. |
+| Break truce | Available against a truce partner to a non-revolutionary country that can start aggressive plays and has not committed to a play. Breaking it creates 10% radicals and a five-year penalty. The diplomatic incident starts at 1 infamy per million target population, bounded between 5 and the Infamous threshold, then modified by infamy generation. You must honor the next truce with that target before breaking another one. [Action](../src/common/diplomatic_actions/break_truce.txt) · [Infamy calculation](../src/common/script_values/break_truce.txt) |
 | Redeem obligation | Adds a six-month bilateral cooldown so the same pair cannot repeatedly convert obligations into relation gain; redeeming gives +30 relations and clears the obligation. |
 | Trade states and Transfer State treaties | The Trade States Relations setting currently leaves the same eligibility rules in effect in both modes. Other requirements, including diplomatic relevance and territorial checks, still apply. The direct trade gives both participants −150 influence for three years and creates six-month one-way truces from the land recipient to eligible third-party neighbors. Transfer State treaty articles charge 150 influence and can also create the neighboring truces. [Trade action](../src/common/diplomatic_actions/kmpmp_04_trade_states.txt) · [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt) |
-| Lump-sum transfer | Send money to a country at peace, fighting alongside you, or fighting without a player enemy. Each sender has a two-year cooldown per recipient. [Transfer eligibility](../src/common/scripted_triggers/lump_sum_transfer_triggers.txt) |
+| Lump-sum transfer | Send money to a country at peace, fighting alongside you, or fighting without a player enemy. Open **Budget → Money Transfer**, choose the amount and find the recipient by region. The minimum is £1,000. The sender can use reserves and unused credit, up to the recipient’s unused reserve capacity plus its debt. Each sender has a two-year cooldown per recipient. [Transfer eligibility](../src/common/scripted_triggers/lump_sum_transfer_triggers.txt) |
 | Rivalry | The pact’s forced duration rises from 12 to 60 months. |
 | Embargo | The pact’s forced duration rises from 12 to 60 months. |
-| Subject actions | Raise Payments costs 30 influence (was 25), Exempt from Service 10 (was 0). Support Regime costs 75 (was 50), with legitimacy −5 for the actor and +15 for the target (was −10/+20). Knowledge Sharing costs 75 (was 50), with technology spread −5%/+15% (was −10%/+25%). Grant Own Market changes when the actor can break the pact under the protectorate-market rule. |
-| Diplomatic-play changes | Targets may add war goals in revolutions and secessions. The Scandinavian leadership and unification plays require Nationalism in place of Pan-Nationalism. Their interest-marker and infamy fields are inherited. The interface warns before declaring neutrality when the initiator is an ally or the target has an alliance or defensive pact. For Open Market and Regime Change plays, Give In is disabled; the defender can capitulate only once its war support is at or below 10. |
+| Subject actions | Raise Payments costs 30 influence (was 25), Exempt from Service 10 (was 0). Support Regime costs 75 (was 50), with legitimacy −5 for the actor and +15 for the target (was −10/+20). Knowledge Sharing costs 75 (was 50), with technology spread −5%/+15% (was −10%/+25%). An overlord cannot cancel Grant Own Market while the protectorate meets the host rule’s forced-market conditions. |
+| Diplomatic-play changes | Targets may add war goals in revolutions and secessions. The Scandinavian leadership and unification plays require Nationalism in place of Pan-Nationalism. Their interest-marker and infamy fields are inherited. The interface warns before declaring neutrality when the initiator is an ally or the target has an alliance or defensive pact. Targets of Open Market and Regime Change plays cannot Give In. In a war with either goal, the defender’s war leader can capitulate and either side can use Propose Peace only once the defender’s war support is at or below 10. [Play and war controls](../src/common/scripted_guis/kmpmp_diplomatic_play_gui.txt) |
+
+**AI participation.** An AI with at least 1.5 times its opponents’ military strength stops seeking sways, down from twice their strength. Plays involving a subject reduce AI neutrality by 70 instead of 50. AI reverse sways give much less weight to offering to become a subject and penalize offers to transfer an existing subject more heavily. [AI settings](../src/common/defines/vtm_00_ai.txt)
+
+### Treaty articles
+
+Transfer State charges 150 influence to the source and applies −150 influence to the recipient through the article. Its negotiation checks exclude countries committed to a play and require diplomatic relevance. The initiator must be out of default and free of revolutionary status. Prohibit Trade with Global Market stops reducing relations automatically.
+
+| Treaty article | Influence, Vanilla → KMPMP |
+| --- | ---: |
+| Defensive Pact | 100 → 200 |
+| Guarantee Independence | 50 → 100 |
+| Support Independence | 50 → 25 |
+| Take on Debt | 0 → 125 |
+| Transfer Money | 25 → 100 |
+| Transfer State | 0 → 150 |
+| Foreign Investment Rights | 25 → 100 |
+| Military Assistance | 25 → 50 |
+| Transfer Goods | 10 → 75 |
+| Acquire Monopoly for Company | 25 → 75 |
+| Law Commitment | 25 → 150 |
+
+The Foreign Investment Rights article also applies −100 influence to its source. If China starts AI-controlled, an Alliance, Defensive Pact or Foreign Investment Rights agreement needs a player on one side and a country outside the Chinese-country list on the other. See [China’s opening](COUNTRY_CHANGES_BY_COUNTRY.md#china).
+
+Use the treaty draft’s binding-period arrows to adjust the term in years. Click to move by one year, Shift-click by five, Ctrl-click by ten or Alt-click by twenty. The draft selector spans three to 99 years. [Treaty draft controls](../src/gui/right_click_menu.gui)
+
+**Enforced articles.** Transfer Money infamy scales with the amount relative to the payer’s fixed income. The main amount contributes 5–50 infamy, with a separate surcharge for existing incoming transfers and a deduction when defending against the payer. Transfer Goods infamy scales with the requested quantity and the target market’s sell orders, with a variable contribution of 0–15. The wartime Occupy State article is available against the opposing side for an eligible state. It costs no influence, maneuvers or infamy, and uses control of the target state for contesting the war goal. [Money](../src/common/treaty_articles/kmpmp_05_transfer_money.txt) · [Goods](../src/common/treaty_articles/kmpmp_13_goods_transfer.txt) · [Occupation](../src/common/treaty_articles/kmpmp_occupy_state.txt)
 
 The full changes are in the [diplomatic actions](../src/common/diplomatic_actions), [diplomatic plays](../src/common/diplomatic_plays/kmpmp_00_diplomatic_plays.txt), and [treaty articles](../src/common/treaty_articles).
 
@@ -37,17 +74,9 @@ The full changes are in the [diplomatic actions](../src/common/diplomatic_action
 | Interest-group definitions | The replacements change the Armed Forces and Industrialists enable scripts. They add German trait branches. The Industrialists also include branches for the British East India Company and other company countries. The vanilla attraction and leader-weight fields are carried over. |
 | Interest-group traits | KMPMP adds effects to eleven existing traits and defines four KMPMP traits. The table below gives every changed effect and the country or religion rule that assigns the trait. KMPMP also changes the Armed Forces and Industrialists trait assignment rules. |
 | Character ideology | The Fascist country trigger uses Nationalism in place of Political Agitation and retains the Brazil exclusion. The replacement carries over vanilla law stances and leader weights. |
-| Power Bloc identities | Replaces Trade League, Sovereign Empire, Ideological Union, Military Treaty Organization, Religious, and Cultural identities. Cultural Commonwealth grants +2.5% birth rate in the states of every bloc member, including the leader. |
-| Power Bloc leverage and mandate calculations | Replaces the shared leverage-gain calculation. The revised formula increases the economic-dependence base contribution from 200 to 300 and the Foreign Investment principle multiplier from 1.5 to 2; it also recalibrates cultural-proximity, primary-culture discrimination, and religious-acceptance factors. Shared-religion leverage receives a further 25% multiplier with Sacred Civics. The mandate-progress calculation adds positive country-level mandate-progress modifiers from the bloc leader. |
-| Power Bloc principles | Modifies existing Construction levels II and III; Internal Trade I/II/III; Market Unification I/II; Advanced Research III; Defensive Cooperation I/II/III; Aggressive Coordination I/II/III; External Trade I/II/III; Food Standardization I/II/III; Police Coordination I/II/III; Transport I/II/III; Military Industry I/II/III; Colonial Offices I/II/III; Foreign Investment I/II/III; Creative Legislature III; Freedom of Movement I/II/III; Exploit Members III; Sacred Civics II/III; Ideological Truth I/II/III; Companies I/II/III; and Shared Canon II/III. Shared Canon raises assimilation from +10% to +25% at either of those tiers. KMPMP also replaces the level lists for Creative Legislature and Ideological Truth. |
+| Power Blocs | Member and leader bonuses, market integration, bloc leverage, identity reform and principle effects change. [Power Bloc comparison](POWER_BLOCS.md) |
 
-[Country ranks](../src/common/country_ranks/kmpmp_00_country_ranks.txt), [laws](../src/common/laws), [interest-group traits](../src/common/interest_group_traits), [Fascist ideology](../src/common/ideologies/kmpmp_01_character_ideologies.txt), [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt), [Power Bloc principles](../src/common/power_bloc_principles/kmpmp_00_power_bloc_principles.txt).
-
-**Leadership struggles.** A successful challenge takes 36 months instead of 12. The bloc founder keeps the 0.75 duration factor, so a successful challenge by the founder takes 27 months instead of nine. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
-
-**Population and leverage resistance.** The population-based resistance modifier scales with population divided by 1.2 million instead of 1 million. The scaling factor is still capped at 100, so the population contribution reaches its cap at 120 million people instead of 100 million. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
-
-For the economic effects of bloc statues, see [production methods](ECONOMY.md#shared-technology-building-and-production-method-changes).
+[Country ranks](../src/common/country_ranks/kmpmp_00_country_ranks.txt) · [Laws](../src/common/laws) · [Interest Group traits](../src/common/interest_group_traits) · [Fascist ideology](../src/common/ideologies/kmpmp_01_character_ideologies.txt)
 
 ## Recognition
 
@@ -195,25 +224,25 @@ These are KMPMP’s changes to the Society tree. Economic effects of Society res
 | Technology | KMPMP effect |
 | --- | --- |
 | Organized Sports | Reduces radicals caused by conquest by 5% and increases infamy decay by 10%. |
-| Psychiatry | Increases infamy decay by 5% and reduces infamy generated by 5%. |
+| Psychiatry | Adds +5% infamy decay alongside the inherited −5% infamy generation. |
 | Realism | Reduces infamy generated by 5%. |
-| Nationalism | Reduces infamy generated by 3% and enables the homeland-based infamy reduction rule. |
+| Nationalism | Adds −3% infamy generation alongside the inherited homeland-based infamy reduction. |
 | Postal Savings | The building cash-reserve bonus rises from +20% to +30%. |
 | Civilizing Mission | Reduces radicals caused by conquest by 5% and infamy generated by 5%. |
 | Anarchism | Reduces radicals caused by conquest by 5%. |
 | Socialism | Adds 5 percentage points to government-dividend efficiency. |
 | Corporatism | Reduces radicalism growth under Full Acceptance by 10% and under Second-class Citizen by 5%; increases the effect of Market Access on state prices by 5%. |
-| Pan-Nationalism | Reduces infamy generated by 5% and enables the shared-language infamy reduction rule. |
+| Pan-Nationalism | Adds −5% infamy generation alongside the inherited shared-language infamy reduction. |
 | Camera | Reduces infamy generated by 5% and reduces resistance to diplomatic leverage by 25%. |
-| Philosophical Pragmatism | Increases infamy decay by 5% and reduces infamy generated by 5%. |
+| Philosophical Pragmatism | Adds +5% infamy decay alongside the inherited −5% infamy generation. |
 | Identification Documents | Increases the effect of Market Access on state prices by 5%. |
 | Zeppelins | Market access price impact changes from +5% to 0%. |
 | Central Planning | Government-dividend efficiency changes from +5% to 0%. Adds one maximum company. |
-| Psychoanalysis | Increases infamy decay by 5%, and reduces radicals caused by conquest and infamy generated by 5% each. |
+| Psychoanalysis | Adds +5% infamy decay and −5% radicals from conquest alongside the inherited −5% infamy generation. |
 | Film | Reduces infamy generated by 5% and resistance to diplomatic leverage by 25%. |
 | Multilateral Alliances | Reduces radicals caused by conquest by 5%. |
 | Macroeconomics | Maximum companies change from +1 to 0 and market access price impact from +5% to 0%. Adds +25% building cash reserves. |
-| Behaviorism | Increases infamy decay by 5% and reduces infamy generated by 5%. |
+| Behaviorism | Adds +5% infamy decay alongside the inherited −5% infamy generation. |
 | Paved Roads | Adds 20 state trade capacity and increases the effect of Market Access on state prices by 5%. |
 
 ### New KMPMP technologies

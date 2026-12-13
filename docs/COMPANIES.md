@@ -18,7 +18,7 @@ The availability column records changed requirements for existing companies and 
 | --- | --- | --- | --- |
 | [Misr Spinning and Weaving Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Textile Mills, Cotton Plantations<br>Charters Silk Plantations | — | Loyalists from Political Movements +10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Dye Plantations throughput 0% → +10% |
 | [Egyptian State Railways](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Railway, **+Opium Plantations**<br>Charters Motor Industries | Visible beyond Misri countries. Founding requires a primary culture using Arabic graphics, Corporate Charters and level-5 railways in at least two incorporated Nile Basin states. | Maximum Infrastructure from Population +20<br>Trade Capacity +10%<br>Plantations Throughput 0% → +10% |
-| [Suez Canal Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Suez Canal in Sinai (at least 50% occupancy) and a level-5 port or trade center. An eligible country can found it even if another country already owns one. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
+| [Suez Canal Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Suez Canal in Sinai (at least 50% occupancy) and a level-5 port or trade center. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
 | [Fundidora de Fierro y Acero de Monterrey](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Coal Mines<br>Charters Iron Mines, **+Railway**, **+Motor Industries** | — | Railway throughput +5%<br>Iron Mines throughput +10%<br>Coal Mines throughput 0% → +5% |
 | [El Águila](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Oil Rigs<br>Charters Power Plants, **+Motor Industries** | — | Supply Ships Construction Efficiency +15%<br>Industrialists Approval +3<br>Industrialists Political Strength 0% → +10%<br>Mines Throughput 0% → +5% |
 | [Compañía de Salitres y Ferrocarril de Antofagasta](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Sulfur Mines, Railway<br>Charters Iron Mines, **+Coal Mines**, **+Explosives Factory**, **+Synthetics Plants** | — | Infrastructure +5% → +10%<br>Industrialists Approval +3 |
@@ -27,7 +27,7 @@ The availability column records changed requirements for existing companies and 
 | [La Rosada](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Arms Industries, Artillery Foundry<br>Charters Iron Mines, **+Lead Mines**, **+Coal Mines**, **+Logging Camps** | Loses Refined Steel. | Defense +5%<br>Iron Mines throughput +10% → +15%<br>Offense 0% → +5% |
 | [Peruvian Amazon Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Rubber Plantations<br>Charters Logging Camps | — | Loyalists from Political Movements +10%<br>Rubber Industry Employee Mortality +10%<br>Rubber Plantations throughput 0% → +10%<br>Plantations Throughput 0% → +10% |
 | [Klabin Irmãos & Cia.](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Paper Mills, Logging Camps<br>Charters Sulfur Mines, **+Dye Plantations**, **+Synthetics Plants** | — | Tooling Workshops throughput +10%<br>Maximum Infrastructure from Population +15<br>Arts Academy throughput 0% → +20% |
-| [Panama Canal Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Panama Canal in Panama (at least 50% occupancy) and a level-5 port or trade center. An eligible country can found it even if another country already owns one. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
+| [Panama Canal Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Panama Canal in Panama (at least 50% occupancy) and a level-5 port or trade center. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
 | [Tersâne-i Âmire](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Shipyards, Artillery Foundry, **+Iron Mines**<br>Charters Steel Mills, Explosives Factory | — | Ship Armor +5% → +3.75%<br>Motor Industries throughput 0% → +10%<br>Hull Attack Damage 0% → +3.75% |
 | [Ottoman Consumer Company](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Tobacco Plantations<br>Charters Opium Plantations | — | Technology Spread for Production +10%<br>Technology Spread for Society 0% → +15% |
 | [Allatini Mills](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Wheat Farms, Food Industries, **+Tea Plantations**<br>Charters Rye Farms, Glassworks, **+Vineyards** | Can meet the level-5 building requirement in incorporated Macedonia with vineyards or tea plantations as well as wheat farms. | Food Industries throughput +10%<br>Radicalism increases for the Violent Hostility Status -5% → -10%<br>Radicalism increases for the Cultural Erasure Status -5% → -10%<br>Radicalism increases for the Open Prejudice Status -5% → -10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Birth Rate 0% → +2% |
@@ -165,7 +165,20 @@ The availability column records changed requirements for existing companies and 
 
 ## KMPMP premium prestige goods: exact additions and effects
 
-KMPMP adds ten brands. Four use the Vanilla-style company journal. Basileiades develops **Premium Engines**, Căile Ferate Române **Premium Silk**, Steaua Română **Premium Oil**, and Centro Vitivinícola Nacional **Premium Wine**. The [company table](#company-building-scopes-and-prosperity-effects) lists all added brands, reused Vanilla brands and removals.
+KMPMP adds ten brands. The [company table](#company-building-scopes-and-prosperity-effects) gives the founding requirements, reused Vanilla brands and removals.
+
+| Brand | Base good | Company | Dedicated top-three journal |
+| --- | --- | --- | --- |
+| Calais Coal | Coal | Compagnie des mines d’Anzin | — |
+| Italian Art | Fine Art | G. Ricordi & C. | — |
+| La Plata Sulfur | Sulfur | La Plata Mining | — |
+| Potosi Lead | Lead | Compañía Estañífera de Llallagua | — |
+| Korean Lead | Lead | Korean Tungsten Company | — |
+| Russia Porcelain | Porcelain | Imperial Porcelan Factory | — |
+| Premium Engines | Engines | Basileiades | Yes |
+| Premium Silk | Silk | Căile Ferate Române | Yes |
+| Premium Oil | Oil | Steaua Română | Yes |
+| Premium Wine | Wine | Centro Vitivinícola Nacional | Yes |
 
 The journal becomes available when the company can develop the brand and activates once it is prosperous. It advances for each month the company is prosperous and the country ranks in the top three producers of the base good. Completion requires 36 qualifying months and that both conditions still hold. Losing the company can cause the journal to select another qualifying company and restart progress. Completion unlocks the brand for its company. The brand definitions give a +10% prestige bonus when produced.
 
