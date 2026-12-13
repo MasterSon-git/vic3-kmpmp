@@ -1,6 +1,6 @@
 # Politics and diplomacy
 
-Game rules, power and recognition, domestic politics, Power Blocs and diplomacy in Victoria 3 **1.15.3** with KMPMP. See [national starts and treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) for individual countries. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+Game rules, power and recognition, domestic politics, Power Blocs and diplomacy in Victoria 3 **1.15.3** with KMPMP. For individual countries, see [starting conditions](COUNTRY_CONTENT.md#start-setup) and [treaties and truces](COUNTRY_CONTENT.md#historical-diplomacy-differences). [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
 [Game rules](#game-rules) · [Diplomatic actions](#country-to-country-diplomatic-actions) · [Recognition](#recognition) · [Laws](#what-each-changed-law-does) · [Interest Groups](#interest-group-trait-effects-and-country-assignments) · [Player bonuses](#thirteen-selectable-player-bonuses) · [Society technologies](#society-technologies)
 
@@ -44,6 +44,8 @@ The full changes are in the [diplomatic actions](../src/common/diplomatic_action
 For the economic effects of bloc statues, see [production methods](ECONOMY.md#shared-technology-building-and-production-method-changes).
 
 ## Recognition
+
+Enforcing war goals no longer grants or removes progress in **Earning Recognition**. [War-goal effects](../src/common/scripted_effects/kmpmp_wargoal_enforced_effects.txt)
 
 Each month, GDP per capita of at least 1 and average standard of living above 12 each give +1, replacing Vanilla’s top-20 rankings in those categories. GDP per capita of 0.8 or less gives −1 in place of Vanilla’s penalty for absolute GDP outside the top 30. Standard of living below 10 also gives −1. The bonus for a top-10 absolute GDP and the other Vanilla checks still apply. [Recognition progress](../src/common/scripted_progress_bars/zz_kmpmp_00_victoria_progress_bars.txt)
 
@@ -174,8 +176,7 @@ The bonus decisions are visible to players, have zero AI chance, and can be take
 | Humiliated by Rival | Influence: -25% |
 | Weak Power Bloc | Cohesion −50% → −25%. |
 | Broken truce | Authority: -15%; Influence: -15%; Infamy Decay: -25%; Opposition Interest Group approval: -8 |
-| Abdication | Legitimacy: -10 |
-| Resign from office | Legitimacy: -15 |
+| Capitulating to a revolution | Abdicating as monarch applies −10 base legitimacy for ten years. Resigning from office applies −15 base legitimacy for ten years. [Capitulation](../src/common/scripted_effects/kmpmp_00_victoria_scripted_effects.txt) · [Modifiers](../src/common/static_modifiers/kmpmp_character_modifiers.txt) |
 
 ## Society technologies
 

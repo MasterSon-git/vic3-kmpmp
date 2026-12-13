@@ -4,6 +4,7 @@ National starts, balance modifiers, formations and campaign choices in KMPMP for
 
 - [Country balance](#country-balance) · [Starts](#start-setup) · [Formations and releases](#formable-and-releasable-countries) · [Treaties and truces](#historical-diplomacy-differences)
 - [Journal entries](#national-journal-entries) · [Decisions](#player-facing-country-decisions) · [Events](#player-facing-country-events) · [National modifiers](#country-bonuses-and-penalties)
+- <a name="company-building-scopes-and-prosperity-effects"></a>[Company comparison](COMPANIES.md#company-building-scopes-and-prosperity-effects) · <a name="country-facing-state-region-economic-changes"></a>[State resources and traits](STATE_REGIONS.md) · <a name="shared-technology-building-and-production-method-changes"></a>[Economy](ECONOMY.md) · [Military](MILITARY.md) · <a name="country-to-country-diplomatic-actions"></a>[Diplomatic actions](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)
 
 ## Country balance
 
@@ -60,6 +61,8 @@ The following populations are created in addition to the vanilla start. Cultures
 
 The active additions total 1,233,304 people for Portugal, 762,245 for Egypt, 1,438,262 for Bolivia, and 50,410 for North Peru: 3,484,221 people overall. [Southern Europe](../src/common/history/pops/kmpmp_01_south_europe.txt), [North Africa](../src/common/history/pops/kmpmp_03_north_africa.txt), [South America](../src/common/history/pops/kmpmp_07_south_america.txt), and [the Middle East](../src/common/history/pops/kmpmp_08_middle_easts.txt).
 
+<a name="added-starting-buildings"></a>
+
 ## Starting buildings
 
 These are the states and industries affected at the 1836 start. Counts are given for new buildings absent from the same Vanilla state holding and for opening levels verified in existing [fresh-start checks](https://github.com/MasterSon-git/vic3-kmpmp/pull/712). Where both histories assign ownership and the final total is unverified, the table lists the affected building without a level. See the [starting-building history](../src/common/history/buildings/kmpmp_buildings.txt) for exact assignments.
@@ -82,6 +85,8 @@ These are the states and industries affected at the 1836 start. Counts are given
 | Spain | Government administration in Valencia is affected. Its Naval Administration rises from 10 to 12. |
 | Netherlands | Government administration in Holland uses horizontal drawer cabinets. |
 | Carlist Spain | Arms industries in Basque Country make muskets with automation disabled. |
+
+<a name="ottoman-empire-complete-change-inventory"></a>
 
 ## Ottoman Tanzimat and A Proud Nation
 
@@ -202,6 +207,8 @@ The separate [starting truce script](../src/common/history/diplomacy/kmpmp_truce
 ## Country names, flags and colors
 
 Mexico gains the Gran Colombia name after completing A True Gran Colombia. Austria qualifies for the [Three Crowns flag](../src/common/flag_definitions/kmpmp_00_flag_definitions.txt) and [map color](../src/common/dynamic_country_map_colors/000_kmpmp_dynamic_country_map_colors.txt) with Hungarian, Serbian, Bosniak, Croat and Romanian primary cultures. The [name](../src/common/dynamic_country_names/kmpmp_00_dynamic_country_names.txt) also requires a Habsburg monarchy outside the Austria geographic region. Parthia receives a monarchy-dependent country name and dedicated flag; the Latin Empire receives a dedicated flag.
+
+<a name="complete-national-journal-entry-inventory"></a>
 
 ## National journal entries
 

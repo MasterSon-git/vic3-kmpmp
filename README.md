@@ -9,6 +9,8 @@ Features include fortifications and engineers, military supplies and stockpiling
 private-construction controls, canal and railway changes, selected Power Bloc
 functionality, diplomatic tools, country content and paper-map themes.
 
+<a name="country-documentation"></a>
+
 ## Documentation
 
 Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
@@ -25,6 +27,8 @@ Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
 | [Military](docs/MILITARY.md) | Forts, mobilization, supply, war support and military research |
 | [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, Power Blocs, diplomatic actions and Society research |
 | [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
+
+<a name="installation-and-development"></a>
 
 ## Installation
 

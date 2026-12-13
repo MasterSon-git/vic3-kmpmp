@@ -2,7 +2,7 @@
 
 Plan mobilization, supply and defense in Victoria 3 **1.15.3** with KMPMP. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
-[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Commander orders](#commander-orders) · [War support and shortages](#war-support-and-subjects) · [Military technology](ECONOMY.md#technology-changes-explained)
+[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Commander orders](#commander-orders) · [War support and shortages](#war-support-and-subjects) · [Military technology](#technology-changes-explained)
 
 ## Mobilization options
 
@@ -31,7 +31,9 @@ For Heavy Barrage, use a commander with an artillery trait and at least 20% of t
 
 ## War support and subjects
 
-KMPMP reduces the prestige gained as army power projection increases. [Army prestige modifier](../src/common/static_modifiers/kmpmp_00_code_static_modifiers.txt)
+KMPMP adds a −0.02% prestige-from-army-power-projection modifier that scales with total army power projection. [Army prestige modifier](../src/common/static_modifiers/kmpmp_00_code_static_modifiers.txt)
+
+Casualties count less toward war-support loss. The casualty factor is −0.825 instead of Vanilla’s −2.0, scaled by casualties relative to manpower. [War support define](../src/common/defines/kmpmp_00_defines.txt)
 
 There is an extra penalty based on the share of your incorporated states whose controller differs from their owner. The count includes occupation outside the war being evaluated. The contribution is 0 for no occupation, −0.1 below 10%, −0.5 at 10–<25%, −1 at 25–<50%, −2 at 50–<75%, −3 at 75–<90% and −10 at 90% or more. [Occupation count](../src/common/script_values/kmpmp_sv.txt) · [War-support values](../src/common/script_values/zz_kmpmp_war_support_values.txt)
 
