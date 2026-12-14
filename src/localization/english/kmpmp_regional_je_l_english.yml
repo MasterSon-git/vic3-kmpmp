@@ -71,3 +71,7 @@
  je_the_sugar_monopoly_status_hegemony:0 "Last monthly evaluation: you controlled [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] of 9 regions and received the hegemony reward."
  je_the_sugar_monopoly_status_qualifies:0 "Last monthly evaluation: you controlled [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] of 9 regions. You meet the minimum count; rewards are evaluated monthly."
  je_the_sugar_monopoly_status_below_threshold:0 "Last monthly evaluation: you controlled [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] of 9 regions. At least 5 are required for hegemony."
+
+ # kmpmp: Per-state ownership details for regional Journal Entry maps (#197).
+ kmpmp_regional_je_map_state_owned:0 "@green_checkmark! [THIS.GetState.GetName] — owned by [THIS.GetState.GetOwner.GetName]."
+ kmpmp_regional_je_map_state_missing:0 "@red_cross! [THIS.GetState.GetName] — owned by [THIS.GetState.GetOwner.GetName], controlled by [THIS.GetState.GetController.GetName]."

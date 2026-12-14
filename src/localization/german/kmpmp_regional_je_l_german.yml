@@ -70,3 +70,7 @@
  je_the_sugar_monopoly_status_hegemony:0 "Letzte monatliche Auswertung: Du kontrolliertest [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] von 9 Regionen und erhieltst den Hegemoniebonus."
  je_the_sugar_monopoly_status_qualifies:0 "Letzte monatliche Auswertung: Du kontrolliertest [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] von 9 Regionen. Du erfüllst die Mindestanzahl; die Belohnungen werden monatlich ausgewertet."
  je_the_sugar_monopoly_status_below_threshold:0 "Letzte monatliche Auswertung: Du kontrolliertest [ROOT.Var('var_count_states_the_sugar_monopoly').GetValue|0] von 9 Regionen. Für die Hegemonie sind mindestens 5 erforderlich."
+
+ # kmpmp: Einzelstaatliche Besitzinformationen für die Karten der regionalen Journaleinträge (#197).
+ kmpmp_regional_je_map_state_owned:0 "@green_checkmark! [THIS.GetState.GetName] — gehört [THIS.GetState.GetOwner.GetName]."
+ kmpmp_regional_je_map_state_missing:0 "@red_cross! [THIS.GetState.GetName] — gehört [THIS.GetState.GetOwner.GetName], kontrolliert von [THIS.GetState.GetController.GetName]."
