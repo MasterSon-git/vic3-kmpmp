@@ -32,7 +32,9 @@
 
 # prepared for cooltip
 #  kmpmp_owns_all_sca_states_tooltip: "HIER #tooltippable_name #tooltip:[GetPlayer.GetTooltipTag],DATA_TEST_TOOLTIP,ListOfStateRegionTooltip $NAME$#!#!"
- kmpmp_owns_all_sca_states_tooltip: "#tooltippable_name #tooltip:[GetPlayer.GetTooltipTag],EMPTY_STRING,ListOfStateRegionTooltip Required Scandinavian state regions#!#!" # kmpmp
+ kmpmp_owns_all_sca_states_tooltip: "Scandinavian state ownership (green = owned, red = missing):" # kmpmp
+ kmpmp_sca_state_owned_tt: "#green_checkmark! [THIS.GetState.GetName] — owned by [THIS.GetState.GetOwner.GetName]" # kmpmp
+ kmpmp_sca_state_missing_tt: "#red_cross! [THIS.GetState.GetName] — owned by [THIS.GetState.GetOwner.GetName], controlled by [THIS.GetState.GetController.GetName]" # kmpmp
  KMPMP_SCANDINAVIAN_STATES_TOOLTIP_TITLE: "Required Scandinavian state regions"
  KMPMP_SCANDINAVIAN_STATES_TOOLTIP_INTRO: "The list follows the Swedish, Danish and Norwegian cultural homelands. Every state within each listed region must be owned by your country. Regions that fail the ownership check are identified in the trigger's condition breakdown; occupation alone does not change ownership."
 
