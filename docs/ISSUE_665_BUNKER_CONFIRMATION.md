@@ -16,12 +16,14 @@ Issue [#665](https://github.com/MasterSon-git/vic3-kmpmp/issues/665) asks whethe
 
 ## Confirmation-flow audit
 
-- The issue's Vanilla 1.15.1 inspection identifies `ChangeProductionMethodMenuItem.Execute` as the selection action in `gui/switch_production_method_menu.gui`. The issue also records that the generic `ProductionMethodConfirmationPopup` exists in Vanilla `gui/popups.gui`.
-- KMPMP's `src/gui/00_kmpmp_production_methods.gui` customizes the production-method panel and opens the native switch menu through `RightClickMenuManager.ToggleSwitchProductionMethodMenuForType`. It does not replace the switch-menu item or provide a bunker-specific pre-execution callback.
-- KMPMP's `src/gui/popups.gui` contains a generic `default_confirmation_window`. Its Yes/No buttons call `PopupManager.AnswerYes(ConfirmationWindow.Self)` and `PopupManager.AnswerNo(ConfirmationWindow.Self)`. This establishes that the generic window can display and answer a confirmation; it does **not** establish a supported way for a script to create that window with a deferred `ChangeProductionMethodMenuItem.Execute` action and the original target selection.
+- The supplied Victoria 3 1.15.3 `gui/switch_production_method_menu.gui` confirms that inactive PM entries call `ChangeProductionMethodMenuItem.Execute` directly from their `onclick` handler. Active entries have no click handler. The menu exposes no conditional confirmation step or callback around that execution.
+- KMPMP's `src/gui/switch_production_method_menu.gui` mirrors this direct execution path for inactive entries. It does not add a bunker-specific pre-execution callback.
+- KMPMP's `src/gui/00_kmpmp_production_methods.gui` customizes the production-method panel and opens the native switch menu through `RightClickMenuManager.ToggleSwitchProductionMethodMenuForType`. It does not itself handle PM selection.
+- KMPMP's `src/gui/popups.gui` defines a dedicated `production_method_confirmation_popup`. Its three buttons call `ProductionMethodConfirmationPopup.Cancel`, `ProductionMethodConfirmationPopup.Exempt`, and `ProductionMethodConfirmationPopup.Continue`. This confirms that the popup widget and its engine-facing callbacks are exposed to GUI, but the inspected files contain no call that opens it for `FAE_pm_bunkers`, no condition tying it to a PM, and no evidence that `Continue` replays a deferred `ChangeProductionMethodMenuItem.Execute` with its original building selection.
+- The same file also contains the separate generic `default_confirmation_window`, whose Yes/No buttons call `PopupManager.AnswerYes(ConfirmationWindow.Self)` and `PopupManager.AnswerNo(ConfirmationWindow.Self)`. That generic window does not provide the missing PM-specific invocation path.
 - The inspected FAE on-action and scripted-effect files do not provide a production-method-selection interception point.
 
-The Vanilla menu call path cited above was verified in the issue against 1.15.1. This repository-side review did not have an installed 1.15.3 game directory with which to independently re-check the native menu implementation. No undocumented engine API or popup invocation method is assumed.
+The 1.15.3 switch-menu file was supplied and inspected directly for this review. No undocumented engine API or popup invocation method is assumed. The existence of the dedicated popup and its callbacks is not, by itself, proof that mods can invoke it with a deferred PM action or preserve the original target selection.
 
 ## Disposition
 
