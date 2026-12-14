@@ -735,11 +735,11 @@ Definitions are in [construction state traits](../src/common/state_traits/vtm_co
 
 ## State-region changes by 1836 owner
 
-Use this index with the [state values above](#country-facing-state-region-economic-changes). Split regions appear under every starting owner listed for that region. Resource and trait effects stay with the state region when territory changes hands.
+Use this index with the [state values above](#country-facing-state-region-economic-changes). Split regions appear under every starting owner listed for that region. Resource and trait effects stay with the state region when territory changes hands. The owner assignments were cross-checked against the supplied 1836 state-history definitions; state-name aliases are shown in parentheses where the game and regional inventory use different names.
 
 | Country at start | State regions with changed resources or arable values |
 | --- | --- |
-| Abkhazia, Mingrelia, Svaneti | Tiflis (part) |
+| Abkhazia, Mingrelia, Svaneti | Tiflis (Greater Caucasus) (part) |
 | Anangu, Ngumpin-Yapa, Worrorra | Northern Territory (part), Western Australia (part) |
 | Anhalt | Anhalt (part) |
 | Arnhem, Larrakia, Yolngu | Northern Territory (part) |
@@ -752,15 +752,15 @@ Use this index with the [state values above](#country-facing-state-region-econom
 | Brazil | Bahia, Ceará |
 | Bremen, Hamburg | Elbe (part) |
 | Brunswick | Brunswick (part) |
-| Bukhara, Khiva, Turkmenia | Merv (part) |
+| Bukhara, Khiva, Turkmenia | Merv (Merz) (part) |
 | Carlist Spain | Aragon (part), Basque Country, Catalonia (part) |
-| China | Northern Jilin, Shengjing |
+| China | Northern Jilin, Outer Manchuria, Shengjing |
 | Croatia | Croatia |
 | Denmark, Venezuela | West Indies (part) |
 | Douriango, Kulin, Yura | New South Wales (part) |
 | Dutch East Indies | South Sumatra |
 | Egypt | Adana (part), Lebanon, Lower Egypt, Middle Egypt, Palestine, Upper Egypt |
-| Ezochi | Yezo (part) |
+| Ezochi | Hokkaido (Yezo) (part) |
 | Finland | Kuopio, Ostrobothnia, Oulu, Uusimaa, West Karelia |
 | France | Auvergne-Limousin, Burgundy, Lorraine, Normandy, West Indies (part) |
 | Frankfurt, Hesse, Hesse-Kassel, Nassau, Waldeck | Hesse (part) |
@@ -769,14 +769,14 @@ Use this index with the [state values above](#country-facing-state-region-econom
 | Hanover | Brunswick (part), Elbe (part), Hanover (part) |
 | Herat | Herat |
 | Holstein, Lübeck, Schleswig | Schleswig-Holstein (part) |
-| Hungary | Great Hungarian Plain, Ruthenia |
-| Japan | Kanto, Shikoku, Tohoku, Yezo (part) |
-| Kabul, Kafiristan | Kabulistan (part) |
+| Hungary | Central Hungary, Great Hungarian Plain, Ruthenia |
+| Japan | Hokkaido (Yezo) (part), Kanto, Shikoku, Tohoku |
+| Kabul, Kafiristan | Kabul (part), Kabulistan (part) |
 | Kalat | Baluchistan (part) |
-| Kandahar | Baluchistan (part), Bampur (part), Kandahar |
+| Kandahar | Baluchistan (part), Bampur (part), Kandahar, Sistan (part) |
 | Karna | New South Wales (part), Northern Territory (part), Queensland (part) |
 | Kartu, Mirning, Noongar, Pilbara, Western Australia | Western Australia (part) |
-| Makran, Oman | Baluchistan (part), Bampur (part) |
+| Makran, Oman | Baluchistan (part), Bampur (part), Sistan (part) |
 | Mara, Pama, Waka-Gabi | Queensland (part) |
 | Mexico | Jalisco, México, Veracruz |
 | Netherlands | Gelre (part), West Indies (part) |
@@ -789,17 +789,17 @@ Use this index with the [state values above](#country-facing-state-region-econom
 | Ottoman Empire | Adana (part), Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, Trabzon |
 | Paakintyi, Wiradjuri | New South Wales (part), Queensland (part) |
 | Persia | Fars, Irak-i-Ajami, Luristan, Mazandaran, Persian Kurdistan, Semnan, Tabriz, Urmia |
-| Poland | Lithuania (part), Płock (part), Warszawa |
+| Poland | Greater Poland, Lithuania (part), Mazovia (part), Płock (part), Warszawa |
 | Portugal | Alentejo, Cape Verde |
 | Prussia | Anhalt (part), Brandenburg, Brunswick (part), East Prussia, North Rhine, Pomerania, Posen, Rhineland (part), Ruhr, West Prussia |
-| Russia | Baku, East Karelia, Elizavetpol, Hrodna, Kola, Lithuania (part), Płock (part), South Livonia (part), Tiflis (part), Volhynia |
+| Russia | Azerbaijan, Baku, Brest, East Karelia, Elizavetpol, Greater Caucasus (part), Hrodna, Kola, Lithuania (part), Mazovia (part), Płock (part), South Livonia (Riga) (part), Volhynia |
 | Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Saxony (part) |
 | Spain | Aragon (part), Asturias, Catalonia (part), Galicia, Lower Andalusia, Valencia |
 | Sweden | Götaland, Scania, Svealand |
 | Tasmania | Tasmania |
 | Transylvania | Northern Transylvania |
 | Two Sicilies | Calabria, Sicily |
-| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Tallinn |
+| United Baltic Provinces | Courland, North Livonia (Tartu), South Livonia (Riga) (part), Tallinn |
 | United Tribes | North Island (part) |
 
 ## Incorporation
