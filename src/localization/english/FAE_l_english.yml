@@ -82,6 +82,7 @@
     FAE_pm_bastion_forts:   "Bastion Forts"
     FAE_pm_polygonal_forts: "Polygonal Forts"
     FAE_pm_bunkers:         "Bunkers & Pillboxes"
+    FAE_BUNKER_PM_SWITCH_WARNING: "Switching to Bunkers & Pillboxes changes fort staffing and combat effects and can trigger the 52-week fort reconstruction penalty, temporarily reducing defense. This is a warning only; it does not pause or cancel the change."
 
     FAE_pm_wood_palisades: "Wooden Palisades"
     FAE_pm_stone_iron:     "Stone & Iron"
