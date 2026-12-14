@@ -489,16 +489,3 @@ The following evidence is still missing:
 Absence of a hook in the supplied `common/` tree or generated script catalogue is not proof that no engine-side hook exists. The remaining GUI/runtime checks are listed rather than guessed.
 
 No gameplay, balance, localization or country-content files were changed. No player-facing documentation update is needed for this research-only PR.
-
-
-This is a substantially expanded, source-backed investigation, but it is not honest to claim a complete local Vanilla source audit from the GitHub integration alone.
-
-Not available in this environment:
-
-- the installed Victoria 3 1.15.3 `game/common/ai_strategies`, `game/common/defines/00_ai.txt`, military-management definitions and all related Vanilla script files as a complete local tree;
-- the user's generated `script_docs` output from the actual installed build;
-- a running 1.15.3 multiplayer host/client session and save files for handoff, rehost, country formation and desync tests.
-
-The versioned generated docs and official patch notes narrow the problem substantially, but absence of a hook in the script catalogue is not proof that no engine-side hook exists. The remaining local-source and runtime checks are specifically called out rather than guessed.
-
-No gameplay, balance, localization or country-content files were changed. No player-facing documentation update is needed for this research-only PR.
