@@ -28,18 +28,13 @@ REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_mediterranean = yes }
             custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: List every constituent state so split regions show the exact missing pieces (#197).
+            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
             state_region = {
                 any_scope_state = {
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_owned
-                        owner = scope:journal_entry.owner
-                    }
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_missing
-                        NOT = { owner = scope:journal_entry.owner }
-                    }
                     count = all
+                    list_scopes = yes
+                    show_trigger_per_scope = yes
+                    owner = scope:journal_entry.owner
                 }
             }
             if = {
@@ -295,18 +290,13 @@ REPLACE_OR_CREATE:je_leader_of_latin_america = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_latin_america = yes }
             custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: List every constituent state so split regions show the exact missing pieces (#197).
+            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
             state_region = {
                 any_scope_state = {
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_owned
-                        owner = scope:journal_entry.owner
-                    }
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_missing
-                        NOT = { owner = scope:journal_entry.owner }
-                    }
                     count = all
+                    list_scopes = yes
+                    show_trigger_per_scope = yes
+                    owner = scope:journal_entry.owner
                 }
             }
             if = {
@@ -473,18 +463,13 @@ REPLACE_OR_CREATE:je_ruler_of_the_east = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_east = yes }
             custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: List every constituent state so split regions show the exact missing pieces (#197).
+            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
             state_region = {
                 any_scope_state = {
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_owned
-                        owner = scope:journal_entry.owner
-                    }
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_missing
-                        NOT = { owner = scope:journal_entry.owner }
-                    }
                     count = all
+                    list_scopes = yes
+                    show_trigger_per_scope = yes
+                    owner = scope:journal_entry.owner
                 }
             }
             if = {
@@ -703,18 +688,13 @@ REPLACE_OR_CREATE:je_the_sugar_monopoly = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_sugar = yes }
             custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: List every constituent state so split regions show the exact missing pieces (#197).
+            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
             state_region = {
                 any_scope_state = {
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_owned
-                        owner = scope:journal_entry.owner
-                    }
-                    custom_tooltip = {
-                        text = kmpmp_regional_je_map_state_missing
-                        NOT = { owner = scope:journal_entry.owner }
-                    }
                     count = all
+                    list_scopes = yes
+                    show_trigger_per_scope = yes
+                    owner = scope:journal_entry.owner
                 }
             }
             if = {
