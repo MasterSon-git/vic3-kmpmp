@@ -1,6 +1,6 @@
 # Country profiles
 
-Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [All documentation](../README.md#documentation).
+Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [State changes by starting owner](#state-resource-and-arable-land-changes-by-1836-owner) · [All documentation](../README.md#documentation).
 
 Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
@@ -227,3 +227,71 @@ State changes follow the region as ownership changes. Companies named in a profi
 - **British East India Company.** Its Industrialists use a separate company-country assignment. It is excluded from the Protestant Work Ethic trait rule. [Interest Groups](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
 - **Moldavia, Montenegro and Oman.** Russia’s commitments to Moldavia and Montenegro are shorter. The Oman–Persia treaty port and money-transfer treaty at Hormuz is removed. [Starting treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
 - **Releasables and culture mergers.** Starting culture mergers can change access to Vanilla formables. KMPMP also changes the region requirements for releasing Amazonia, Cherokee, Egypt and Occitania. [Culture and homeland checks](COUNTRY_CONTENT.md#indirect-effects-of-the-starting-culture-mergers) · [Release requirements](COUNTRY_CONTENT.md#releasing-countries)
+
+
+## State resource and arable-land changes by 1836 owner
+
+This country-by-country index complements the complete state inventory in [State regions](STATE_REGIONS.md#complete-resource-availability-by-state). It records only values changed by KMPMP from the supplied Vanilla 1.15.3 state-region files. Values are Vanilla → KMPMP. A split state is listed under every starting owner that holds a part of it; this does not mean each owner controls the whole state. The state inventory remains the reference for the resulting resource assignments in full.
+
+| Starting country or owner group | State changes affecting its 1836 territory |
+| --- | --- |
+| Anangu, Ngumpin-Yapa, Worrorra | Northern Territory: Arable land 10→30.; Western Australia: Arable land 36→110. |
+| Anhalt | Anhalt: Arable land 75→100; coal 44→57. |
+| Arnhem, Larrakia, Yolngu | Northern Territory: Arable land 10→30. |
+| Arrernte, Garawa | Northern Territory: Arable land 10→30.; Queensland: Arable land 20→90. |
+| Austria | Dalmatia: Fishing 13→15.; Lombardy: Arable land 110→130; iron 27→40; lead 19→30.; Styria: Sulfur cap —→15. |
+| Baden | Baden: Arable land 50→70; iron 15→25; logging 11→17. |
+| Bavaria | Bavaria: Arable land 65→95.; Franconia: Arable land 80→110.; Rhineland: Arable land 55→70; iron cap —→20; logging 11→14. |
+| Belgium | Gelre: Iron cap —→20. |
+| Bolivia | Antofagasta: Arable land 10→60; coal cap —→30; fishing 5→10; logging cap —→9. |
+| Brazil | Bahia: Coal cap —→20; iron 15→20.; Ceará: Coal cap —→15; iron 18→20. |
+| Bremen, Hamburg | Elbe: Arable land 30→65; fishing 5→10; logging 9→15. |
+| Brunswick | Brunswick: Arable land 30→70. |
+| Carlist Spain | Aragon: Coal 18→28; iron 5→22.; Basque Country: Coal 4→60.; Catalonia: Coal 14→24; iron 5→22; lead 6→37; logging 6→9. |
+| China | Shengjing: Undiscovered oil 20→25. |
+| Croatia | Croatia: Fishing 5→15. |
+| Denmark, Venezuela | West Indies: Arable land 30→40. |
+| Douriango, Kulin, Yura | New South Wales: Arable land 40→70. |
+| Dutch East Indies | South Sumatra: Undiscovered oil 20→25. |
+| Egypt | Adana: Arable land 15→30; iron cap —→20.; Lebanon: Iron cap —→20; logging 4→10.; Lower Egypt: Fishing 6→10; logging 2→7; sulfur 20→30.; Middle Egypt: Arable land 50→60; logging 2→5.; Palestine: Coal cap —→20; logging 5→10.; Upper Egypt: Arable land 40→60; logging 2→5. |
+| Finland | Kuopio: Arable land 25→35.; Ostrobothnia: Arable land 15→25.; Oulu: Arable land 8→18.; Uusimaa: Arable land 32→42.; West Karelia: Arable land 22→32. |
+| France | Auvergne-Limousin: Sulfur cap —→25.; Burgundy: Coal cap —→20.; Lorraine: Coal cap —→20.; Normandy: Coal cap —→20.; West Indies: Arable land 30→40. |
+| Frankfurt, Hesse, Hesse-Kassel, Nassau, Waldeck | Hesse: Arable land 80→95; iron 30→40; logging 8→13. |
+| Great Britain | Bahamas: Arable land 10→30; tobacco plantation added to arable-resource list.; West Indies: Arable land 30→40. |
+| Haiti | Santo Domingo: Arable land 30→40. |
+| Hanover | Brunswick: Arable land 30→70.; Elbe: Arable land 30→65; fishing 5→10; logging 9→15.; Hannover: Arable land 60→90; fishing 4→10; logging 9→15. |
+| Herat | Herat: Iron 6→41. |
+| Holstein, Lübeck, Schleswig | Schleswig-Holstein: Arable land 40→55; fishing 6→10; logging 6→10. |
+| Hungary | Ruthenia: Iron cap —→30. |
+| Japan | Kanto: Iron 3→9; undiscovered oil amount —→15.; Shikoku: Coal cap —→25; iron 4→30.; Tohoku: Arable land 80→100; coal 6→30. |
+| Kalat | Baluchistan: Iron 20→10. |
+| Kandahar | Baluchistan: Iron 20→10.; Kandahar: Iron Mines cap 5→—. |
+| Karna | New South Wales: Arable land 40→70.; Northern Territory: Arable land 10→30.; Queensland: Arable land 20→90. |
+| Kartu, Mirning, Noongar, Pilbara, Western Australia | Western Australia: Arable land 36→110. |
+| Makran, Oman | Baluchistan: Iron 20→10. |
+| Mara, Pama, Waka-Gabi | Queensland: Arable land 20→90. |
+| Mexico | Jalisco: Coal cap —→25.; Mexico: Coal cap —→30; iron 9→20; lead 12→25; logging 7→15.; Veracruz: Logging 6→13. |
+| Netherlands | Gelre: Iron cap —→20.; West Indies: Arable land 30→40. |
+| New South Wales | New South Wales: Arable land 40→70.; North Island: Arable land 30→40.; Northern Territory: Arable land 10→30.; Queensland: Arable land 20→90. |
+| Ngāi Tahu | South Island: Arable land 30→50. |
+| Ngāti Toa | North Island: Arable land 30→40.; South Island: Arable land 30→50. |
+| North Peru | Lima: Arable land 40→77; iron 21→30; logging 11→20; sulfur 28→40. |
+| Norway | Eastern Norway: Arable land 20→40; iron 18→30.; Northern Norway: Arable land 20→30; iron 18→25; sulfur 20→30; whaling 10→15.; Western Norway: Arable land 20→40; sulfur 20→30; undiscovered oil amount —→25. |
+| Oldenburg | Hannover: Arable land 60→90; fishing 4→10; logging 9→15. |
+| Ottoman Empire | Adana: Arable land 15→30; iron cap —→20.; Ankara: Arable land 65→85; opium plantation removed from arable-resource list.; Aydin: Arable land 35→47; iron cap —→30; logging 5→10.; Baghdad: Arable land 40→55.; Basra: Arable land 30→55.; Erzurum: Iron 30→35; lead 36→46; logging 9→14; sulfur cap —→35.; Kastamonu: Arable land 35→50; iron cap —→30; logging 11→15.; Konya: Arable land 40→58; fishing 6→12; logging 4→15.; Mosul: Arable land 30→50; iron cap —→15.; Northern Thrace: Coal cap —→30; fishing 6→12.; Trabzon: Arable land 40→52. Iron Mines cap 21→—. |
+| Paakintyi, Wiradjuri | New South Wales: Arable land 40→70.; Queensland: Arable land 20→90. |
+| Persia | Fars: Iron Mines cap 5→—.; Irakajemi: Iron 7→27.; Luristan: Arable land 40→53; logging 3→8. Iron Mines cap 3→—.; Mazandaran: Iron 11→31.; Persian Kurdistan: Logging 4→12. Iron Mines cap 3→—.; Semnan: Iron Mines cap 4→—.; Tabriz: Coal 20→30; iron 20→35; logging 5→8.; Urmia: Arable land 50→70; logging 2→10. Iron Mines cap 10→—. |
+| Poland | Lithuania: Arable land 56→66. |
+| Portugal | Alentejo: Arable land unchanged; coal 4→30; fishing 6→4; iron 16→30; logging 2→10.; Cape Verde: Arable land 4→6. |
+| Prussia | Anhalt: Arable land 75→100; coal 44→57.; Brandenburg: Arable land 50→85; coal 44→60; logging 6→14.; Brunswick: Arable land 30→70.; East Prussia: Arable land 40→70; fishing 10→15.; North Rhine: Arable land 77→90; coal 25→35; iron 20→30; logging 7→15.; Pomerania: Arable land 55→75; fishing 10→12.; Posen: Arable land 90→115; iron 24→36; logging 9→15.; Rhineland: Arable land 55→70; iron cap —→20; logging 11→14.; Ruhr: Arable land 39→50; iron 10→35; logging 4→15.; West Prussia: Arable land 40→70; fishing 10→13; logging 8→12. |
+| Russia | East Karelia: Arable land 10→20.; Elizavetpol: Undiscovered oil amount —→30.; Kola: Arable land 2→12.; Lithuania: Arable land 56→66.; Volhynia: Arable land 40→70. |
+| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Saxony: Arable land 100→140; iron 30→40; logging 6→16. |
+| Spain | Aragon: Coal 18→28; iron 5→22.; Asturias: Arable land 21→42; iron 5→40.; Catalonia: Coal 14→24; iron 5→22; lead 6→37; logging 6→9.; Galicia: Fishing 8→12; iron 4→36.; Lower Andalusia: Arable land 67→95; logging 4→12.; Valencia: Coal 12→22; logging 5→10; sulfur cap —→20. |
+| Sweden | Götaland: Arable land 35→50; iron 15→25.; Scania: Arable land 20→30; iron cap —→5.; Svealand: Arable land 30→45; coal cap —→15. |
+| Tasmania | Tasmania: Arable land 15→25. |
+| Transylvania | Northern Transylvania: Arable land 50→80; sulfur cap —→30. |
+| Two Sicilies | Calabria: Coal 16→30; iron 24→30.; Sicily: Iron cap —→20. |
+| United Baltic Provinces | Courland: Arable land 22→47; fishing 6→8.; Tallinn: Arable land 22→50. |
+| United Tribes | North Island: Arable land 30→40. |
+
+**Changed states not matched to an owner in the existing 1836 ownership index:** Greater Poland (Logging 9→15.); Mazovia (Coal 24→54; iron cap —→30; logging 8→20.); Central Hungary (Arable land 110→130.); Sistan (Iron 14→29.); Azerbaijan (Undiscovered oil 100→150.); Kabul (Iron 10→1.); Tiflis (Greater Caucasus) (Undiscovered oil amount —→60.); Outer Manchuria (Undiscovered oil 20→25.); Hokkaido (Coal 59→56; iron 4→43; lead 5→50; logging 9→21; sulfur 22→47.); Brest (Arable land 75→100.); South Livonia (Riga) (Arable land 38→63.); Merz (Iron 21→6.); North Livonia (Tartu) (Arable land 18→45.). These are deliberately not assigned to a country here rather than guessing their 1836 ownership. Their state-level changes remain documented in [State regions](STATE_REGIONS.md#country-facing-state-region-economic-changes).
