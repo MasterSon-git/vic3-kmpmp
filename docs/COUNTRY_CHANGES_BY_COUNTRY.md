@@ -32,6 +32,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 - **Campaign.** Denmark holds Zealand at the start, satisfying one gate for [Scandinavia](#scandinavia). Protestant Devout get the Work Ethic mortality reduction. Danish West Indies holdings share the Caribbean Sea plantation bonus. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [State traits](STATE_REGIONS.md#state-traits)
 - **Companies.** A.P. Møller and Chr. Hansen are among the companies with Danish preferred headquarters. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+- **State resource and arable changes at the 1836 start.** **West Indies:** Arable land 30→40. The West Indies are split between Denmark and Venezuela at the 1836 start; this records the change to the part held by Denmark. See the [complete state inventory](STATE_REGIONS.md#complete-resource-availability-by-state) for all configured resources.
 
 ### France
 
