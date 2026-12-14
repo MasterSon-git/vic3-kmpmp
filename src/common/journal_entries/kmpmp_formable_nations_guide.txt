@@ -1,0 +1,9 @@
+﻿# kmpmp: Provide a read-only index of KMPMP formable nations (#153).
+REPLACE_OR_CREATE:je_kmpmp_formable_nations_guide = {
+    activation_description = { always = yes }
+    group = je_group_foreign_affairs
+    icon = "gfx/interface/icons/event_icons/event_map.dds"
+    is_shown_when_inactive = {
+        always = yes
+    }
+}

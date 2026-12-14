@@ -266,6 +266,12 @@ Mexico gains the Gran Colombia name after completing A True Gran Colombia. Austr
 
 ## National journal entries
 
+### New informational entries
+
+| Journal entry | Who and when | What it does |
+| --- | --- | --- |
+| [KMPMP Formable Nations Guide](../src/common/journal_entries/kmpmp_formable_nations_guide.txt) | Every country; always visible. | Read-only index of formations with KMPMP-specific requirements or rewards. The native formation panel remains authoritative for live eligibility. The guide does not change formation rules; regional competition entries are explicitly excluded. |
+
 ### Replacements and revisions to existing national entries
 
 | Journal entry | Who and when | What changed, what must happen, and what the result does |
