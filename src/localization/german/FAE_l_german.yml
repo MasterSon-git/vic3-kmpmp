@@ -82,6 +82,7 @@
     FAE_pm_bastion_forts:   "Einfaches Fort"
     FAE_pm_polygonal_forts: "Stern Festungen"
     FAE_pm_bunkers:         "Bunker & Pillboxen"
+    FAE_BUNKER_PM_SWITCH_WARNING: "Der Wechsel zu Bunkern & Pillboxen ändert die Personalstruktur und Kampfeffekte der Festung und kann den 52-wöchigen Wiederaufbau-Malus auslösen, der die Verteidigung vorübergehend senkt. Dies ist nur ein Hinweis; der Wechsel wird dadurch weder angehalten noch abgebrochen."
 
     FAE_pm_wood_palisades: "Holz Palisaden"
     FAE_pm_stone_iron:     "Stein & Eisen"
