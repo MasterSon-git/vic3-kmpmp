@@ -1,49 +1,36 @@
 types TooltipTypes
 {
-    # kmpmp
+    # kmpmp: Show the dynamically initialized Scandinavian homeland state-region list (#424).
     type FancyTooltip_ListOf_StateRegion = FancyTooltipWidgetType {
-		blockoverride "text" {
-			#text = "DATA_STATE_REGION_NAME_TOOLTIP"
-            raw_text = "text - schnulli"
-		}
+        blockoverride "text" {}
 
-		blockoverride "name" {
-			# raw_text = "[StateRegion.GetNameNoFormatting]"
-            #raw_text = "name - schnulli [Scope.GetFlagName('list_name')]"
-            raw_text = "name - schnulli"
-		}
+        blockoverride "name" {
+            text = "KMPMP_SCANDINAVIAN_STATES_TOOLTIP_TITLE"
+        }
 
-		blockoverride "type" {
-			# text = "TOOLTIP_TYPE_STATE_REGION"
-		}
+        blockoverride "type" {
+            text = "TOOLTIP_TYPE_STATE_REGION"
+        }
 
         blockoverride "tooltip_content_after" {
             DefaultTooltipTextBox = {
-                raw_text = "tooltip_content_after"
+                text = "KMPMP_SCANDINAVIAN_STATES_TOOLTIP_INTRO"
             }
 
             flowcontainer = {
                 direction = vertical
-
                 datamodel = "[GetGlobalList('states_sca')]"
-                datacontext = "[Scope.AccessStateRegion]"
-                
-                DefaultTooltipTextBox = {
-                    raw_text = "items:"
-                }
 
                 item = {
                     flowcontainer = {
-                        DefaultTooltipTextBox = {
-                            text = "[Scope.AccessStateRegion.GetNameNoFormatting]"
-                        }
+                        datacontext = "[Scope.AccessStateRegion]"
+
                         DefaultTooltipTextBox = {
                             text = "[StateRegion.GetNameNoFormatting]"
                         }
                     }
-                    
                 }
             }
         }
-	}
+    }
 }
