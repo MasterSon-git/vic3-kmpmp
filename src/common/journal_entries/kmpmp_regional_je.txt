@@ -1,9 +1,105 @@
 ﻿# kmpmp: Track regional control of the Mediterranean (#195).
 REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
+    context = country # kmpmp: Keep each objective tied to its owning country.
+
+    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
+    # state-scope callback can compare ownership against its own JE owner.
+    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    map_color = {
+        if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_mediterranean = yes
+                kmpmp_state_region_qualifies_for_je_map = yes
+                kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
+            }
+            value = { 45 150 75 }
+        }
+        else_if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_mediterranean = yes
+            }
+            value = { 175 65 65 }
+        }
+    }
+    # kmpmp: Explain why this state region does or does not qualify on hover.
+    map_tooltip = {
+        if = {
+            limit = { kmpmp_state_is_required_for_je_map_mediterranean = yes }
+            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
+            if = {
+                limit = {
+                    kmpmp_state_region_qualifies_for_je_map = yes
+                    kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
+                }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
+            }
+            else_if = {
+                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_incorporation"
+            }
+            else = {
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
+            }
+        }
+    }
+
     activation_description = { always = yes }
 
     group = je_group_foreign_affairs
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"
+
+    # kmpmp: Report the latest monthly evaluation without changing reward cadence.
+    # Display the last monthly evaluation without introducing a progress bar or changing reward timing.
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_domination
+                trigger = {
+                    var:var_count_states_master_of_mediterranean_sea >= 13
+                    has_modifier = kmpmp_mediterranean_sea_domination
+                }
+            }
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_domination_lost
+                trigger = { has_modifier = kmpmp_mediterranean_sea_domination_negative }
+            }
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_hegemony
+                trigger = { has_modifier = kmpmp_mediterranean_sea_hegemony }
+            }
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_rival_leads
+                trigger = {
+                    var:var_count_states_master_of_mediterranean_sea >= 6
+                    any_in_global_list = {
+                        variable = countries_je_master_of_mediterranean_sea
+                        exists = THIS
+                        NOT = { THIS = ROOT }
+                        var:var_count_states_master_of_mediterranean_sea > ROOT.var:var_count_states_master_of_mediterranean_sea
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_tied
+                trigger = {
+                    var:var_count_states_master_of_mediterranean_sea >= 6
+                    any_in_global_list = {
+                        variable = countries_je_master_of_mediterranean_sea
+                        exists = THIS
+                        NOT = { THIS = ROOT }
+                        var:var_count_states_master_of_mediterranean_sea = ROOT.var:var_count_states_master_of_mediterranean_sea
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = je_master_of_mediterranean_sea_status_qualifies
+                trigger = { var:var_count_states_master_of_mediterranean_sea >= 6 }
+            }
+            desc = je_master_of_mediterranean_sea_status_below_threshold
+        }
+    }
 
     is_shown_when_inactive = {
         country_is_valid_for_je_master_of_mediterranean_sea = yes
@@ -158,10 +254,86 @@ REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
 
 # kmpmp: Track Latin American leadership using the state-count comparison shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_leader_of_latin_america = {
+    context = country # kmpmp: Keep each objective tied to its owning country.
+
+    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
+    # state-scope callback can compare ownership against its own JE owner.
+    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    map_color = {
+        if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_latin_america = yes
+                kmpmp_state_region_qualifies_for_je_map = yes
+            }
+            value = { 45 150 75 }
+        }
+        else_if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_latin_america = yes
+            }
+            value = { 175 65 65 }
+        }
+    }
+    # kmpmp: Explain why this state region does or does not qualify on hover.
+    map_tooltip = {
+        if = {
+            limit = { kmpmp_state_is_required_for_je_map_latin_america = yes }
+            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
+            if = {
+                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
+            }
+            else = {
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
+            }
+        }
+    }
+
     activation_description = { always = yes }
 
     group = je_group_foreign_affairs
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"
+
+    # kmpmp: Report the latest monthly evaluation without changing reward cadence.
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_leader_of_latin_america_status_hegemony
+                trigger = { has_modifier = kmpmp_leader_of_latin_america_hegemony }
+            }
+            triggered_desc = {
+                desc = je_leader_of_latin_america_status_rival_leads
+                trigger = {
+                    var:var_count_states_leader_of_latin_america >= 10
+                    any_in_global_list = {
+                        variable = countries_je_leader_of_latin_america
+                        exists = THIS
+                        NOT = { THIS = ROOT }
+                        var:var_count_states_leader_of_latin_america > ROOT.var:var_count_states_leader_of_latin_america
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = je_leader_of_latin_america_status_tied
+                trigger = {
+                    var:var_count_states_leader_of_latin_america >= 10
+                    any_in_global_list = {
+                        variable = countries_je_leader_of_latin_america
+                        exists = THIS
+                        NOT = { THIS = ROOT }
+                        var:var_count_states_leader_of_latin_america = ROOT.var:var_count_states_leader_of_latin_america
+                    }
+                }
+            }
+            triggered_desc = {
+                desc = je_leader_of_latin_america_status_qualifies
+                trigger = { var:var_count_states_leader_of_latin_america >= 10 }
+            }
+            desc = je_leader_of_latin_america_status_below_threshold
+        }
+    }
 
     is_shown_when_inactive = {
         country_is_valid_for_je_leader_of_latin_america = yes
@@ -246,10 +418,77 @@ REPLACE_OR_CREATE:je_leader_of_latin_america = {
 
 # kmpmp: Track eastern leadership using the regional control structure shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_ruler_of_the_east = {
+    context = country # kmpmp: Keep each objective tied to its owning country.
+
+    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
+    # state-scope callback can compare ownership against its own JE owner.
+    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    map_color = {
+        if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_east = yes
+                kmpmp_state_region_qualifies_for_je_map = yes
+            }
+            value = { 45 150 75 }
+        }
+        else_if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_east = yes
+            }
+            value = { 175 65 65 }
+        }
+    }
+    # kmpmp: Explain why this state region does or does not qualify on hover.
+    map_tooltip = {
+        if = {
+            limit = { kmpmp_state_is_required_for_je_map_east = yes }
+            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
+            if = {
+                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
+            }
+            else = {
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
+            }
+        }
+    }
+
     activation_description = { always = yes }
 
     group = je_group_foreign_affairs
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"
+
+    # kmpmp: Report the latest monthly evaluation without changing reward cadence.
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_ruler_of_the_east_status_domination
+                trigger = {
+                    var:var_count_states_ruler_of_the_east >= 13
+                    has_modifier = kmpmp_ruler_of_the_east_domination
+                }
+            }
+            triggered_desc = {
+                desc = je_ruler_of_the_east_status_domination_lost
+                trigger = { has_modifier = kmpmp_ruler_of_the_east_domination_negative }
+            }
+            triggered_desc = {
+                desc = je_ruler_of_the_east_status_hegemony
+                trigger = { has_modifier = kmpmp_ruler_of_the_east_hegemony }
+            }
+            triggered_desc = {
+                desc = je_ruler_of_the_east_status_hegemony_lost
+                trigger = { has_modifier = kmpmp_ruler_of_the_east_hegemony_negative }
+            }
+            triggered_desc = {
+                desc = je_ruler_of_the_east_status_qualifies
+                trigger = { var:var_count_states_ruler_of_the_east >= 7 }
+            }
+            desc = je_ruler_of_the_east_status_below_threshold
+        }
+    }
 
     is_shown_when_inactive = {
         country_is_valid_for_je_ruler_of_the_east = yes
@@ -394,10 +633,81 @@ REPLACE_OR_CREATE:je_ruler_of_the_east = {
 
 # kmpmp: Track the sugar monopoly using the regional control structure shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_the_sugar_monopoly = {
+    context = country # kmpmp: Keep each objective tied to its owning country.
+
+    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
+    # state-scope callback can compare ownership against its own JE owner.
+    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    map_color = {
+        if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_sugar = yes
+                kmpmp_state_region_qualifies_for_je_map = yes
+                kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
+            }
+            value = { 45 150 75 }
+        }
+        else_if = {
+            limit = {
+                exists = scope:journal_entry
+                kmpmp_state_is_required_for_je_map_sugar = yes
+            }
+            value = { 175 65 65 }
+        }
+    }
+    # kmpmp: Explain why this state region does or does not qualify on hover.
+    map_tooltip = {
+        if = {
+            limit = { kmpmp_state_is_required_for_je_map_sugar = yes }
+            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
+            if = {
+                limit = {
+                    kmpmp_state_region_qualifies_for_je_map = yes
+                    kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
+                }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
+            }
+            else_if = {
+                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_incorporation"
+            }
+            else = {
+                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
+            }
+        }
+    }
+
     activation_description = { always = yes }
 
     group = je_group_foreign_affairs
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"
+
+    # kmpmp: Report the latest monthly evaluation without changing reward cadence.
+    status_desc = {
+        first_valid = {
+            triggered_desc = {
+                desc = je_the_sugar_monopoly_status_domination
+                trigger = {
+                    var:var_count_states_the_sugar_monopoly >= 9
+                    has_modifier = kmpmp_the_sugar_monopoly_domination
+                }
+            }
+            triggered_desc = {
+                desc = je_the_sugar_monopoly_status_domination_lost
+                trigger = { has_modifier = kmpmp_the_sugar_monopoly_domination_negative }
+            }
+            triggered_desc = {
+                desc = je_the_sugar_monopoly_status_hegemony
+                trigger = { has_modifier = kmpmp_the_sugar_monopoly_hegemony }
+            }
+            triggered_desc = {
+                desc = je_the_sugar_monopoly_status_qualifies
+                trigger = { var:var_count_states_the_sugar_monopoly >= 5 }
+            }
+            desc = je_the_sugar_monopoly_status_below_threshold
+        }
+    }
 
     is_shown_when_inactive = {
         always = yes
