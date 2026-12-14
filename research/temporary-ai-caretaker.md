@@ -13,7 +13,7 @@ The most important baseline fact missed by the first draft is that **Vanilla 1.1
 
 The mod's problem therefore begins **after the host authorizes AI control**, not at the disconnect itself. The native handoff should be reused rather than replaced. The issue's separate case—loading an ongoing save while a former player is absent or late to join—is not described by the patch notes and still needs an in-game test.
 
-The 1.15.3 generated script documentation exposes current control checks (`is_player`, `is_ai`), country and monthly on-actions, and some AI-weighting surfaces. It does not expose a documented historical-player trigger or a dedicated player-join/leave/disconnect on-action. The GUI documentation does expose `PlayerIsHost`, but as a GUI global function, not a script trigger. Consequently:
+The generated 1.15.3 script documentation and the supplied Vanilla `common/` source archive confirm current control checks (`is_player`, `is_ai`), country and monthly on-actions, and a substantial set of AI strategy controls. They expose no documented historical-player trigger or dedicated player-join/leave/disconnect on-action. The GUI documentation does expose `PlayerIsHost`, but as a GUI global function, not a script trigger. Consequently:
 
 - A saved country flag can represent historical eligibility, but reliably setting it at every human takeover is the main lifecycle gap.
 - Vanilla provides a host-authorized handoff UI; a custom caretaker-release action can be made host-visible, but its action-level authorization and multiplayer synchronization must be tested.
@@ -32,6 +32,7 @@ This report uses three evidence classes:
 1. **Official Vanilla 1.15.3 release notes** for the multiplayer handoff and new building downsizing behavior.
 2. **Versioned generated script documentation** from the community-maintained [Victoria 3 Modding Digests](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests), specifically the [1.15.3 trigger catalogue](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/triggers.log), [1.15.3 on-action catalogue](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/on_actions.log), [1.15.3 GUI data types](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/data_types_gui.txt), and [1.15.3 script-documentation changes](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/changes_script_docs.md). These are generated/community-maintained references, not a substitute for inspecting the installed game files.
 3. **KMPMP source** on `main`, inspected for existing player/AI checks, on-actions, AI values, Power Bloc GUI, building restrictions and military systems.
+4. **The Vanilla `common/` archive supplied for this investigation**, inspected directly for AI strategies, AI defines, diplomatic actions, building definitions, country history, military-related on-actions and formation-related content. The ZIP contains the `common/` tree but no explicit game-version manifest, so its exact executable build cannot be independently established from the archive alone.
 
 Paradox's [AI developer diary](https://www.paradoxinteractive.com/games/victoria-3/news/victoria-3-dev-diary-59) is used for the high-level design of AI strategies and economic spending decisions. It is design context, not proof that every described internal score is exposed to modders in 1.15.3.
 
@@ -360,7 +361,135 @@ The repository review included:
 
 The repository's `CONTRIBUTING.md`, `AGENTS.md`, `docs/DEVELOPMENT.md` and PR template were also reviewed.
 
-## 12. Remaining evidence limitations
+## 12. Audit of the supplied Vanilla `common/` source archive
+
+### 12.1 Scope and version confidence
+
+The supplied ZIP contains 3,447 archive entries under the Vanilla `common/` tree. It includes the source files that were previously unavailable for direct inspection, notably:
+
+- `common/ai_strategies/` — default, administrative, diplomatic, subject and political AI strategies;
+- `common/defines/00_ai.txt` — global AI spending, construction, tax, wage and strategy-change settings;
+- `common/ai_ship_categories/` — AI ship categorization and its documented `can_build` behavior;
+- `common/diplomatic_actions/` — per-action AI proposal and pact-breaking controls;
+- `common/buildings/` — building AI values, auto-expansion and downsizing definitions;
+- `common/history/ai/00_strategy.txt` — starting strategy assignments;
+- `common/on_actions/00_code_on_actions.txt` — the complete supplied code on-action definitions, including country pulses and military-related callbacks.
+
+This closes the earlier gap for a direct audit of those Vanilla `common/` definitions. The archive does not include an explicit game-version manifest or checksum, so the exact installed executable build cannot be independently confirmed from the ZIP alone. The 1.15.3 patch notes and versioned generated documentation remain the stated comparison baseline.
+
+### 12.2 Confirmed AI strategy control surface
+
+The opening comment in `common/ai_strategies/00_default_strategy.txt` states that all AIs always load `ai_strategy_default`, and that data from other active strategies can add to or override its values. Vanilla divides ordinary strategies into three types: administrative, diplomatic and political.
+
+The actual strategy files expose meaningful, scriptable influence over several areas:
+
+- **Economic/building policy:** `building_group_weights`, `subsidies`, `war_subsidies`, `nationalization_desire`, and `economic_vs_government_spending_balance`.
+- **Army planning:** `wanted_army_size`, `wanted_marines`, `combat_unit_group_weights`, and `conscript_battalion_ratio`.
+- **Navy planning:** `wanted_navy_size`, `wanted_num_supply_ships`, `ai_ship_category_weights`, `ship_construction_output_multiplier`, and `fleet_compositions`.
+- **Diplomatic policy:** strategy-level wargoal weights and scores, secret-goal scores, treaty-category scores, strategic-region stances and related diplomatic preferences.
+- **Political policy:** law-change preferences, interest-group and movement preferences, institution scores, and revolution-aversion settings.
+
+These are decision weights, preferences, targets or priorities—not universal locks. For example, `building_group_weights` changes the relative attractiveness of building groups; it does not promise that an existing building will never be downsized. Likewise, desired army/navy sizes and unit weights influence the AI's planned force mix, not the preservation of every existing formation.
+
+The supplied source also confirms that `set_strategy` is used as an effect: it appears in `common/history/ai/00_strategy.txt` for starting setups and in journal-entry effects for later strategy changes. This makes runtime strategy assignment a real implementation option, not merely a theoretical idea. However, the supplied `common/` tree contains no use of a corresponding `remove_strategy` or `clear_strategy` effect. The exact replacement/restoration semantics, and how to return a country to its previous strategy after a caretaker ends, must be checked against the generated effect documentation and in-game behavior before using this approach. A caretaker strategy must not silently erase the country's existing strategic priorities.
+
+### 12.3 What fleet strategy can and cannot preserve
+
+The comments in `common/ai_strategies/00_default_strategy.txt` document `fleet_compositions` in more detail than the generated high-level summaries:
+
+- Each composition defines AI ship-category weights and mission-type weights.
+- `num_fleets_wanted` determines how many fleets should fill a role; zero drops the role.
+- `min_ships_wanted` is explicitly described as a **soft limit**.
+- `potential` can remove a fleet role from the composition plan.
+- `replace_key` lets a strategy replace an existing composition role with a country-specific alternative.
+
+The `common/ai_ship_categories/ai_ship_categories.md` reference says that `ai_ship_category_weights` govern the mix of ships the AI wants to own and how those ships are split into fleets. It also documents that a category with `can_build = no` is omitted from the mix the AI plans to build, while the AI still tracks how many ships of that category it would want if offered one.
+
+This is a stronger set of future-planning controls than the first report could confirm. It may help reduce unnecessary fleet redesign by choosing a composition compatible with the country's existing navy. It still does not identify or pin a particular existing ship to a particular fleet, preserve player-created fleet boundaries, or veto an individual merge/split/transfer decision. The documented `replace_key` replaces a *role in the AI's desired composition*, not a concrete saved formation.
+
+The army-side controls similarly influence desired size and unit ratios. They do not expose a per-formation preservation rule for existing armies.
+
+### 12.4 Military callbacks in the actual on-action source
+
+A scan of the supplied `common/on_actions/00_code_on_actions.txt` found callbacks for battles, mobilization/demobilization, travel cancellation, formation creation, fleet destruction and ship construction. The two callbacks most directly related to formation lifecycle are:
+
+- `on_military_formation_created`: its Vanilla effect only clears a tutorial variable when the owner has the formation tutorial journal entry;
+- `on_fleet_destroyed`: its Vanilla effect posts the fleet-destroyed notification.
+
+The supplied on-action definitions do not contain callbacks for an AI deciding to merge, split, reorganize or transfer an existing formation, nor for removing an individual battalion or ship from one. The presence of battle and mobilization callbacks does not create a veto over the AI's organization loop.
+
+**Revised finding:** AI army/navy planning can be influenced through strategy data, and formation creation/destruction has limited callbacks. The actual supplied source still provides no per-formation decision hook capable of guaranteeing preservation of existing player-created organization.
+
+### 12.5 Power Bloc departure: a similarly named score is not the needed hook
+
+The supplied `common/ai_strategies/00_default_strategy.txt` contains a `leave_power_bloc` entry under `wargoal_scores`. Its default value is 50, with a condition that reduces the score when the target country would accept an invitation to another Power Bloc.
+
+This entry scores a **war goal** to make a country leave a Power Bloc. It is not a score for the AI's ordinary voluntary decision to leave its own Power Bloc. Treating it as a caretaker solution would therefore target the wrong decision.
+
+The supplied diplomatic-action definitions include AI blocks such as `will_propose`, `will_break`, `propose_score` and `propose_break_score` on individual actions. The join/invite Power Bloc action definitions cover joining or inviting; they do not supply a general voluntary-leave veto. The actual source therefore confirms that some diplomatic actions can be selectively influenced, but does not reveal the needed control for the reported ordinary Power Bloc departure.
+
+**Revised finding:** the Power Bloc departure problem remains unresolved at the scriptable decision level. Do not use the unrelated `leave_power_bloc` wargoal score as if it prevented voluntary departure.
+
+### 12.6 Global AI defines are not a country-specific caretaker switch
+
+The supplied `common/defines/00_ai.txt` includes global switches such as:
+
+- `GOVERNMENT_MONEY_SPENDING_ENABLED`;
+- `GOVERNMENT_AUTHORITY_SPENDING_ENABLED`;
+- `TAX_LEVEL_CHANGES_ENABLED`;
+- `GOVERNMENT_WAGE_LEVEL_CHANGES_ENABLED`;
+- `MILITARY_WAGE_LEVEL_CHANGES_ENABLED`;
+- `PRODUCTION_BUILDING_CONSTRUCTION_ENABLED`;
+- `AUTONOMOUS_INVESTMENT_CONSTRUCTION_ENABLED`.
+
+These are global AI settings, not per-country caretaker controls. Disabling them to protect one former player's country would also affect ordinary AI countries, and could disable the routine administration the issue explicitly wants to retain. The same file contains global AI strategy-change and spending-update timing defines; these are not safe substitutes for country-scoped eligibility.
+
+### 12.7 Building downsizing and construction, confirmed against the supplied definitions
+
+A search of the supplied `common/buildings/` source found only one `can_downsize` definition: the Trade Center restriction in `common/buildings/11_private_infrastructure.txt`. It is a building-specific rule. Combined with the official 1.15.3 note that `can_downsize` controls **manual** downsizing, this does not establish a general AI-downsizing veto.
+
+The source confirms the distinction between building-level AI attractiveness/auto-expansion settings and AI strategy-level building-group preferences. It also confirms that global production-building and autonomous-investment construction switches exist, but they are not selective per country. The earlier conclusion remains: construction can be influenced, but a caretaker cannot safely freeze all construction or guarantee existing buildings are never reduced using the documented controls alone.
+
+### 12.8 Lifecycle findings cross-checked against the supplied source
+
+The actual `common/on_actions/00_code_on_actions.txt` defines `on_game_started_after_lobby` with no root scope and `on_monthly_pulse_country` with a country root. The latter contains ordinary AI-only monthly work guarded by `is_ai = yes`. The supplied on-action catalogue does not define a player-joined, player-left, disconnect, country-taken-over or player-control-changed callback.
+
+This directly confirms the earlier generated-documentation finding for the supplied `common/` tree. `is_player` and `is_ai` remain current-control checks; the archive supplies no historical-player flag or native persistent player-history mechanism. A saved KMPMP country flag is still needed, and the timing gap around brief or between-pulse takeovers remains.
+
+### 12.9 Updated technical conclusion
+
+The supplied source makes the caretaker more feasible as a **policy influence layer** than the first report could establish:
+
+- Runtime AI strategies can be assigned with `set_strategy`.
+- Building-group priorities, spending preferences, army/navy targets, ship-category weights and fleet-role composition can be influenced.
+- Some individual diplomatic actions expose proposal and break controls.
+
+It does **not** close the central guarantees requested in #730:
+
+- no instant exposed callback to capture every player-control transition;
+- no general voluntary Power Bloc departure veto;
+- no proven AI downsizing veto for existing buildings;
+- no exact government queue ownership/preservation mechanism;
+- no per-formation veto to preserve existing army/fleet organization;
+- no per-country master switch for the global AI spending/construction defines.
+
+The recommended next step is therefore a small controlled prototype only after maintainers choose policy semantics: first test dynamic strategy assignment/restoration and whether a caretaker strategy can influence existing fleet composition without damaging normal administration. Keep Power Bloc departure and exact formation preservation explicitly marked as unmet unless further engine documentation or runtime experiments demonstrate otherwise.
+
+## 13. Remaining evidence limitations
+
+The supplied archive allows a direct audit of the Vanilla `common/` definitions listed above. It is no longer accurate to say those AI strategy, military and building source files are unavailable.
+
+The following evidence is still missing:
+
+- a version manifest or checksum inside the supplied ZIP, so its exact executable build cannot be independently confirmed;
+- the installed game's `gui/` source and complete generated `script_docs` output from the same executable build;
+- a running multiplayer host/client session and save files for handoff, rehost, country formation, late-join and desynchronization tests;
+- game-parser/headless-load validation of a proposed implementation (none is included in this research-only PR).
+
+Absence of a hook in the supplied `common/` tree or generated script catalogue is not proof that no engine-side hook exists. The remaining GUI/runtime checks are listed rather than guessed.
+
+No gameplay, balance, localization or country-content files were changed. No player-facing documentation update is needed for this research-only PR.
+
 
 This is a substantially expanded, source-backed investigation, but it is not honest to claim a complete local Vanilla source audit from the GitHub integration alone.
 
