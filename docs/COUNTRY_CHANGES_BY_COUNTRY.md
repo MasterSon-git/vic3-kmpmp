@@ -1,6 +1,6 @@
 # Country profiles
 
-Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [State changes by starting owner](#state-resource-and-arable-land-changes-by-1836-owner) · [State changes by starting owner](#state-resource-and-arable-land-changes-by-1836-owner) · [All documentation](../README.md#documentation).
+Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [State changes by starting owner](#state-resource-and-arable-land-changes-by-1836-owner) · [All documentation](../README.md#documentation).
 
 Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
