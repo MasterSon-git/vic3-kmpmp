@@ -71,19 +71,12 @@ kmpmp_owns_all_sca_states = {
                 variable = states_sca
                 count = all
 
-                # kmpmp: Show every constituent state and its live ownership/controller status (#424).
+                # kmpmp: Use the native 1.15 scope checklist to list each constituent state and explain the ownership test (#424).
                 any_scope_state = {
-                    custom_tooltip = {
-                        text = kmpmp_sca_state_owned_tt
-                        owner = ROOT
-                    }
-                    custom_tooltip = {
-                        text = kmpmp_sca_state_missing_tt
-                        NOT = {
-                            owner = ROOT
-                        }
-                    }
                     count = all
+                    list_scopes = yes
+                    show_trigger_per_scope = yes
+                    owner = ROOT
                 }
             }
         }

@@ -21,9 +21,7 @@
 
  kmpmp_owns_entire_state_region_and_is_incorporated_tt: "Gesamte [concept_state_region] im Besitz und inkorporiert durch [SCOPE.GetRootScope.GetCountry.GetName]" # kmpmp
 
- kmpmp_owns_all_sca_states_tooltip: "Besitz der skandinavischen Staaten (grün = im Besitz, rot = fehlend):" # kmpmp
- kmpmp_sca_state_owned_tt: "@green_checkmark! [THIS.GetState.GetName] — im Besitz von [THIS.GetState.GetOwner.GetName]" # kmpmp
- kmpmp_sca_state_missing_tt: "@red_cross! [THIS.GetState.GetName] — im Besitz von [THIS.GetState.GetOwner.GetName], kontrolliert von [THIS.GetState.GetController.GetName]" # kmpmp
+ kmpmp_owns_all_sca_states_tooltip: "Erforderliche skandinavische Staaten (jeder einzelne Staat wird aufgeführt und auf deinen Besitz geprüft):" # kmpmp
  KMPMP_SCANDINAVIAN_STATES_TOOLTIP_TITLE: "Erforderliche skandinavische Staatsregionen"
  KMPMP_SCANDINAVIAN_STATES_TOOLTIP_INTRO: "Die Liste richtet sich nach den kulturellen Heimaten der Schweden, Dänen und Norweger. Jeder Staat innerhalb der aufgeführten Regionen muss sich im Besitz deines Landes befinden. Regionen, die diese Besitzprüfung nicht erfüllen, werden in der Bedingungsübersicht des Triggers genannt; eine Besetzung ändert nichts am Eigentümer."
 
