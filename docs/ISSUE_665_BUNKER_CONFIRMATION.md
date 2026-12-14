@@ -1,7 +1,7 @@
 # Issue #665 — Bunker production-method confirmation feasibility
 
 **Baseline:** KMPMP `main` at `4e64089` (the repository targets Victoria 3 1.15.3).
-**Finding:** A reliable, bunker-only interception before the native production-method change has not been established. This is a source-only feasibility finding, not an implementation of the requested confirmation flow.
+**Finding:** A reliable, bunker-only interception before the native production-method change has not been established. This PR implements the issue's warning-only fallback: a bunker-specific tooltip in the production-method selection menu. It does not implement modal Confirm/Cancel behavior.
 
 ## Scope
 
@@ -17,7 +17,7 @@ Issue [#665](https://github.com/MasterSon-git/vic3-kmpmp/issues/665) asks whethe
 ## Confirmation-flow audit
 
 - The supplied Victoria 3 1.15.3 `gui/switch_production_method_menu.gui` confirms that inactive PM entries call `ChangeProductionMethodMenuItem.Execute` directly from their `onclick` handler. Active entries have no click handler. The menu exposes no conditional confirmation step or callback around that execution.
-- KMPMP's `src/gui/switch_production_method_menu.gui` mirrors this direct execution path for inactive entries. It does not add a bunker-specific pre-execution callback.
+- KMPMP now supplies `src/gui/switch_production_method_menu.gui` as a narrow GUI type override. It selects a dedicated warning tooltip by comparing the production method's texture to the unique `FAE_pm_bunkers` texture; it leaves the native `ChangeProductionMethodMenuItem.Execute` click handler unchanged.
 - KMPMP's `src/gui/00_kmpmp_production_methods.gui` customizes the production-method panel and opens the native switch menu through `RightClickMenuManager.ToggleSwitchProductionMethodMenuForType`. It does not itself handle PM selection.
 - KMPMP's `src/gui/popups.gui` defines a dedicated `production_method_confirmation_popup`. Its three buttons call `ProductionMethodConfirmationPopup.Cancel`, `ProductionMethodConfirmationPopup.Exempt`, and `ProductionMethodConfirmationPopup.Continue`. This confirms that the popup widget and its engine-facing callbacks are exposed to GUI, but the inspected files contain no call that opens it for `FAE_pm_bunkers`, no condition tying it to a PM, and no evidence that `Continue` replays a deferred `ChangeProductionMethodMenuItem.Execute` with its original building selection.
 - The same file also contains the separate generic `default_confirmation_window`, whose Yes/No buttons call `PopupManager.AnswerYes(ConfirmationWindow.Self)` and `PopupManager.AnswerNo(ConfirmationWindow.Self)`. That generic window does not provide the missing PM-specific invocation path.
@@ -29,7 +29,7 @@ The 1.15.3 switch-menu file was supplied and inspected directly for this review.
 
 Do not add a modal by guessing at a popup API or by broadly replacing the native production-method menu. The current source evidence does not demonstrate a reliable way to preserve the selected PM and all target buildings, cancel without changing them, and restrict the behavior to a player choosing `FAE_pm_bunkers`.
 
-A targeted tooltip could explain the staffing, fort-effect and timed reconstruction consequences, but it would not provide the requested cancellation behavior. It is therefore not presented as completion of #665 and is not added in this research-only change.
+A targeted warning tooltip is implemented for `FAE_pm_bunkers` in the production-method selection menu, with English and German localization. It warns that the method changes fort staffing and combat effects and can trigger the 52-week reconstruction penalty. It is deliberately warning-only: the native click handler still executes immediately, so the tooltip does not pause or cancel the change and does not fully satisfy the requested Confirm/Cancel flow.
 
 Keep #665 open for a follow-up if a supported native interception/callback is demonstrated. Any implementation should pass these focused checks:
 
@@ -43,6 +43,7 @@ Keep #665 open for a follow-up if a supported native interception/callback is de
 
 - Inspected the bunker, fort-design group, reconstruction modifier, production-method GUI, generic popup GUI, FAE on-actions/effects, and English/German FAE localization in the repository.
 - Reviewed the linked #664 findings and #720 implementation description for the reconstruction timer's actual consequence.
-- No gameplay scripts, PM definitions, GUI behavior or localization were changed. No country-guide update is needed for a research-only finding.
-- No in-game UI test was run because this change does not implement a UI flow. The native menu behavior on 1.15.3 remains an explicit evidence gap.
-- The repository connector does not provide a local Git checkout, so the literal `git diff --check` command could not be run here; the new document was checked for trailing whitespace before commit.
+- No gameplay scripts or PM definitions were changed. The new GUI override changes only the tooltip expression; the existing selection callback is preserved. English and German warning strings were added. No country-guide update is needed because this is a UI warning, not new country content.
+- Static review confirms the warning condition is tied to the unique bunker PM texture and falls back to `CHANGE_PRODUCTION_METHOD_TOOLTIP` for other methods. The GUI expression uses `EqualTo_string` and `SelectLocalization`, both already used by KMPMP GUI files.
+- No in-game UI test was run. The tooltip's visual rendering and runtime texture comparison still need an in-game check; the native modal confirmation remains unimplemented.
+- The repository connector does not provide a local Git checkout, so the literal `git diff --check` command could not be run here; changed files were checked for trailing whitespace.
