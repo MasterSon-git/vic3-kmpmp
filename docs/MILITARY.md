@@ -2,7 +2,7 @@
 
 Plan mobilization, supply and defense in Victoria 3 **1.15.3** with KMPMP. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
 
-[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Land units](#land-units) · [Commander orders](#commander-orders) · [Invasions and naval operations](#invasions-and-naval-operations) · [War support and shortages](#war-support-and-subjects) · [Military technology](#technology-changes-explained)
+[Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Land units](#land-units) · [Commander orders](#commander-orders) · [Invasions and naval operations](#invasions-and-naval-operations) · [War support and shortages](#war-support-and-shortages) · [Military technology](#technology-changes-explained)
 
 ## Mobilization options
 
@@ -115,9 +115,9 @@ Artillery Commander traits add +5%/+10%/+15% offense to Fort-Buster Artillery an
 
 ## Commander orders
 
-For Heavy Barrage, use a commander with an artillery trait and at least 20% of the formation in one eligible artillery or heavy tank type. Fort-Buster Artillery and Interwar Heavy Tanks qualify in KMPMP. Tank Assault requires an Innovative general and at least 30% of the formation in Heavy Tanks or at least 30% in Interwar Heavy Tanks. The bundled order icons distinguish the advance and defend orders in the military interface. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [Order icons](../src/common/commander_orders)
+For Heavy Barrage, use a commander with an artillery trait and at least 20% of the formation in one eligible artillery or heavy tank type. Fort-Buster Artillery and Interwar Heavy Tanks qualify in KMPMP; the Interwar Heavy Tank unit is displayed as **Breakthrough Tank**. Tank Assault requires an Innovative general and at least 30% of the formation in Heavy Tanks or at least 30% in Interwar Heavy Tanks (displayed as **Breakthrough Tanks**). The bundled order icons distinguish the advance and defend orders in the military interface. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [Order icons](../src/common/commander_orders)
 
-A general can use **Rapid Advance (Cavalry Assault)** when any single eligible unit type makes up at least 30% of the formation. Eligible types are Cuirassiers, Hussars, Dragoons, Lancers, Light Tanks and Interwar Light Tanks. KMPMP adds the last type, displayed as **Recon Tank** in English. The order retains +7 flat general advancement speed, +10% offense, morale damage and battle occupation, and +15% casualties taken by the commander’s side. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [English unit name](../src/localization/english/kmpmp_interfaces_l_english.yml)
+A general can use **Rapid Advance (Cavalry Assault)** when any single eligible unit type makes up at least 30% of the formation. Eligible types are Cuirassiers, Hussars, Dragoons, Lancers, Light Tanks and Interwar Light Tanks, displayed as **Recon Tanks** in English. KMPMP adds the Interwar Light Tank type. The order retains +7 flat general advancement speed, +10% offense, morale damage and battle occupation, and +15% casualties taken by the commander’s side. [Advance orders](../src/common/commander_orders/kmpmp_00_advance.txt) · [English unit name](../src/localization/english/kmpmp_interfaces_l_english.yml)
 
 **Commander recruitment.** The default pool size and number of candidates offered each increase from three to five. Commanders leave the recruitment pool at age 50 instead of 55. The random age roll starts at 11 years instead of 20, before the random years are added. Discarded characters are kept for six months by default before deletion, down from twelve. [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
 
@@ -132,7 +132,7 @@ A general can use **Rapid Advance (Cavalry Assault)** when any single eligible u
 
 [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt)
 
-<a name="war-support-and-subjects"></a>
+<a name="war-support-and-shortages"></a>
 
 ## War support and shortages
 
@@ -176,7 +176,7 @@ The tables give the changes from Vanilla 1.15.3 and the technologies connected t
 | --- | --- | --- |
 | Lessons from the Great War (era 6) | +10% unit recovery rate; +5% army and navy offense and defense; +2 character advancement speed. If either side has the technology, the land-battle calculation halves the size used for both sides before combat-width modifiers and availability limits. The researching country also gains a separate −50% total combat-width modifier. [Battle size](../src/common/script_values/zz_kmpmp_command_values.txt) | Mobile Armor; Chemical Warfare. |
 | Anti Tank Defences (era 6) | +2 maximum fortification levels and +5% army defense. | Concrete Fortifications; Lessons from the Great War. |
-| Combined Arms Strategy (era 6) | Unlocks the Close Air Support, Air Superiority, and Tactical Bombers mobilization options. | Military Aviation; Lessons from the Great War. |
+| Combined Arms Strategy (era 6) | Unlocks the Close Air Support, Fighter Planes, and Tactical Bombers mobilization options. | Military Aviation; Lessons from the Great War. |
 | Interwar Tanks (era 6) | Unlocks Breakthrough Tanks and Recon Tanks. | Mobile Armor; Lessons from the Great War. |
 | Rocket Technology (era 6) | Adds +1 siege ability. | Military Aviation; Chemical Warfare. |
 | Rocket Artillery (era 6) | Unlocks the Rocket Artillery mobilization option. | Rocket Technology. |
