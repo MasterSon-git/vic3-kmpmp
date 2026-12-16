@@ -34,7 +34,7 @@ For reference: [starting country tiers](../src/common/history/global/kmpmp_count
 | --- | --- |
 | Prussia (PRU) | Receives the 15-year Rising Great Power modifier: +3% birth rate, +5% construction efficiency, and +5% production and military technology spread. |
 | Austria (AUS) | Receives the 15-year Habsburg Legacy modifier: −15% radicals from political movements, +5 base legitimacy, and +10% authority. Starts the Empire of the Three Crowns journal entry. |
-| Netherlands (NET) | Starts with Atmospheric Engine, Dialectics, General Staff and Power of the Purse researched. |
+| Netherlands (NET) | Starts with General Staff and Power of the Purse researched beyond its Vanilla starting technologies. |
 | Two Sicilies (SIC) | Starts with Interventionism, Napoleonic Warfare, and Paddle Steamer. |
 | Sardinia-Piedmont (SAR) | A player-only event fires after seven days. Lucca annexes Parma and Modena; Sardinia-Piedmont receives claims on Emilia and Tuscany. [Event](../src/events/kmpmp_sardinia_events.txt) |
 | Spain (SPA) | Starts with claims on Sardinia and Sicily and the “Regain Influence in America” journal entry. |
@@ -117,13 +117,13 @@ The table compares total starting levels in each country’s state holding, from
 | Austria | Venetia | Naval Administration **4 → 5** (Simple Recruitment) |
 | France | Languedoc | government administration **0 → 3** (Standardized Filing System) |
 | Great Britain | Midlands | government administration **5 → 7** (Standardized Filing System) |
-| Sardinia-Piedmont | Piedmont | government administration **5 → 6** (Filing Cabinets) |
-| Two Sicilies | Campania | government administration **4 → 8** (Filing Cabinets) |
+| Sardinia-Piedmont | Piedmont | government administration **5 → 6** (Horizontal Drawer Cabinets) |
+| Two Sicilies | Campania | government administration **4 → 8** (Horizontal Drawer Cabinets) |
 | Ottoman Empire | Ankara | government administration **3 → 6** (Horizontal Drawer Cabinets) |
 | Ottoman Empire | Konya | government administration **0 → 1** (Horizontal Drawer Cabinets) |
 | Ottoman Empire | Aydin | construction sector **0 → 2** (Iron-Frame Buildings)<br>iron mine **0 → 3** (Picks and Shovels)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly) |
 | Ottoman Empire | Eastern Thrace | iron mine **0 → 2** (Picks and Shovels)<br>logging camp **0 → 1** (Simple Forestry and Road Carts)<br>arms industry **0 → 2** (Muskets, Hand Assembly) |
-| Mexico | Jalisco | government administration **2 → 6** (Filing Cabinets → Simple Organization)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly)<br>arms industry **0 → 1** (Muskets, Hand Assembly) |
+| Mexico | Jalisco | government administration **2 → 6** (Simple Organization)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly)<br>arms industry **0 → 1** (Muskets, Hand Assembly) |
 | Bolivia | La Paz | government administration **2 → 4** (Simple Organization) |
 | Egypt | Lower Egypt | government administration **7 → 10** (Filing Cabinets)<br>paper mill **3 → 5** (Pulp Pressing, Hand Assembly)<br>textile mill **3 → 7** (keeps 3 self-owned levels and adds 4 government-owned, Handsewn Clothes)<br>cotton plantation **8 → 19** (keeps 8 Manor House-owned levels and adds 11 government-owned, Road Carts)<br>logging camp **0 → 2** (Simple Forestry and Road Carts) |
 | Egypt | Palestine | tooling workshop **0 → 1** (Crude Tools, Hand Assembly) |
