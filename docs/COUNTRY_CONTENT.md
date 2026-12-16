@@ -34,7 +34,7 @@ For reference: [starting country tiers](../src/common/history/global/kmpmp_count
 | --- | --- |
 | Prussia (PRU) | Receives the 15-year Rising Great Power modifier: +3% birth rate, +5% construction efficiency, and +5% production and military technology spread. |
 | Austria (AUS) | Receives the 15-year Habsburg Legacy modifier: −15% radicals from political movements, +5 base legitimacy, and +10% authority. Starts the Empire of the Three Crowns journal entry. |
-| Netherlands (NET) | Starts with General Staff and Power of the Purse researched. |
+| Netherlands (NET) | Starts with Atmospheric Engine, Dialectics, General Staff and Power of the Purse researched. |
 | Two Sicilies (SIC) | Starts with Interventionism, Napoleonic Warfare, and Paddle Steamer. |
 | Sardinia-Piedmont (SAR) | A player-only event fires after seven days. Lucca annexes Parma and Modena; Sardinia-Piedmont receives claims on Emilia and Tuscany. [Event](../src/events/kmpmp_sardinia_events.txt) |
 | Spain (SPA) | Starts with claims on Sardinia and Sicily and the “Regain Influence in America” journal entry. |
