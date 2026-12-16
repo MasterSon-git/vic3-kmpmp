@@ -223,7 +223,7 @@ KMPMP reduces base incorporation time from 25 to 10 years for unrelated homeland
 
 ## State decrees
 
-Emmigration Edict and Public Health Program each cost **100 Authority**. The private construction ban has its own cost and eligibility. [Private construction controls](ECONOMY.md#private-construction-controls)
+Emigration Edict and Public Health Program each cost **100 Authority**. The private construction ban has its own cost and eligibility. [Private construction controls](ECONOMY.md#private-construction-controls)
 
 | Decree | Unlock and effects |
 | --- | --- |
