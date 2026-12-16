@@ -119,8 +119,8 @@ The table compares total starting levels in each country’s state holding, from
 | Great Britain | Midlands | government administration **5 → 7** (Standardized Filing System) |
 | Sardinia-Piedmont | Piedmont | government administration **5 → 6** (Filing Cabinets) |
 | Two Sicilies | Campania | government administration **4 → 8** (Filing Cabinets) |
-| Ottoman Empire | Ankara | government administration **3 → 6** (Filing Cabinets) |
-| Ottoman Empire | Konya | government administration **0 → 1** (Filing Cabinets) |
+| Ottoman Empire | Ankara | government administration **3 → 6** (Horizontal Drawer Cabinets) |
+| Ottoman Empire | Konya | government administration **0 → 1** (Horizontal Drawer Cabinets) |
 | Ottoman Empire | Aydin | construction sector **0 → 2** (Iron-Frame Buildings)<br>iron mine **0 → 3** (Picks and Shovels)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly) |
 | Ottoman Empire | Eastern Thrace | iron mine **0 → 2** (Picks and Shovels)<br>logging camp **0 → 1** (Simple Forestry and Road Carts)<br>arms industry **0 → 2** (Muskets, Hand Assembly) |
 | Mexico | Jalisco | government administration **2 → 6** (Filing Cabinets → Simple Organization)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly)<br>arms industry **0 → 1** (Muskets, Hand Assembly) |
