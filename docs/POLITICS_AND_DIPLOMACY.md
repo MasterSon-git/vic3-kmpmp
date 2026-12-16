@@ -11,7 +11,7 @@ Game rules, power and recognition, domestic politics, Power Blocs and diplomacy 
 | Age of Warfare | Player countries get a 25-year decaying modifier with +60% Arms Industries, Artillery Foundries and Munitions Plants throughput, −30% mobilization goods requirements, and −15% Small Arms, Ammunition and Artillery input. | Disable the modifier or apply it to all countries. |
 | Multiculturalism | The law is available. | The host can ban the law. |
 | Protectorate markets | Vanilla market rules. | The host can keep player-controlled protectorates in their own markets. The monthly rule exempts Trade League members and members of blocs with Market Unification III. |
-| Trading States relations | Ignore relations. | Direct trades and Transfer State treaties use the same relations eligibility in either setting. |
+| Trading States relations | Ignore relations. | Ignore waives the relations threshold for the direct Trade States action. Vanilla requires relations above Poor. The Transfer State treaty article has separate negotiation checks. |
 | Monument effects | Full effects. | Prestige Only and No Effects also apply to Cultural Commonwealth statues. |
 | Power Bloc identity switch and saved mandates | Switch enabled, nine saved mandates. | The host can disable switching and change the limit. [Bloc rules](POWER_BLOCS.md#identities-and-membership) |
 | AI siege bonus | No extra siege multiplier for the AI. | Forts & Engineers offers Low, Medium, High, Very High and Extreme settings. [Fortifications](MILITARY.md#fortifications) |
@@ -38,8 +38,6 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 **AI participation.** An AI with at least 1.5 times its opponents’ military strength stops seeking sways, down from twice their strength. Plays involving a subject reduce AI neutrality by 70 instead of 50. AI reverse sways give much less weight to offering to become a subject and penalize offers to transfer an existing subject more heavily. [AI settings](../src/common/defines/vtm_00_ai.txt)
 
 ### Treaty articles
-
-The **Transfer State** article charges 150 influence and can create six-month one-way truces from the state recipient to eligible neighboring countries. [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt)
 
 The **Transfer State** article charges 150 influence and can create six-month one-way truces from the state recipient to eligible neighboring countries. [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt)
 
