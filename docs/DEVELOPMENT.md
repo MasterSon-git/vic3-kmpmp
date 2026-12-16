@@ -10,9 +10,11 @@ scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for developmen
 `src/`. Deployment skips the placeholder files that keep empty directories in
 Git. Add test-only overrides to the overlay.
 
-All three variant metadata files use the same `version` build identifier. This
-release uses `1.15.3+20261214`; `supported_game_version` remains `1.15.3`. Update
-the three `version` fields together whenever a new package build is published.
+All three variant metadata files use the same `version` build identifier. Its
+format is `<game-version>+<YYYYMMDD>`: the supported game version followed by
+the package build date. `supported_game_version` remains the compatibility
+field for the game release. Update all three `version` fields together whenever
+a new package build is published.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
@@ -53,10 +55,21 @@ launcher playset; the single-player variant is the local `vic3-kspmp` package.
 
 Enable the intended local variant in a dedicated launcher playset. Disable other
 copies of KMPMP and standalone bundled mods. Treat installed vanilla files and
-Workshop subscriptions as read-only references. The workspace paths are
-machine-specific. The optional [branch-cleanup script](../scripts/git-delete-local-branches-not-on-remote.ps1)
+Workshop subscriptions as read-only references. The absolute paths to your local
+checkout, installed game and deployment folders are machine-specific; set them
+in your own shell rather than copying another developer's paths. The optional
+[branch-cleanup script](../scripts/git-delete-local-branches-not-on-remote.ps1)
 force-deletes local branches whose remote tracking branch is gone. It is not
 needed for normal development; inspect its behavior before running it.
+
+## Documentation and version maintenance
+
+The player guides describe the mod against the Vanilla **1.15.3** baseline. Those
+version labels identify the comparison baseline, not a particular KMPMP package
+build. When the target game version changes, update the baseline references in
+the player guides and recheck their claims against the new game files. Keep the
+package build date in the variant metadata `version` fields rather than copying
+a dated build ID into general player documentation.
 
 ## Testing and bug reports
 
@@ -216,7 +229,7 @@ installed Victoria 3 `game` directory. The merge base is the starting KMPMP
 revision; `HEAD` is the proposed revision.
 
 ```powershell
-$gameDir = 'C:\\Program Files (x86)\\Steam\\steamapps\\common\\Victoria 3\\game'
+$gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
 $base = git merge-base origin/main HEAD
 node scripts/validate-effective-modifiers.cjs --vanilla $gameDir --mod-base $base --mod-head HEAD
 ```
@@ -227,7 +240,7 @@ the corresponding mod revisions. For a Vanilla reference Git repository with
 Git references before running:
 
 ```powershell
-$vanillaRepo = 'C:\\path\\to\\vanilla-reference-repository'
+$vanillaRepo = 'C:\path\to\vanilla-reference-repository'
 $oldGameRef = 'previous-vanilla-commit'
 $newGameRef = 'target-vanilla-commit'
 $oldModRef = 'previous-mod-commit'
