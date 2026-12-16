@@ -2,7 +2,7 @@
 
 KMPMP targets Victoria 3 **1.15.3**. **You can play KMPMP with the base game and no DLC.** No expansion is an all-or-nothing requirement for the mod; only the optional content listed below is gated. If a DLC is unavailable, its gated additions are not enabled. The table lists gates found in KMPMP's own definitions for this baseline; it is not a complete inventory of DLC checks inherited from Vanilla or bundled upstream projects. See the [Victoria 3 DLC catalogue on Steam](https://store.steampowered.com/dlc/529340/Victoria_3/) for the products themselves.
 
-**Multiplayer:** Victoria 3 shares the host's enabled DLC with the other players for that session. Clients do not each need to own every DLC, but the host must own and enable the DLC content the campaign is meant to use. Agree on the host's DLC setup before starting.
+**Multiplayer:** Victoria 3 shares the host's enabled DLC with the other players for that session. Clients do not each need to own every DLC, but the host must own and enable the DLC content the campaign is meant to use. Agree on the host's DLC setup before starting ([multiplayer DLC discussion](https://steamcommunity.com/app/529340/discussions/0/3470612993461695769/)).
 
 | DLC | Source gate | KMPMP content affected | Source references |
 | --- | --- | --- |
