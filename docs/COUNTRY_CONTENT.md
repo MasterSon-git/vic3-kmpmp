@@ -125,21 +125,21 @@ The table compares total starting levels in each country’s state holding, from
 | Ottoman Empire | Eastern Thrace | iron mine **0 → 2** (Picks and Shovels)<br>logging camp **0 → 1** (Simple Forestry and Road Carts)<br>arms industry **0 → 2** (Muskets, Hand Assembly) |
 | Mexico | Jalisco | government administration **2 → 6** (Simple Organization)<br>tooling workshop **0 → 1** (Crude Tools, Hand Assembly)<br>arms industry **0 → 1** (Muskets, Hand Assembly) |
 | Bolivia | La Paz | government administration **2 → 4** (Simple Organization) |
-| Egypt | Lower Egypt | government administration **7 → 10** (Filing Cabinets)<br>paper mill **3 → 5** (Pulp Pressing, Hand Assembly)<br>textile mill **3 → 7** (keeps 3 self-owned levels and adds 4 government-owned, Handsewn Clothes)<br>cotton plantation **8 → 19** (keeps 8 Manor House-owned levels and adds 11 government-owned, Road Carts)<br>logging camp **0 → 2** (Simple Forestry and Road Carts) |
+| Egypt | Lower Egypt | government administration **7 → 10** (Horizontal Drawer Cabinets)<br>paper mill **3 → 5** (Pulp Pressing, Hand Assembly)<br>textile mill **3 → 7** (keeps 3 self-owned levels and adds 4 government-owned, Handsewn Clothes)<br>cotton plantation **8 → 19** (keeps 8 Manor House-owned levels and adds 11 government-owned, Road Carts)<br>logging camp **0 → 2** (Simple Forestry and Road Carts) |
 | Egypt | Palestine | tooling workshop **0 → 1** (Crude Tools, Hand Assembly) |
 | Persia | Irak-i-Ajami | logging camp **0 → 1** (Simple Forestry and Road Carts)<br>paper mill **0 → 1** (Pulp Pressing, Hand Assembly) |
 | Persia | Tabriz | government administration **6 → 6** (Simple Organization)<br>logging camp **1 → 3** (Financial District-owned)<br>tooling workshop **0 → 1** (self-owned, Crude Tools, Hand Assembly)<br>iron mine **0 → 3** (Picks and Shovels)<br>construction sector **0 → 2** (Iron-Frame Buildings)<br>paper mill **0 → 1** (Pulp Pressing, Hand Assembly) |
 | Siam | Bangkok | government administration **2 → 5** (Simple Organization) |
 | Japan | Hokkaido (Yezo) | port **0 → 1** (Cargo Port) |
-| Japan | Tohoku | port **0 → 1** (Cargo Port)<br>iron mine **0 → 1** (Picks and Shovels)<br>cotton plantation **0 → 1** (Road Carts)<br>government administration **1 → 5** (Filing Cabinets)<br>paper mill **1 → 2** (keeps 1 self-owned levels and adds 1 government-owned, Pulp Pressing, Hand Assembly)<br>construction sector **0 → 1** (Wooden Buildings) |
-| Japan | Kanto | shipyard **0 → 2** (Wooden Ships)<br>iron mine **0 → 1** (Picks and Shovels)<br>construction sector **1 → 1** (Wooden Buildings)<br>logging camp **5 → 7** (keeps 5 self-owned levels and adds 2 government-owned)<br>cotton plantation **0 → 2** (Road Carts)<br>port **1 → 3** (Cargo Port)<br>government administration **6 → 4** (Filing Cabinets) |
+| Japan | Tohoku | port **0 → 1** (Cargo Port)<br>iron mine **0 → 1** (Picks and Shovels)<br>cotton plantation **0 → 1** (Road Carts)<br>government administration **1 → 5** (Horizontal Drawer Cabinets)<br>paper mill **1 → 2** (keeps 1 self-owned levels and adds 1 government-owned, Pulp Pressing, Hand Assembly)<br>construction sector **0 → 1** (Wooden Buildings) |
+| Japan | Kanto | shipyard **0 → 2** (Wooden Ships)<br>iron mine **0 → 1** (Picks and Shovels)<br>construction sector **1 → 1** (Wooden Buildings)<br>logging camp **5 → 7** (keeps 5 self-owned levels and adds 2 government-owned)<br>cotton plantation **0 → 2** (Road Carts)<br>port **1 → 3** (Cargo Port)<br>government administration **6 → 4** (Horizontal Drawer Cabinets) |
 | Japan | Tokai | fishing wharf **0 → 1** (Simple Fishing, Unrefrigerated)<br>port **0 → 1** (Cargo Port) |
-| Japan | Kansai | government administration **3 → 6** (Filing Cabinets)<br>university **0 → 5** (Scholastic Education and Clerical Educators)<br>paper mill **0 → 1** (Pulp Pressing, Hand Assembly)<br>logging camp **4 → 6** (keeps 4 self-owned levels and adds 2 government-owned)<br>port **0 → 1** (Cargo Port) |
+| Japan | Kansai | government administration **3 → 6** (Horizontal Drawer Cabinets)<br>university **0 → 5** (Scholastic Education and Clerical Educators)<br>paper mill **0 → 1** (Pulp Pressing, Hand Assembly)<br>logging camp **4 → 6** (keeps 4 self-owned levels and adds 2 government-owned)<br>port **0 → 1** (Cargo Port) |
 | Japan | Chugoku | cotton plantation **2 → 4** (keeps 2 Manor House-owned levels and adds 2 government-owned, Road Carts)<br>port **0 → 1** (Cargo Port) |
 | Japan | Shikoku | port **0 → 1** (Cargo Port) |
-| Spain | Valencia | government administration **2 → 7** (Filing Cabinets)<br>Naval Administration **10 → 12** (Simple Recruitment) |
-| Portugal | Alentejo | government administration **1 → 1** (Filing Cabinets) |
-| Netherlands | Holland | government administration **3 → 4** (Filing Cabinets) |
+| Spain | Valencia | government administration **2 → 7** (Horizontal Drawer Cabinets)<br>Naval Administration **10 → 12** (Simple Recruitment) |
+| Portugal | Alentejo | government administration **1 → 1** (Horizontal Drawer Cabinets) |
+| Netherlands | Holland | government administration **3 → 4** (Horizontal Drawer Cabinets) |
 | Mexico | México | tooling workshop **0 → 1** (Crude Tools, Hand Assembly)<br>construction sector **1 → 3** (Wooden Buildings)<br>iron mine **1 → 4** (keeps 1 Financial District-owned levels and adds 3 government-owned, Picks and Shovels) |
 | Mexico | Bajío | gold mine **3 → 4** (Picks and Shovels) |
 | Carlist Spain | Basque Country | arms industry **3 → 4** (Muskets, Hand Assembly) |
