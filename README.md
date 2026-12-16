@@ -37,7 +37,7 @@ Subscribe to [Machiavelli MP Mod](https://steamcommunity.com/sharedfiles/filedet
 
 To check the installed Workshop package's build ID, open its folder in your Steam library at `steamapps/workshop/content/529340/3009203637` (the `Victoria 3` Workshop content folder and the Machiavelli MP Mod item ID), then read `version` in `.metadata/metadata.json`. In a repository checkout, the source metadata is `src/.metadata/metadata_kmpmp.json` for the Workshop package or `src/.metadata/metadata_kspmp.json` for the local single-player variant. The `version` format is `<game-version>+<YYYYMMDD>`: the compatible game version followed by the build date. `supported_game_version` separately identifies the Victoria 3 release. All multiplayer participants should use the same complete `version` value.
 
-**Single-player:** KSPMP is a local-only variant and is not published as a separate Workshop item. Build and install it from a repository checkout with `scripts/copy-to-vic3-kspmp.ps1`; see [Development and testing](docs/DEVELOPMENT.md#source-and-variants) for the variant and deployment details.
+**Single-player:** The single-player variant is local-only and is not published as a separate Workshop item. Build and install it from a repository checkout with `scripts/copy-to-vic3-kspmp.ps1`; see [Development and testing](docs/DEVELOPMENT.md#source-and-variants) for the variant and deployment details.
 
 ## For contributors
 
