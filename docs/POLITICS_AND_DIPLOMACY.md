@@ -41,6 +41,8 @@ These rules cover changes to actions, treaties and diplomatic plays available ac
 
 The **Transfer State** article charges 150 influence and can create six-month one-way truces from the state recipient to eligible neighboring countries. [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt)
 
+The **Transfer State** article charges 150 influence and can create six-month one-way truces from the state recipient to eligible neighboring countries. [Treaty transfer](../src/common/treaty_articles/kmpmp_06_transfer_state.txt)
+
 Transfer State charges 150 influence to the source and applies −150 influence to the recipient through the article. Its negotiation checks exclude countries committed to a play and require diplomatic relevance. The initiator must be out of default and free of revolutionary status. Prohibit Trade with Global Market stops reducing relations automatically.
 
 | Treaty article | Influence, Vanilla → KMPMP |
