@@ -10,34 +10,37 @@ Use the resource examples and state traits below to plan regional industries. Th
 
 ## Resource opportunities
 
-These examples show where KMPMP changes the resource choices available to a
-country at the 1836 start. In a split region, check the resource potential
-shown for your holding in the state panel. Region-wide caps and deposits cover
-the whole region, including land held by other countries.
+These examples show how the 1836 resource map changes from Vanilla to KMPMP.
+Mining and logging figures are regional building level caps. Arable land is
+shared by farms and plantations. Oil figures are undiscovered deposits. In a split region, check the state panel
+for your holding’s share before planning construction.
 
-| Campaign | Resource opportunities |
-| --- | --- |
-| Japan and Ezochi | Yezo has much more iron, lead, sulfur and lumber potential with slightly less coal. Tohoku gains coal and arable land, Shikoku gains coal and iron, and Kanto gains undiscovered oil. |
-| Poland and Russia | Split Płock gains coal and logging capacity and can support iron mines. Warszawa gains logging. Baku has more undiscovered oil. |
-| Austria and Hungary | Styria gains sulfur. Great Hungarian Plain gains arable land and Ruthenia gains iron. |
-| Iberia | Alentejo gains coal, iron and logging capacity. Galicia has more iron. |
-| Norway | All three regions gain arable land. Western Norway also gains an undiscovered oil deposit. |
-| Ottoman Empire and Persia | Aydin gains iron and arable land. Baghdad gains arable land, and Irak-i-Ajami has more iron. |
-| Caribbean | The Bahamas gains arable land and can grow tobacco. The split West Indies region gains arable land. |
-| Bolivia and North Peru | Antofagasta gains coal and more arable land. Lima has more room for iron and sulfur mines, logging and agriculture. |
+| Opening | State region | Vanilla → KMPMP |
+| --- | --- | --- |
+| Japan and Ezochi | Yezo (split) | Iron 4 → 43, lead 5 → 50, sulfur 22 → 47, logging 9 → 21, coal 59 → 56 |
+| Japan | Tohoku | Coal 6 → 30, arable land 80 → 100 |
+| Japan | Shikoku and Kanto | Shikoku iron 4 → 30 and new coal capacity of 25. Kanto gains an oil deposit of 15. |
+| Poland and Russia | Płock (split) | Coal 24 → 54, logging 8 → 20, new iron capacity of 30 |
+| Poland and Russia | Warszawa and Baku | Warszawa logging 9 → 15. Baku oil deposit 100 → 150. |
+| Austria and Hungary | Styria, Great Hungarian Plain and Ruthenia | Styria gains sulfur capacity of 15, Great Hungarian Plain arable land 110 → 130, and Ruthenia gains iron capacity of 30. |
+| Iberia | Alentejo and Galicia | Alentejo coal 4 → 30, iron 16 → 30 and logging 2 → 10. Galicia iron 4 → 36. |
+| Norway | Eastern, Northern and Western Norway | Arable land 20 → 40 in Eastern and Western Norway, 20 → 30 in Northern Norway. Western Norway also gains an oil deposit of 25. |
+| Ottoman Empire and Persia | Aydin, Baghdad and Irak-i-Ajami | Aydin gains iron capacity of 30 and arable land 35 → 47. Baghdad arable land 40 → 55. Irak-i-Ajami iron 7 → 27. |
+| Caribbean | Bahamas and West Indies (split) | The Bahamas gains tobacco and arable land rises from 10 to 30. West Indies arable land 30 → 40. |
+| Bolivia and North Peru | Antofagasta and Lima | Antofagasta gains coal capacity of 30 and arable land 10 → 60. Lima arable land 40 → 77, iron 21 → 30, sulfur 28 → 40 and logging 11 → 20. |
 
-See the [state-region definitions](../src/map_data/state_regions) for the
-underlying caps, crops and deposits.
+[State-region source files](../src/map_data/state_regions)
 
 ## State traits
 
-Croatia, Dalmatia, Montenegro and Istria gain Natural Harbors. Corrientes loses
-Paraná River, Basra and Baghdad lose Euphrates River, and Diyarbakir loses
-Tigris River.
+Croatia, Dalmatia, Montenegro and Istria gain Natural Harbors. The trait gives
++10% port and shipyard throughput, +15% trade capacity and +5 percentage points
+of market access price impact. Corrientes loses Paraná River, Basra and Baghdad
+lose Euphrates River, and Diyarbakir loses Tigris River.
 
 - **Terrain.** Victoria Tweaks Mod shifts construction penalties from named
-  geographic traits to Difficult Terrain and Very Difficult Terrain. Dynamite
-  cancels the penalties from both of those traits.
+  geographic traits to Difficult Terrain (−10% state construction efficiency)
+  and Very Difficult Terrain (−20%). Dynamite cancels both penalties.
   [Terrain](../src/common/state_traits/vtm_generic_traits.txt) · [Construction offsets](../src/common/state_traits/vtm_construction_traits.txt)
 - **Rivers and straits.** Many river and strait traits add 5 points of market
   access price impact. Check which traits apply to the state you are developing.
