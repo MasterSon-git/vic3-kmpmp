@@ -14,7 +14,7 @@ Use this reference for KMPMP’s changes to national starts, formations and camp
 
 ## Country balance
 
-These balance modifiers apply from the opening and can change as a country forms or progresses. The flat +4 mandate-progress bonuses apply while the country leads a Power Bloc.
+These balance modifiers apply from the opening and can change as a country forms or progresses. Small Nation and Medium Nation each provide **+4 flat Power Bloc mandate progress**. The bonus counts only while that country leads the bloc; it is not +4% and does not apply while the country is merely a member.
 
 | Tier | Countries assigned at the start | Effect |
 | --- | --- | --- |
@@ -254,7 +254,7 @@ KMPMP adds frigates to the largest existing fleet. Pomerania, Venetia and Valenc
 | Quadruple Alliance: Great Britain–Portugal | Binding period changes from 10 to 1 year. |
 | Russian guarantee of Montenegro | Binding period changes from 35 to 18 years. |
 | Treaty of Adrianople: Russia–Wallachia and Russia–Moldavia | Each binding period changes from 30 to 17 years. |
-| Quadruple Alliance | Removes Great Britain–Spain, France–Spain, France–Portugal and Spain–Portugal treaties. |
+| Quadruple Alliance | Omits the Great Britain–Spain, France–Spain, France–Portugal and Spain–Portugal treaties at game start. The separate Great Britain–Portugal treaty remains, with its binding period reduced from 10 to 1 year (see above). |
 | French guarantee of Belgium | Removed. |
 | Austrian guarantees | Removes the guarantee articles for Tuscany, Parma, and Modena. The Austrian–Tuscan trade articles remain. |
 | Prussian military mission to the Ottoman Empire | Removed. |

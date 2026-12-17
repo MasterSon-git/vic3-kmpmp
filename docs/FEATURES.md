@@ -35,6 +35,6 @@ for formation requirements and journal rewards.
 
 - **Top bar and graphs.** Read subsistence workers and the regular and conscriptable battalion counts from the top bar. Hover GDP or Prestige for its graph. The state list shows jobseekers and peasants to help choose where to build.
 - **Campaign panels.** Pin a market in the outliner to see its goods shortages. Military and formation panels expose the bundled controls, the Power Bloc panels adapt creation and management, and lump-sum transfers have a confirmation and a recipient popup.
-- **Paper-map themes.** KMPMP uses a paper-map view through the zoom range, with closer-range borders and fewer animated map effects. Choose **Clean Map**, **IVW - Navy**, **Shaded Relief Map v2** or **Victoria 2 Style Map** in the paper-map theme selector. [Theme definitions](../src/common/themes/kmpmp_themes.txt) · [Paper-map settings](../src/common/defines/xor_00_graphics.txt)
+- **Paper-map themes.** KMPMP uses a paper-map view through the zoom range, with closer-range borders and fewer animated map effects. Choose **Clean Map**, **IVW - Navy**, **Shaded Relief Map v2** or **Victoria 2 Style Map** in the paper-map theme selector.
 
 KMPMP’s bundled projects and their authors are listed in the [third-party notices](../THIRD_PARTY_NOTICES.md). For local setup and validation, see [Development and testing](DEVELOPMENT.md).

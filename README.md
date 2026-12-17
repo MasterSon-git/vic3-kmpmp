@@ -26,7 +26,7 @@ version and complete mod build ID, load order and game rules as the host. See
 
 ## Supported game version and multiplayer build ID
 
-The multiplayer, test and single-player metadata currently support **Victoria 3 1.15.3**. The multiplayer metadata currently identifies its build as `1.15.3+20261214`; the date suffix is part of the build ID.
+The multiplayer, test and single-player metadata currently support **Victoria 3 1.15.3**. Check `supported_game_version` in the metadata for the declared game version. The multiplayer metadata's `version` field is the build ID; it follows `<supported_game_version>+<YYYYMMDD>`, and its date suffix changes with each release.
 
 To check the build installed from Steam Workshop, open this file in the Machiavelli MP Mod folder:
 
@@ -34,7 +34,7 @@ To check the build installed from Steam Workshop, open this file in the Machiave
 
 The path shown is the default Steam library location. In another Steam library, use the same path below that library's `steamapps` folder. `529340` is Victoria 3's Steam app ID and `3009203637` is the Machiavelli MP Mod Workshop item ID.
 
-Read the `version` field in `metadata.json` and compare the **entire value** with the host's value, including the `+YYYYMMDD` suffix. For example, `1.15.3+20261214` is one complete build ID; matching only `1.15.3` is not enough. For a locally deployed copy, check that copy's `.metadata/metadata.json` instead.
+Read the `version` field in `metadata.json` and compare the **entire value** with the host's value, including the `+YYYYMMDD` suffix. Do not copy a build ID from an old guide or compare only the supported game-version prefix. For a locally deployed copy, check that copy's `.metadata/metadata.json` instead.
 
 ## Contribute
 

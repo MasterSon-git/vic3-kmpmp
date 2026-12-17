@@ -1,5 +1,7 @@
 # Development and testing
 
+## Prerequisites
+
 Use Git and PowerShell on Windows. The mod needs no compilation; the deployment
 scripts use `robocopy`. The validation commands require **Node.js 18.15 or newer**;
 verify the installed version with `node --version`. The scripts use Node.js built-in

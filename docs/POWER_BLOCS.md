@@ -26,6 +26,8 @@ A member can freely leave at a bloc leverage advantage of **60 or less**, up fro
 - **Leadership.** A successful leadership challenge takes 36 months instead of 12. The bloc founder retains its 0.75 factor, so its successful challenge takes 27 months instead of nine. The Weak Power Bloc cohesion penalty is −25% instead of −50%.
 - **Mandates.** The leader’s positive flat mandate bonuses add to the bloc’s progress. Its national percentage modifiers then scale the total. Great Power rank supplies +15%. [Other sources of mandate progress](COUNTRY_CONTENT.md#country-balance)
 
+  Country-specific flat bonuses are read from the **Power Bloc leader**, not summed across all members. Small Nation and Medium Nation each provide **+4 flat mandate progress** when that country leads the bloc. This is not +4% and does not apply when the country is merely a member.
+
 [Leverage and mandate formulas](../src/common/script_values/zz_kmpmp_01_power_bloc_values.txt) · [Gameplay settings](../src/common/defines/kmpmp_00_defines.txt) · [Country ranks](../src/common/country_ranks/kmpmp_00_country_ranks.txt)
 
 ## Principles
