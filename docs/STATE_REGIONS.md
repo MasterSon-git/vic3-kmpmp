@@ -10,10 +10,15 @@ Use the resource examples and state traits below to plan regional industries. Th
 
 ## Resource opportunities
 
-These examples show how the 1836 resource map changes from Vanilla to KMPMP.
-Mining and logging figures are regional building level caps. Arable land is
-shared by farms and plantations. Oil figures are undiscovered deposits. In a split region, check the state panel
-for your holding’s share before planning construction.
+Start with the goods your opening needs. If Iron is expensive in your market,
+compare the cost of expanding a local mine with importing it. A higher regional
+cap gives you room to expand. Check how many levels already exist and whether
+the state can staff more. In a split region, use the capacity in your own state
+panel when choosing what to build. An undiscovered oil deposit is a later
+opportunity, so plan your opening around goods you can already access.
+
+The table compares Vanilla and KMPMP at the 1836 start. Mine and logging figures
+are building level caps. Farms and plantations share arable land.
 
 | Opening | State region | Vanilla → KMPMP |
 | --- | --- | --- |
