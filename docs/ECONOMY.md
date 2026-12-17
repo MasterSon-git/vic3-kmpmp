@@ -52,8 +52,9 @@ See [Military](MILITARY.md#technology-changes-explained) and
   penalty for an unincorporated state shrinks from 10 to 5 points. Cargo,
   Industrial and Modern Ports each add 5 points in their state.
   [Defines](../src/common/defines/kmpmp_00_defines.txt) · [Port methods](../src/common/production_methods/kmpmp_11_private_infrastructure.txt)
-- **Industry.** Palm Groves lets millet farms produce oil in exchange for grain.
-  Oil derrick upgrades produce more oil. Metal and Arc-Welded shipbuilding
+- **Industry.** Palm Groves on millet farms exchanges 15 Grain for 10 Oil per
+  fully staffed level. Steam Derricks produce 65 Oil instead of 60, and
+  Combustion Derricks produce 110 instead of 100. Metal and Arc-Welded shipbuilding
   use and produce 20% fewer goods while retaining ship construction.
   [Palm Groves](../src/common/production_methods/pm_palm_oil.txt) · [Oil methods](../src/common/production_methods/kmpmp_09_misc_resource.txt) · [Shipbuilding](../src/common/production_methods/kmpmp_01_industry.txt)
 - **Bankruptcy.** The prestige penalty starts at −50% and decays over four
@@ -72,23 +73,40 @@ The game remembers your exit severity in full for 30 days, then fades that memor
 
 ## Railway production methods
 
-**Make My Railway Profitable Again!** adds ways to tune a railway for the state
-it serves. Choose train engines and carriage types to balance Transportation,
-Infrastructure and running costs. Narrow gauge reduces output and employment
-compared with standard gauge, and broad gauge increases both. Electrified gauge
-uses Electricity for more Transportation and Infrastructure. Automation trades
-labor for goods and adds pollution. Compare the preview before switching a large
-network. Railway methods can improve local prices through market access price impact.
+**Make My Railway Profitable Again!** adds separate engine, carriage, track
+gauge and automation choices. Choose a gauge based on how much Infrastructure
+and Transportation the state needs and how many workers it can spare. Changes
+below are per level compared with Standard Gauge. Output and Infrastructure
+scale with staffing.
+
+| Gauge | Transportation and Infrastructure | Jobs and inputs |
+| --- | --- | --- |
+| Narrow | −5 each | −100 Laborers and −100 Machinists |
+| Broad | +5 each | +100 Laborers and +100 Machinists |
+| Electrified | +10 each | +200 Machinists and 5 Electricity at full staffing. Requires Electric Railway. |
+
+Automation reduces labor requirements in exchange for extra inputs and
+pollution. Railway methods can also improve the effect of market access on
+local prices.
 
 [Bundled railway methods](../src/common/production_methods/zzz_mrpa_railway.txt) · [KMPMP adjustments](../src/common/production_methods/zzzz_kmpmp_mrpa_railway.txt)
 
 ## Canal production methods
 
-**Better Canals** adds operating choices for Suez, Panama and Kiel. Use Basic
-for Services and Transportation, or Toll Tariffs for minting. Electric and
-Petro Canals produce more while consuming Electricity or Oil. Every operating
-method adds supply-ship construction efficiency. Government ownership is a
-separate method with its own jobs and migration attraction.
+**Better Canals** adds operating choices for Suez, Panama and Kiel. Compare
+what each method buys and produces per fully staffed level.
+
+| Method | Inputs | Output | Prestige |
+| --- | --- | --- | ---: |
+| Basic | 50 Tools, 100 Coal, 100 Wood | 300 Services, 300 Transportation | 70 |
+| Toll Tariffs only | 25 Tools, 50 Coal, 50 Wood, 50 Paper | +1,000 minting | 70 |
+| Electric Canal | 50 Tools, 50 Engines, 200 Electricity | 350 Services, 500 Transportation | 100 |
+| Petro Canal | 50 Tools, 50 Engines, 300 Oil | 500 Services, 600 Transportation | 150 |
+
+The three production methods also add 50 Infrastructure at full staffing. All
+four methods give +10% supply-ship construction efficiency per fully staffed
+level. Government ownership is a separate choice that adds bureaucrat jobs and
+migration attraction.
 
 [Operating and ownership methods](../src/common/production_methods/bc_10_canals.txt)
 

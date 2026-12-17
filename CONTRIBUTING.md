@@ -239,8 +239,9 @@ Use the [shared overview](docs/FEATURES.md) for systems players share and the
 choices. Keep exact requirements, effects and tables in
 [national content](docs/COUNTRY_CONTENT.md) or the relevant
 [thematic reference](docs/FEATURES.md). Summarize country-relevant facts
-in profiles and link to the detailed entry. Keep source links that help verify
-claims. Use developer docs, issues or PRs for implementation and history.
+in profiles and link to the detailed entry. Include the values players need to
+compare choices or meet requirements. Source links are optional references for
+verification. Use developer docs, issues or PRs for implementation and history.
 
 Player documentation describes verified gameplay behavior and relevant
 gameplay restrictions. Do not maintain lists of known bugs, pending fixes,
