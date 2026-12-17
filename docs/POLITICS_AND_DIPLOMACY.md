@@ -159,8 +159,8 @@ These are the KMPMP changes to trait effects; any vanilla effect named alongside
 | **Work Ethic** — Devout | Countries with Protestant state religion, except the British East India Company. | Adds −2.5% mortality to the existing +5% company throughput. |
 | **Zaibatsu Cooperation** — Industrialists | Japan. | Changes manufacturing-building tax from +10% to 0%, and adds +10% tax dividends, +5% state construction, and +5% authority. |
 | **Kommerskollegium** — Industrialists | Sweden. | Adds +5% tax dividends to its existing +5% capitalist investment-pool efficiency and +10% mining-building tax. |
-| **The Goods Must Flow** — Industrialists | Brazil when the relevant downloadable content is active. | Adds +10% production-technology research speed to the existing +10% infrastructure. |
-| **Bacharéis** — Intelligentsia | Brazil when the relevant downloadable content is active. | Adds +10% Society-technology research speed and reduces radical growth from standard-of-living changes by 10% at each culture-acceptance level. Its existing −10% radicals from political movements remains. |
+| **The Goods Must Flow** — Industrialists | Brazil with [Colossus of the South](DLC.md) active. | Adds +10% production-technology research speed to the existing +10% infrastructure. |
+| **Bacharéis** — Intelligentsia | Brazil with [Colossus of the South](DLC.md) active. | Adds +10% Society-technology research speed and reduces radical growth from standard-of-living changes by 10% at each culture-acceptance level. Its existing −10% radicals from political movements remains. |
 | **Wiener Walzer** — Landowners | Austria and Germany formed from Austria. | Adds +15% aristocrat investment-pool efficiency to the existing +15% prestige. |
 | **Battotai** — Armed Forces | Japan after Meiji completion, if Japan opted into the start bonus. | Adds +12.5% army offense and defense and +2.5% morale damage; reduces army recovery by 5%. |
 | **Banzai** — Armed Forces | Japan after Meiji completion, if Japan opted into the start bonus. | Adds +10% military-technology research speed and reduces radicals from conquest by 10%. |
