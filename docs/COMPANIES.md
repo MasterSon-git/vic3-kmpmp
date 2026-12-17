@@ -1,171 +1,179 @@
 # Companies and prestige goods
 
-Compare companies changed or added by KMPMP for Victoria 3 **1.15.3**. Check availability separately from preferred headquarters, especially when planning a company outside your starting borders. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+Use the Companies panel to check available firms, founding requirements,
+industries and prosperity effects. A preferred headquarters marks a geographic
+association. Eligibility can depend on incorporation, culture, technology or
+regional interest.
 
-[Company comparison](#company-building-scopes-and-prosperity-effects) · [Prestige goods](#kmpmp-premium-prestige-goods-exact-additions-and-effects) · [Headquarters by 1836 owner](#named-companies-by-1836-headquarters)
+<a name="company-building-scopes-and-prosperity-effects"></a>
 
-## Company building scopes and prosperity effects
+## Changes to existing companies
 
-These are the 136 companies changed or added by KMPMP. **New** names a KMPMP company. Each row gives the current core industries and optional industry charters. **+** and **−** mark options added or removed since Vanilla 1.15.3. Arrows compare the Vanilla and KMPMP prosperity bonuses.
+[Named companies](#named-companies) · [Generic companies](#generic-companies) · [New companies](#new-kmpmp-companies) · [Prestige goods](#prestige-goods)
 
-[Named companies](#changed-named-companies) · [General companies](#changed-general-companies) · [New companies](#new-kmpmp-companies)
+**Core** means a company can operate the industry directly. **Charters** are
+additional industries it can take on through charters. A plus or minus adds
+or removes an industry or brand. Founding changes are shown alongside brand
+changes. Prosperity figures use Vanilla → KMPMP for changed values and a
+single figure for additions. A dash by itself marks an unchanged column.
+**pp** means percentage points.
 
-The availability column records changed requirements for existing companies and the specific requirements for new ones. A regional interest governs visibility where listed. Founding still requires meeting the company’s building and other conditions. Building levels are minimums. See [prestige goods](#kmpmp-premium-prestige-goods-exact-additions-and-effects) for unlocks and [preferred headquarters](#named-companies-by-1836-headquarters) for geography.
+### Named companies
 
-### Changed named companies
-
-| Company | Industries and charters | Availability and brand changes | Country effects at prosperity |
+| Company | Industries and charters | Founding and prestige goods | Prosperity |
 | --- | --- | --- | --- |
-| [Misr Spinning and Weaving Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Textile Mills, Cotton Plantations<br>Charters Silk Plantations | — | Loyalists from Political Movements +10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Dye Plantations throughput 0% → +10% |
-| [Egyptian State Railways](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Railway, **+Opium Plantations**<br>Charters Motor Industries | Visible beyond Misri countries. Founding requires a primary culture using Arabic graphics, Corporate Charters and level-5 railways in at least two incorporated Nile Basin states. | Maximum Infrastructure from Population +20<br>Trade Capacity +10%<br>Plantations Throughput 0% → +10% |
-| [Suez Canal Company](../src/common/company_types/kmpmp_00_companies_africa.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Suez Canal in Sinai (at least 50% occupancy) and a level-5 port or trade center. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
-| [Fundidora de Fierro y Acero de Monterrey](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Coal Mines<br>Charters Iron Mines, **+Railway**, **+Motor Industries** | — | Railway throughput +5%<br>Iron Mines throughput +10%<br>Coal Mines throughput 0% → +5% |
-| [El Águila](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Oil Rigs<br>Charters Power Plants, **+Motor Industries** | — | Supply Ships Construction Efficiency +15%<br>Industrialists Approval +3<br>Industrialists Political Strength 0% → +10%<br>Mines Throughput 0% → +5% |
-| [Compañía de Salitres y Ferrocarril de Antofagasta](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Sulfur Mines, Railway<br>Charters Iron Mines, **+Coal Mines**, **+Explosives Factory**, **+Synthetics Plants** | — | Infrastructure +5% → +10%<br>Industrialists Approval +3 |
-| [Caribbean Petroleum Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Oil Rigs<br>Charters Power Plants, **+Motor Industries**, **+Railway** | — | Supply Ships Construction Efficiency +10%<br>Industrialists Approval +3<br>Industrialists Political Strength 0% → +15% |
-| [Bunge & Born](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Wheat Farms, Maize Farms, Food Industries<br>Charters Fertilizer Plants, **+Livestock Ranches** | — | Rural Folk Pop Attraction +20%<br>Tooling Workshops throughput +10% → +15%<br>Livestock Ranches throughput 0% → +10%<br>Birth Rate 0% → +2% |
-| [La Rosada](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Steel Mills, Arms Industries, Artillery Foundry<br>Charters Iron Mines, **+Lead Mines**, **+Coal Mines**, **+Logging Camps** | Loses Refined Steel. | Defense +5%<br>Iron Mines throughput +10% → +15%<br>Offense 0% → +5% |
-| [Peruvian Amazon Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Rubber Plantations<br>Charters Logging Camps | — | Loyalists from Political Movements +10%<br>Rubber Industry Employee Mortality +10%<br>Rubber Plantations throughput 0% → +10%<br>Plantations Throughput 0% → +10% |
-| [Klabin Irmãos & Cia.](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Paper Mills, Logging Camps<br>Charters Sulfur Mines, **+Dye Plantations**, **+Synthetics Plants** | — | Tooling Workshops throughput +10%<br>Maximum Infrastructure from Population +15<br>Arts Academy throughput 0% → +20% |
-| [Panama Canal Company](../src/common/company_types/kmpmp_00_companies_americas.txt) | Core Trade Center, Port<br>Charters Shipyards | Requires an operating Panama Canal in Panama (at least 50% occupancy) and a level-5 port or trade center. | Trade Advantage +25%<br>Tax Income +50,000<br>Free Company Charters +1 |
-| [Tersâne-i Âmire](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Shipyards, Artillery Foundry, **+Iron Mines**<br>Charters Steel Mills, Explosives Factory | — | Ship Armor +5% → +3.75%<br>Motor Industries throughput 0% → +10%<br>Hull Attack Damage 0% → +3.75% |
-| [Ottoman Consumer Company](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Tobacco Plantations<br>Charters Opium Plantations | — | Technology Spread for Production +10%<br>Technology Spread for Society 0% → +15% |
-| [Allatini Mills](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Wheat Farms, Food Industries, **+Tea Plantations**<br>Charters Rye Farms, Glassworks, **+Vineyards** | Can meet the level-5 building requirement in incorporated Macedonia with vineyards or tea plantations as well as wheat farms. | Food Industries throughput +10%<br>Radicalism increases for the Violent Hostility Status -5% → -10%<br>Radicalism increases for the Cultural Erasure Status -5% → -10%<br>Radicalism increases for the Open Prejudice Status -5% → -10%<br>Loyalist gain at all five acceptance levels 0% → +10%<br>Birth Rate 0% → +2% |
-| [Chemins de fer Orientaux](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Railway<br>Charters Motor Industries | — | Prestige +10%<br>Sulfur Mines throughput 0% → +10%<br>Lead Mines throughput 0% → +10% |
-| [Sunhwaguk](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Tobacco Plantations, Rice Farms<br>Charters Food Industries, Fertilizer Plants, **+Vineyards**, **+Opium Plantations**, **+Coffee Plantations**, **+Tea Plantations**, **+Cotton Plantations** | Requires Mutual Funds instead of Joint-Stock Companies. | Technology Spread +10% → +20%<br>Plantations Throughput 0% → +10% |
-| [Nam Định Textile Factory](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Textile Mills<br>Charters Cotton Plantations, Silk Plantations | — | Technology Spread +10% → +7.5% |
-| [Imperial Dye Corporation of Persia](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core **+Dye Plantations**, **+Sulfur Mines**, **−Tobacco Plantations**<br>Charters **+Synthetics Plants**, **−Opium Plantations** | In at least four incorporated Greater Persia states, changes the level-five plantation requirement from tobacco to dye plantations. | Technology Spread +20% → +10%<br>Rural Folk Approval -2 → 0<br>Infrastructure 0% → +15% |
-| [San Miguel](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Food Industries<br>Charters Wheat Farms, Maize Farms, Rye Farms, **+Millet Farms** | Mutual Funds replaces Corporate Charters. Every slice of Luzon, Visayas and Mindanao must be incorporated and held by the founder or its subjects, replacing the Indonesian food-industry requirement. Subject territory in Indonesia can also make the company attainable. | Radicals from Political Movements -10%<br>Birth Rate 0% → +6%<br>Mortality 0% → -2% |
-| [B.Grimm](../src/common/company_types/kmpmp_00_companies_asia.txt) | Core Rice Farms, **+Opium Plantations**, **+Logging Camps**<br>Charters Fertilizer Plants, **+Wheat Farms**, **+Rye Farms**, **+Millet Farms** | In incorporated Bangkok, a level-five rice farm is replaced by a level-five rice farm or opium plantation. | Infrastructure per 100,000 Population +10%<br>Food Industries throughput +10%<br>Livestock Ranches throughput 0% → +10%<br>Fishing Wharves throughput 0% → +10% |
-| [Škoda Works](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Steel Mills, Motor Industries, Artillery Foundry<br>Charters Automotive Industries, Arms Industries | — | General Advancement Speed +1<br>Siege Artillery Offense +15%<br>Sulfur Mines throughput 0% → +10%<br>Shrapnel Artillery Offense 0% → +5%<br>Heavy Tanks Offense 0% → +10%<br>Breakthrough Tank Offense 0% → +10% |
-| [MÁVAG](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Motor Industries, Tooling Workshops<br>Charters Automotive Industries | — | Railway throughput +10%<br>Iron Mines throughput 0% → +10% |
-| [Manfréd Weiss Steel and Metal Works](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Steel Mills, Munition Plants, Automotive Industries<br>Charters Iron Mines | — | Offense +5%<br>Technology Spread for Military +5%<br>Defense 0% → +5%<br>Coal Mines throughput 0% → +10% |
-| [Galician Carpathian Petroleum Company](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Oil Rigs<br>Charters Power Plants, Coal Mines | — | Railway throughput +5% → +10%<br>Tooling Workshops throughput +10% |
-| [Österreichische Waffenfabriks-Gesellschaft](../src/common/company_types/kmpmp_00_companies_austria_hungary.txt) | Core Arms Industries, Artillery Foundry, **+Explosives Factory**<br>Charters Steel Mills, Munition Plants, Electrics Industries | — | Munition Plants throughput +10%<br>Defense +5%<br>Offense 0% → +5% |
-| [Estaleiro Mauá](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Shipyards, Artillery Foundry<br>Charters Logging Camps, **+Port** | — | Supply Ships Construction Efficiency +10%<br>Steel Mills throughput +10%<br>Iron Mines throughput 0% → +5%<br>Infrastructure 0% → +20% |
-| [Companhia Fiação e Tecidos de Pernambuco](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core **+Cotton Plantations**, **+Sugar Plantations**, **−Textile Mills**<br>Charters **+Textile Mills**, Livestock Ranches, **+Dye Plantations**, **+Rubber Plantations**, **−Cotton Plantations** | The level-5 requirement in Pernambuco changes from a textile mill to a cotton or sugar plantation.<br>Loses Designer Clothes. | Cotton Plantations throughput +10%<br>Rubber Plantations throughput +5% → +10% |
-| [Amadeo Rossi & Cia.](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Arms Industries, Munition Plants<br>Charters Explosives Factory | — | Livestock Ranches throughput +10%<br>Fertilizer Plants throughput +5%<br>Military Goods Cost 0% → -5% |
-| [Compañía Estañífera de Llallagua](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Lead Mines, **+Iron Mines**, Copper Mines<br>Charters Sulfur Mines, **+Glassworks**, **+Munition Plants**, **−Iron Mines** | Potosi Lead. | Lead Mines throughput +10%<br>Industrialists Political Strength +15% |
-| [Centro Vitivinícola Nacional](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Vineyards<br>Charters Livestock Ranches, **+Coffee Plantations**, **+Tea Plantations**, **+Tobacco Plantations**, **+Motor Industries** | Removes Vanilla’s Argentina-only eligibility gate while retaining the same DLC feature gate. Requires Mutual Funds instead of Joint-Stock Companies.<br>Premium Wine. | Prestige +20%<br>Company Construction Bonus 0% → +10% |
-| [Ferrocarril Central Córdoba](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Railway<br>Charters Coal Mines, Motor Industries | — | Wheat Farms throughput +10%<br>Livestock Ranches throughput +5% → +10%<br>Motor Industries throughput 0% → +10% |
-| [Empresas Eléctricas Asociadas](../src/common/company_types/kmpmp_00_companies_cots.txt) | Core Power Plants<br>Charters Coal Mines, Copper Mines | — | Infrastructure per 100,000 Population +5% → +10%<br>State Construction Efficiency +5%<br>Infrastructure 0% → +5% |
-| [Compagnie du Congo](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Rubber Plantations, Logging Camps, Iron Mines<br>Charters Railway, Livestock Ranches | — | Prestige +15%<br>Rubber Industry Employee Mortality +20% → +10%<br>Furniture Manufacturies throughput 0% → -5%<br>Textile Mills throughput 0% → +10% |
-| [Société Franco-Belge](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Railway<br>Charters Steel Mills, **+Coal Mines** | — | Infrastructure +5% → +10%<br>Iron Mines throughput 0% → +10% |
-| [Nederlandse Petroleum Maatschappij](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Oil Rigs, **+Rubber Plantations**<br>Charters Power Plants | — | Colony Growth Speed +10% → +20%<br>Oil Rigs throughput 0% → +10%<br>Railway throughput 0% → +10%<br>Sulfur Mines throughput 0% → +10% |
-| [Philips](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Electrics Industries<br>Charters Power Plants, Motor Industries | — | Innovation +5%<br>Maximum Innovation Investment +15<br>Power Plants throughput 0% → +5% |
-| [Basileiades](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Shipyards<br>Charters Tooling Workshops | Showing as attainable and founding move from Attica to Peloponnese. Founding still requires Railways and a level-5 motor industry or shipyard in the incorporated state.<br>Premium Engines. | Supply Ships Construction Efficiency +20%<br>Infrastructure +5% |
-| [Kouppas](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries, Tooling Workshops<br>Charters Automotive Industries | — | Railway throughput +10%<br>Steel Mills throughput +5% → +10% |
-| [Ericsson](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Electrics Industries<br>Charters Iron Mines, Copper Mines | — | Innovation +10% → +15%<br>Education Access (Wealth-based) +0.5% → +1% |
-| [LKAB](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Iron Mines, **+Coal Mines**<br>Charters Steel Mills | — | Iron Mines throughput +20% |
-| [Agers Mechaniske Værksted](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Shipyards, Motor Industries<br>Charters Tooling Workshops, **+Explosives Factory** | — | Supply Ships Construction Efficiency +15%<br>Fishing Wharves throughput +5% → +15%<br>Iron Mines throughput 0% → +10% |
-| [Nokia](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Paper Mills, Logging Camps, Power Plants<br>Charters Electrics Industries | — | Electrics Industries throughput +10%<br>Synthetics Plants throughput +5% → 0%<br>Furniture Manufacturies throughput 0% → +5%<br>University throughput 0% → +5% |
-| [Ursus](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Motor Industries<br>Charters Automotive Industries, Steel Mills | Requires Pumpjacks instead of Combustion Engine; the incorporated Greater Poland motor-industry condition remains. | Wheat Farms throughput +20%<br>Rye Farms throughput +20%<br>Food Industries throughput 0% → +10% |
-| [Lilpop, Rau i Loewenstein](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Steel Mills, Iron Mines, Tooling Workshops<br>Charters Motor Industries | Adds Lesser Poland to the states that can satisfy its existing Steelworking and level-five steel-mill requirement. | Motor Industries throughput +10% |
-| [Companhia de Moçambique](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Cotton Plantations, Tea Plantations, **+Coffee Plantations**, **+Tobacco Plantations**, **−Millet Farms**<br>Charters Logging Camps, **+Rice Farms** | Requires Corporate Charters instead of Mutual Funds. Its Mozambique-region and level-five cotton-or-tea-plantation requirements remain. | Colony Growth Speed +10%<br>Colonial Growth Generation +0.1 |
-| [Altos Hornos de Vizcaya](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Steel Mills, **+Tooling Workshops**, **−Iron Mines**<br>Charters Coal Mines, **+Iron Mines**, **+Motor Industries**, **+Arms Industries** | Adds Mechanical Tools alongside Steelworking. The steel mill in incorporated Basque Country still qualifies. | Infrastructure +10%<br>Defense 0% → +10% |
-| [La España Industrial](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Textile Mills, Cotton Plantations<br>Charters Silk Plantations | Adds Mechanized Workshops to the Cotton Gin requirement; the incorporated Catalonia textile-mill condition remains. | Innovation +15%<br>Silk Plantations throughput 0% → +15%<br>Dye Plantations throughput 0% → +10%<br>Synthetics Plants throughput 0% → +10% |
-| [Fábrica de Armas de Trubia](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Arms Industries, Artillery Foundry<br>Charters Munition Plants, Explosives Factory, **+Fertilizer Plants** | — | Offense +5%<br>Military Goods Cost -5% → -10%<br>Defense 0% → +5% |
-| [Zastava oružje](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Arms Industries, Munition Plants<br>Charters Artillery Foundry, **+Explosives Factory** | Rifling replaces Gunsmithing. The Western Serbia arms-industry requirement becomes four incorporated Serbian-homeland states for a country with Turkish primary culture, or eight otherwise. Holding a Serbian-homeland state makes it attainable. | Defense +5% → +10%<br>Recovery Rate +5% → +10%<br>Iron Mines throughput 0% → +10%<br>Coal Mines throughput 0% → +10%<br>Military Goods Cost 0% → -5% |
-| [Chr. Hansen](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Food Industries, Fertilizer Plants<br>Charters Synthetics Plants, **+Sulfur Mines**, **+Iron Mines**, **+Oil Rigs** | — | Livestock Ranches throughput +10%<br>Fishing Wharves throughput +10%<br>Agriculture Throughput 0% → +15% |
-| [A.P. Møller](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Shipyards<br>Charters Port, Logging Camps | — | Supply Ships Construction Efficiency +20%<br>Industrialists Pop Attraction +10%<br>Hull Attack Damage 0% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Căile Ferate Române](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Railway, **+Silk Plantations**<br>Charters Motor Industries, **+Livestock Ranches**, **+Synthetics Plants** | Removes the Romanian-primary-culture eligibility gate and raises the railway requirement from two to four incorporated Romanian-homeland states, each with a level-five railway.<br>Premium Silk. | Infrastructure +5% → +10%<br>Trade Capacity +15% |
-| [Steaua Română](../src/common/company_types/kmpmp_00_companies_europe.txt) | Core Oil Rigs<br>Charters Power Plants | Keeps Pumpjacks and the level-5 oil rig in incorporated Wallachia. Adds four incorporated Romanian-homeland states with a level-5 railway in each.<br>Premium Oil. | Oil Extractors Throughput +20% |
-| [Société Mokta El Hadid](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Iron Mines, Sulfur Mines<br>Charters Lead Mines, **+Coal Mines** | — | Colony Growth Speed in non-Homeland States +10%<br>Throughput in Unincorporated States 0% → +10% |
-| [Dollfus-Mieg et Cie](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Textile Mills, Coal Mines<br>Charters Dye Plantations, Cotton Plantations, **+Synthetics Plants** | — | Assimilation +10%<br>Silk Plantations throughput 0% → +10%<br>Synthetics Plants throughput 0% → +10% |
-| [Confédération générale des vignerons](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Vineyards<br>Charters Food Industries, Glassworks, **+Motor Industries** | Requires Mutual Funds instead of Joint-Stock Companies. | Prestige +15%<br>Vineyards throughput +10%<br>Birth Rate 0% → +2% |
-| [Forges et Chantiers de la Méditerranée](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Shipyards, Automotive Industries<br>Charters Steel Mills, Port | — | Hull Attack Damage +2.5%<br>Heavy Tanks Offense +10%<br>Ship Armor 0% → +2.5%<br>Breakthrough Tank Offense 0% → +10% |
-| [Compagnie des mines d'Anzin](../src/common/company_types/kmpmp_00_companies_france.txt) | Core Coal Mines<br>Charters Iron Mines, **+Lead Mines**, **+Sulfur Mines** | Adds Dynamite and raises the incorporated French Low Countries coal-mine requirement from level five to level ten.<br>Calais Coal. | Steel Mills throughput +5%<br>Railway throughput +10% |
-| [Rheinmetall](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Artillery Foundry, Munition Plants, Explosives Factory<br>Charters Motor Industries, Steel Mills, **+Coal Mines** | — | Siege Artillery Offense +10%<br>Shrapnel Artillery Offense +10%<br>Army Defense +5%<br>Heavy Tanks Offense 0% → +5%<br>Breakthrough Tank Offense 0% → +5% |
-| [F. Schichau](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Motor Industries, Shipyards<br>Charters Railway, Steel Mills, **+Power Plants** | — | Hull Attack Damage +2.5%<br>Submarine Hull Attack Damage +5%<br>Ship Armor 0% → +2.5% |
-| [Siemens & Halske](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Electrics Industries<br>Charters Motor Industries, Railway | — | Power Plants throughput +15%<br>Motor Industries throughput 0% → +10%<br>Steel Mills throughput 0% → +5% |
-| [Preußische Staatseisenbahnen](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Railway<br>Charters Motor Industries | — | Army Speed +10% → +20%<br>Coal Mines throughput 0% → +10%<br>Iron Mines throughput 0% → +10%<br>Sulfur Mines throughput 0% → +5% |
-| [BASF](../src/common/company_types/kmpmp_00_companies_germany.txt) | Core Synthetics Plants, Fertilizer Plants<br>Charters Dye Plantations, Sulfur Mines | — | Innovation +10%<br>Oil Extractors Throughput +5% → +10%<br>Sulfur Mines throughput 0% → +5% |
-| [Sir W. G. Armstrong Whitworth & Co.](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Shipyards, Motor Industries, Munition Plants<br>Charters Automotive Industries | — | Aircraft Carrier Hull Attack Damage +7.5%<br>Ship Armor +5%<br>Hull Attack Damage 0% → +5% |
-| [John Brown & Company](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Shipyards, Steel Mills<br>Charters Iron Mines | — | Prestige +5%<br>Supply Ships Construction Efficiency +10% → +15%<br>Port throughput 0% → +10% |
-| [Great Western Railway](../src/common/company_types/kmpmp_00_companies_great_britain.txt) | Core Railway<br>Charters Coal Mines | — | Prestige +5%<br>Radicals from Political Movements -5% → 0%<br>Iron Mines throughput 0% → +10%<br>Lead Mines throughput 0% → +10%<br>Motor Industries throughput 0% → +5%<br>Steel Mills throughput 0% → +5% |
-| [Ilva](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Steel Mills, Iron Mines, **+Railway**<br>Charters Coal Mines | — | Railway throughput +10%<br>Artillery Foundry throughput +5%<br>Shipyards throughput 0% → +5% |
-| [Gio. Ansaldo & C.](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Artillery Foundry, Steel Mills, Tooling Workshops<br>Charters Power Plants, **+Munition Plants**, **+Iron Mines** | — | Hull Attack Damage +2.5% → 0%<br>Army Offense +5% → 0%<br>Defense 0% → +10%<br>Offense 0% → +10% |
-| [G. Ricordi & C.](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Arts Academy<br>Charters Vineyards | Italian Art. | Prestige +15%<br>Loyalists from Political Movements +5% → +15%<br>Loyalist gain at all five acceptance levels 0% → +15%<br>Paper Mills throughput 0% → +10%<br>Sulfur Mines throughput 0% → +10% |
-| [FIAT](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills | — | Army Speed +10%<br>Army Offense +5%<br>Army Defense 0% → +5%<br>Light Tanks Offense 0% → +10%<br>Recon Tank Offense 0% → +10% |
-| [Stabilimento Tecnico Triestino](../src/common/company_types/kmpmp_00_companies_italy.txt) | Core Shipyards, Artillery Foundry<br>Charters Motor Industries, Steel Mills, **+Port** | — | Ship Armor +2.5%<br>Supply Ships Construction Efficiency +15%<br>Hull Attack Damage 0% → +2.5% |
-| [Mitsubishi](../src/common/company_types/kmpmp_00_companies_japan.txt) | Core Shipyards, Iron Mines, Paper Mills<br>Charters Coal Mines, Steel Mills, Motor Industries, Artillery Foundry, **+Logging Camps**, **+Synthetics Plants** | — | Industrialists Political Strength +10%<br>Automotive Industries throughput +10%<br>Hull Attack Damage 0% → +5%<br>Ship Armor 0% → +5%<br>Aircraft Carrier Hull Attack Damage 0% → +5% |
-| [Mantetsu](../src/common/company_types/kmpmp_00_companies_japan.txt) | Core Railway, Coal Mines, Glassworks<br>Charters Food Industries, Fertilizer Plants | — | Colony Growth Speed in non-Homeland States +10%<br>Wheat Farms throughput +15%<br>Loyalist gain at all five acceptance levels 0% → +15% |
-| [Glasfabrik Ludwig Moser & Söhne](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Lead Mines | — | Influence +5% → +10%<br>Arts Academy throughput +5%<br>Leverage Generation +10%<br>Steel Mills throughput 0% → +10% |
-| [Compañía Sansinena de Carnes Congeladas](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Livestock Ranches, Food Industries<br>Charters Port, **+Wheat Farms**, **+Maize Farms**, **+Rye Farms** | — | Trade Advantage +10%<br>Port throughput +10% |
-| [Königliche Porzellan-Manufaktur Meissen](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Lead Mines | — | Prestige +10%<br>Arts Academy throughput +5% → 0%<br>Synthetics Plants throughput +5% → +10%<br>State Construction Efficiency 0% → +5% |
-| [Russian-American Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Logging Camps, Whaling Stations, Port<br>Charters Coal Mines, Fishing Wharves, **+Iron Mines** | — | Colony Growth Speed +10% → +20%<br>Conversion +5% → +25%<br>Textile Mills throughput +5% → +10% |
-| [Gebrüder Thonet](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Furniture Manufacturies<br>Charters Logging Camps | — | Petite Bourgeoisie Pop Attraction +5%<br>Radicals from Political Movements -5%<br>Furniture Manufacturies throughput +10%<br>Tooling Workshops throughput 0% → +10% |
-| [Kinkozan Sobei](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Glassworks<br>Charters Logging Camps | — | Influence +5%<br>Infamy Decay +10%<br>Leverage Generation +5% → +10% |
-| [Maple & Co.](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Furniture Manufacturies<br>Charters Logging Camps | — | Prestige +5%<br>Government Structures Throughput +10%<br>Furniture Manufacturies throughput 0% → +10%<br>Rubber Plantations throughput 0% → +10% |
-| [Anglo-Sicilian Sulphur Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Sulfur Mines<br>Charters Port, **+Iron Mines**, **+Lead Mines** | — | Munition Plants throughput +10%<br>Plantations Throughput +5%<br>Agriculture Throughput +5%<br>Explosives Factory throughput 0% → +5% |
-| [Norsk Hydroelektrisk Kvælstofaktieselskap](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Fertilizer Plants, Power Plants<br>Charters Sulfur Mines, Copper Mines, **+Coal Mines** | — | Agriculture Throughput +10%<br>Technology Spread for Production +5%<br>Food Industries throughput 0% → +10% |
-| [John Holt and Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Rubber Plantations, Logging Camps, Port<br>Charters Shipyards | — | Plantations Throughput +10% → +15%<br> Bureaucracy Institution Cost Multiplier -5% → -10% |
-| [Imperial Ethiopian Railway Company](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Railway<br>Charters Motor Industries | — | Coffee Plantations throughput +10%<br>Livestock Ranches throughput +5% → +10%<br>Tobacco Plantations throughput 0% → +10% |
-| [Lanfang Kongsi](../src/common/company_types/kmpmp_00_companies_mp1.txt) | Core Gold Mines, Port<br>Charters Rice Farms, Iron Mines | — | Agriculture Throughput +5% → +10%<br>Home Defense +10%<br>Home Offense 0% → +10% |
-| [Abrau-Dyurso](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Food Industries, Vineyards<br>Charters Wheat Farms, Rye Farms | — | Radicals from Political Movements -15%<br>Radical gain at all five acceptance levels 0% → -20%<br>Morale Loss 0% → -20%<br>Birth Rate 0% → +2% |
-| [Society of Putilov Factories](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Motor Industries, Artillery Foundry, Shipyards<br>Charters Munition Plants, Explosives Factory | — | Railway throughput +10%<br>Infrastructure +5%<br>Hull Attack Damage 0% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Branobel](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Oil Rigs<br>Charters Power Plants | — | Migration Attraction +10% → 0%<br>Railway throughput +5%<br>Lead Mines throughput 0% → +5%<br>Sulfur Mines throughput 0% → +5% |
-| [Izhevsk Arms Plant](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Arms Industries, Munition Plants<br>Charters Artillery Foundry, Steel Mills | — | Arms Industries throughput +10%<br>Artillery Foundry throughput +10%<br>Automotive Industries throughput 0% → +10%<br>Army Defense 0% → +5% |
-| [Savva Morozov & Sons](../src/common/company_types/kmpmp_00_companies_russia.txt) | Core Textile Mills<br>Charters Cotton Plantations | — | Prestige +10% → 0%<br>Industrialists Pop Attraction +10%<br>Livestock Ranches throughput 0% → +10%<br>Logging Camps throughput 0% → +10%<br>Tooling Workshops throughput 0% → +10%<br>Furniture Manufacturies throughput 0% → +10% |
-| [Da Afghan Nassaji Sherkat](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Textile Mills<br>Charters Cotton Plantations | — | Trade Capacity +5%<br>Cotton Plantations throughput +10%<br>Textile Mills throughput 0% → +10% |
-| [MM. Nicolas Portalis et Cie.](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Silk Plantations<br>Charters Cotton Plantations | — | Prestige +10%<br>Radicalism increases for the Violent Hostility Status -5%<br>Radicalism increases for the Cultural Erasure Status -5%<br>Radicalism increases for the Open Prejudice Status -5%<br>Oil Rigs throughput 0% → +10%<br>Legitimacy 0 → +10 |
-| [Hanseong Jeongi Hoesa](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Power Plants<br>Charters Railway, **+Oil Rigs**, **+Coal Mines**, **+Motor Industries** | — | Arts Academy throughput +5% → +10%<br>Railway throughput +5% → +15% |
-| [Kirgizian Mining Joint Stock Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Coal Mines<br>Charters Iron Mines | — | Power Plants throughput +10%<br>Steel Mills throughput 0% → +10%<br>Tooling Workshops throughput 0% → +10% |
-| [Arthur Guinness Son & Co. Ltd](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Food Industries<br>Charters Wheat Farms, Rye Farms | — | Radicals from Political Movements -10%<br>Radicalism increases for the Violent Hostility Status -5%<br>Radicalism increases for the Cultural Erasure Status -5%<br>Radicalism increases for the Open Prejudice Status -5%<br>Birth Rate 0% → +6% |
-| [Oriental Development Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Rice Farms, Millet Farms, Wheat Farms<br>Charters Maize Farms, Food Industries, **+Rye Farms**, **+Coffee Plantations**, **+Tea Plantations**, **+Livestock Ranches**, **+Tobacco Plantations**, **+Opium Plantations**, **+Cotton Plantations** | — | Railway throughput +5%<br>Migration Attraction +10% → +25%<br>Mortality 0% → -1% |
-| [Turkish Petroleum Company](../src/common/company_types/kmpmp_00_companies_soi.txt) | Core Oil Rigs<br>Charters Power Plants | — | Trade Capacity +5% → +25%<br>Railway throughput +5% → +15% |
-| [Standard Oil](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Oil Rigs, Railway<br>Charters Port | — | Railway throughput +20% → +10% |
-| [United Fruit Company](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Sugar Plantations, Banana Plantations<br>Charters Railway | — | Plantations Throughput +20%<br>Infamy Decay -25% → 0%<br>Cotton Plantations throughput 0% → +10% |
-| [Ford Motor Company](../src/common/company_types/kmpmp_00_companies_usa.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills, Rubber Plantations | — | Motor Industries throughput +15%<br>Automotive Industries throughput +5% → +10% |
+| <a name="company-ap-moller"></a>A.P. Møller | — | — | Ship hull damage +2.5% · Ship armor +2.5% |
+| <a name="company-vodka-monopoly"></a>Abrau-Dyurso | — | — | Morale loss −20% · Birth rate +2% · Radical growth (all acceptance levels) −20% |
+| <a name="company-aker-mek"></a>Agers Mechaniske Værksted | Charters +Explosives Factory | — | Fishing Wharves throughput +5% → +15% · Iron Mines throughput +10% |
+| <a name="company-allatini-mills"></a>Allatini Mills | Core +Tea Plantations<br>Charters +Vineyards | A level-5 vineyard or tea plantation also qualifies in incorporated Macedonia. | Birth rate +2% · Radical growth (Violent Hostility, Cultural Erasure, Open Prejudice) −5% → −10% · Loyalist gain (all acceptance levels) +10% |
+| <a name="company-altos-hornos-de-vizcaya"></a>Altos Hornos de Vizcaya | Core +Tooling Workshops, −Iron Mines<br>Charters +Iron Mines, +Motor Industries, +Arms Industries | Mechanical Tools in addition to Steelworking. | Defense +10% |
+| <a name="company-rossi"></a>Amadeo Rossi & Cia. | — | — | Military goods cost −5% |
+| <a name="company-anglo-sicilian-sulphur-company"></a>Anglo-Sicilian Sulphur Company | Charters +Iron Mines, +Lead Mines | — | Explosives Factory throughput +5% |
+| <a name="company-guinness"></a>Arthur Guinness Son & Co. Ltd | — | — | Birth rate +6% |
+| <a name="company-b-grimm"></a>B.Grimm | Core +Opium Plantations, +Logging Camps<br>Charters +Wheat Farms, +Rye Farms, +Millet Farms | A level-5 opium plantation also qualifies in incorporated Bangkok. | Livestock Ranches throughput +10% · Fishing Wharves throughput +10% |
+| <a name="company-basf"></a>BASF | — | — | Oil extraction throughput +5% → +10% · Sulfur Mines throughput +5% |
+| <a name="company-basileiades"></a>Basileiades | — | The qualifying motor industry or shipyard moves from incorporated Attica to incorporated Peloponnese.<br>Brands +Premium Engines | — |
+| <a name="company-branobel"></a>Branobel | — | — | Migration attraction +10% → 0% · Lead Mines throughput +5% · Sulfur Mines throughput +5% |
+| <a name="company-bunge-born"></a>Bunge & Born | Charters +Livestock Ranches | — | Tooling Workshops throughput +10% → +15% · Livestock Ranches throughput +10% · Birth rate +2% |
+| <a name="company-cfr"></a>Căile Ferate Române | Core +Silk Plantations<br>Charters +Livestock Ranches, +Synthetics Plants | Drops the Romanian primary-culture gate. Level-5 railways required in four incorporated Romanian-homeland states instead of two.<br>Brands +Premium Silk | Infrastructure +5% → +10% |
+| <a name="company-caribbean-petroleum"></a>Caribbean Petroleum Company | Charters +Motor Industries, +Railway | — | Industrialists political strength +15% |
+| <a name="company-orient-express"></a>Chemins de fer Orientaux | — | — | Sulfur Mines throughput +10% · Lead Mines throughput +10% |
+| <a name="company-chr-hansens"></a>Chr. Hansen | Charters +Sulfur Mines, +Iron Mines, +Oil Rigs | — | Agriculture throughput +15% |
+| <a name="company-mines-anzin"></a>Compagnie des mines d'Anzin | Charters +Lead Mines, +Sulfur Mines | Adds Dynamite and raises the coal mine requirement in the incorporated French Low Countries from level 5 to 10.<br>Brands +Calais Coal | — |
+| <a name="company-ccci"></a>Compagnie du Congo | — | — | Rubber industry employee mortality +20% → +10% · Furniture Manufacturies throughput −5% · Textile Mills throughput +10% |
+| <a name="company-mozambique-company"></a>Companhia de Moçambique | Core +Coffee Plantations, +Tobacco Plantations, −Millet Farms<br>Charters +Rice Farms | Corporate Charters instead of Mutual Funds. | — |
+| <a name="company-pernambuco-textiles"></a>Companhia Fiação e Tecidos de Pernambuco | Core +Cotton Plantations, +Sugar Plantations, −Textile Mills<br>Charters +Textile Mills, +Dye Plantations, +Rubber Plantations, −Cotton Plantations | A level-5 cotton or sugar plantation replaces the textile mill in incorporated Pernambuco.<br>Brands −Designer Clothes | Rubber Plantations throughput +5% → +10% |
+| <a name="company-csfa"></a>Compañía de Salitres y Ferrocarril de Antofagasta | Charters +Coal Mines, +Explosives Factory, +Synthetics Plants | — | Infrastructure +5% → +10% |
+| <a name="company-estanifera-llallagua"></a>Compañía Estañífera de Llallagua | Core +Iron Mines<br>Charters +Glassworks, +Munition Plants, −Iron Mines | Brands +Potosi Lead | — |
+| <a name="company-compania-sansinena-de-carnes-congeladas"></a>Compañía Sansinena de Carnes Congeladas | Charters +Wheat Farms, +Maize Farms, +Rye Farms | — | — |
+| <a name="company-cgv"></a>Confédération générale des vignerons | Charters +Motor Industries | Mutual Funds instead of Joint-Stock Companies. | Birth rate +2% |
+| <a name="company-da-afghan-nassaji-sherkat"></a>Da Afghan Nassaji Sherkat | — | — | Textile Mills throughput +10% |
+| <a name="company-dmc"></a>Dollfus-Mieg et Cie | Charters +Synthetics Plants | — | Silk Plantations throughput +10% · Synthetics Plants throughput +10% |
+| <a name="company-egyptian-rail"></a>Egyptian State Railways | Core +Opium Plantations | Removes Misri-only visibility. Founding requires a primary culture using Arabic graphics. | Plantations throughput +10% |
+| <a name="company-el-aguila"></a>El Águila | Charters +Motor Industries | — | Industrialists political strength +10% · Mines throughput +5% |
+| <a name="company-eea"></a>Empresas Eléctricas Asociadas | — | — | Infrastructure from population +5% → +10% · Infrastructure +5% |
+| <a name="company-ericsson"></a>Ericsson | — | — | Weekly innovation +10% → +15% · Education access per wealth level +0.5 pp → +1 pp |
+| <a name="company-estaleiro-maua"></a>Estaleiro Mauá | Charters +Port | — | Iron Mines throughput +5% · Infrastructure +20% |
+| <a name="company-schichau"></a>F. Schichau | Charters +Power Plants | — | Ship armor +2.5% |
+| <a name="company-trubia"></a>Fábrica de Armas de Trubia | Charters +Fertilizer Plants | — | Military goods cost −5% → −10% · Defense +5% |
+| <a name="company-cordoba-railway"></a>Ferrocarril Central Córdoba | — | — | Livestock Ranches throughput +5% → +10% · Motor Industries throughput +10% |
+| <a name="company-fiat"></a>FIAT | — | — | Army defense +5% · Light Tanks offense +10% · Recon Tank offense +10% |
+| <a name="company-ford-motor"></a>Ford Motor Company | — | — | Automotive Industries throughput +5% → +10% |
+| <a name="company-fcm"></a>Forges et Chantiers de la Méditerranée | — | — | Ship armor +2.5% · Breakthrough Tank offense +10% |
+| <a name="company-fundidora-monterrey"></a>Fundidora de Fierro y Acero de Monterrey | Charters +Railway, +Motor Industries | — | Coal Mines throughput +5% |
+| <a name="company-ricordi"></a>G. Ricordi & C. | — | Brands +Italian Art | Loyalists from political movements +5% → +15% · Paper Mills throughput +10% · Sulfur Mines throughput +10% · Loyalist gain (all acceptance levels) +15% |
+| <a name="company-galician-carpathian-oil"></a>Galician Carpathian Petroleum Company | — | — | Railway throughput +5% → +10% |
+| <a name="company-gebruder-thonet"></a>Gebrüder Thonet | — | — | Tooling Workshops throughput +10% |
+| <a name="company-ansaldo"></a>Gio. Ansaldo & C. | Charters +Munition Plants, +Iron Mines | — | Ship hull damage +2.5% → 0% · Army offense +5% → 0% · Defense +10% · Offense +10% |
+| <a name="company-ludwig-moser-and-sons"></a>Glasfabrik Ludwig Moser & Söhne | — | — | Influence +5% → +10% · Steel Mills throughput +10% |
+| <a name="company-gwr"></a>Great Western Railway | — | — | Radicals from political movements −5% → 0% · Iron Mines throughput +10% · Lead Mines throughput +10% · Motor Industries throughput +5% · Steel Mills throughput +5% |
+| <a name="company-hanseong-jeongi-hoesa"></a>Hanseong Jeongi Hoesa | Charters +Oil Rigs, +Coal Mines, +Motor Industries | — | Arts Academy throughput +5% → +10% · Railway throughput +5% → +15% |
+| <a name="company-ilva"></a>Ilva | Core +Railway | — | Shipyards throughput +5% |
+| <a name="company-imperial-tobacco"></a>Imperial Dye Corporation of Persia | Core +Dye Plantations, +Sulfur Mines, −Tobacco Plantations<br>Charters +Synthetics Plants, −Opium Plantations | Requires level-5 dye plantations instead of tobacco plantations in four incorporated Greater Persia states. | Technology spread +20% → +10% · Rural Folk approval −2 → 0 · Infrastructure +15% |
+| <a name="company-imperial-ethiopian-railways"></a>Imperial Ethiopian Railway Company | — | — | Livestock Ranches throughput +5% → +10% · Tobacco Plantations throughput +10% |
+| <a name="company-izhevsk-arms-plant"></a>Izhevsk Arms Plant | — | — | Automotive Industries throughput +10% · Army defense +5% |
+| <a name="company-john-brown"></a>John Brown & Company | — | — | Supply ship construction efficiency +10% → +15% · Port throughput +10% |
+| <a name="company-john-holt"></a>John Holt and Company | — | — | Plantations throughput +10% → +15% · Institution bureaucracy cost −5% → −10% |
+| <a name="company-kinkozan-sobei"></a>Kinkozan Sobei | — | — | Power Bloc leverage generation +5% → +10% |
+| <a name="company-kirgizian-mining-company"></a>Kirgizian Mining Joint Stock Company | — | — | Steel Mills throughput +10% · Tooling Workshops throughput +10% |
+| <a name="company-kablin"></a>Klabin Irmãos & Cia. | Charters +Dye Plantations, +Synthetics Plants | — | Arts Academy throughput +20% |
+| <a name="company-konigliche-porzellan-manufaktur-meissen"></a>Königliche Porzellan-Manufaktur Meissen | — | — | Arts Academy throughput +5% → 0% · Synthetics Plants throughput +5% → +10% · State construction efficiency +5% |
+| <a name="company-kouppas"></a>Kouppas | — | — | Steel Mills throughput +5% → +10% |
+| <a name="company-espana-industrial"></a>La España Industrial | — | Mechanized Workshops in addition to Cotton Gin. | Silk Plantations throughput +15% · Dye Plantations throughput +10% · Synthetics Plants throughput +10% |
+| <a name="company-la-rosada"></a>La Rosada | Charters +Lead Mines, +Coal Mines, +Logging Camps | Brands −Refined Steel | Iron Mines throughput +10% → +15% · Offense +5% |
+| <a name="company-lanfang-kongsi"></a>Lanfang Kongsi | — | — | Agriculture throughput +5% → +10% · Home offense +10% |
+| <a name="company-lilpop"></a>Lilpop, Rau i Loewenstein | — | A level-5 steel mill in incorporated Lublin can also qualify. | — |
+| <a name="company-lkab"></a>LKAB | Core +Coal Mines | — | — |
+| <a name="company-manfred-weiss"></a>Manfréd Weiss Steel and Metal Works | — | — | Defense +5% · Coal Mines throughput +10% |
+| <a name="company-mantetsu"></a>Mantetsu | — | — | Loyalist gain (all acceptance levels) +15% |
+| <a name="company-maple-and-co"></a>Maple & Co. | — | — | Furniture Manufacturies throughput +10% · Rubber Plantations throughput +10% |
+| <a name="company-mav"></a>MÁVAG | — | — | Iron Mines throughput +10% |
+| <a name="company-misr"></a>Misr Spinning and Weaving Company | — | — | Dye Plantations throughput +10% · Loyalist gain (all acceptance levels) +10% |
+| <a name="company-mitsubishi"></a>Mitsubishi | Charters +Logging Camps, +Synthetics Plants | — | Ship hull damage +5% · Ship armor +5% · Aircraft Carrier hull damage +5% |
+| <a name="company-nicolas-portalis"></a>MM. Nicolas Portalis et Cie. | — | — | Oil Rigs throughput +10% · Legitimacy +10 |
+| <a name="company-nam-dinh"></a>Nam Định Textile Factory | — | — | Technology spread +10% → +7.5% |
+| <a name="company-nederlandse-petroleum"></a>Nederlandse Petroleum Maatschappij | Core +Rubber Plantations | — | Colony growth speed +10% → +20% · Oil Rigs throughput +10% · Railway throughput +10% · Sulfur Mines throughput +10% |
+| <a name="company-nokia"></a>Nokia | — | — | Synthetics Plants throughput +5% → 0% · Furniture Manufacturies throughput +5% · University throughput +5% |
+| <a name="company-norsk-hydro"></a>Norsk Hydroelektrisk Kvælstofaktieselskap | Charters +Coal Mines | — | Food Industries throughput +10% |
+| <a name="company-oriental-development-company"></a>Oriental Development Company | Charters +Rye Farms, +Coffee Plantations, +Tea Plantations, +Livestock Ranches, +Tobacco Plantations, +Opium Plantations, +Cotton Plantations | — | Migration attraction +10% → +25% · Mortality −1% |
+| <a name="company-oevg"></a>Österreichische Waffenfabriks-Gesellschaft | Core +Explosives Factory | — | Offense +5% |
+| <a name="company-ottoman-tobacco-regie"></a>Ottoman Consumer Company | — | — | Society technology spread +15% |
+| <a name="company-peruvian-amazon"></a>Peruvian Amazon Company | — | — | Rubber Plantations throughput +10% · Plantations throughput +10% |
+| <a name="company-philips"></a>Philips | — | — | Power Plants throughput +5% |
+| <a name="company-prussian-state-railways"></a>Preußische Staatseisenbahnen | — | — | Army movement speed +10% → +20% · Coal Mines throughput +10% · Iron Mines throughput +10% · Sulfur Mines throughput +5% |
+| <a name="company-rheinmetall"></a>Rheinmetall | Charters +Coal Mines | — | Heavy Tanks offense +5% · Breakthrough Tank offense +5% |
+| <a name="company-russian-american-company"></a>Russian-American Company | Charters +Iron Mines | — | Colony growth speed +10% → +20% · Conversion +5% → +25% · Textile Mills throughput +5% → +10% |
+| <a name="company-san-miguel"></a>San Miguel | Charters +Millet Farms | Mutual Funds instead of Corporate Charters. Every holding in Luzon, Visayas and Mindanao must be incorporated and owned by the founder or a subject. This replaces the Indonesian food-industry requirement. Subject holdings in Indonesia can satisfy attainability. | Birth rate +6% · Mortality −2% |
+| <a name="company-savva-morozov"></a>Savva Morozov & Sons | — | — | Prestige +10% → 0% · Livestock Ranches throughput +10% · Logging Camps throughput +10% · Tooling Workshops throughput +10% · Furniture Manufacturies throughput +10% |
+| <a name="company-siemens-and-halske"></a>Siemens & Halske | — | — | Motor Industries throughput +10% · Steel Mills throughput +5% |
+| <a name="company-armstrong-whitworth"></a>Sir W. G. Armstrong Whitworth & Co. | — | — | Ship hull damage +5% |
+| <a name="company-skoda"></a>Škoda Works | — | — | Sulfur Mines throughput +10% · Shrapnel Artillery offense +5% · Heavy Tanks offense +10% · Breakthrough Tank offense +10% |
+| <a name="company-franco-belge"></a>Société Franco-Belge | Charters +Coal Mines | — | Infrastructure +5% → +10% · Iron Mines throughput +10% |
+| <a name="company-societe-mokta-el-hadid"></a>Société Mokta El Hadid | Charters +Coal Mines | — | Throughput in unincorporated states +10% |
+| <a name="company-putilov-company"></a>Society of Putilov Factories | — | — | Ship hull damage +2.5% · Ship armor +2.5% |
+| <a name="company-stt"></a>Stabilimento Tecnico Triestino | Charters +Port | — | Ship hull damage +2.5% |
+| <a name="company-standard-oil"></a>Standard Oil | — | — | Railway throughput +20% → +10% |
+| <a name="company-romanian-star"></a>Steaua Română | — | Adds level-5 railways in four incorporated Romanian-homeland states to the founding requirements.<br>Brands +Premium Oil | — |
+| <a name="company-sunhwaguk"></a>Sunhwaguk | Charters +Vineyards, +Opium Plantations, +Coffee Plantations, +Tea Plantations, +Cotton Plantations | Mutual Funds instead of Joint-Stock Companies. | Technology spread +10% → +20% · Plantations throughput +10% |
+| <a name="company-imperial-arsenal"></a>Tersâne-i Âmire | Core +Iron Mines | — | Ship armor +5% → +3.75% · Motor Industries throughput +10% · Ship hull damage +3.75% |
+| <a name="company-turkish-petroleum"></a>Turkish Petroleum Company | — | — | Trade capacity +5% → +25% · Railway throughput +5% → +15% |
+| <a name="company-united-fruit"></a>United Fruit Company | — | — | Infamy decay −25% → 0% · Cotton Plantations throughput +10% |
+| <a name="company-ursus"></a>Ursus | — | Pumpjacks instead of Combustion Engine. | Food Industries throughput +10% |
+| <a name="company-zastava"></a>Zastava oružje | Charters +Explosives Factory | Rifling instead of Gunsmithing. Replaces the Western Serbia arms-industry requirement with four incorporated Serbian-homeland states for a country with Turkish primary culture, or eight otherwise. Holding a Serbian-homeland state makes it attainable. | Defense +5% → +10% · Recovery rate +5 pp → +10 pp · Iron Mines throughput +10% · Coal Mines throughput +10% · Military goods cost −5% |
 
-### Changed general companies
+### Generic companies
 
-| Company | Industries and charters | Availability and brand changes | Country effects at prosperity |
+| Company | Industries and charters | Founding and prestige goods | Prosperity |
 | --- | --- | --- | --- |
-| [Quality Grains Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Wheat Farms, Rye Farms<br>Charters Maize Farms | — | Livestock Ranches throughput +10% → +20% |
-| [Agricultural Development Society](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Rice Farms, Millet Farms, Maize Farms<br>Charters Rye Farms, **+Livestock Ranches** | — | Livestock Ranches throughput +10% → 0%<br>Food Industries throughput +10% → 0%<br>Millet Farms throughput 0% → +15% |
-| [Grand East Plantations Ltd.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Opium Plantations, Tea Plantations<br>Charters Tobacco Plantations, **+Coffee Plantations**, **+Cotton Plantations**, **+Sugar Plantations**, **+Vineyards** | — | Radicals from Political Movements -10%<br>Radical gain at all five acceptance levels 0% → -5%<br>Motor Industries throughput 0% → +10% |
-| [Standard Colonial Products](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Coffee Plantations, **+Tea Plantations**, **−Sugar Plantations**, **−Tobacco Plantations**<br>Charters **+Tobacco Plantations**, **+Vineyards**, **+Cotton Plantations**, **+Opium Plantations**, **+Sugar Plantations**, **−Tea Plantations** | Changes its any-state level-five plantation requirement from coffee, sugar, or tobacco to coffee or tea. | Colony Growth Speed +10%<br>Railway throughput 0% → +10% |
-| [Silk & Dye Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Silk Plantations, Dye Plantations<br>Charters Textile Mills | — | Influence +10% → +15%<br>Textile Mills throughput +10% → 0%<br>Infamy Decay 0% → +10% |
-| [Combine of Fisheries](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Fishing Wharves, Whaling Stations<br>Charters Shipyards | — | Supply Ships Construction Efficiency +10%<br>Shipyards throughput +5% → +15% |
-| [United Forestry Conglomerate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Logging Camps, Rubber Plantations<br>Charters Tooling Workshops, **+Textile Mills**, **+Electrics Industries**, **+Paper Mills**, **+Furniture Manufacturies** | — | Infrastructure per 100,000 Population +0.7<br>Maximum Infrastructure from Population +15 |
-| [Consolidated Petroleum](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Oil Rigs<br>Charters Coal Mines, **+Motor Industries**, **+Iron Mines**, **+Opium Plantations**, **+Sulfur Mines**, **+Lead Mines** | — | Migration Attraction +10% → 0%<br>Mines Throughput 0% → +10%<br>Oil Extractors Throughput 0% → +10% |
-| [Precious Metals Syndicate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Gold Mines<br>Charters Lead Mines, **+Coal Mines**, **+Sulfur Mines**, **+Iron Mines** | — | Minting +5% → +10%<br>Loyalists from Political Movements +5%<br>Loyalist gain at all five acceptance levels 0% → +5% |
-| [Metal Mining Consortium](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Iron Mines, Lead Mines, Copper Mines<br>Charters Coal Mines | — | Steel Mills throughput +10% → +15%<br>Pollution Health Effects Reduction +5% |
-| [Standard Minerals](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Sulfur Mines, Coal Mines<br>Charters Iron Mines | — | Fertilizer Plants throughput +10% → +15%<br>Synthetics Plants throughput 0% → +15% |
-| [Premium Foods](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Food Industries<br>Charters Livestock Ranches, Wheat Farms, **+Rice Farms**, **+Rye Farms**, **+Millet Farms** | — | Birth Rate +5%<br>Rye Farms throughput 0% → +10%<br>Wheat Farms throughput 0% → +10% |
-| [Paper & Pulp Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Paper Mills, **+Logging Camps**<br>Charters **+Dye Plantations**, **+Synthetics Plants**, **+Sulfur Mines**, **+Coal Mines**, **−Logging Camps** | — | Bureaucracy +10% |
-| [Premium Home Goods](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Glassworks, Furniture Manufacturies<br>Charters Logging Camps, Lead Mines, **+Oil Rigs**, **+Arms Industries**, **+Artillery Foundry** | — | Loyalists from Political Movements +7.5%<br>Loyalist gain at all five acceptance levels 0% → +10% |
-| [Fine Attire Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Textile Mills<br>Charters Cotton Plantations, Silk Plantations, **+Dye Plantations**, **+Synthetics Plants** | — | Radicals from Political Movements -10%<br>Radical gain at all five acceptance levels 0% → -10%<br>Cotton Plantations throughput 0% → +10%<br>Tooling Workshops throughput 0% → +5% |
-| [Consolidated Steelworks](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Steel Mills<br>Charters Iron Mines, Coal Mines, **+Motor Industries**, **+Artillery Foundry**, **+Arms Industries** | — | State Construction Efficiency +5% → +10%<br>Steel Mills throughput 0% → +5% |
-| [Combine of Metalworks](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Tooling Workshops<br>Charters Steel Mills, **+Iron Mines**, **+Arms Industries**, **+Artillery Foundry** | — | Manufacturing Industries Throughput +5% → +10% |
-| [Combined Shipbuilding Syndicate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Shipyards<br>Charters Logging Camps | — | Hull Attack Damage +5% → +2.5%<br>Ship Armor 0% → +2.5% |
-| [Chemical Industries Group](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Fertilizer Plants, Synthetics Plants<br>Charters Sulfur Mines, **+Iron Mines**, **+Oil Rigs**, **+Paper Mills** | — | Supply Consumption -5% → -10%<br>Fertilizer Plants throughput +10% |
-| [Standard Motors](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Motor Industries, Automotive Industries<br>Charters Steel Mills | — | Army Speed +10% → +20%<br>Fleet Speed +10%<br>Rubber Plantations throughput 0% → +10% |
-| [Home Electrics Inc.](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Electrics Industries<br>Charters Copper Mines, Iron Mines, Rubber Plantations | — | Power Plants throughput +10% → +15% |
-| [United Construction Conglomerate](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Steel Mills, Tooling Workshops, Glassworks<br>Charters **+Explosives Factory**, **−Lead Mines** | — | Construction Sector throughput +20%<br>State Construction Efficiency 0% → +5% |
+| <a name="company-basic-agriculture-2"></a>Agricultural Development Society | Charters +Livestock Ranches | — | Livestock Ranches throughput +10% → 0% · Food Industries throughput +10% → 0% · Millet Farms throughput +15% |
+| <a name="company-argentinian-wine"></a>Centro Vitivinícola Nacional | Charters +Coffee Plantations, +Tea Plantations, +Tobacco Plantations, +Motor Industries | Drops the Argentina-only gate. Mutual Funds instead of Joint-Stock Companies.<br>Brands +Premium Wine | Company construction bonus +10% |
+| <a name="company-basic-chemicals"></a>Chemical Industries Group | Charters +Iron Mines, +Oil Rigs, +Paper Mills | — | Supply consumption −5% → −10% |
+| <a name="company-basic-fishing"></a>Combine of Fisheries | — | — | Shipyards throughput +5% → +15% |
+| <a name="company-basic-metalworks"></a>Combine of Metalworks | Charters +Iron Mines, +Arms Industries, +Artillery Foundry | — | Manufacturing throughput +5% → +10% |
+| <a name="company-basic-shipyards"></a>Combined Shipbuilding Syndicate | — | — | Ship hull damage +5% → +2.5% · Ship armor +2.5% |
+| <a name="company-basic-oil"></a>Consolidated Petroleum | Charters +Motor Industries, +Iron Mines, +Opium Plantations, +Sulfur Mines, +Lead Mines | — | Migration attraction +10% → 0% · Mines throughput +10% · Oil extraction throughput +10% |
+| <a name="company-basic-steel"></a>Consolidated Steelworks | Charters +Motor Industries, +Artillery Foundry, +Arms Industries | — | State construction efficiency +5% → +10% · Steel Mills throughput +5% |
+| <a name="company-basic-textiles"></a>Fine Attire Inc. | Charters +Dye Plantations, +Synthetics Plants | — | Cotton Plantations throughput +10% · Tooling Workshops throughput +5% · Radical growth (all acceptance levels) −10% |
+| <a name="company-basic-colonial-plantations-1"></a>Grand East Plantations Ltd. | Charters +Coffee Plantations, +Cotton Plantations, +Sugar Plantations, +Vineyards | — | Motor Industries throughput +10% · Radical growth (all acceptance levels) −5% |
+| <a name="company-basic-electrics"></a>Home Electrics Inc. | — | — | Power Plants throughput +10% → +15% |
+| <a name="company-basic-metal-mining"></a>Metal Mining Consortium | — | — | Steel Mills throughput +10% → +15% |
+| <a name="company-basic-paper"></a>Paper & Pulp Inc. | Core +Logging Camps<br>Charters +Dye Plantations, +Synthetics Plants, +Sulfur Mines, +Coal Mines, −Logging Camps | — | — |
+| <a name="company-basic-gold-mining"></a>Precious Metals Syndicate | Charters +Coal Mines, +Sulfur Mines, +Iron Mines | — | Minting +5% → +10% · Loyalist gain (all acceptance levels) +5% |
+| <a name="company-basic-food"></a>Premium Foods | Charters +Rice Farms, +Rye Farms, +Millet Farms | — | Rye Farms throughput +10% · Wheat Farms throughput +10% |
+| <a name="company-basic-home-goods"></a>Premium Home Goods | Charters +Oil Rigs, +Arms Industries, +Artillery Foundry | — | Loyalist gain (all acceptance levels) +10% |
+| <a name="company-basic-agriculture-1"></a>Quality Grains Inc. | — | — | Livestock Ranches throughput +10% → +20% |
+| <a name="company-basic-silk-and-dye"></a>Silk & Dye Inc. | — | — | Influence +10% → +15% · Textile Mills throughput +10% → 0% · Infamy decay +10% |
+| <a name="company-basic-colonial-plantations-2"></a>Standard Colonial Products | Core +Tea Plantations, −Sugar Plantations, −Tobacco Plantations<br>Charters +Tobacco Plantations, +Vineyards, +Cotton Plantations, +Opium Plantations, +Sugar Plantations, −Tea Plantations | Coffee or tea replaces coffee, sugar or tobacco for the level-5 plantation requirement. | Railway throughput +10% |
+| <a name="company-basic-mineral-mining"></a>Standard Minerals | — | — | Fertilizer Plants throughput +10% → +15% · Synthetics Plants throughput +15% |
+| <a name="company-basic-motors"></a>Standard Motors | — | — | Army movement speed +10% → +20% · Rubber Plantations throughput +10% |
+| <a name="company-construction-power-bloc"></a>United Construction Conglomerate | Charters +Explosives Factory, −Lead Mines | — | State construction efficiency +5% |
+| <a name="company-basic-forestry"></a>United Forestry Conglomerate | Charters +Textile Mills, +Electrics Industries, +Paper Mills, +Furniture Manufacturies | — | — |
+
+[Company definitions](../src/common/company_types)
 
 ### New KMPMP companies
 
-| Company | Industries and charters | Availability and brand changes | Country effects at prosperity |
+| Company | Industries and charters | Founding and brand unlocks | Country effects at prosperity |
 | --- | --- | --- | --- |
-| [Fish and Meat Company](../src/common/company_types/kmpmp_99_basic_companies.txt) **New** | Core Fishing Wharves, Livestock Ranches<br>Charters Food Industries, Cotton Plantations, Wheat Farms, Rye Farms, Rice Farms, Logging Camps | Level-5 fishing wharf or whaling station in any owned state, including unincorporated states.<br>Select Fish, an existing brand that uses the standard fish unlock. | Food Industries throughput +10%<br>Capitalists Investment Pool contribution efficiency +5% |
-| [Standard Art Academy](../src/common/company_types/kmpmp_basic_companies.txt) **New** | Core Arts Academy<br>Charters Paper Mills | Any incorporated state with an Arts Academy at level five or higher. | Power Plants throughput +15%<br>Tooling Workshops throughput +15%<br>Prestige +15% |
-| [Furniture Facilities](../src/common/company_types/kmpmp_basic_companies.txt) **New** | Core Furniture Manufacturies, Logging Camps | Any incorporated state with a Furniture Manufactory at level five or higher. | Paper Mills throughput +10%<br>Tooling Workshops throughput +10% |
-| [Great Rubber Corporation of Indochina](../src/common/company_types/kmpmp_companies.txt) **New** | Core Rubber Plantations | Interest in Indochina. A holding in Malaya makes it attainable. Found with a level-5 rubber plantation in incorporated Malaya. | Electrics Industries throughput +5%<br>Trade Center throughput +5% |
-| [Taiwanese Tea Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Tea Plantations | Interest in South China. A holding in Formosa makes it attainable. Found with a level-10 tea plantation in incorporated Formosa.<br>China Tea, an existing brand. | Motor Industries throughput +10%<br>Consumption Tax Cost -20% |
-| [Imperial Porcelan Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Glassworks, Lead Mines<br>Charters Dye Plantations, Oil Rigs, Logging Camps | Interest in Russia. A holding in Ingria makes it attainable. Found with Chemical Bleaching and a level-5 glassworks or lead mine in incorporated Ingria.<br>Russia Porcelain. | Logging Camps throughput +10%<br>Sulfur Mines throughput +10% |
-| [Heineken International](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Glassworks<br>Charters Cotton Plantations, Lead Mines, Silk Plantations | Interest in Western Europe. A holding in Holland or Gelre makes it attainable. Found with a level-5 textile mill or glassworks in an incorporated holding in either region.<br>Designer Clothes, an existing brand. | Paper Mills throughput +10%<br>Sulfur Mines throughput +10%<br>Technology Spread +5% |
-| [Shell](../src/common/company_types/kmpmp_companies.txt) **New** | Core Synthetics Plants, Sulfur Mines<br>Charters Oil Rigs, Coal Mines | Dutch primary culture. Found with Pumpjacks and a level-5 oil rig in incorporated Holland or Friesland. | Supply Ships Construction Efficiency +15%<br>Power Plants throughput +10%<br>Textile Mills throughput +10% |
-| [Persian Luxery Consumer Goods Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Furniture Manufacturies<br>Charters Electrics Industries | Interest in Greater Persia. Full ownership of Irak-i-Ajami makes it attainable. Found with a level-5 textile mill or furniture manufactory in an incorporated Greater Persia state.<br>Designer Clothes, through the standard clothes unlock. | Silk Plantations throughput +10%<br>Synthetics Plants throughput +20% |
-| [Korean Tungsten Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Iron Mines, Lead Mines<br>Charters Tooling Workshops | Interest in Northeast Asia. A holding in Seoul makes it attainable. Found with a level-5 lead mine in incorporated Seoul.<br>Korean Lead. | Steel Mills throughput +10%<br>Shipyards throughput +10% |
-| [Imperial Arsenal Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Arms Industries, Automotive Industries, Steel Mills<br>Charters Tooling Workshops, Iron Mines, Coal Mines | Interest in Northeast Asia. A holding in Tohoku makes it attainable. Found with Breech-Loading Artillery and a level-5 arms industry in incorporated Tohoku. | Shrapnel Artillery Offense +10%<br>Siege Artillery Offense +15%<br>Light Tanks Offense +20%<br>Recon Tank Offense +20% |
-| [Genda Shigyo](../src/common/company_types/kmpmp_companies.txt) **New** | Core Paper Mills, Logging Camps, Sulfur Mines<br>Charters Explosives Factory, Fertilizer Plants | Interest in Northeast Asia. A holding in Chugoku makes it attainable. Found with a level-5 paper mill in incorporated Chugoku. | Cotton Plantations throughput +10%<br>Synthetics Plants throughput +15% |
-| [La Plata Mining](../src/common/company_types/kmpmp_companies.txt) **New** | Core Sulfur Mines<br>Charters Fertilizer Plants, Munition Plants, Lead Mines, Iron Mines | Interest in La Plata. Hold a slice in each of Los Ríos, Araucania and Patagonia to make it attainable, then incorporate those holdings to found it. Having both Argentina and Chile as direct puppets satisfies either stage.<br>La Plata Sulfur. | Agriculture Throughput +10%<br>Synthetics Plants throughput +10% |
+| <a name="company-basic-fishing-2"></a>[Fish and Meat Company](../src/common/company_types/kmpmp_99_basic_companies.txt) | Core Fishing Wharves, Livestock Ranches<br>Charters Food Industries, Cotton Plantations, Wheat Farms, Rye Farms, Rice Farms, Logging Camps | Level-5 fishing wharf or whaling station in any owned state, including unincorporated states.<br>Select Fish, an existing brand that uses the standard fish unlock. | Food Industries throughput +10%<br>Capitalists Investment Pool contribution efficiency +5% |
+| <a name="company-basic-arts"></a>[Standard Art Academy](../src/common/company_types/kmpmp_basic_companies.txt) | Core Arts Academy<br>Charters Paper Mills | Any incorporated state with an Arts Academy at level five or higher. | Power Plants throughput +15%<br>Tooling Workshops throughput +15%<br>Prestige +15% |
+| <a name="company-basic-furniture"></a>[Furniture Facilities](../src/common/company_types/kmpmp_basic_companies.txt) | Core Furniture Manufacturies, Logging Camps | Any incorporated state with a Furniture Manufactory at level five or higher. | Paper Mills throughput +10%<br>Tooling Workshops throughput +10% |
+| <a name="company-rubber-corporation-indochina"></a>[Great Rubber Corporation of Indochina](../src/common/company_types/kmpmp_companies.txt) | Core Rubber Plantations | Interest in Indochina. A holding in Malaya makes it attainable. Found with a level-5 rubber plantation in incorporated Malaya. | Electrics Industries throughput +5%<br>Trade Center throughput +5% |
+| <a name="company-taiwanese-tea"></a>[Taiwanese Tea Company](../src/common/company_types/kmpmp_companies.txt) | Core Tea Plantations | Interest in South China. A holding in Formosa makes it attainable. Found with a level-10 tea plantation in incorporated Formosa.<br>China Tea, an existing brand. | Motor Industries throughput +10%<br>Consumption Tax Cost -20% |
+| <a name="company-imperial-porcelan-company"></a>[Imperial Porcelain Factory](../src/common/company_types/kmpmp_companies.txt) | Core Glassworks, Lead Mines<br>Charters Dye Plantations, Oil Rigs, Logging Camps | Interest in Russia. A holding in Ingria makes it attainable. Found with Chemical Bleaching and a level-5 glassworks or lead mine in incorporated Ingria.<br>Russia Porcelain. | Logging Camps throughput +10%<br>Sulfur Mines throughput +10% |
+| <a name="company-heineken-international"></a>[Heineken International](../src/common/company_types/kmpmp_companies.txt) | Core Textile Mills, Glassworks<br>Charters Cotton Plantations, Lead Mines, Silk Plantations | Interest in Western Europe. A holding in Holland or Gelre makes it attainable. Found with a level-5 textile mill or glassworks in an incorporated holding in either region.<br>Designer Clothes, an existing brand. | Paper Mills throughput +10%<br>Sulfur Mines throughput +10%<br>Technology Spread +5% |
+| <a name="company-shell"></a>[Shell](../src/common/company_types/kmpmp_companies.txt) | Core Synthetics Plants, Sulfur Mines<br>Charters Oil Rigs, Coal Mines | Dutch primary culture. Found with Pumpjacks and a level-5 oil rig in incorporated Holland or Friesland. | Supply Ships Construction Efficiency +15%<br>Power Plants throughput +10%<br>Textile Mills throughput +10% |
+| <a name="company-persian-luxury-goods"></a>[Persian Luxury Consumer Goods Company](../src/common/company_types/kmpmp_companies.txt) | Core Textile Mills, Furniture Manufacturies<br>Charters Electrics Industries | Interest in Greater Persia. Full ownership of Irak-i-Ajami makes it attainable. Found with a level-5 textile mill or furniture manufactory in an incorporated Greater Persia state.<br>Designer Clothes, through the standard clothes unlock. | Silk Plantations throughput +10%<br>Synthetics Plants throughput +20% |
+| <a name="company-korean-tungsten-company"></a>[Korean Tungsten Company](../src/common/company_types/kmpmp_companies.txt) | Core Iron Mines, Lead Mines<br>Charters Tooling Workshops | Interest in Northeast Asia. A holding in Seoul makes it attainable. Found with a level-5 lead mine in incorporated Seoul.<br>Korean Lead. | Steel Mills throughput +10%<br>Shipyards throughput +10% |
+| <a name="company-imperial-arsenal-japan"></a>[Imperial Arsenal Factory](../src/common/company_types/kmpmp_companies.txt) | Core Arms Industries, Automotive Industries, Steel Mills<br>Charters Tooling Workshops, Iron Mines, Coal Mines | Interest in Northeast Asia. A holding in Tohoku makes it attainable. Found with Breech-Loading Artillery and a level-5 arms industry in incorporated Tohoku. | Shrapnel Artillery Offense +10%<br>Siege Artillery Offense +15%<br>Light Tanks Offense +20%<br>Recon Tank Offense +20% |
+| <a name="company-genda-shigyo"></a>[Genda Shigyo](../src/common/company_types/kmpmp_companies.txt) | Core Paper Mills, Logging Camps, Sulfur Mines<br>Charters Explosives Factory, Fertilizer Plants | Interest in Northeast Asia. A holding in Chugoku makes it attainable. Found with a level-5 paper mill in incorporated Chugoku. | Cotton Plantations throughput +10%<br>Synthetics Plants throughput +15% |
+| <a name="company-la-plata-mining"></a>[La Plata Mining](../src/common/company_types/kmpmp_companies.txt) | Core Sulfur Mines<br>Charters Fertilizer Plants, Munition Plants, Lead Mines, Iron Mines | Interest in La Plata. Hold a slice in each of Los Ríos, Araucania and Patagonia to make it attainable, then incorporate those holdings to found it. Having both Argentina and Chile as direct puppets satisfies either stage.<br>La Plata Sulfur. | Agriculture Throughput +10%<br>Synthetics Plants throughput +10% |
 
-## KMPMP premium prestige goods: exact additions and effects
+<a name="kmpmp-premium-prestige-goods-exact-additions-and-effects"></a>
 
-KMPMP adds ten brands. The [company table](#company-building-scopes-and-prosperity-effects) gives the founding requirements, reused Vanilla brands and removals.
+## Prestige goods
+
+These brands are added by KMPMP. Some new companies also unlock [existing brands](#new-kmpmp-companies).
 
 | Brand | Base good | Company | Dedicated top-three journal |
 | --- | --- | --- | --- |
@@ -174,7 +182,7 @@ KMPMP adds ten brands. The [company table](#company-building-scopes-and-prosperi
 | La Plata Sulfur | Sulfur | La Plata Mining | — |
 | Potosi Lead | Lead | Compañía Estañífera de Llallagua | — |
 | Korean Lead | Lead | Korean Tungsten Company | — |
-| Russia Porcelain | Porcelain | Imperial Porcelan Factory | — |
+| Russia Porcelain | Porcelain | Imperial Porcelain Factory | — |
 | Premium Engines | Engines | Basileiades | Yes |
 | Premium Silk | Silk | Căile Ferate Române | Yes |
 | Premium Oil | Oil | Steaua Română | Yes |
@@ -183,68 +191,3 @@ KMPMP adds ten brands. The [company table](#company-building-scopes-and-prosperi
 The journal becomes available when the company can develop the brand and activates once it is prosperous. It advances for each month the company is prosperous and the country ranks in the top three producers of the base good. Completion requires 36 qualifying months and that both conditions still hold. Losing the company can cause the journal to select another qualifying company and restart progress. Completion unlocks the brand for its company. The brand definitions give a +10% prestige bonus when produced.
 
 [Journal entries](../src/common/journal_entries/kmpmp_prestige_goods_je.txt) · [Brand definitions](../src/common/prestige_goods/kmpmp_prestige_goods.txt)
-
-## Named companies by 1836 headquarters
-
-This index groups preferred headquarters regions by their 1836 owners. Where a company lists several regions, the row lists the owners across all of them. Use the [company table](#company-building-scopes-and-prosperity-effects) for actual availability.
-
-| Starting owners | Company and preferred regions |
-| --- | --- |
-| Ait Abbas, Constantine, France | Société Mokta El Hadid (Constantine) |
-| Angoche, Gaza, Manica, Maravi, Maseko, Mutapa, Portugal, Tungi | Companhia de Moçambique (Mocambique, Zambezia, Lourenço Marques) |
-| Argentina | Ferrocarril Central Córdoba (Córdoba) |
-| Argentina, Mapuche | Compañía Sansinena de Carnes Congeladas (Buenos Aires) |
-| Austria | G. Ricordi & C. (Lombardy)<br>Gebrüder Thonet (Austria)<br>Glasfabrik Ludwig Moser & Söhne (Bohemia)<br>Stabilimento Tecnico Triestino (Istria)<br>Österreichische Waffenfabriks-Gesellschaft (Austria)<br>Škoda Works (Bohemia) |
-| Austria, Krakow | Galician Carpathian Petroleum Company (East Galicia, West Galicia) |
-| Baden | BASF (Baden) |
-| Banjar, Brunei, Bulungan, Dutch East Indies, Kutai, Lanfang, Pontianak, Sambas, Sintang, Sulu | Lanfang Kongsi (West Borneo, East Borneo, North Borneo) |
-| Belgium, Luxembourg | Société Franco-Belge (Flanders, Wallonia) |
-| Belgium, Netherlands | Philips (Holland, Gelre) |
-| Bolivia | Compañía Estañífera de Llallagua (Potosí)<br>Compañía de Salitres y Ferrocarril de Antofagasta (Antofagasta) |
-| Brazil | Companhia Fiação e Tecidos de Pernambuco (Pernambuco)<br>Estaleiro Mauá (Rio de Janeiro) |
-| Bukhara, Kunduz, Maimana | Da Afghan Nassaji Sherkat (Southern Turkestan) |
-| Carlist Spain | Altos Hornos de Vizcaya (Basque Country) |
-| Carlist Spain, Spain | La España Industrial (Catalonia) |
-| Chile | La Plata Mining (Los Ríos) |
-| China | Mantetsu (Shengjing)<br>Taiwanese Tea Company (Formosa) |
-| Colombia | Panama Canal Company (Panama) |
-| Dai Nam, Sip Song Chau Tai | Nam Định Textile Factory (Tonkin) |
-| Denmark | A.P. Møller (Zealand)<br>Chr. Hansen (Zealand) |
-| Ecuador, North Peru | Peruvian Amazon Company (Pastaza) |
-| Egypt | MM. Nicolas Portalis et Cie. (Lebanon)<br>Misr Spinning and Weaving Company (Lower Egypt)<br>Suez Canal Company (Sinai) |
-| Finland | Nokia (Uusimaa) |
-| France | Compagnie des mines d'Anzin (French Low Countries)<br>Confédération générale des vignerons (Champagne)<br>Dollfus-Mieg et Cie (Burgundy) |
-| France, Sardinia-Piedmont | Forges et Chantiers de la Méditerranée (Provence) |
-| Great Britain | Arthur Guinness Son & Co. Ltd (Leinster)<br>John Brown & Company (Lowlands)<br>Maple & Co. (Home Counties)<br>Sir W. G. Armstrong Whitworth & Co. (Yorkshire) |
-| Great Britain, Johore, Perak, Selangor, Siam | Great Rubber Corporation of Indochina (Malaya) |
-| Greece | Basileiades (Attica)<br>Kouppas (Attica) |
-| Hungary | Manfréd Weiss Steel and Metal Works (Great Hungarian Plain)<br>MÁVAG (Great Hungarian Plain) |
-| Japan | Genda Shigyo (Chugoku)<br>Imperial Arsenal Factory (Tohoku)<br>Kinkozan Sobei (Osaka)<br>Mitsubishi (Kanto) |
-| Korea | Hanseong Jeongi Hoesa (Gyeonggi)<br>Korean Tungsten Company (Gyeonggi)<br>Oriental Development Company (Gyeonggi) |
-| Mexico | Fundidora de Fierro y Acero de Monterrey (Río Grande) |
-| Netherlands | Heineken International (Holland)<br>Shell (Holland, Friesland) |
-| North Peru | Empresas Eléctricas Asociadas (Lima) |
-| Norway | Agers Mechaniske Værksted (Eastern Norway)<br>Norsk Hydroelektrisk Kvælstofaktieselskap (Western Norway) |
-| Orta Zhuz, Russia | Kirgizian Mining Joint Stock Company (Semipalatinsk) |
-| Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
-| Serbia, Ottoman Empire | Zastava oružje (Western Serbia) |
-| Paraguay | La Rosada (Bajo Paraguay) |
-| Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
-| Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
-| Poland | Ursus (Warszawa) |
-| Poland, Russia | Lilpop, Rau i Loewenstein (Płock, Warszawa) |
-| Prussia | F. Schichau (West Prussia)<br>Rheinmetall (Ruhr, North Rhine)<br>Siemens & Halske (Brandenburg) |
-| Russia | Abrau-Dyurso (Ingria, Moscow)<br>Branobel (Baku)<br>Imperial Porcelan Factory (Ingria)<br>Izhevsk Arms Plant (Perm)<br>Savva Morozov & Sons (Moscow)<br>Society of Putilov Factories (Ingria) |
-| Sardinia-Piedmont | FIAT (Piedmont)<br>Gio. Ansaldo & C. (Piedmont)<br>Ilva (Piedmont) |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Königliche Porzellan-Manufaktur Meissen (Saxony) |
-| Siam | B.Grimm (Bangkok) |
-| Spain | Fábrica de Armas de Trubia (Asturias) |
-| Sweden | Ericsson (Svealand)<br>LKAB (Norrland) |
-| Two Sicilies | Anglo-Sicilian Sulphur Company (Sicily) |
-| United States of America | Ford Motor Company (Michigan)<br>United Fruit Company (Louisiana) |
-| Venezuela | Caribbean Petroleum Company (Zulia, Miranda) |
-| Wallachia | Steaua Română (Wallachia) |
-
-**Companies with no preferred headquarters region**
-
-Bunge & Born, Centro Vitivinícola Nacional, Compagnie du Congo, Căile Ferate Române, Egyptian State Railways, El Águila, Great Western Railway, Imperial Dye Corporation of Persia, Imperial Ethiopian Railway Company, John Holt and Company, Klabin Irmãos & Cia., Nederlandse Petroleum Maatschappij, Ottoman Consumer Company, Preußische Staatseisenbahnen, Russian-American Company, San Miguel, Standard Oil, Sunhwaguk, United Construction Conglomerate.
