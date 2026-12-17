@@ -10,9 +10,11 @@ scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for developmen
 `src/`. Deployment skips the placeholder files that keep empty directories in
 Git. Add test-only overrides to the overlay.
 
-All three variant metadata files use the same `version` build identifier. This
-release uses `1.15.3+20261214`; `supported_game_version` remains `1.15.3`. Update
-the three `version` fields together whenever a new package build is published.
+All three variant metadata files use the same `version` build identifier. Its
+format is `<game-version>+<YYYYMMDD>`: the supported game version followed by
+the package build date. `supported_game_version` remains the compatibility
+field for the game release. Update all three `version` fields together whenever
+a new package build is published.
 
 Run these commands from the repository root, or invoke them by absolute path
 from another directory. Each script resolves its source paths relative to its
@@ -199,7 +201,7 @@ numeric fields it reports the values it can resolve from the script files.
 | **Vanilla value** | The numeric value in the supported game's original definition. |
 | **Mod base** | A value already supplied by an earlier KMPMP file that replaces the Vanilla definition. |
 | **Injected value** | The contribution added by a KMPMP `INJECT` entry. |
-| **Effective value** | The sum the checker can establish for that modifier path: Vanilla value, any replacing mod base, and the injected contribution. It is not necessarily the final in-game value after unrelated modifiers or conditions. |
+| **Effective value** | The inherited Vanilla value or the replacing mod base, plus supported injected contributions at the same modifier path. |
 | **Previous value** | The effective value calculated from the earlier Vanilla and KMPMP snapshots. |
 | **Entry mode** | The instruction at the start of a script definition that tells the game how the mod definition interacts with an earlier definition. |
 | **Masked Vanilla field** | A field changed in a newer Vanilla version that may be hidden because a mod replaces the whole definition. |

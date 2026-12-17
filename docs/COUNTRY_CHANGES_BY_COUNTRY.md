@@ -2,8 +2,6 @@
 
 Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [All documentation](../README.md#documentation).
 
-**Regional journal-entry notice:** Master of the Mediterranean Sea, Leader of Latin America, Ruler of the East and The Sugar Monopoly still show an “under construction” warning in their in-game descriptions. Their definitions and conditions are present in the mod, but the localized journal text is unfinished; see the [detailed entries](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing).
-
 Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
 State changes follow the region as ownership changes. Companies named in a profile are relevant examples; verify your eligibility in the [company comparison](COMPANIES.md) and check [starting states and split regions](STATE_REGIONS.md#state-region-changes-by-1836-owner).
