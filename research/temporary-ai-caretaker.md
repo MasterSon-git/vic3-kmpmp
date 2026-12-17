@@ -27,7 +27,7 @@ The versioned 1.15.3 script documentation and installed Vanilla source confirm c
 
 ## Sources and evidence quality
 
-This report uses three evidence classes:
+Sources used in this review:
 
 1. **Official Vanilla 1.15.3 release notes** for the multiplayer handoff and new building downsizing behavior.
 2. **Versioned generated script documentation** from the community-maintained [Victoria 3 Modding Digests](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests), specifically the [1.15.3 trigger catalogue](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/triggers.log), [1.15.3 on-action catalogue](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/on_actions.log), [1.15.3 GUI data types](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/docs/data_types_gui.txt), and [1.15.3 script-documentation changes](https://github.com/Victoria-3-Modding-Co-op/Modding-Digests/blob/main/1.15.3/changes_script_docs.md). These are generated/community-maintained references, not a substitute for inspecting the installed game files.
