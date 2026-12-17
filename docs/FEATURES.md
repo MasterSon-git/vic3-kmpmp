@@ -1,8 +1,50 @@
 # Shared features
 
-Start with the [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) for openings
-or the [national guide](COUNTRY_CONTENT.md) for formation and journal requirements.
-Use the guides below to look up shared systems during a campaign.
+## Plan your multiplayer campaign
+
+Start here once you know which country you’ll play. Use your country’s
+[profile](COUNTRY_CHANGES_BY_COUNTRY.md) for your opening and the
+[national guide](COUNTRY_CONTENT.md) when a goal depends on a specific
+technology, journal entry or region.
+
+1. **Check the campaign rules.** Ask the host which house rules and in-game
+   settings apply before you promise anything. Multiculturalism can be disabled,
+   player protectorates can be kept in separate markets, and Age of Warfare
+   changes early arms production and mobilization costs.
+   [Game rules](POLITICS_AND_DIPLOMACY.md#game-rules)
+2. **Draft a public country agenda.** State your first priority, a later goal
+   and what you want from other players. Say which borders, markets or conflicts
+   matter to you and which aims depend on an agreement. A few sentences are
+   enough. [Example public agenda](#example-public-agenda)
+3. **Talk to the players your plan depends on.** Start with neighbors, your
+   overlord or subjects, and anyone who controls a region or market you need.
+   Agree on what each side offers, when the deal starts and how long it lasts.
+   For formal treaties, check the influence cost and the binding period. A
+   defensive pact, for example, costs 200 influence in KMPMP.
+   [Diplomatic actions and treaties](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)
+4. **Plan your first session and a fallback.** In Budget, check how much
+   construction you can afford. In Market, check the price of your construction
+   inputs before choosing what to build or import. In the Journal and the
+   technology tree, check what unlocks your first objective and whether it has a
+   deadline. Set a milestone for the end of the session, such as securing an
+   input supply or starting the research your route needs. Choose what you’ll
+   do next if a deal falls through or a territorial route closes.
+   [Economy and construction](ECONOMY.md) · [Regional resources](STATE_REGIONS.md)
+
+Revisit the plan after the first session. See the [military changes](#military)
+before preparing for war, and the [companies guide](COMPANIES.md) before
+building toward a particular firm or prestige good.
+
+### Example public agenda
+
+> Belgium plans to expand industry and secure its borders. We’re open to a
+> trade deal with France and would like to discuss a guarantee. We’ll talk to
+> the Netherlands about keeping the border in Gelre stable. Unification is a
+> possible later goal if we can agree on the territory. Otherwise, we plan to
+> develop as an independent Belgium.
+
+The [Belgium profile](COUNTRY_CHANGES_BY_COUNTRY.md#belgium) shows what that
+means for your own opening and diplomacy.
 
 ## Military
 
@@ -24,10 +66,10 @@ Use the guides below to look up shared systems during a campaign.
 ## Politics and diplomacy
 
 - **Money and obligations.** Send a lump sum through the transfer interface, subject to wartime eligibility and a two-year cooldown per recipient. Redeeming obligations gives a relations boost and has its own six-month cooldown. [Eligibility](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)
-- **Territory and diplomatic plays.** Trading states can give the recipient short truces with neighboring countries. Both Trade States Relations settings currently use the same eligibility. The diplomatic-play panel warns before neutrality in relevant allied or defensive-pact situations. Defenders face stricter surrender rules in Open Market and Regime Change plays. [Actions and plays](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)
+- **Territory and diplomatic plays.** Trading states can give the recipient short truces with neighboring countries. The host can waive the relations requirement for the direct Trade States action. State Transfer treaties use the same eligibility under either setting. The diplomatic-play panel warns before neutrality in relevant allied or defensive-pact situations. Defenders face stricter surrender rules in Open Market and Regime Change plays. [Actions and plays](POLITICS_AND_DIPLOMACY.md#country-to-country-diplomatic-actions)
 - **Power Blocs and recognition.** Reform a bloc around a new identity, compare principle effects, and account for the greater leverage from economic dependence. Market Unification creates a customs union at level III. Recognition progress uses GDP per person and living-standard thresholds alongside other checks. [Power Blocs](POWER_BLOCS.md) · [Recognition](POLITICS_AND_DIPLOMACY.md#recognition)
 - **Laws and player bonuses.** Enacted laws and approved Interest Groups can confer different effects. Thirteen selectable bonuses offer long-term strategies, such as Autarky or the Military-Industrial Complex, with a 15-year lock between selections. [Laws](POLITICS_AND_DIPLOMACY.md#what-each-changed-law-does) · [Player bonuses](POLITICS_AND_DIPLOMACY.md#thirteen-selectable-player-bonuses)
-- **Game rules.** Check the host’s Age of Warfare, Multiculturalism, protectorate-markets and Trading States settings before choosing your strategy. The defaults give players a temporary military-industry boost and use Vanilla protectorate-market rules. [Defaults and effects](POLITICS_AND_DIPLOMACY.md#game-rules)
+- **Game rules.** Check the host’s Age of Warfare, Multiculturalism, protectorate-markets and Trade States Relations settings before choosing your strategy. The defaults give players a temporary military-industry boost and use Vanilla protectorate-market rules. [Defaults and effects](POLITICS_AND_DIPLOMACY.md#game-rules)
 
 ## Interface and map
 

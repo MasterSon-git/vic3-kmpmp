@@ -9,8 +9,8 @@ for countries such as Russia, Japan and the Ottoman Empire.
 
 ## Documentation
 
-- [Shared features](docs/FEATURES.md) explains the main changes and links to the gameplay guides.
-- [Country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) help you choose a country and plan an opening.
+- [Plan your multiplayer campaign](docs/FEATURES.md#plan-your-multiplayer-campaign) for help with your public agenda, diplomacy and opening.
+- [Find your country](docs/COUNTRY_CHANGES_BY_COUNTRY.md) or [review the main mod changes](docs/FEATURES.md#military) before you play.
 
 <a name="installation-and-development"></a>
 
