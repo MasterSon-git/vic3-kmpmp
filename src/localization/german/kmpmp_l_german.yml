@@ -22,9 +22,7 @@
  kmpmp_buff_medium_nation_desc:0 "Mittelgroße Nationen bieten viele Möglichkeiten."
  kmpmp_debuff_massive_empire:0 "Riesiges Reich"
  kmpmp_debuff_massive_empire_desc:0 "Ein riesiges Reich indem es schwierig ist den Überblick zu behalten."
- kmpmp_debuff_global_empire:0 "Globales Reich"
  # kmpmp: end
- kmpmp_debuff_global_empire_desc:0 "Ein globales Reich welches sehr schwer zu verwalten ist."
  kmpmp_debuff_global_empire_decaying:0 "Globales Reich" # kmpmp
  kmpmp_debuff_global_empire_decaying_desc:0 "Ein globales Reich welches sehr schwer zu verwalten ist."
 
