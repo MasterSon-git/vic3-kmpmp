@@ -41,8 +41,8 @@ Record checks performed and material gaps in the PR.
 
 ### Static compatibility checks
 
-Run the read-only compatibility checker with Node.js 18 or newer. Pass the
-installed game directory.
+Run the validator commands from the KMPMP checkout root. Set `$gameDir` to the
+installed Victoria 3 `game` directory.
 
 ```powershell
 $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
@@ -146,9 +146,7 @@ can flag changed Vanilla fields that a whole-definition replacement may mask.
 
 ### Compare an ordinary pull request
 
-Use Node.js 18.15 or newer from the mod repository root. Set `$gameDir` to the
-installed Victoria 3 `game` directory. The merge base is the starting KMPMP
-revision; `HEAD` is the proposed revision.
+Compare the merge base with the proposed revision at `HEAD`.
 
 ```powershell
 $gameDir = 'C:\Program Files (x86)\Steam\steamapps\common\Victoria 3\game'
