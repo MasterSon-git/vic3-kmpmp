@@ -65,20 +65,11 @@ kmpmp_owns_all_sca_states = {
             has_global_variable_list = states_sca
         }
 
-        custom_tooltip = {
-            text = kmpmp_owns_all_sca_states_tooltip
-            any_in_global_list = {
-                variable = states_sca
-                count = all
-
-                # kmpmp: Use the native 1.15 scope checklist to list each constituent state and explain the ownership test (#424).
-                any_scope_state = {
-                    count = all
-                    list_scopes = yes
-                    show_trigger_per_scope = yes
-                    owner = ROOT
-                }
-            }
+        any_kmpmp_scandinavian_objective_state = {
+            count = all
+            list_scopes = yes
+            show_trigger_per_scope = yes
+            owner = ROOT
         }
     }
     trigger_else = {
