@@ -2,15 +2,9 @@
 
 Prepare for a KMPMP multiplayer campaign in Victoria 3 **1.15.3**. Each profile covers changes from Vanilla that affect the country’s opening and later choices. [Shared features](FEATURES.md) · [National content](COUNTRY_CONTENT.md) · [Starting cultures](COUNTRY_CONTENT.md#starting-culture-changes) · [All documentation](../README.md#documentation).
 
-**Regional journal-entry notice:** Master of the Mediterranean Sea, Leader of Latin America, Ruler of the East and The Sugar Monopoly still show an “under construction” warning in their in-game descriptions. Their definitions and conditions are present in the mod, but the localized journal text is unfinished; see the [detailed entries](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing).
-
 Small Nation helps minting, administration, construction and mobilization. Medium Nation retains smaller economic benefits, and Massive Empire raises military costs. [Exact modifiers](COUNTRY_CONTENT.md#country-balance).
 
 State changes follow the region as ownership changes. Companies named in a profile are relevant examples; verify your eligibility in the [company comparison](COMPANIES.md) and check [starting states and split regions](STATE_REGIONS.md#state-region-changes-by-1836-owner).
-
-## Contents
-
-Countries are listed alphabetically within each region.
 
 - **Europe.** [Austria](#austria) · [Belgium](#belgium) · [Denmark](#denmark) · [France](#france) · [Great Britain](#great-britain) · [Netherlands](#netherlands) · [Norway](#norway) · [Portugal](#portugal) · [Prussia and the German states](#prussia-and-the-german-states) · [Russia](#russia) · [Sardinia-Piedmont](#sardinia-piedmont) · [Scandinavia](#scandinavia) · [Spain and Carlist Spain](#spain-and-carlist-spain) · [Sweden](#sweden) · [Two Sicilies](#two-sicilies) · [Wallachia](#wallachia)
 - **Asia and Africa.** [Algeria](#algeria) · [China](#china) · [Circassia and the Circassian Imamate](#circassia-and-the-circassian-imamate) · [Dutch East Indies and Russian America](#dutch-east-indies-and-russian-america) · [Egypt](#egypt) · [Japan](#japan) · [Korea](#korea) · [Ottoman Empire](#ottoman-empire) · [Persia](#persia) · [Siam](#siam)
@@ -78,7 +72,7 @@ Countries are listed alphabetically within each region.
 
 - **Opening.** Massive Empire raises military costs. The Holy Alliance pacts with Austria and Prussia last 28 years; the Wallachia and Moldavia pacts last 17, and the Montenegro guarantee lasts 18. Russia and Persia start with a one-year truce. Kuban loses its Ukrainian homeland. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Homeland change](COUNTRY_CONTENT.md#start-setup)
 - **Military Reform.** While Alexander II rules, research Rifling, enact Mass Conscription, build at least a level-3 munitions plant and field one eligible infantry type in at least half the army. Skirmish Infantry qualifies even after researching a newer type. Barracks must also avoid shortages and the No Organization method. [Great Reforms](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
-- **Eastern campaign.** Russia and Japan compete for Ruler of the East by controlling more of the listed East Asian regions than the rival. The objective has two reward tiers, and both penalize the other contender. [Exact regions and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Eastern campaign.** Russia and Japan compete for Ruler of the East by fully owning the required regions. Seven of the thirteen earns Hegemony and all thirteen earns Domination. Both tiers penalize the other contender. [Exact regions and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Regional industry.** East Karelia and Volhynia gain arable land, and Elizavetpol gains undiscovered oil. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company headquarters in Russia and Russian America](COMPANIES.md#named-companies-by-1836-headquarters)
 
 ### Sardinia-Piedmont

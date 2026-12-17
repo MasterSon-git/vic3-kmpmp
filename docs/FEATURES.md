@@ -1,23 +1,24 @@
 # Shared features
 
-KMPMP adapts Victoria 3 **1.15.3** for multiplayer. Use the [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) to choose an opening, then check the rules and systems that every participant shares. [All documentation](../README.md#documentation).
+Start with the [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) for openings
+or the [national guide](COUNTRY_CONTENT.md) for formation and journal requirements.
+Use the guides below to look up shared systems during a campaign.
 
 ## Military
 
 - **Forts and engineers.** Forts & Engineers lets you build and staff forts to defend important states. Fort design and armament affect defense, and attackers can breach the fortifications in battle. The first completed fort in a state starts a 52-week decaying reconstruction penalty. [Fort mechanics](MILITARY.md#fortifications)
 - **Mobilization.** Gas, Guns, Garb, and Grub provides weapons, rations and uniforms. KMPMP adds doctrines, aircraft, rocket artillery, military playbooks and Utility Gear. Compare the goods upkeep before mobilizing. Changing some equipment while mobilized costs organization. [Unlocks, costs and effects](MILITARY.md#mobilization-options)
-- **Orders and combat.** Additional order icons help identify each commander’s orders. Heavy Barrage and the cavalry and tank assaults check formation composition. Infantry, artillery and cavalry units have different combat stats and upkeep. The technology tree extends to a sixth era, with interwar units, air support and new fortification upgrades. [Commander orders](MILITARY.md#commander-orders) · [Land units](MILITARY.md#land-units) · [Military research](MILITARY.md#technology-changes-explained)
+- **Orders and combat.** Formation composition helps unlock Heavy Barrage and the cavalry and tank assaults. The military research tree extends to a sixth era with interwar units and air support. [Commander orders](MILITARY.md#commander-orders) · [Military research](MILITARY.md#technology-changes-explained)
 - **War support and supply.** Losing control of incorporated states adds a war-support penalty. Military goods shortages can reduce training, recovery and combat stats during a play. [Thresholds and effects](MILITARY.md#war-support-and-shortages)
 
 ## Economy and construction
 
-- **Construction queues.** Pausing the last active completed sector pauses government construction. Resuming the government queue reactivates completed sectors if they are all paused; countries without completed sectors can still use their baseline construction. The private and ship queues have separate controls. [Government construction](ECONOMY.md#government-construction-pauses)
-- **Private investment.** Take **Private Constructions Management** in Decisions to restrict where private projects start, block categories of foreign investment and set profitability requirements for expansion. Use a state decree to ban domestic private construction in a particular state. [Private construction](ECONOMY.md#private-construction-controls)
+- **Construction queues.** Pausing your last active sector pauses government construction. Private and ship queues have separate controls. [Government construction](ECONOMY.md#government-construction-pauses)
+- **Private investment.** Use the **Private Constructions Management** decision to restrict private projects and foreign investment. A state decree can ban domestic private construction in that state. [Private construction](ECONOMY.md#private-construction-controls)
 - **Stockpiling.** Use Anbeeld’s Stockpile Economy panel to accumulate a reserve of goods and release it during shortages. Copper is among the supported goods. [Stockpiling](ECONOMY.md#stockpiling)
 - **Infrastructure and industry.** Electricity is traded on the national market. Port and railway methods can improve local prices through market access. Make My Railway Profitable Again! adds railway operating choices, Better Canals adds toll and operating methods for Suez, Panama and Kiel, and millet farms can use a palm-oil method. [Production and infrastructure](ECONOMY.md#shared-technology-building-and-production-method-changes) · [Production research](ECONOMY.md#technology-changes-explained)
-- **Companies.** Compare changed industries, founding requirements and prosperity effects. Several companies can develop prestige brands through sustained top-three production while prosperous. [Company comparison](COMPANIES.md) · [Prestige goods](COMPANIES.md#kmpmp-premium-prestige-goods-exact-additions-and-effects)
-- **State development.** Regional resources and traits change where you can specialize. The Emigration Edict suppresses immigration and turmoil effects at a living-standard cost, and the Public Health Program raises births and lowers mortality. [Regional changes](STATE_REGIONS.md) · [Decrees](STATE_REGIONS.md#state-decrees)
-
+- **Companies.** New and revised companies open different routes to industry and prestige goods. [Companies and brands](COMPANIES.md)
+- **State development.** Resource and trait changes create new regional opportunities. Use the Emigration Edict to curb inward migration or the Public Health Program to raise births and lower mortality. [State regions and decrees](STATE_REGIONS.md)
 - **Default recovery.** Accrued economic and military penalties fade over 90 days after leaving Default. Re-entry can restore remembered severity; the recovery alert shows the active effects and remaining time. [Default recovery and re-entry](ECONOMY.md#default-recovery-and-re-entry)
 
 ## Politics and diplomacy
@@ -30,7 +31,8 @@ KMPMP adapts Victoria 3 **1.15.3** for multiplayer. Use the [country profiles](C
 
 ## Interface and map
 
-- **Top bar and graphs.** The top bar shows subsistence workers and regular and conscriptable battalion counts. Hover GDP or Prestige to open its graph. The state list shows jobseekers and peasants to help compare potential building locations.
-- **Campaign panels.** Pin a market in the outliner to see its goods shortages. The military and formation panels expose the bundled controls; Power Bloc panels adapt bloc creation and management; lump-sum transfers use a confirmation step and recipient popup.
-- **Paper-map themes.** KMPMP uses a paper-map view through the zoom range, with closer-range borders and fewer animated map effects. Choose **Clean Map**, **IVW - Navy**, **Shaded Relief Map v2** or **Victoria 2 Style Map** in the paper-map theme selector.
+- **Top bar and graphs.** Read subsistence workers and the regular and conscriptable battalion counts from the top bar. Hover GDP or Prestige for its graph. The state list shows jobseekers and peasants to help choose where to build. [Top bar](../src/gui/00_kmpmp_topbar.gui) · [GDP tooltip](../src/gui/00_kmpmp_graph_tooltips.gui) · [State list](../src/gui/00_kmpmp_map_list_panel.gui)
+- **Campaign panels.** Pin a market in the outliner to see its goods shortages. Military and formation panels expose the bundled controls, the Power Bloc panels adapt creation and management, and lump-sum transfers have a confirmation and a recipient popup. [Outliner](../src/gui/00_kmpmp_outliner_pinnable_types.gui) · [Military panel](../src/gui/00_kmpmp_panel_military.gui) · [Power Bloc panel](../src/gui/00_kates_power_bloc_panel.gui) · [Transfer popup](../src/gui/lump_sum_transfer_popups.gui)
+- **Paper-map themes.** KMPMP uses a paper-map view through the zoom range, with closer-range borders and fewer animated map effects. Choose **Clean Map**, **IVW - Navy**, **Shaded Relief Map v2** or **Victoria 2 Style Map** in the paper-map theme selector. [Theme definitions](../src/common/themes/kmpmp_themes.txt) · [Paper-map settings](../src/common/defines/xor_00_graphics.txt)
+
 KMPMP’s bundled projects and their authors are listed in the [third-party notices](../THIRD_PARTY_NOTICES.md). For local setup and validation, see [Development and testing](DEVELOPMENT.md).

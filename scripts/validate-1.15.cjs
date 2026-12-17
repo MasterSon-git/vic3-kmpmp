@@ -45,8 +45,12 @@ check('all variants share a non-empty build version and target 1.15.3', () => {
     const metadata = ['metadata_kmpmp', 'metadata_kmpmp_test', 'metadata_kspmp']
         .map(name => JSON.parse(read(path.join(root, 'src/.metadata', name + '.json'))));
     const versions = metadata.map(item => item.version);
-    assert(versions.every(version => typeof version === 'string' && version.trim().length > 0),
-        'Every variant must declare a non-empty package build version');
+    for (const item of metadata) {
+        const prefix = item.supported_game_version + '+';
+        assert(typeof item.version === 'string' && item.version.startsWith(prefix) &&
+            /^[0-9]{8}$/.test(item.version.slice(prefix.length)),
+            'Every variant must declare a build version in <supported_game_version>+<YYYYMMDD> format');
+    }
     assert.equal(new Set(versions).size, 1, 'All variants must share the same package build version');
     for (const item of metadata) assert.equal(item.supported_game_version, '1.15.3');
 });
