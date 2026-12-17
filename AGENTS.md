@@ -31,6 +31,11 @@ policy. These safeguards apply to automated work:
   Do not run the [branch-deletion utility](scripts/git-delete-local-branches-not-on-remote.ps1) as part of routine setup.
 - Follow CONTRIBUTING.md's validation policy and review the final diff. Report
   what each check established and any material gaps.
+  Stop when the acceptance criteria are met and material risks are addressed.
+  Untested hypothetical edge cases and optional additional test coverage are not
+  merge or issue-closure blockers. The maintainer may accept documented residual
+  risk. Track concrete defects discovered later as separate bug reports rather
+  than keeping completed work open indefinitely.
 - Follow CONTRIBUTING.md's source-comment convention and verify actual
   upstream provenance and merge behavior. For replacements (including
   nonadditive injected blocks), use inline markers for changed/added fields,

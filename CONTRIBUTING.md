@@ -228,12 +228,6 @@ straightforward changes such as adjusting numeric modifier values. Require
 runtime tests only to resolve material uncertainties or concrete risks. Do not
 require save/reload, multiplayer testing or extensive campaign tests by default.
 
-Stop when the acceptance criteria are met and material risks are addressed.
-Untested hypothetical edge cases and optional additional test coverage are not
-merge or issue-closure blockers. The maintainer may accept documented residual
-risk. Track concrete defects discovered later as separate bug reports rather than
-keeping completed work open indefinitely.
-
 Report the checks performed, what they establish and any material gaps. Describe
 parsing, headless loading and in-game tests at their actual scope. Update
 documentation when behaviour or workflow changes.
