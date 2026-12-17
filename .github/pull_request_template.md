@@ -8,7 +8,9 @@ use discussion comments for relevant interim findings or progress, in moderation
 
 ## Related issues
 
-<!-- Link issues/PRs. Use closing keywords only when fully resolved. -->
+<!-- Use Closes #123 for issues this PR intends to resolve on merge (including
+Draft PRs). Use Refs #123 only for related or partial work that must stay open;
+explain any remaining scope. Verify closing links before merging. See CONTRIBUTING.md. -->
 
 ## Changes
 

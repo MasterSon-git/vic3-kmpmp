@@ -8,7 +8,12 @@ Keep changes focused and practical for a community-maintained multiplayer modpac
 - Search existing issues and PRs. Discuss larger gameplay or balance proposals
   with maintainers before implementing them; routine fixes can go straight to a PR.
 - Start independent work from current `main` on a descriptive branch. Keep each
-  PR focused, link related issues and use Draft while work is incomplete.
+  PR focused and use Draft while work is incomplete.
+- Use `Closes #123` for every issue the PR is intended to resolve on merge,
+  including in drafts. Do not substitute `Refs` for a closing link. Use
+  `Refs #123` only for related or genuinely partial work that must leave the
+  issue open; explain the remaining scope for partial work. Before merging,
+  verify that closing links match the issues whose acceptance criteria are met.
 - Explain the purpose, gameplay/compatibility effects and testing in the PR.
   Leave merging to maintainer review.
 - Resolve in-scope corrections in the current PR. Use separate issues for concrete
@@ -216,11 +221,12 @@ version update and seek maintainer approval for substantial balance changes.
 ## Testing and documentation
 
 Follow [Development and testing](docs/DEVELOPMENT.md). Run relevant static checks
-and `git diff --check`. Source inspection, established engine semantics, static
-checks and balance judgment grounded in current vanilla can provide sufficient
-confidence. Use runtime tests to address material uncertainties or concrete
-risks, at a scale the project can sustain. The need for campaign or multiplayer
-testing depends on the change.
+and `git diff --check`. Reuse existing automated tests and validation evidence;
+add focused regression tests where they provide meaningful coverage. Source
+inspection, established engine semantics and static checks generally suffice for
+straightforward changes such as adjusting numeric modifier values. Require
+runtime tests only to resolve material uncertainties or concrete risks. Do not
+require save/reload, multiplayer testing or extensive campaign tests by default.
 
 Report the checks performed, what they establish and any material gaps. Describe
 parsing, headless loading and in-game tests at their actual scope. Update
@@ -273,13 +279,9 @@ or is proposed, relevant validation and remaining blockers or decisions.
 Update the opening description as work progresses instead of appending a running
 log of commits, attempts, investigations or repeated test results.
 
-Keep issue-specific validation requirements proportional to the proposed change.
-For straightforward changes using established script mechanics, such as adjusting
-modifier values, source inspection and relevant static checks are generally
-sufficient. Require runtime tests only to resolve concrete uncertainties or
-material risks. Clearly distinguish mandatory acceptance criteria from optional
-testing suggestions. Do not require save/reload, multiplayer testing or extensive
-gameplay simulations by default.
+Distinguish mandatory acceptance criteria from optional validation suggestions.
+Do not expand required testing during review without identifying a concrete risk
+or unresolved requirement. Do not turn optional validation into a blocker.
 
 Keep validation in the issue or PR description concise: state relevant checks,
 outcomes and important gaps. Discussion comments may record useful intermediate
