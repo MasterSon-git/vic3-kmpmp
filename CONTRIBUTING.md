@@ -238,7 +238,7 @@ Use the [shared overview](docs/FEATURES.md) for systems players share and the
 [country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) for openings and campaign
 choices. Keep exact requirements, effects and tables in
 [national content](docs/COUNTRY_CONTENT.md) or the relevant
-[thematic reference](README.md#documentation). Summarize country-relevant facts
+[thematic reference](docs/FEATURES.md). Summarize country-relevant facts
 in profiles and link to the detailed entry. Keep source links that help verify
 claims. Use developer docs, issues or PRs for implementation and history.
 
@@ -250,8 +250,8 @@ documenting their verification status. Include known limitations or workarounds
 only where they directly affect player decisions.
 
 Update affected profiles, overview and reference sections in the same PR as
-player-facing changes. For Vanilla updates, refresh the comparison baseline
-and record migration findings in the PR.
+player-facing changes. For Vanilla updates, verify affected comparisons and
+record the game version and migration findings in the PR.
 If no update is needed, state `Country docs: reviewed, no update needed`
 with a brief reason. Research-only tasks without behavior changes are exempt.
 

@@ -1,6 +1,6 @@
 # Politics and diplomacy
 
-Game rules, power and recognition, domestic politics, Power Blocs and diplomacy in Victoria 3 **1.15.3** with KMPMP. For individual countries, see [starting conditions](COUNTRY_CONTENT.md#start-setup) and [treaties and truces](COUNTRY_CONTENT.md#historical-diplomacy-differences). [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+Check the host’s rules, diplomatic options and domestic changes. See the [national guide](COUNTRY_CONTENT.md) for individual countries and [Power Blocs](POWER_BLOCS.md) for bloc strategy.
 
 [Game rules](#game-rules) · [Diplomatic actions](#country-to-country-diplomatic-actions) · [Power Blocs](POWER_BLOCS.md) · [Recognition](#recognition) · [Laws](#what-each-changed-law-does) · [Interest Groups](#interest-group-trait-effects-and-country-assignments) · [Player bonuses](#thirteen-selectable-player-bonuses) · [Society technologies](#society-technologies)
 

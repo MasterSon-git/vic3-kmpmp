@@ -58,7 +58,7 @@ policy. These safeguards apply to automated work:
 - **Player documentation is part of implementation.** For player-facing
   changes, including Vanilla updates, update the affected country profiles,
   shared overview and national or thematic references **in the same PR**.
-  Use the [documentation index](README.md#documentation) to find the affected
+  Use the [documentation links](README.md#documentation) to find the affected
   pages. Follow CONTRIBUTING.md’s player documentation policy and verify
   claims against effective mod behavior and current Vanilla or upstream.
   If no update is needed, state `Country docs: reviewed, no update needed` in
