@@ -1,9 +1,0 @@
-types production_methods_right_click {
-	type production_methods_right_click_menu_item = container {
-		right_click_menu_item = {
-			blockoverride "properties" {
-				tooltip = "[SelectLocalization(EqualTo_string(ProductionMethod.GetTexture, 'gfx/interface/icons/production_method_icons/FAE_pm_bunkers.dds'), 'FAE_BUNKER_PM_SWITCH_WARNING', 'CHANGE_PRODUCTION_METHOD_TOOLTIP')]"
-			}
-		}
-	}
-}
