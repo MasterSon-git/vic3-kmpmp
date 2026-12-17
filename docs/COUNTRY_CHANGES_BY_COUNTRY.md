@@ -6,10 +6,6 @@ Small Nation helps minting, administration, construction and mobilization. Mediu
 
 State changes follow the region as ownership changes. Companies named in a profile are relevant examples; verify your eligibility in the [company comparison](COMPANIES.md) and check [starting states and split regions](STATE_REGIONS.md#state-region-changes-by-1836-owner).
 
-## Contents
-
-Countries are listed alphabetically within each region.
-
 - **Europe.** [Austria](#austria) · [Belgium](#belgium) · [Denmark](#denmark) · [France](#france) · [Great Britain](#great-britain) · [Netherlands](#netherlands) · [Norway](#norway) · [Portugal](#portugal) · [Prussia and the German states](#prussia-and-the-german-states) · [Russia](#russia) · [Sardinia-Piedmont](#sardinia-piedmont) · [Scandinavia](#scandinavia) · [Spain and Carlist Spain](#spain-and-carlist-spain) · [Sweden](#sweden) · [Two Sicilies](#two-sicilies) · [Wallachia](#wallachia)
 - **Asia and Africa.** [Algeria](#algeria) · [China](#china) · [Circassia and the Circassian Imamate](#circassia-and-the-circassian-imamate) · [Dutch East Indies and Russian America](#dutch-east-indies-and-russian-america) · [Egypt](#egypt) · [Japan](#japan) · [Korea](#korea) · [Ottoman Empire](#ottoman-empire) · [Persia](#persia) · [Siam](#siam)
 - **Americas.** [Argentina](#argentina) · [Bolivia](#bolivia) · [Brazil](#brazil) · [Central America](#central-america) · [Hudson Bay Company](#hudson-bay-company) · [Mexico](#mexico) · [North and South Peru](#north-and-south-peru) · [United States of America](#united-states-of-america)

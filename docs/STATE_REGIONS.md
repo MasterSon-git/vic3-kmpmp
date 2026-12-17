@@ -6,7 +6,7 @@ Look up changed resources, arable land, state traits and incorporation in Victor
 
 ## Country-facing state-region economic changes
 
-KMPMP changes the following arable-land values, resource caps, arable crop lists and undiscovered resources compared with the Vanilla 1.15.3 state-region files included in the game installation. Values are vanilla → KMPMP. A dash marks an absent resource cap or deposit definition. Use the ownership index to find changes that affect your starting territory.
+KMPMP changes the following arable-land values, resource caps, arable crop lists, and undiscovered resources against the supplied vanilla 1.15.3 state-region files. Values are vanilla → KMPMP. A dash marks an absent resource cap or deposit definition. Use the ownership index to find changes that affect your starting territory.
 
 | Region file | State | All changed values |
 | --- | --- | --- |
