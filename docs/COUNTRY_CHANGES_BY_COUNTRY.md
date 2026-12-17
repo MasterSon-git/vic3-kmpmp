@@ -72,7 +72,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 - **Opening.** Massive Empire raises military costs. The Holy Alliance pacts with Austria and Prussia last 28 years; the Wallachia and Moldavia pacts last 17, and the Montenegro guarantee lasts 18. Russia and Persia start with a one-year truce. Kuban loses its Ukrainian homeland. [Balance](COUNTRY_CONTENT.md#country-balance) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Homeland change](COUNTRY_CONTENT.md#start-setup)
 - **Military Reform.** While Alexander II rules, research Rifling, enact Mass Conscription, build at least a level-3 munitions plant and field one eligible infantry type in at least half the army. Skirmish Infantry qualifies even after researching a newer type. Barracks must also avoid shortages and the No Organization method. [Great Reforms](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
-- **Eastern campaign.** Russia and Japan compete for Ruler of the East through ownership in Manchuria, Korea and neighboring regions. Seven of the thirteen gives Hegemony; all thirteen gives Domination. Both tiers penalize the rival. The Journal Entry marks the required regions and reports the latest qualification and reward. [Objective and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Eastern campaign.** Russia and Japan compete for Ruler of the East through ownership in Manchuria, Korea and neighboring regions. Seven of the thirteen gives Hegemony; all thirteen gives Domination. Both tiers penalize the rival. [Objective and rewards](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Regional industry.** East Karelia and Volhynia gain arable land, and Elizavetpol gains undiscovered oil. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Company headquarters in Russia and Russian America](COMPANIES.md#named-companies-by-1836-headquarters)
 
 ### Sardinia-Piedmont
@@ -146,7 +146,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### Korea
 
-- **Regional stakes.** An opted-in Japan claims Korean regions, and those regions count toward the Japanese–Russian Ruler of the East objective. Open the entry to see which regions count. [Japan’s opening](COUNTRY_CONTENT.md#start-setup) · [Ruler of the East](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
+- **Regional stakes.** An opted-in Japan claims Korean regions, and those regions count toward the Japanese–Russian Ruler of the East objective. [Japan’s opening](COUNTRY_CONTENT.md#start-setup) · [Ruler of the East](COUNTRY_CONTENT.md#formation-territorial-ambition-and-regional-standing)
 - **Companies.** Sunhwaguk now requires Mutual Funds. Korean Tungsten Company offers a new route in incorporated Seoul. [Company comparison](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
 ### Ottoman Empire
