@@ -1,6 +1,6 @@
 # DLC compatibility
 
-KMPMP targets Victoria 3 **1.15.3**. **You can play KMPMP with the base game and no DLC.** No expansion is an all-or-nothing requirement for the mod; only the optional content listed below is gated. If a DLC is unavailable, its gated additions are not enabled. The table lists gates found in KMPMP's own definitions for this baseline; it is not a complete inventory of DLC checks inherited from Vanilla or bundled upstream projects. See the [Victoria 3 DLC catalogue on Steam](https://store.steampowered.com/dlc/529340/Victoria_3/) for the products themselves.
+KMPMP targets Victoria 3 **1.15.3**. The mod can be played with the base game. These are examples of optional DLC gates added or explicitly checked in KMPMP. [Victoria 3 DLC catalogue](https://store.steampowered.com/dlc/529340/Victoria_3/)
 
 **Multiplayer:** This guide does not make a claim about DLC ownership sharing between host and clients: no official Paradox source confirming the behavior for Victoria 3 was identified during this review. Before a campaign, agree on the host's enabled DLC and verify the available content in the multiplayer lobby.
 
@@ -15,10 +15,7 @@ KMPMP targets Victoria 3 **1.15.3**. **You can play KMPMP with the base game and
 | Iberian Twilight | `ip4_content`. | Visibility of an added Power Bloc identity. | [Power Bloc identities](../src/common/power_bloc_identities/kmpmp_00_power_bloc_identities.txt) |
 | Charters of Commerce | `mp1_treaties`. | The Prohibit Trade with Global Market treaty article. Foreign Investment Rights is also visible when this feature or the separate `foreign_investment` feature is active. | [Treaty articles](../src/common/treaty_articles/kmpmp_17_prohibit_trade_with_global_market.txt) · [Foreign investment rights](../src/common/treaty_articles/kmpmp_07_foreign_investment_rights.txt) |
 
-The Caucasus event definition also contains the explicit gate
-`dlc = { dlc010 dlc019 }`. This guide records those source identifiers rather
-than assigning an unverified product name to `dlc019`; see the linked event
-definition in the Sphere of Influence row.
+The Caucasus event definitions use `dlc = { dlc010 dlc019 }` for Sphere of Influence and State and Revolution. [Caucasus event definitions](../src/events/soi_events/000_kmpmp_merge_cultures_00_ep1_caucasus_events.txt)
 
 A feature gate controls only the content named in the table; it does not mean
 that the whole mod or a full country route requires that DLC. For campaign

@@ -32,9 +32,5 @@ KMPMP adapts Victoria 3 **1.15.3** for multiplayer. Use the [country profiles](C
 
 - **Top bar and graphs.** The top bar shows subsistence workers and regular and conscriptable battalion counts. Hover GDP or Prestige to open its graph. The state list shows jobseekers and peasants to help compare potential building locations.
 - **Campaign panels.** Pin a market in the outliner to see its goods shortages. The military and formation panels expose the bundled controls; Power Bloc panels adapt bloc creation and management; lump-sum transfers use a confirmation step and recipient popup.
-
 - **Paper-map themes.** KMPMP uses a paper-map view through the zoom range, with closer-range borders and fewer animated map effects. Choose **Clean Map**, **IVW - Navy**, **Shaded Relief Map v2** or **Victoria 2 Style Map** in the paper-map theme selector.
-
-These bullets describe the visible interface rather than linking to `.gui` implementation files. In-game screenshots are not currently maintained in the repository.
-
 KMPMP’s bundled projects and their authors are listed in the [third-party notices](../THIRD_PARTY_NOTICES.md). For local setup and validation, see [Development and testing](DEVELOPMENT.md).
