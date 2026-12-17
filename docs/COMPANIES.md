@@ -9,27 +9,35 @@ regional interest.
 
 ## Choosing a company
 
-KMPMP changes which industries several Vanilla companies can own or charter and
-how they reward prosperity. Check the firm’s current tooltip before developing
-a state for it. Some changes affect where you can found a company.
+These examples show what to build for revised companies and which rewards can
+make them worth pursuing.
 
 - **Egyptian State Railways** can own opium plantations. Founding requires
   Corporate Charters, a primary culture using Arabic graphics, and level-5
-  railways in at least two incorporated Nile Basin states.
+  railways in at least two incorporated Nile Basin states. At prosperity the
+  company adds +10% plantation throughput.
   [Egyptian companies](../src/common/company_types/kmpmp_00_companies_africa.txt)
 - **Suez and Panama Canal Companies** require an operating canal at 50% occupancy
-  or more and a level-5 port or trade center in the canal state.
+  or more and a level-5 port or trade center in the canal state. Each adds +25%
+  trade advantage, +50,000 tax income and one free charter at prosperity.
   [Suez](../src/common/company_types/kmpmp_00_companies_africa.txt) · [Panama](../src/common/company_types/kmpmp_00_companies_americas.txt)
-- **Allatini Mills** can meet its building requirement with vineyards or tea
-  plantations as well as wheat farms in incorporated Macedonia.
+- **Allatini Mills** can meet its level-5 building requirement with a vineyard
+  or tea plantation as well as a wheat farm in incorporated Macedonia. At
+  prosperity its radical-growth reduction rises from 5% to 10% at Cultural
+  Erasure, Violent Hostility and Open Prejudice.
   [Ottoman companies](../src/common/company_types/kmpmp_00_companies_asia.txt)
-- **Basileiades** moves its founding region from Attica to Peloponnese.
-  **Căile Ferate Române** and **Steaua Română** require level-5 railways in
-  four incorporated Romanian-homeland states. Steaua Română still needs
-  Pumpjacks and a level-5 oil rig in incorporated Wallachia.
+- **Basileiades** needs Railways and a level-5 motor industry or shipyard in
+  incorporated Peloponnese instead of Attica. Its prosperity bonus includes
+  +20% supply-ship construction efficiency, and it can unlock Premium Engines.
   [European companies](../src/common/company_types/kmpmp_00_companies_europe.txt)
+- **Căile Ferate Române** and **Steaua Română** require level-5 railways in
+  four incorporated Romanian-homeland states. Căile Ferate Române can operate
+  silk plantations and unlock Premium Silk. Steaua Română also needs Pumpjacks
+  and a level-5 oil rig in incorporated Wallachia to found the company. It can
+  unlock Premium Oil. [European companies](../src/common/company_types/kmpmp_00_companies_europe.txt)
 - **Centro Vitivinícola Nacional** can be founded outside Argentina and
-  requires Mutual Funds. [Regional companies](../src/common/company_types/kmpmp_00_companies_cots.txt)
+  requires Mutual Funds. It can unlock Premium Wine and gains +10% company
+  construction efficiency at prosperity. [Regional companies](../src/common/company_types/kmpmp_00_companies_cots.txt)
 
 ### New KMPMP companies
 

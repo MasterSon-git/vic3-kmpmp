@@ -82,9 +82,16 @@ Inputs and flat contributions are for one fully staffed level. Bastions, Polygon
 
 All six Vanilla infantry types can upgrade to Panzergrenadiers. Cavalry is
 available as a default unit group. Existing units keep their Vanilla Supply
-Capacity. KMPMP improves regular infantry recovery and artillery kill rates.
-Cavalry changes include heavier Iron upkeep for Dragoons and Lancers. Light
-Tanks have more offense and recover more slowly.
+Capacity. These changes affect how you equip existing formations.
+
+- **Infantry.** Line, Skirmish, Trench, Squad and Mechanized Infantry each
+  gain 10 percentage points of recovery.
+- **Artillery.** Cannon, Mobile, Shrapnel and Siege Artillery each gain
+  10 percentage points of kill rate. Their siege values are 2, 3, 4 and 6.
+- **Cavalry.** A Dragoon battalion goes from 1 to 2 Grain and adds 2 Iron to
+  its upkeep. A Lancer battalion goes from 2 to 3 Iron and from 2 to 1 Small Arms.
+- **Light Tanks.** Offense rises from 45 to 60 and recovery falls by 10
+  percentage points.
 
 [Land unit definitions](../src/common/combat_unit_types/kmpmp_00_land_combat_unit_types.txt) · [Unit groups](../src/common/combat_unit_groups/kmpmp_00_combat_unit_groups.txt)
 
