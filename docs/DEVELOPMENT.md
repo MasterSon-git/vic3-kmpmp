@@ -27,9 +27,9 @@ destination files.** Verify the destination and close the game before replacing
 its mod folder. Use a dedicated playset with one variant and keep installed
 Vanilla and Workshop files read-only.
 
-In the [variant metadata](../src/.metadata), `version` identifies the build as
-`<game-version>+<YYYYMMDD>`. Update all three build IDs together for a new
-package release. `supported_game_version` identifies game compatibility.
+When preparing a release, set the same `version` in all three
+[variant metadata files](../src/.metadata) using `<supported_game_version>+<YYYYMMDD>`.
+`supported_game_version` declares game compatibility.
 
 ## Testing and bug reports
 
