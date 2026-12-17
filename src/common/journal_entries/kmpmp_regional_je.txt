@@ -1,56 +1,18 @@
 ﻿# kmpmp: Track regional control of the Mediterranean (#195).
 REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
-    context = country # kmpmp: Keep each objective tied to its owning country.
-
-    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
-    # state-scope callback can compare ownership against its own JE owner.
-    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    # kmpmp: Mark the required regions. The map callback has state scope (#197).
     map_color = {
         if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_mediterranean = yes
-                kmpmp_state_region_qualifies_for_je_map = yes
-                kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
-            }
-            value = { 45 150 75 }
-        }
-        else_if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_mediterranean = yes
-            }
-            value = { 175 65 65 }
+            limit = { kmpmp_state_is_required_for_je_map_mediterranean = yes }
+            value = "reconstruction_unionist_blue"
         }
     }
-    # kmpmp: Explain why this state region does or does not qualify on hover.
+    # kmpmp: Show current ownership in the hovered region.
     map_tooltip = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_mediterranean = yes }
-            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
-            state_region = {
-                any_scope_state = {
-                    count = all
-                    list_scopes = yes
-                    show_trigger_per_scope = yes
-                    owner = scope:journal_entry.owner
-                }
-            }
-            if = {
-                limit = {
-                    kmpmp_state_region_qualifies_for_je_map = yes
-                    kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
-                }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
-            }
-            else_if = {
-                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_incorporation"
-            }
-            else = {
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
-            }
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_required
+            kmpmp_regional_je_describe_state_owners = { check_island_incorporation = yes }
         }
     }
 
@@ -60,7 +22,6 @@ REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
     icon = "gfx/interface/icons/event_icons/event_advantage.dds"
 
     # kmpmp: Report the latest monthly evaluation without changing reward cadence.
-    # Display the last monthly evaluation without introducing a progress bar or changing reward timing.
     status_desc = {
         first_valid = {
             triggered_desc = {
@@ -263,49 +224,19 @@ REPLACE_OR_CREATE:je_master_of_mediterranean_sea = {
 
 # kmpmp: Track Latin American leadership using the state-count comparison shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_leader_of_latin_america = {
-    context = country # kmpmp: Keep each objective tied to its owning country.
-
-    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
-    # state-scope callback can compare ownership against its own JE owner.
-    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    # kmpmp: Mark the required regions. The map callback has state scope (#197).
     map_color = {
         if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_latin_america = yes
-                kmpmp_state_region_qualifies_for_je_map = yes
-            }
-            value = { 45 150 75 }
-        }
-        else_if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_latin_america = yes
-            }
-            value = { 175 65 65 }
+            limit = { kmpmp_state_is_required_for_je_map_latin_america = yes }
+            value = "reconstruction_unionist_blue"
         }
     }
-    # kmpmp: Explain why this state region does or does not qualify on hover.
+    # kmpmp: Show current ownership in the hovered region.
     map_tooltip = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_latin_america = yes }
-            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
-            state_region = {
-                any_scope_state = {
-                    count = all
-                    list_scopes = yes
-                    show_trigger_per_scope = yes
-                    owner = scope:journal_entry.owner
-                }
-            }
-            if = {
-                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
-            }
-            else = {
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
-            }
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_required
+            kmpmp_regional_je_describe_state_owners = { check_island_incorporation = no }
         }
     }
 
@@ -436,49 +367,19 @@ REPLACE_OR_CREATE:je_leader_of_latin_america = {
 
 # kmpmp: Track eastern leadership using the regional control structure shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_ruler_of_the_east = {
-    context = country # kmpmp: Keep each objective tied to its owning country.
-
-    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
-    # state-scope callback can compare ownership against its own JE owner.
-    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    # kmpmp: Mark the required regions. The map callback has state scope (#197).
     map_color = {
         if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_east = yes
-                kmpmp_state_region_qualifies_for_je_map = yes
-            }
-            value = { 45 150 75 }
-        }
-        else_if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_east = yes
-            }
-            value = { 175 65 65 }
+            limit = { kmpmp_state_is_required_for_je_map_east = yes }
+            value = "reconstruction_unionist_blue"
         }
     }
-    # kmpmp: Explain why this state region does or does not qualify on hover.
+    # kmpmp: Show current ownership in the hovered region.
     map_tooltip = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_east = yes }
-            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
-            state_region = {
-                any_scope_state = {
-                    count = all
-                    list_scopes = yes
-                    show_trigger_per_scope = yes
-                    owner = scope:journal_entry.owner
-                }
-            }
-            if = {
-                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
-            }
-            else = {
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
-            }
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_required
+            kmpmp_regional_je_describe_state_owners = { check_island_incorporation = no }
         }
     }
 
@@ -660,57 +561,19 @@ REPLACE_OR_CREATE:je_ruler_of_the_east = {
 
 # kmpmp: Track the sugar monopoly using the regional control structure shared with je_master_of_mediterranean_sea (#195).
 REPLACE_OR_CREATE:je_the_sugar_monopoly = {
-    context = country # kmpmp: Keep each objective tied to its owning country.
-
-    # 1.15 Journal Entry map mode. The JE is country-contextual, so the
-    # state-scope callback can compare ownership against its own JE owner.
-    # kmpmp: Shade required regions by the current country-context JE owner's control.
+    # kmpmp: Mark the required regions. The map callback has state scope (#197).
     map_color = {
         if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_sugar = yes
-                kmpmp_state_region_qualifies_for_je_map = yes
-                kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
-            }
-            value = { 45 150 75 }
-        }
-        else_if = {
-            limit = {
-                exists = scope:journal_entry
-                kmpmp_state_is_required_for_je_map_sugar = yes
-            }
-            value = { 175 65 65 }
+            limit = { kmpmp_state_is_required_for_je_map_sugar = yes }
+            value = "reconstruction_unionist_blue"
         }
     }
-    # kmpmp: Explain why this state region does or does not qualify on hover.
+    # kmpmp: Show current ownership in the hovered region.
     map_tooltip = {
         if = {
             limit = { kmpmp_state_is_required_for_je_map_sugar = yes }
-            custom_tooltip_no_bullet = "kmpmp_regional_je_map_required"
-            # kmpmp: Use the native 1.15 per-state list and show the ownership check for every split-region state (#197).
-            state_region = {
-                any_scope_state = {
-                    count = all
-                    list_scopes = yes
-                    show_trigger_per_scope = yes
-                    owner = scope:journal_entry.owner
-                }
-            }
-            if = {
-                limit = {
-                    kmpmp_state_region_qualifies_for_je_map = yes
-                    kmpmp_state_region_meets_incorporation_rule_for_je_map = yes
-                }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_controlled"
-            }
-            else_if = {
-                limit = { kmpmp_state_region_qualifies_for_je_map = yes }
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_incorporation"
-            }
-            else = {
-                custom_tooltip_no_bullet = "kmpmp_regional_je_map_missing_ownership"
-            }
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_required
+            kmpmp_regional_je_describe_state_owners = { check_island_incorporation = yes }
         }
     }
 

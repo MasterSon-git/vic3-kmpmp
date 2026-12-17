@@ -57,111 +57,31 @@ country_is_valid_for_je_ruler_of_the_east = {
         c:RUS ?= THIS
     }
 }
-# kmpmp: Determine full regional ownership for the country-context Journal Entry map.
-# The map callback runs in state scope; scope:journal_entry.owner supplies its country.
-kmpmp_state_region_qualifies_for_je_map = {
-    state_region = {
-        any_scope_state = {
-            count = all
-            owner = scope:journal_entry.owner
-        }
-    }
-}
-
-# kmpmp: Preserve the existing island incorporation rule for the Mediterranean and Sugar Monopoly maps.
-kmpmp_state_region_meets_incorporation_rule_for_je_map = {
-    state_region = {
-        trigger_if = {
-            limit = { is_island = yes }
-            any_scope_state = { is_incorporated = yes }
-        }
-    }
-}
-
-# kmpmp: Identify the state regions displayed by the mediterranean objective.
+# kmpmp: Read the same region lists as the monthly count.
 kmpmp_state_is_required_for_je_map_mediterranean = {
-    OR = {
-        state_region = s:STATE_CYPRUS
-        state_region = s:STATE_CRETE
-        state_region = s:STATE_EAST_AEGEAN_ISLANDS
-        state_region = s:STATE_WEST_AEGEAN_ISLANDS
-        state_region = s:STATE_MALTA
-        state_region = s:STATE_SICILY
-        state_region = s:STATE_SARDINIA
-        state_region = s:STATE_CORSICA
-        state_region = s:STATE_BALEARIC_ISLANDS
-        state_region = s:STATE_IONIAN_ISLANDS
-        state_region = s:STATE_TUNISIA
-        state_region = s:STATE_AL_RIF
-        state_region = s:STATE_LIBYA
+    is_target_in_global_variable_list = {
+        name = states_je_master_of_mediterranean_sea
+        target = state_region
     }
 }
 
-# kmpmp: Identify the state regions displayed by the latin america objective.
 kmpmp_state_is_required_for_je_map_latin_america = {
-    OR = {
-        state_region = s:STATE_YUCATAN
-        state_region = s:STATE_CHIAPAS
-        state_region = s:STATE_GUATEMALA
-        state_region = s:STATE_SAN_SALVADOR
-        state_region = s:STATE_HONDURAS
-        state_region = s:STATE_NICARAGUA
-        state_region = s:STATE_COSTA_RICA
-        state_region = s:STATE_PANAMA
-        state_region = s:STATE_ANTIOQUIA
-        state_region = s:STATE_CAUCA
-        state_region = s:STATE_GUAVIARE
-        state_region = s:STATE_CUNDINAMARCA
-        state_region = s:STATE_ZULIA
-        state_region = s:STATE_MIRANDA
-        state_region = s:STATE_BOLIVAR
-        state_region = s:STATE_GUAYANA
-        state_region = s:STATE_SANTIAGO
-        state_region = s:STATE_LOS_RIOS
-        state_region = s:STATE_ARAUCANIA
-        state_region = s:STATE_PATAGONIA
-        state_region = s:STATE_SOUTH_ATLANTIC_ISLANDS
-        state_region = s:STATE_RIO_NEGRO
-        state_region = s:STATE_TUCUMAN
-        state_region = s:STATE_CHACO
-        state_region = s:STATE_LA_PAMPA
-        state_region = s:STATE_BUENOS_AIRES
-        state_region = s:STATE_SANTA_FE
-        state_region = s:STATE_BAJO_PARAGUAY
-        state_region = s:STATE_ALTO_PARAGUAY
+    is_target_in_global_variable_list = {
+        name = states_je_leader_of_latin_america
+        target = state_region
     }
 }
 
-# kmpmp: Identify the state regions displayed by the east objective.
 kmpmp_state_is_required_for_je_map_east = {
-    OR = {
-        state_region = s:STATE_NORTHERN_MANCHURIA
-        state_region = s:STATE_OUTER_MANCHURIA
-        state_region = s:STATE_SOUTHERN_MANCHURIA
-        state_region = s:STATE_SARIWON
-        state_region = s:STATE_PYONGYANG
-        state_region = s:STATE_SEOUL
-        state_region = s:STATE_YANGHO
-        state_region = s:STATE_BUSAN
-        state_region = s:STATE_ULIASTAI
-        state_region = s:STATE_URGA
-        state_region = s:STATE_ALXA
-        state_region = s:STATE_HINGGAN
-        state_region = s:STATE_SHENGJING
+    is_target_in_global_variable_list = {
+        name = states_je_ruler_of_the_east
+        target = state_region
     }
 }
 
-# kmpmp: Identify the state regions displayed by the sugar objective.
 kmpmp_state_is_required_for_je_map_sugar = {
-    OR = {
-        state_region = s:STATE_WEST_INDIES
-        state_region = s:STATE_PUERTO_RICO
-        state_region = s:STATE_HAITI
-        state_region = s:STATE_SANTO_DOMINGO
-        state_region = s:STATE_BAHAMAS
-        state_region = s:STATE_WESTERN_CUBA
-        state_region = s:STATE_CENTRAL_CUBA
-        state_region = s:STATE_EASTERN_CUBA
-        state_region = s:STATE_JAMAICA
+    is_target_in_global_variable_list = {
+        name = states_je_the_sugar_monopoly
+        target = state_region
     }
 }
