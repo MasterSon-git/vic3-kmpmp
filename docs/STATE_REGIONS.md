@@ -91,7 +91,7 @@ KMPMP changes the following arable-land values, resource caps, arable crop lists
 | Middle East | Palestine | Coal cap —→20; logging 5→10. |
 | Middle East | Trabzon | Arable land 40→52. Iron Mines cap 21→—. |
 | Middle East | Konya | Arable land 40→58; fishing 6→12; logging 4→15. |
-| Middle East | Irak-i-Ajami | Iron 7→27. |
+| Middle East | Irakajemi | Iron 7→27. |
 | Middle East | Sistan | Iron 14→29. |
 | Middle East | Baghdad | Arable land 40→55. |
 | Central Asia | Kandahar | Iron Mines cap 5→—. |
