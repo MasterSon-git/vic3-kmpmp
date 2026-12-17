@@ -6,7 +6,7 @@ types stockpile
     # ------------------------------------------------------------------------------------------------------------------
 
     type stockpile_panel_market = flowcontainer {
-        visible = "[GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet]"
+        visible = "[And(Not(Or(EqualTo_string(Goods.GetKey, 'ironclads'), EqualTo_string(Goods.GetKey, 'manowars'))), GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet)]" # kmpmp: Ignore cached availability flags from older saves (#643).
 
         direction = vertical
         parentanchor = hcenter
@@ -88,7 +88,7 @@ types stockpile
     }
 
     type stockpile_panel_state = flowcontainer {
-        visible = "[GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet]"
+        visible = "[And(Not(Or(EqualTo_string(Goods.GetKey, 'ironclads'), EqualTo_string(Goods.GetKey, 'manowars'))), GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet)]" # kmpmp: Ignore cached availability flags from older saves (#643).
 
         direction = vertical
         parentanchor = hcenter
@@ -1576,7 +1576,7 @@ types stockpile
     # ------------------------------------------------------------------------------------------------------------------
 
     type stockpile_market_panel_icon = icon {
-        visible = "[GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet]"
+        visible = "[And(Not(Or(EqualTo_string(Goods.GetKey, 'ironclads'), EqualTo_string(Goods.GetKey, 'manowars'))), GetGlobalVariable(Concatenate('ase_goods_can_be_stockpiled_', Goods.GetKey)).IsSet)]" # kmpmp: Ignore cached availability flags from older saves (#643).
         parentanchor = top|right
         size = { 25 25 }
 
