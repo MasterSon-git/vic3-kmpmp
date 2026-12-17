@@ -26,8 +26,8 @@ See [regional resources](STATE_REGIONS.md) to plan local industries, and use the
 ### Belgium
 
 - **First session.** Small Nation helps you build and run government. If Iron or Tools are already expensive, expand supply or arrange imports before adding construction sectors.
-- **Before making promises.** Belgium starts without France’s Vanilla guarantee. Ask France whether it is open to a guarantee, and talk to the Netherlands about the border and Gelre, which you share. [Starting treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
-- **Campaign route.** United Netherlands needs Nationalism and control of Holland, Flanders, Wallonia, Friesland and Gelre. Both countries can pursue it. If the Dutch player wants to stay independent, decide whether to defer the formation and focus on industry. [Formation requirements and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
+- **Before making promises.** Belgium starts without France’s Vanilla guarantee. If France has a player, ask about a guarantee or how they would respond to a play involving the Netherlands. Gelre starts split between Belgium and the Netherlands. [Starting treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
+- **Campaign route.** United Netherlands needs Nationalism and control of Holland, Flanders, Wallonia, Friesland and Gelre. With an AI Netherlands, make Nationalism your first milestone and check which powers might intervene before pursuing territory. If both countries have players, discuss Gelre and independence before committing to the formation. [Formation requirements and rewards](COUNTRY_CONTENT.md#formable-and-releasable-countries)
 
 See the [sample Belgian agenda](FEATURES.md#example-public-agenda) for one way to share those priorities.
 
@@ -62,7 +62,7 @@ See the [sample Belgian agenda](FEATURES.md#example-public-agenda) for one way t
 ### Portugal
 
 - **Opening.** Small Nation, 1,233,304 added people across Alentejo and Estremadura, and four extra frigates for 13 ships. The British treaty lasts one year. The French and Spanish Quadruple Alliance treaties are removed, and truces with Spain and Brazil last five and seven years. [Population](COUNTRY_CONTENT.md#added-starting-population) · [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences)
-- **Union choices.** Discuss Iberia with Spain and Reino Unido with Brazil before choosing a route. Completing Reino Unido blocks Iberian formation. Spain’s postwar rebuild choice can also give player Portugal a long one-way truce. [Iberia](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Brazil’s route](#brazil) · [Spain’s rebuild choice](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
+- **Union choices.** If Spain has a player, use the five-year starting truce to discuss trade and what happens when the truce expires. Agree how you would handle Iberian unification before either player makes it a campaign aim. Discuss Reino Unido with Brazil if you prefer the Atlantic route. Completing Reino Unido blocks Iberian formation. Spain’s postwar rebuild choice can also give player Portugal a long one-way truce. [Iberia](COUNTRY_CONTENT.md#formable-and-releasable-countries) · [Brazil’s route](#brazil) · [Spain’s rebuild choice](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
 - **Economy.** Cape Verde gains arable land. Alentejo gains coal, iron and logging capacity. Companhia de Moçambique is among the changed companies headquartered in Portuguese holdings. [States](STATE_REGIONS.md#state-region-changes-by-1836-owner) · [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
 ### Prussia and the German states
