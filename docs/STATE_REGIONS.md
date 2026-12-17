@@ -1,221 +1,165 @@
 # State regions
 
-Look up changed resources, arable land, state traits and incorporation in Victoria 3 **1.15.3** with KMPMP. The ownership index follows the 1836 start and includes split regions. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+KMPMP changes which resources some regions can support, adds or adjusts state traits and changes incorporation and decrees. The [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) cover other starting changes.
 
-[Resources](#country-facing-state-region-economic-changes) · [State traits](#state-traits) · [1836 ownership index](#state-region-changes-by-1836-owner) · [Incorporation](#incorporation) · [Decrees](#state-decrees)
+[Resources](#resource-differences) · [State traits](#state-traits) · [Incorporation](#incorporation) · [Decrees](#state-decrees)
 
-## Country-facing state-region economic changes
+<a name="state-region-changes-by-1836-owner"></a>
 
-KMPMP changes the following arable-land values, resource caps, arable crop lists, and undiscovered resources against the supplied vanilla 1.15.3 state-region files. Values are vanilla → KMPMP. A dash marks an absent resource cap or deposit definition. Use the ownership index to find changes that affect your starting territory.
+<a name="country-facing-state-region-economic-changes"></a>
 
-| Region file | State | All changed values |
-| --- | --- | --- |
-| Western Europe | Saxony | Arable land 100→140; iron 30→40; logging 6→16. |
-| Western Europe | Styria | Sulfur cap —→15. |
-| Western Europe | Scania | Arable land 20→30; iron cap —→5. |
-| Western Europe | Rhineland | Arable land 55→70; iron cap —→20; logging 11→14. |
-| Western Europe | Götaland | Arable land 35→50; iron 15→25. |
-| Western Europe | Baden | Arable land 50→70; iron 15→25; logging 11→17. |
-| Western Europe | Hannover | Arable land 60→90; fishing 4→10; logging 9→15. |
-| Western Europe | Bavaria | Arable land 65→95. |
-| Western Europe | Ruhr | Arable land 39→50; iron 10→35; logging 4→15. |
-| Western Europe | Pomerania | Arable land 55→75; fishing 10→12. |
-| Western Europe | Brunswick | Arable land 30→70. |
-| Western Europe | Auvergne-Limousin | Sulfur cap —→25. |
-| Western Europe | Eastern Norway | Arable land 20→40; iron 18→30. |
-| Western Europe | Elbe | Arable land 30→65; fishing 5→10; logging 9→15. |
-| Western Europe | North Rhine | Arable land 77→90; coal 25→35; iron 20→30; logging 7→15. |
-| Western Europe | Brandenburg | Arable land 50→85; coal 44→60; logging 6→14. |
-| Western Europe | Western Norway | Arable land 20→40; sulfur 20→30; undiscovered oil amount —→25. |
-| Western Europe | Anhalt | Arable land 75→100; coal 44→57. |
-| Western Europe | Hesse | Arable land 80→95; iron 30→40; logging 8→13. |
-| Western Europe | Normandy | Coal cap —→20. |
-| Western Europe | Gelre | Iron cap —→20. |
-| Western Europe | Burgundy | Coal cap —→20. |
-| Western Europe | Schleswig-Holstein | Arable land 40→55; fishing 6→10; logging 6→10. |
-| Western Europe | Northern Norway | Arable land 20→30; iron 18→25; sulfur 20→30; whaling 10→15. |
-| Western Europe | Franconia | Arable land 80→110. |
-| Western Europe | Lorraine | Coal cap —→20. |
-| Western Europe | Svealand | Arable land 30→45; coal cap —→15. |
-| Southern Europe | Croatia | Fishing 5→15. |
-| Southern Europe | Lombardy | Arable land 110→130; iron 27→40; lead 19→30. |
-| Southern Europe | Catalonia | Coal 14→24; iron 5→22; lead 6→37; logging 6→9. |
-| Southern Europe | Cape Verde | Arable land 4→6. |
-| Southern Europe | Dalmatia | Fishing 13→15. |
-| Southern Europe | Northern Thrace | Coal cap —→30; fishing 6→12. |
-| Southern Europe | Valencia | Coal 12→22; logging 5→10; sulfur cap —→20. |
-| Southern Europe | Lower Andalusia | Arable land 67→95; logging 4→12. |
-| Southern Europe | Sicily | Iron cap —→20. |
-| Southern Europe | Asturias | Arable land 21→42; iron 5→40. |
-| Southern Europe | Alentejo | Arable land unchanged; coal 4→30; fishing 6→4; iron 16→30; logging 2→10. |
-| Southern Europe | Basque Country | Coal 4→60. |
-| Southern Europe | Aragon | Coal 18→28; iron 5→22. |
-| Southern Europe | Galicia | Fishing 8→12; iron 4→36. |
-| Southern Europe | Calabria | Coal 16→30; iron 24→30. |
-| Eastern Europe | Greater Poland | Logging 9→15. |
-| Eastern Europe | East Prussia | Arable land 40→70; fishing 10→15. |
-| Eastern Europe | Mazovia | Coal 24→54; iron cap —→30; logging 8→20. |
-| Eastern Europe | Central Hungary | Arable land 110→130. |
-| Eastern Europe | Northern Transylvania | Arable land 50→80; sulfur cap —→30. |
-| Eastern Europe | Posen | Arable land 90→115; iron 24→36; logging 9→15. |
-| Eastern Europe | Ruthenia | Iron cap —→30. |
-| Eastern Europe | West Prussia | Arable land 40→70; fishing 10→13; logging 8→12. |
-| North Africa | Middle Egypt | Arable land 50→60; logging 2→5. |
-| North Africa | Upper Egypt | Arable land 40→60; logging 2→5. |
-| North Africa | Lower Egypt | Fishing 6→10; logging 2→7; sulfur 20→30. |
-| North America | Veracruz | Logging 6→13. |
-| North America | Jalisco | Coal cap —→25. |
-| North America | Mexico | Coal cap —→30; iron 9→20; lead 12→25; logging 7→15. |
-| Central America | Santo Domingo | Arable land 30→40. |
-| Central America | Bahamas | Arable land 10→30; tobacco plantation added to arable-resource list. |
-| Central America | West Indies | Arable land 30→40. |
-| South America | Ceará | Coal cap —→15; iron 18→20. |
-| South America | Bahia | Coal cap —→20; iron 15→20. |
-| South America | Lima | Arable land 40→77; iron 21→30; logging 11→20; sulfur 28→40. |
-| South America | Antofagasta | Arable land 10→60; coal cap —→30; fishing 5→10; logging cap —→9. |
-| Middle East | Semnan | Iron Mines cap 4→—. |
-| Middle East | Fars | Iron Mines cap 5→—. |
-| Middle East | Adana | Arable land 15→30; iron cap —→20. |
-| Middle East | Urmia | Arable land 50→70; logging 2→10. Iron Mines cap 10→—. |
-| Middle East | Kastamonu | Arable land 35→50; iron cap —→30; logging 11→15. |
-| Middle East | Luristan | Arable land 40→53; logging 3→8. Iron Mines cap 3→—. |
-| Middle East | Persian Kurdistan | Logging 4→12. Iron Mines cap 3→—. |
-| Middle East | Aydin | Arable land 35→47; iron cap —→30; logging 5→10. |
-| Middle East | Basra | Arable land 30→55. |
-| Middle East | Erzurum | Iron 30→35; lead 36→46; logging 9→14; sulfur cap —→35. |
-| Middle East | Lebanon | Iron cap —→20; logging 4→10. |
-| Middle East | Tabriz | Coal 20→30; iron 20→35; logging 5→8. |
-| Middle East | Mosul | Arable land 30→50; iron cap —→15. |
-| Middle East | Mazandaran | Iron 11→31. |
-| Middle East | Ankara | Arable land 65→85; opium plantation removed from arable-resource list. |
-| Middle East | Palestine | Coal cap —→20; logging 5→10. |
-| Middle East | Trabzon | Arable land 40→52. Iron Mines cap 21→—. |
-| Middle East | Konya | Arable land 40→58; fishing 6→12; logging 4→15. |
-| Middle East | Irakajemi | Iron 7→27. |
-| Middle East | Sistan | Iron 14→29. |
-| Middle East | Baghdad | Arable land 40→55. |
-| Central Asia | Kandahar | Iron Mines cap 5→—. |
-| Central Asia | Azerbaijan | Undiscovered oil 100→150. |
-| Central Asia | Kabul | Iron 10→1. |
-| Central Asia | Tiflis (Greater Caucasus) | Undiscovered oil amount —→60. |
-| Central Asia | Baluchistan | Iron 20→10. |
-| Central Asia | Herat | Iron 6→41. |
-| East Asia | Outer Manchuria | Undiscovered oil 20→25. |
-| East Asia | Hokkaido | Coal 59→56; iron 4→43; lead 5→50; logging 9→21; sulfur 22→47. |
-| East Asia | Shikoku | Coal cap —→25; iron 4→30. |
-| East Asia | Shengjing | Undiscovered oil 20→25. |
-| East Asia | Kanto | Iron 3→9; undiscovered oil amount —→15. |
-| East Asia | Tohoku | Arable land 80→100; coal 6→30. |
-| Indonesia | South Sumatra | Undiscovered oil 20→25. |
-| Australasia | North Island | Arable land 30→40. |
-| Australasia | Western Australia | Arable land 36→110. |
-| Australasia | Tasmania | Arable land 15→25. |
-| Australasia | Northern Territory | Arable land 10→30. |
-| Australasia | Queensland | Arable land 20→90. |
-| Australasia | South Island | Arable land 30→50. |
-| Australasia | New South Wales | Arable land 40→70. |
-| Russia | Volhynia | Arable land 40→70. |
-| Russia | East Karelia | Arable land 10→20. |
-| Russia | Courland | Arable land 22→47; fishing 6→8. |
-| Russia | West Karelia | Arable land 22→32. |
-| Russia | Ostrobothnia | Arable land 15→25. |
-| Russia | Kuopio | Arable land 25→35. |
-| Russia | Kola | Arable land 2→12. |
-| Russia | Oulu | Arable land 8→18. |
-| Russia | Brest | Arable land 75→100. |
-| Russia | Elizavetpol | Undiscovered oil amount —→30. |
-| Russia | Lithuania | Arable land 56→66. |
-| Russia | South Livonia (Riga) | Arable land 38→63. |
-| Russia | Uusimaa | Arable land 32→42. |
-| Russia | Merz | Iron 21→6. |
-| Russia | Tallinn | Arable land 22→50. |
-| Russia | North Livonia (Tartu) | Arable land 18→45. |
+## Resource differences
 
-[State-region definitions](../src/map_data/state_regions)
+Values compare Vanilla with KMPMP for whole state regions. Mining, logging,
+fishing and whaling values are building level caps. Farms and plantations share
+arable land. A dash in a comparison marks an absent cap or deposit, and a plus
+or minus before a crop marks a change in what can be grown.
+
+**Split** marks a region with more than one owner in 1836. Use the state panel
+to see the share available in your holding.
+
+| State region | Vanilla → KMPMP |
+| --- | --- |
+| Adana (split) | Arable land 15 → 30 · Iron mining — → 20 |
+| Alentejo | Coal mining 4 → 30 · Iron mining 16 → 30 · Logging 2 → 10 · Fishing 6 → 4 |
+| Anhalt (split) | Arable land 75 → 100 · Coal mining 44 → 57 |
+| Ankara | Arable land 65 → 85 · −Opium Plantations |
+| Antofagasta | Arable land 10 → 60 · Fishing 5 → 10 · Coal mining — → 30 · Logging — → 9 |
+| Aragon (split) | Coal mining 18 → 28 · Iron mining 5 → 22 |
+| Asturias | Arable land 21 → 42 · Iron mining 5 → 40 |
+| Auvergne-Limousin | Sulfur mining — → 25 |
+| Aydin | Arable land 35 → 47 · Logging 5 → 10 · Iron mining — → 30 |
+| Baden | Arable land 50 → 70 · Iron mining 15 → 25 · Logging 11 → 17 |
+| Baghdad | Arable land 40 → 55 |
+| Bahamas | Arable land 10 → 30 · +Tobacco Plantations |
+| Bahia | Iron mining 15 → 20 · Coal mining — → 20 |
+| Baku | Undiscovered oil 100 → 150 |
+| Baluchistan (split) | Iron mining 20 → 10 |
+| Bampur (split) | Iron mining 14 → 29 |
+| Basque Country | Coal mining 4 → 60 |
+| Basra | Arable land 30 → 55 |
+| Bavaria | Arable land 65 → 95 |
+| Brandenburg | Arable land 50 → 85 · Coal mining 44 → 60 · Logging 6 → 14 |
+| Brunswick (split) | Arable land 30 → 70 |
+| Burgundy | Coal mining — → 20 |
+| Calabria | Coal mining 16 → 30 · Iron mining 24 → 30 |
+| Cape Verde | Arable land 4 → 6 |
+| Catalonia (split) | Coal mining 14 → 24 · Lead mining 6 → 37 · Iron mining 5 → 22 · Logging 6 → 9 |
+| Ceará | Iron mining 18 → 20 · Coal mining — → 15 |
+| Courland | Arable land 22 → 47 · Fishing 6 → 8 |
+| Croatia | Fishing 5 → 15 |
+| Dalmatia | Fishing 13 → 15 |
+| East Karelia | Arable land 10 → 20 |
+| East Prussia | Arable land 40 → 70 · Fishing 10 → 15 |
+| Eastern Norway | Arable land 20 → 40 · Iron mining 18 → 30 |
+| Elbe (split) | Arable land 30 → 65 · Logging 9 → 15 · Fishing 5 → 10 |
+| Elizavetpol | Undiscovered oil — → 30 |
+| Erzurum | Iron mining 30 → 35 · Lead mining 36 → 46 · Logging 9 → 14 · Sulfur mining — → 35 |
+| Fars | Iron mining 5 → — |
+| Franconia | Arable land 80 → 110 |
+| Galicia | Iron mining 4 → 36 · Fishing 8 → 12 |
+| Gelre (split) | Iron mining — → 20 |
+| Götaland | Arable land 35 → 50 · Iron mining 15 → 25 |
+| Great Hungarian Plain | Arable land 110 → 130 |
+| Hanover (split) | Arable land 60 → 90 · Logging 9 → 15 · Fishing 4 → 10 |
+| Herat | Iron mining 6 → 41 |
+| Hesse (split) | Arable land 80 → 95 · Iron mining 30 → 40 · Logging 8 → 13 |
+| Hrodna | Arable land 75 → 100 |
+| Irak-i-Ajami | Iron mining 7 → 27 |
+| Jalisco | Coal mining — → 25 |
+| Kabulistan (split) | Iron mining 10 → 1 |
+| Kandahar | Iron mining 5 → — |
+| Kanto | Iron mining 3 → 9 · Undiscovered oil — → 15 |
+| Kastamonu | Arable land 35 → 50 · Logging 11 → 15 · Iron mining — → 30 |
+| Kola | Arable land 2 → 12 |
+| Konya | Arable land 40 → 58 · Logging 4 → 15 · Fishing 6 → 12 |
+| Kuopio | Arable land 25 → 35 |
+| Lebanon | Logging 4 → 10 · Iron mining — → 20 |
+| Lima | Arable land 40 → 77 · Iron mining 21 → 30 · Sulfur mining 28 → 40 · Logging 11 → 20 |
+| Lithuania (split) | Arable land 56 → 66 |
+| Lombardy | Arable land 110 → 130 · Iron mining 27 → 40 · Lead mining 19 → 30 |
+| Lorraine | Coal mining — → 20 |
+| Lower Andalusia | Arable land 67 → 95 · Logging 4 → 12 |
+| Lower Egypt | Sulfur mining 20 → 30 · Logging 2 → 7 · Fishing 6 → 10 |
+| Luristan | Arable land 40 → 53 · Logging 3 → 8 · Iron mining 3 → — |
+| Mazandaran | Iron mining 11 → 31 |
+| Merv (split) | Iron mining 21 → 6 |
+| México | Iron mining 9 → 20 · Lead mining 12 → 25 · Logging 7 → 15 · Coal mining — → 30 |
+| Middle Egypt | Arable land 50 → 60 · Logging 2 → 5 |
+| Mosul | Arable land 30 → 50 · Iron mining — → 15 |
+| New South Wales (split) | Arable land 40 → 70 |
+| Normandy | Coal mining — → 20 |
+| North Island (split) | Arable land 30 → 40 |
+| North Livonia | Arable land 18 → 45 |
+| North Rhine | Arable land 77 → 90 · Coal mining 25 → 35 · Iron mining 20 → 30 · Logging 7 → 15 |
+| Northern Jilin (Outer Manchuria) | Undiscovered oil 20 → 25 |
+| Northern Norway | Arable land 20 → 30 · Iron mining 18 → 25 · Sulfur mining 20 → 30 · Whaling 10 → 15 |
+| Northern Territory (split) | Arable land 10 → 30 |
+| Northern Thrace | Fishing 6 → 12 · Coal mining — → 30 |
+| Northern Transylvania | Arable land 50 → 80 · Sulfur mining — → 30 |
+| Ostrobothnia | Arable land 15 → 25 |
+| Oulu | Arable land 8 → 18 |
+| Palestine | Logging 5 → 10 · Coal mining — → 20 |
+| Persian Kurdistan | Logging 4 → 12 · Iron mining 3 → — |
+| Płock (split) | Coal mining 24 → 54 · Logging 8 → 20 · Iron mining — → 30 |
+| Pomerania | Arable land 55 → 75 · Fishing 10 → 12 |
+| Posen | Arable land 90 → 115 · Iron mining 24 → 36 · Logging 9 → 15 |
+| Queensland (split) | Arable land 20 → 90 |
+| Rhineland (split) | Arable land 55 → 70 · Logging 11 → 14 · Iron mining — → 20 |
+| Ruhr | Arable land 39 → 50 · Iron mining 10 → 35 · Logging 4 → 15 |
+| Ruthenia | Iron mining — → 30 |
+| Santo Domingo | Arable land 30 → 40 |
+| Saxony (split) | Arable land 100 → 140 · Iron mining 30 → 40 · Logging 6 → 16 |
+| Scania | Arable land 20 → 30 · Iron mining — → 5 |
+| Schleswig-Holstein (split) | Arable land 40 → 55 · Logging 6 → 10 · Fishing 6 → 10 |
+| Semnan | Iron mining 4 → — |
+| Shengjing | Undiscovered oil 20 → 25 |
+| Shikoku | Iron mining 4 → 30 · Coal mining — → 25 |
+| Sicily | Iron mining — → 20 |
+| South Island (split) | Arable land 30 → 50 |
+| South Livonia (split) | Arable land 38 → 63 |
+| South Sumatra | Undiscovered oil 20 → 25 |
+| Styria | Sulfur mining — → 15 |
+| Svealand | Arable land 30 → 45 · Coal mining — → 15 |
+| Tabriz | Coal mining 20 → 30 · Iron mining 20 → 35 · Logging 5 → 8 |
+| Talinn | Arable land 22 → 50 |
+| Tasmania | Arable land 15 → 25 |
+| Tiflis (split) | Undiscovered oil — → 60 |
+| Tohoku | Arable land 80 → 100 · Coal mining 6 → 30 |
+| Trabzon | Arable land 40 → 52 · Iron mining 21 → — |
+| Upper Egypt | Arable land 40 → 60 · Logging 2 → 5 |
+| Urmia | Arable land 50 → 70 · Iron mining 10 → — · Logging 2 → 10 |
+| Uusimaa | Arable land 32 → 42 |
+| Valencia | Coal mining 12 → 22 · Logging 5 → 10 · Sulfur mining — → 20 |
+| Veracruz | Logging 6 → 13 |
+| Volhynia | Arable land 40 → 70 |
+| Warszawa | Logging 9 → 15 |
+| West Indies (split) | Arable land 30 → 40 |
+| West Karelia | Arable land 22 → 32 |
+| West Prussia | Arable land 40 → 70 · Logging 8 → 12 · Fishing 10 → 13 |
+| Western Australia (split) | Arable land 36 → 110 |
+| Western Norway | Arable land 20 → 40 · Sulfur mining 20 → 30 · Undiscovered oil — → 25 |
+| Yezo (split) | Coal mining 59 → 56 · Iron mining 4 → 43 · Lead mining 5 → 50 · Sulfur mining 22 → 47 · Logging 9 → 21 |
+
+[State-region source files](../src/map_data/state_regions)
 
 ## State traits
 
-Several regions gain or lose state traits. Croatia, Dalmatia, Montenegro, and Istria gain Natural Harbors. Western Cuba, Bahamas, West Indies, Puerto Rico, Jamaica, and Haiti gain Caribbean Sea. Corrientes loses Paraná River; Basra and Baghdad lose Euphrates River; Diyarbakir loses Tigris River.
+Croatia, Dalmatia, Montenegro and Istria gain Natural Harbors. The trait gives
++10% port and shipyard throughput, +15% trade capacity and +5 percentage points
+of market access price impact. Corrientes loses Paraná River, Basra and Baghdad
+lose Euphrates River, and Diyarbakir loses Tigris River.
 
-KMPMP also changes the country effects of shared state traits:
-
-| Trait change | Full set of affected traits and values |
-| --- | --- |
-| Construction throughput from terrain | The injections cancel each listed vanilla construction penalty, bringing that trait’s net construction effect to zero. Offsets by trait: Scottish Highlands +10%; Northern Canadian Terrain +20%; Cascades +10%; Northern California Coastal Forests +10%; Great Basin Desert +25%; Floridian Wetlands +15%; Rocky Mountains +20%; Sierra Madre Occidental +10%; Sierra Madre Oriental +10%; Central American Cordilleras +10%; Atacama Desert +10%; Andes +10%; Alps +15%; Caucasus Mountains +20%; Congo Forest +20%; Sahara Desert +25%; Atlas Mountains +15%; Zagros Mountains +10%; Alborz Mountains +10%; Baluchistan Mountains +20%; Arabian Desert +25%; Mount Lebanon +5%; Himalayas +25%; Burmese Teak +10%; Indochinese Forest +10%; Borneo Rainforest +10%; Gobi Desert +25%; Taklamakan Desert +25%; Siberian Terrain +20%; Great Dividing Range +10%; Australian Desert +25%. |
-| River and strait market access price impact | Adds Market access price impact +5% to Oresund, St. Lawrence, Ohio, Columbia, Orinoco, Uruguay, Paraná, Paraguay, Amazon, Elbe, Oder, Rhône, Loire, Seine, Po, Guadalquivir, Drava, Congo, Niger, Zambezi, Tigris, Euphrates, Ob, Brahmaputra, Mekong, Kapuas, Sarawak, Pearl, Angara, and Yenisei river/strait traits. Douro River rises from +2.5% to +5%. |
-| New Caribbean trait | Creates Caribbean Sea with +10% sugar-plantation and tobacco-plantation throughput; assigned to the six Caribbean states above. |
-| Difficult terrain | Victoria Tweaks Mod uses Difficult Terrain (−10% construction) and Very Difficult Terrain (−20%). Dynamite disables both traits. Mountain terrain whose construction penalty is covered by this system grants no separate Dynamite relief. |
-
-Definitions are in [construction state traits](../src/common/state_traits/vtm_construction_traits.txt), [river state traits](../src/common/state_traits/kmpmp_rivers_traits.txt), [KMPMP state traits](../src/common/state_traits/kmpmp_traits.txt), and [terrain state traits](../src/common/state_traits/vtm_generic_traits.txt).
-
-## State-region changes by 1836 owner
-
-Use this index with the [state values above](#country-facing-state-region-economic-changes). Split regions appear under every starting owner listed for that region. Resource and trait effects stay with the state region when territory changes hands.
-
-| Country at start | State regions with changed resources or arable values |
-| --- | --- |
-| Abkhazia, Mingrelia, Svaneti | Tiflis (part) |
-| Anangu, Ngumpin-Yapa, Worrorra | Northern Territory (part), Western Australia (part) |
-| Anhalt | Anhalt (part) |
-| Arnhem, Larrakia, Yolngu | Northern Territory (part) |
-| Arrernte, Garawa | Northern Territory (part), Queensland (part) |
-| Austria | Dalmatia, Lombardy, Styria |
-| Baden | Baden |
-| Bavaria | Bavaria, Franconia, Rhineland (part) |
-| Belgium | Gelre (part) |
-| Bolivia | Antofagasta |
-| Brazil | Bahia, Ceará |
-| Bremen, Hamburg | Elbe (part) |
-| Brunswick | Brunswick (part) |
-| Bukhara, Khiva, Turkmenia | Merv (part) |
-| Carlist Spain | Aragon (part), Basque Country, Catalonia (part) |
-| China | Northern Jilin, Shengjing |
-| Croatia | Croatia |
-| Denmark, Venezuela | West Indies (part) |
-| Douriango, Kulin, Yura | New South Wales (part) |
-| Dutch East Indies | South Sumatra |
-| Egypt | Adana (part), Lebanon, Lower Egypt, Middle Egypt, Palestine, Upper Egypt |
-| Ezochi | Yezo (part) |
-| Finland | Kuopio, Ostrobothnia, Oulu, Uusimaa, West Karelia |
-| France | Auvergne-Limousin, Burgundy, Lorraine, Normandy, West Indies (part) |
-| Frankfurt, Hesse, Hesse-Kassel, Nassau, Waldeck | Hesse (part) |
-| Great Britain | Bahamas, West Indies (part) |
-| Haiti | Santo Domingo |
-| Hanover | Brunswick (part), Elbe (part), Hanover (part) |
-| Herat | Herat |
-| Holstein, Lübeck, Schleswig | Schleswig-Holstein (part) |
-| Hungary | Great Hungarian Plain, Ruthenia |
-| Japan | Kanto, Shikoku, Tohoku, Yezo (part) |
-| Kabul, Kafiristan | Kabulistan (part) |
-| Kalat | Baluchistan (part) |
-| Kandahar | Baluchistan (part), Bampur (part), Kandahar |
-| Karna | New South Wales (part), Northern Territory (part), Queensland (part) |
-| Kartu, Mirning, Noongar, Pilbara, Western Australia | Western Australia (part) |
-| Makran, Oman | Baluchistan (part), Bampur (part) |
-| Mara, Pama, Waka-Gabi | Queensland (part) |
-| Mexico | Jalisco, México, Veracruz |
-| Netherlands | Gelre (part), West Indies (part) |
-| New South Wales | New South Wales (part), North Island (part), Northern Territory (part), Queensland (part) |
-| Ngāi Tahu | South Island (part) |
-| Ngāti Toa | North Island (part), South Island (part) |
-| North Peru | Lima |
-| Norway | Eastern Norway, Northern Norway, Western Norway |
-| Oldenburg | Hanover (part) |
-| Ottoman Empire | Adana (part), Ankara, Aydin, Baghdad, Basra, Erzurum, Kastamonu, Konya, Mosul, Northern Thrace, Trabzon |
-| Paakintyi, Wiradjuri | New South Wales (part), Queensland (part) |
-| Persia | Fars, Irak-i-Ajami, Luristan, Mazandaran, Persian Kurdistan, Semnan, Tabriz, Urmia |
-| Poland | Lithuania (part), Płock (part), Warszawa |
-| Portugal | Alentejo, Cape Verde |
-| Prussia | Anhalt (part), Brandenburg, Brunswick (part), East Prussia, North Rhine, Pomerania, Posen, Rhineland (part), Ruhr, West Prussia |
-| Russia | Baku, East Karelia, Elizavetpol, Hrodna, Kola, Lithuania (part), Płock (part), South Livonia (part), Tiflis (part), Volhynia |
-| Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Saxony (part) |
-| Spain | Aragon (part), Asturias, Catalonia (part), Galicia, Lower Andalusia, Valencia |
-| Sweden | Götaland, Scania, Svealand |
-| Tasmania | Tasmania |
-| Transylvania | Northern Transylvania |
-| Two Sicilies | Calabria, Sicily |
-| United Baltic Provinces | Courland, North Livonia, South Livonia (part), Tallinn |
-| United Tribes | North Island (part) |
+- **Terrain.** Victoria Tweaks Mod shifts construction penalties from named
+  geographic traits to Difficult Terrain (−10% state construction efficiency)
+  and Very Difficult Terrain (−20%). Dynamite cancels both penalties.
+  [Terrain](../src/common/state_traits/vtm_generic_traits.txt) · [Construction offsets](../src/common/state_traits/vtm_construction_traits.txt)
+- **Rivers and straits.** Many river and strait traits add 5 points of market
+  access price impact. Check which traits apply to the state you are developing.
+  [River and strait traits](../src/common/state_traits/kmpmp_rivers_traits.txt)
+- **Caribbean Sea.** Western Cuba, the Bahamas, West Indies, Puerto Rico, Jamaica
+  and Haiti gain +10% sugar and tobacco plantation throughput.
+  [Caribbean trait](../src/common/state_traits/kmpmp_traits.txt)
 
 ## Incorporation
 
