@@ -57,3 +57,31 @@ country_is_valid_for_je_ruler_of_the_east = {
         c:RUS ?= THIS
     }
 }
+# kmpmp: Read the same region lists as the monthly count.
+kmpmp_state_is_required_for_je_map_mediterranean = {
+    is_target_in_global_variable_list = {
+        name = states_je_master_of_mediterranean_sea
+        target = state_region
+    }
+}
+
+kmpmp_state_is_required_for_je_map_latin_america = {
+    is_target_in_global_variable_list = {
+        name = states_je_leader_of_latin_america
+        target = state_region
+    }
+}
+
+kmpmp_state_is_required_for_je_map_east = {
+    is_target_in_global_variable_list = {
+        name = states_je_ruler_of_the_east
+        target = state_region
+    }
+}
+
+kmpmp_state_is_required_for_je_map_sugar = {
+    is_target_in_global_variable_list = {
+        name = states_je_the_sugar_monopoly
+        target = state_region
+    }
+}

@@ -1,0 +1,20 @@
+﻿# kmpmp: Describe the states in a required region without relying on a viewing country (#197).
+kmpmp_regional_je_describe_state_owners = {
+    state_region = {
+        if = {
+            limit = { always = $check_island_incorporation$ is_island = yes }
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_island_rule
+        }
+        every_scope_state = {
+            custom_tooltip_no_bullet = kmpmp_regional_je_map_state_owner
+        }
+    }
+    if = {
+        limit = {
+            always = $check_island_incorporation$
+            state_region = { is_island = yes }
+            NOT = { is_incorporated = yes }
+        }
+        custom_tooltip_no_bullet = kmpmp_regional_je_map_state_unincorporated
+    }
+}
