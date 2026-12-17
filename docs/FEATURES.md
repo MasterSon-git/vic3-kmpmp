@@ -7,8 +7,11 @@ Start here once you know which country you’ll play. Use your country’s
 [national guide](COUNTRY_CONTENT.md) when a goal depends on a specific
 technology, journal entry or region.
 
-1. **Check the campaign rules.** Ask the host which house rules and in-game
-   settings apply before you promise anything. Multiculturalism can be disabled,
+1. **Check the roster and campaign rules.** Find out which neighbors have players
+   and ask the host how the lobby handles early wars. Our community usually seats
+   a player in either Belgium or the Netherlands and leaves the other to the AI.
+   Keeping players in the campaign through the first session is a priority.
+   Check the in-game settings too. Multiculturalism can be disabled,
    player protectorates can be kept in separate markets, and Age of Warfare
    changes early arms production and mobilization costs.
    [Game rules](POLITICS_AND_DIPLOMACY.md#game-rules)
@@ -37,14 +40,17 @@ building toward a particular firm or prestige good.
 
 ### Example public agenda
 
-> Belgium plans to expand industry and secure its borders. We’re open to a
-> trade deal with France and would like to discuss a guarantee. We’ll talk to
-> the Netherlands about keeping the border in Gelre stable. Unification is a
-> possible later goal if we can agree on the territory. Otherwise, we plan to
-> develop as an independent Belgium.
+This example assumes a Belgian player and an AI Netherlands.
 
-The [Belgium profile](COUNTRY_CHANGES_BY_COUNTRY.md#belgium) shows what that
-means for your own opening and diplomacy.
+> Belgium’s first priority is affordable construction and a stronger industry.
+> We’re open to a trade deal with France and would welcome talks on a guarantee.
+> United Netherlands is a later goal if we reach Nationalism and can secure the
+> required regions. Until then, we plan to develop as an independent Belgium.
+
+If both Portugal and Spain have players, their five-year starting truce gives
+them time to discuss trade, whether either plans to form Iberia, and what
+happens when the truce ends.
+[Belgium’s opening](COUNTRY_CHANGES_BY_COUNTRY.md#belgium) · [Portugal’s choices](COUNTRY_CHANGES_BY_COUNTRY.md#portugal)
 
 ## Military
 
