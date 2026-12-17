@@ -16,9 +16,10 @@ for countries such as Russia, Japan and the Ottoman Empire.
 
 ## Installation
 
-Subscribe to [Machiavelli MP Mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637)
-for multiplayer. The single-player edition is published on Steam Workshop as
-**Karesak Community Mod Pack**.
+Choose an edition on Steam Workshop.
+
+- Multiplayer — [Machiavelli MP Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637)
+- Single-player — [Karesak Community Mod Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3023612694)
 
 Enable one edition in a dedicated launcher playset. Keep standalone versions of
 bundled mods out of that playset. For multiplayer, use the same game and mod
