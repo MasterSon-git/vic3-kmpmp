@@ -154,10 +154,10 @@ The availability column records changed requirements for existing companies and 
 | [Furniture Facilities](../src/common/company_types/kmpmp_basic_companies.txt) **New** | Core Furniture Manufacturies, Logging Camps | Any incorporated state with a Furniture Manufactory at level five or higher. | Paper Mills throughput +10%<br>Tooling Workshops throughput +10% |
 | [Great Rubber Corporation of Indochina](../src/common/company_types/kmpmp_companies.txt) **New** | Core Rubber Plantations | Interest in Indochina. A holding in Malaya makes it attainable. Found with a level-5 rubber plantation in incorporated Malaya. | Electrics Industries throughput +5%<br>Trade Center throughput +5% |
 | [Taiwanese Tea Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Tea Plantations | Interest in South China. A holding in Formosa makes it attainable. Found with a level-10 tea plantation in incorporated Formosa.<br>China Tea, an existing brand. | Motor Industries throughput +10%<br>Consumption Tax Cost -20% |
-| [Imperial Porcelan Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Glassworks, Lead Mines<br>Charters Dye Plantations, Oil Rigs, Logging Camps | Interest in Russia. A holding in Ingria makes it attainable. Found with Chemical Bleaching and a level-5 glassworks or lead mine in incorporated Ingria.<br>Russia Porcelain. | Logging Camps throughput +10%<br>Sulfur Mines throughput +10% |
+| [Imperial Porcelain Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Glassworks, Lead Mines<br>Charters Dye Plantations, Oil Rigs, Logging Camps | Interest in Russia. A holding in Ingria makes it attainable. Found with Chemical Bleaching and a level-5 glassworks or lead mine in incorporated Ingria.<br>Russia Porcelain. | Logging Camps throughput +10%<br>Sulfur Mines throughput +10% |
 | [Heineken International](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Glassworks<br>Charters Cotton Plantations, Lead Mines, Silk Plantations | Interest in Western Europe. A holding in Holland or Gelre makes it attainable. Found with a level-5 textile mill or glassworks in an incorporated holding in either region.<br>Designer Clothes, an existing brand. | Paper Mills throughput +10%<br>Sulfur Mines throughput +10%<br>Technology Spread +5% |
 | [Shell](../src/common/company_types/kmpmp_companies.txt) **New** | Core Synthetics Plants, Sulfur Mines<br>Charters Oil Rigs, Coal Mines | Dutch primary culture. Found with Pumpjacks and a level-5 oil rig in incorporated Holland or Friesland. | Supply Ships Construction Efficiency +15%<br>Power Plants throughput +10%<br>Textile Mills throughput +10% |
-| [Persian Luxery Consumer Goods Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Furniture Manufacturies<br>Charters Electrics Industries | Interest in Greater Persia. Full ownership of Irak-i-Ajami makes it attainable. Found with a level-5 textile mill or furniture manufactory in an incorporated Greater Persia state.<br>Designer Clothes, through the standard clothes unlock. | Silk Plantations throughput +10%<br>Synthetics Plants throughput +20% |
+| [Persian Luxury Consumer Goods Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Textile Mills, Furniture Manufacturies<br>Charters Electrics Industries | Interest in Greater Persia. Full ownership of Irak-i-Ajami makes it attainable. Found with a level-5 textile mill or furniture manufactory in an incorporated Greater Persia state.<br>Designer Clothes, through the standard clothes unlock. | Silk Plantations throughput +10%<br>Synthetics Plants throughput +20% |
 | [Korean Tungsten Company](../src/common/company_types/kmpmp_companies.txt) **New** | Core Iron Mines, Lead Mines<br>Charters Tooling Workshops | Interest in Northeast Asia. A holding in Seoul makes it attainable. Found with a level-5 lead mine in incorporated Seoul.<br>Korean Lead. | Steel Mills throughput +10%<br>Shipyards throughput +10% |
 | [Imperial Arsenal Factory](../src/common/company_types/kmpmp_companies.txt) **New** | Core Arms Industries, Automotive Industries, Steel Mills<br>Charters Tooling Workshops, Iron Mines, Coal Mines | Interest in Northeast Asia. A holding in Tohoku makes it attainable. Found with Breech-Loading Artillery and a level-5 arms industry in incorporated Tohoku. | Shrapnel Artillery Offense +10%<br>Siege Artillery Offense +15%<br>Light Tanks Offense +20%<br>Recon Tank Offense +20% |
 | [Genda Shigyo](../src/common/company_types/kmpmp_companies.txt) **New** | Core Paper Mills, Logging Camps, Sulfur Mines<br>Charters Explosives Factory, Fertilizer Plants | Interest in Northeast Asia. A holding in Chugoku makes it attainable. Found with a level-5 paper mill in incorporated Chugoku. | Cotton Plantations throughput +10%<br>Synthetics Plants throughput +15% |
@@ -174,7 +174,7 @@ KMPMP adds ten brands. The [company table](#company-building-scopes-and-prosperi
 | La Plata Sulfur | Sulfur | La Plata Mining | — |
 | Potosi Lead | Lead | Compañía Estañífera de Llallagua | — |
 | Korean Lead | Lead | Korean Tungsten Company | — |
-| Russia Porcelain | Porcelain | Imperial Porcelan Factory | — |
+| Russia Porcelain | Porcelain | Imperial Porcelain Factory | — |
 | Premium Engines | Engines | Basileiades | Yes |
 | Premium Silk | Silk | Căile Ferate Române | Yes |
 | Premium Oil | Oil | Steaua Română | Yes |
@@ -229,12 +229,12 @@ This index groups preferred headquarters regions by their 1836 owners. Where a c
 | Ottoman Empire | Allatini Mills (Macedonia)<br>Chemins de fer Orientaux (Eastern Thrace)<br>Tersâne-i Âmire (Eastern Thrace)<br>Turkish Petroleum Company (Baghdad, Basra, Mosul) |
 | Serbia, Ottoman Empire | Zastava oružje (Western Serbia) |
 | Paraguay | La Rosada (Bajo Paraguay) |
-| Persia | Persian Luxery Consumer Goods Company (Irak-i-Ajami) |
+| Persia | Persian Luxury Consumer Goods Company (Irak-i-Ajami) |
 | Piratini | Amadeo Rossi & Cia. (Rio Grande do Sul) |
 | Poland | Ursus (Warszawa) |
 | Poland, Russia | Lilpop, Rau i Loewenstein (Płock, Warszawa) |
 | Prussia | F. Schichau (West Prussia)<br>Rheinmetall (Ruhr, North Rhine)<br>Siemens & Halske (Brandenburg) |
-| Russia | Abrau-Dyurso (Ingria, Moscow)<br>Branobel (Baku)<br>Imperial Porcelan Factory (Ingria)<br>Izhevsk Arms Plant (Perm)<br>Savva Morozov & Sons (Moscow)<br>Society of Putilov Factories (Ingria) |
+| Russia | Abrau-Dyurso (Ingria, Moscow)<br>Branobel (Baku)<br>Imperial Porcelain Factory (Ingria)<br>Izhevsk Arms Plant (Perm)<br>Savva Morozov & Sons (Moscow)<br>Society of Putilov Factories (Ingria) |
 | Sardinia-Piedmont | FIAT (Piedmont)<br>Gio. Ansaldo & C. (Piedmont)<br>Ilva (Piedmont) |
 | Saxe-Coburg-Gotha, Saxe-Meiningen, Saxe-Weimar, Saxony, Schwarzburg | Königliche Porzellan-Manufaktur Meissen (Saxony) |
 | Siam | B.Grimm (Bangkok) |

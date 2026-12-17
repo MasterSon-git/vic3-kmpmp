@@ -91,7 +91,7 @@ KMPMP changes the following arable-land values, resource caps, arable crop lists
 | Middle East | Palestine | Coal cap —→20; logging 5→10. |
 | Middle East | Trabzon | Arable land 40→52. Iron Mines cap 21→—. |
 | Middle East | Konya | Arable land 40→58; fishing 6→12; logging 4→15. |
-| Middle East | Irakajemi | Iron 7→27. |
+| Middle East | Irak-i-Ajami | Iron 7→27. |
 | Middle East | Sistan | Iron 14→29. |
 | Middle East | Baghdad | Arable land 40→55. |
 | Central Asia | Kandahar | Iron Mines cap 5→—. |
@@ -227,7 +227,7 @@ Emigration Edict and Public Health Program each cost **100 Authority**. The priv
 
 | Decree | Unlock and effects |
 | --- | --- |
-| Emmigration Edict | Romanticism. In a state connected to its market without Greener Grass Campaign, gives −1 standard of living, −25% turmoil effects and −75% migration attraction. |
+| Emigration Edict | Romanticism. In a state connected to its market without Greener Grass Campaign, gives −1 standard of living, −25% turmoil effects and −75% migration attraction. |
 | Public Health Program | Unlocks with Centralization and gives +9% birth rate and −5% mortality in the state. |
 
 | Changed decree | KMPMP change |
@@ -237,7 +237,7 @@ Emigration Edict and Public Health Program each cost **100 Authority**. The priv
 | Promote Social Mobility | Adds +10% university and arts-academy throughput. Also applies to the Tsar variant. |
 | Promote National Values | Requires Centralization instead of Nationalism. Assimilation and conversion each rise from +50% to +200%. The Tsar variant raises both from +65% to +250%. Both add +25% loyalist growth under Full Acceptance and Second-class Citizen. |
 | Encourage Manufacturing Industry | Adds +5% state construction efficiency. Also applies to the Tsar variant. |
-| Greener Grass Campaign | Excludes states with the Emmigration Edict, including under the Tsar variant. Its contribution to the monthly cultural-community creation chance rises from 0.5 to 1.5 percentage points before other modifiers and caps. [Community calculation](../src/common/script_values/kmpmp_cultural_community_values.txt) |
+| Greener Grass Campaign | Excludes states with the Emigration Edict, including under the Tsar variant. Its contribution to the monthly cultural-community creation chance rises from 0.5 to 1.5 percentage points before other modifiers and caps. [Community calculation](../src/common/script_values/kmpmp_cultural_community_values.txt) |
 | Enlistment Efforts | Training rate +25% → +35%, or +30% → +40% under the Tsar variant. |
 
 [New decrees](../src/common/decrees/kmpmp_new_decrees.txt) · [Changed decrees](../src/common/decrees/kmpmp_00_decrees.txt) · [Tsar variants](../src/common/decrees/kmpmp_tsarpoints_decrees.txt)
