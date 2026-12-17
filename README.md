@@ -9,8 +9,8 @@ for countries such as Russia, Japan and the Ottoman Empire.
 
 ## Documentation
 
-- [Plan your multiplayer campaign](docs/FEATURES.md#plan-your-multiplayer-campaign) for help with your public agenda, diplomacy and opening.
-- [Find your country](docs/COUNTRY_CHANGES_BY_COUNTRY.md) or [review the main mod changes](docs/FEATURES.md#military) before you play.
+- [What changes in KMPMP](docs/FEATURES.md) covers forts, stockpiles, construction, diplomacy and the interface.
+- [Country guides](docs/COUNTRY_CHANGES_BY_COUNTRY.md) cover starting conditions, formations and country objectives.
 
 <a name="installation-and-development"></a>
 
