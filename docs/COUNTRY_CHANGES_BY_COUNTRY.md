@@ -6,7 +6,7 @@ Small Nation helps minting, administration, construction and mobilization. Mediu
 
 See [state regions](STATE_REGIONS.md) for resources and traits, and [companies](COMPANIES.md) for founding requirements and prosperity effects.
 
-- **Europe.** [Austria](#austria) · [Belgium](#belgium) · [Denmark](#denmark) · [France](#france) · [Great Britain](#great-britain) · [Netherlands](#netherlands) · [Norway](#norway) · [Portugal](#portugal) · [Prussia and the German states](#prussia-and-the-german-states) · [Russia](#russia) · [Sardinia-Piedmont](#sardinia-piedmont) · [Scandinavia](#scandinavia) · [Spain and Carlist Spain](#spain-and-carlist-spain) · [Sweden](#sweden) · [Two Sicilies](#two-sicilies) · [Wallachia](#wallachia)
+- **Europe.** [Austria](#austria) · [Belgium](#belgium) · [Denmark](#denmark) · [France](#france) · [Great Britain](#great-britain) · [Hungary](#hungary) · [Netherlands](#netherlands) · [Norway](#norway) · [Poland](#poland) · [Portugal](#portugal) · [Prussia and the German states](#prussia-and-the-german-states) · [Russia](#russia) · [Sardinia-Piedmont](#sardinia-piedmont) · [Scandinavia](#scandinavia) · [Spain and Carlist Spain](#spain-and-carlist-spain) · [Sweden](#sweden) · [Two Sicilies](#two-sicilies) · [Wallachia](#wallachia)
 - **Asia and Africa.** [Algeria](#algeria) · [China](#china) · [Circassia and the Circassian Imamate](#circassia-and-the-circassian-imamate) · [Dutch East Indies and Russian America](#dutch-east-indies-and-russian-america) · [Egypt](#egypt) · [Japan](#japan) · [Korea](#korea) · [Ottoman Empire](#ottoman-empire) · [Persia](#persia) · [Siam](#siam)
 - **Americas.** [Argentina](#argentina) · [Bolivia](#bolivia) · [Brazil](#brazil) · [Central America](#central-america) · [Hudson Bay Company](#hudson-bay-company) · [Mexico](#mexico) · [North and South Peru](#north-and-south-peru) · [United States of America](#united-states-of-america)
 - **Other changes.** [Other starting or formation changes](#other-starting-or-formation-changes)
@@ -42,6 +42,10 @@ See [state regions](STATE_REGIONS.md) for resources and traits, and [companies](
 - **Diplomacy.** The Great Britain–Spain Quadruple Alliance treaty is removed; the Great Britain–Portugal treaty is binding for one year instead of ten. Losing or timing out the Opium Wars entry raises liberty desire across the journal owner’s subjects. Britain can also receive the Oregon settlement offer. [Treaties](COUNTRY_CONTENT.md#historical-diplomacy-differences) · [Journals](COUNTRY_CONTENT.md#replacements-and-revisions-to-existing-national-entries)
 - **Politics and colonies.** Protestant Devout gain −2.5% mortality from Work Ethic alongside its company-throughput bonus. British-owned Caribbean holdings can benefit from the Caribbean Sea trait, and the Bahamas gains arable land and can grow tobacco. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [States](STATE_REGIONS.md#country-facing-state-region-economic-changes)
 
+### Hungary
+
+- **Resources.** Great Hungarian Plain gains arable land and Ruthenia gains iron mining capacity. [State changes](STATE_REGIONS.md#country-facing-state-region-economic-changes)
+
 ### Netherlands
 
 - **Opening.** Small Nation, General Staff and Power of the Purse. Holland’s administration uses Horizontal Drawer Cabinets. Look for Hendrik Frederik in the commander pool before 1850. With Protestant state religion, Work Ethic gives the Devout an added mortality reduction. [Starting setup](COUNTRY_CONTENT.md#start-setup) · [Buildings](COUNTRY_CONTENT.md#starting-buildings) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
@@ -52,6 +56,10 @@ See [state regions](STATE_REGIONS.md) for resources and traits, and [companies](
 
 - **Campaign.** All three Norwegian regions gain arable land. Western Norway also gains undiscovered oil. Protestant Devout get Work Ethic’s mortality reduction. Follow the [Scandinavian route](#scandinavia) for the leadership and formation requirements. [State values](STATE_REGIONS.md#country-facing-state-region-economic-changes) · [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments)
 - **Companies.** [Agers Mechaniske Værksted](COMPANIES.md#company-aker-mek) gains an explosives factory charter, and [Norsk Hydroelektrisk Kvælstofaktieselskap](COMPANIES.md#company-norsk-hydro) gains a coal mine charter. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
+
+### Poland
+
+- **Resources.** Warszawa gains logging capacity. Płock, shared with Russia, gains coal, iron and logging capacity. The Polish part of Lithuania shares its increase in arable land. [State changes](STATE_REGIONS.md#country-facing-state-region-economic-changes)
 
 ### Portugal
 
