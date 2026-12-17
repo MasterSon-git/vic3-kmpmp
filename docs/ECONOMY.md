@@ -24,7 +24,7 @@ Projects already underway continue if eligibility changes. Privatization is inde
 
 ## Stockpiling
 
-Open a good’s detail panel from the Market or a state and expand the stockpile controls. Buy into reserves when prices are low and release them at higher prices. Set a default policy, override it for individual goods, and prioritize particular states from the state goods view. The reserve displays show the market, country and local amounts where applicable. Copper is supported when the market has demand or potential supply. The system manages its own saving and spending buildings. [Goods panel](../src/gui/000_ase_goods_panel.gui) · [Stockpile controls](../src/gui/000_ase_stockpile_panel.gui) · [Market eligibility](../src/common/scripted_triggers/ase_stockpiling_triggers.txt)
+Open a good’s detail panel from the Market or a state and expand the stockpile controls. Buy into reserves when prices are low and release them at higher prices. Set a default policy, override it for individual goods, and prioritize particular states from the state goods view. The reserve displays show the market, country and local amounts where applicable. Copper is supported when the market has demand or potential supply. The old Man-o-Wars and Ironclads goods are no longer stockpiled. The system manages its own saving and spending buildings. [Goods panel](../src/gui/000_ase_goods_panel.gui) · [Stockpile controls](../src/gui/000_ase_stockpile_panel.gui) · [Market eligibility](../src/common/scripted_triggers/ase_stockpiling_triggers.txt)
 
 | Host rule | Default |
 | --- | --- |
