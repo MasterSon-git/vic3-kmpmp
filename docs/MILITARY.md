@@ -1,6 +1,6 @@
 # Military
 
-Plan mobilization, supply and defense in Victoria 3 **1.15.3** with KMPMP. [Country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+Plan mobilization, supply and defense. See the [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) for national military starts.
 
 [Mobilization](#mobilization-options) · [Fortifications](#fortifications) · [Land units](#land-units) · [Commander orders](#commander-orders) · [Invasions and naval operations](#invasions-and-naval-operations) · [War support and shortages](#war-support-and-shortages) · [Military technology](#technology-changes-explained)
 
@@ -80,29 +80,13 @@ Inputs and flat contributions are for one fully staffed level. Bastions, Polygon
 
 ## Land units
 
-All six Vanilla infantry types can upgrade to Panzergrenadiers. Cavalry is available as a default unit group. Existing land units retain their Vanilla Supply Capacity. [Land unit definitions](../src/common/combat_unit_types/kmpmp_00_land_combat_unit_types.txt) · [Unit groups](../src/common/combat_unit_groups/kmpmp_00_combat_unit_groups.txt)
+All six Vanilla infantry types can upgrade to Panzergrenadiers. Cavalry is
+available as a default unit group. Existing units keep their Vanilla Supply
+Capacity. KMPMP improves regular infantry recovery and artillery kill rates.
+Cavalry changes include heavier Iron upkeep for Dragoons and Lancers. Light
+Tanks have more offense and recover more slowly.
 
-| Existing unit | Supply Capacity | Changed upkeep or combat stats |
-| --- | ---: | --- |
-| Irregular Infantry | 25 | — |
-| Line Infantry | 30 | +10 percentage points recovery. |
-| Skirmish Infantry | 40 | +10 percentage points recovery. |
-| Trench Infantry | 50 | +10 percentage points recovery. |
-| Squad Infantry | 60 | +10 percentage points recovery. |
-| Mechanized Infantry | 80 | +10 percentage points recovery. |
-| Cannon Artillery | 30 | Kill rate +10 → +20 percentage points, 2 siege. |
-| Mobile Artillery | 40 | Kill rate +20 → +30 percentage points, flat morale loss 8 → 7, 3 siege. |
-| Shrapnel Artillery | 60 | Kill rate +30 → +40 percentage points, 4 siege. |
-| Siege Artillery | 80 | Kill rate +25 → +35 percentage points, flat morale loss 6 → 5, 6 siege. |
-| Heavy Tank | 100 | Kill rate +25 → +35 percentage points, 10 siege. Can upgrade to Breakthrough Tanks. |
-| Hussars | 25 | — |
-| Dragoons | 40 | Grain 1 → 2 and +2 Iron, offense 20 → 30, defense 25 → 20, flat morale loss 8 → 12, −15 percentage points recovery and +5 points kill rate. |
-| Cuirassiers | 40 | Grain 1 → 2, Small Arms 2 → 0.5 and +1 Iron, defense 20 → 25, flat morale loss 8 → 10 and −10 percentage points recovery. |
-| Lancers | 70 | Small Arms 2 → 1, Iron 2 → 3, offense 30 → 25, defense 20 → 25, flat morale loss 6 → 12, kill rate +5 → +10 percentage points and −10 points recovery. Removes the +5% morale-loss multiplier. |
-| Light Tank | 100 | Offense 45 → 60, flat morale loss 4 → 6, −10 percentage points recovery and 8 siege. Can upgrade to Recon Tanks. |
-| Shipboard Marines | 30 | — |
-| Landing Marines | 45 | — |
-| Assault Marines | 60 | — |
+[Land unit definitions](../src/common/combat_unit_types/kmpmp_00_land_combat_unit_types.txt) · [Unit groups](../src/common/combat_unit_groups/kmpmp_00_combat_unit_groups.txt)
 
 | Added unit | Unlock | Offense / defense | Supply Capacity | Upkeep | Other effects |
 | --- | --- | ---: | ---: | --- | --- |
@@ -152,7 +136,7 @@ The airplane-shortage indicators warn of expensive supply without imposing a sep
 
 ## Technology changes, explained
 
-The tables give the changes from Vanilla 1.15.3 and the technologies connected to the new entries on the research tree.
+Use the military research tree to check paths to these upgrades.
 
 ### Changes to existing technologies
 
@@ -172,15 +156,15 @@ The tables give the changes from Vanilla 1.15.3 and the technologies connected t
 
 ### New KMPMP technologies
 
-| Technology | Effect or unlock | Technology-tree links |
-| --- | --- | --- |
-| Lessons from the Great War (era 6) | +10% unit recovery rate; +5% army and navy offense and defense; +2 character advancement speed. If either side has the technology, the land-battle calculation halves the size used for both sides before combat-width modifiers and availability limits. The researching country also gains a separate −50% total combat-width modifier. [Battle size](../src/common/script_values/zz_kmpmp_command_values.txt) | Mobile Armor; Chemical Warfare. |
-| Anti Tank Defences (era 6) | +2 maximum fortification levels and +5% army defense. | Concrete Fortifications; Lessons from the Great War. |
-| Combined Arms Strategy (era 6) | Unlocks the Close Air Support, Fighter Planes, and Tactical Bombers mobilization options. | Military Aviation; Lessons from the Great War. |
-| Interwar Tanks (era 6) | Unlocks Breakthrough Tanks and Recon Tanks. | Mobile Armor; Lessons from the Great War. |
-| Rocket Technology (era 6) | Adds +1 siege ability. | Military Aviation; Chemical Warfare. |
-| Rocket Artillery (era 6) | Unlocks the Rocket Artillery mobilization option. | Rocket Technology. |
-| Interwar Mechanized Infantry (era 6) | Unlocks Panzergrenadiers. | NCO Training; Lessons from the Great War. |
-| Blitzkrieg (era 6) | +30% occupation, +1 general advancement speed, +30% army movement speed, +5% army offense and defense, and +5 offense for Interwar Mechanized Infantry. | Stormtroopers; Lessons from the Great War. |
+| Technology | Effect or unlock |
+| --- | --- |
+| Lessons from the Great War (era 6) | +10% unit recovery rate; +5% army and navy offense and defense; +2 character advancement speed. If either side has the technology, the land-battle calculation halves the size used for both sides before combat-width modifiers and availability limits. The researching country also gains a separate −50% total combat-width modifier. [Battle size](../src/common/script_values/zz_kmpmp_command_values.txt) |
+| Anti Tank Defences (era 6) | +2 maximum fortification levels and +5% army defense. |
+| Combined Arms Strategy (era 6) | Unlocks the Close Air Support, Fighter Planes, and Tactical Bombers mobilization options. |
+| Interwar Tanks (era 6) | Unlocks Breakthrough Tanks and Recon Tanks. |
+| Rocket Technology (era 6) | Adds +1 siege ability. |
+| Rocket Artillery (era 6) | Unlocks the Rocket Artillery mobilization option. |
+| Interwar Mechanized Infantry (era 6) | Unlocks Panzergrenadiers. |
+| Blitzkrieg (era 6) | +30% occupation, +1 general advancement speed, +30% army movement speed, +5% army offense and defense, and +5 offense for Interwar Mechanized Infantry. |
 
 [Military technologies](../src/common/technology/technologies/kmpmp_military.txt) · [Technology changes](../src/common/technology/technologies)
