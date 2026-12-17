@@ -8,7 +8,12 @@ Keep changes focused and practical for a community-maintained multiplayer modpac
 - Search existing issues and PRs. Discuss larger gameplay or balance proposals
   with maintainers before implementing them; routine fixes can go straight to a PR.
 - Start independent work from current `main` on a descriptive branch. Keep each
-  PR focused, link related issues and use Draft while work is incomplete.
+  PR focused and use Draft while work is incomplete.
+- Use `Closes #123` for every issue the PR is intended to resolve on merge,
+  including in drafts. Do not substitute `Refs` for a closing link. Use
+  `Refs #123` only for related or genuinely partial work that must leave the
+  issue open; explain the remaining scope for partial work. Before merging,
+  verify that closing links match the issues whose acceptance criteria are met.
 - Explain the purpose, gameplay/compatibility effects and testing in the PR.
   Leave merging to maintainer review.
 - Resolve in-scope corrections in the current PR. Use separate issues for concrete
