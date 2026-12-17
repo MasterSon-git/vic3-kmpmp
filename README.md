@@ -34,7 +34,7 @@ for local setup and development.
 
 Thanks to everyone who has helped shape and develop KMPMP:
 - Eiwei
-  - Concept and overall design direction.
+  - Concept and overall design direction; the driving force behind KMPMP.
 - Yuki
   - GUI bug fixes and testing
 - Tziplays
