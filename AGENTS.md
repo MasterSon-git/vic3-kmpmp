@@ -28,7 +28,7 @@ policy. These safeguards apply to automated work:
   does not establish ownership of everything it contains.
 - Deployment scripts mirror directories and may delete existing destination
   files. Verify the destination path and use disposable folders for testing.
-  Do not run the branch-deletion utility as part of routine setup.
+  Do not run the [branch-deletion utility](scripts/git-delete-local-branches-not-on-remote.ps1) as part of routine setup.
 - Follow CONTRIBUTING.md's validation policy and review the final diff. Report
   what each check established and any material gaps.
 - Follow CONTRIBUTING.md's source-comment convention and verify actual
@@ -58,7 +58,7 @@ policy. These safeguards apply to automated work:
 - **Player documentation is part of implementation.** For player-facing
   changes, including Vanilla updates, update the affected country profiles,
   shared overview and national or thematic references **in the same PR**.
-  Use the [documentation index](README.md#documentation) to find the affected
+  Use the [documentation links](README.md#documentation) to find the affected
   pages. Follow CONTRIBUTING.md’s player documentation policy and verify
   claims against effective mod behavior and current Vanilla or upstream.
   If no update is needed, state `Country docs: reviewed, no update needed` in

@@ -1,6 +1,6 @@
 # Power Blocs
 
-Compare KMPMP’s Power Bloc rules with Victoria 3 **1.15.3**. Each identity and principle retains the effects and requirements shown in the game except for the changes below. [Politics and diplomacy](POLITICS_AND_DIPLOMACY.md) · [Shared features](FEATURES.md) · [All documentation](../README.md#documentation).
+Review the bloc changes before choosing an identity, setting principles or reforming. [Shared features](FEATURES.md) · [Politics and diplomacy](POLITICS_AND_DIPLOMACY.md)
 
 ## Identities and membership
 
@@ -13,7 +13,7 @@ A member can freely leave at a bloc leverage advantage of **60 or less**, up fro
 | Ideological Union | The leader’s law enactment speed bonus falls from +15% to +10%. Members gain +10% loyalists from legitimacy. |
 | Military Treaty Organization | The leader gains +10% unit experience. Members gain −5% loan interest, +10 percentage points unit recovery and +10% Armed Forces political strength. Base cohesion rises from 30% to 40% of its maximum target. |
 | Religious Convocation | Members’ conversion bonus rises from +33% to +50%, and military goods cost falls by 2.5%. |
-| Cultural Commonwealth | Members, including the leader, gain +2.5% birth rate. The identity requires Iberian Twilight and a founder without Multiculturalism. |
+| Cultural Commonwealth | Members, including the leader, gain +2.5% birth rate. |
 
 **Switch identity** is enabled by default in the host’s rules. Open the bloc panel as its leader and use the identity switch to refound the bloc. The reformed bloc starts at zero cohesion. Leverage with non-members resets. Members rejoin with their leverage advantage rebuilt toward 30% of its former value, in 10-point steps. They lose 30 relations with the leader, and subjects also gain 30 liberty desire. The switch preserves unused mandates plus half the levels already invested in principles, rounded down. The script caps this amount at five plus the saved-mandates rule value. That rule defaults to nine and offers 3, 6, 9, 12 or 15. The founding screen accounts for the mandate used when refounding. [Host rules](../src/common/game_rules/kates_power_bloc_game_rules.txt) · [Reform effects](../src/common/scripted_effects/kates_power_bloc_scripted_effects.txt) · [Mandate calculation](../src/common/script_values/kates_power_bloc_script_values.txt)
 

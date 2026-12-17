@@ -1,53 +1,35 @@
 # KMPMP — Karesak Multiplayer Mod Pack
 
-KMPMP is a community mod pack for **Victoria 3 multiplayer**, published as
-[Machiavelli MP Mod on Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637).
-It combines adapted community mods with features, interface changes and balance
-adjustments developed by KMPMP contributors for organised multiplayer games.
-
-Features include fortifications and engineers, military supplies and stockpiling,
-private-construction controls, canal and railway changes, selected Power Bloc
-functionality, diplomatic tools, country content and paper-map themes.
+KMPMP adapts Victoria 3 for organised multiplayer. It combines community mods
+with changes to combat, construction, diplomacy and country objectives. Build
+forts, stockpile goods, manage private investment and explore new campaign goals
+for countries such as Russia, Japan and the Ottoman Empire.
 
 <a name="country-documentation"></a>
 
 ## Documentation
 
-Player guides compare KMPMP with Vanilla Victoria 3 **1.15.3**.
-
-- [Shared features](docs/FEATURES.md) covers gameplay systems, interface changes, and map themes.
-- [Country profiles](docs/COUNTRY_CHANGES_BY_COUNTRY.md) help you plan a multiplayer opening and choose campaign goals.
-- [National content](docs/COUNTRY_CONTENT.md) lists exact starts, formations, journal entries, decisions and events.
-
-| Reference | What you can look up |
-| --- | --- |
-| [Companies](docs/COMPANIES.md) | Founding requirements, industries, prosperity, prestige goods and headquarters |
-| [State regions](docs/STATE_REGIONS.md) | Resources, state traits, 1836 ownership, incorporation and decrees |
-| [Economy](docs/ECONOMY.md) | Construction, stockpiles, production methods and production research |
-| [Military](docs/MILITARY.md) | Forts, mobilization, supply, war support and military research |
-| [Politics and diplomacy](docs/POLITICS_AND_DIPLOMACY.md) | Game rules, laws, Interest Groups, diplomatic actions and Society research |
-| [Power Blocs](docs/POWER_BLOCS.md) | Identities, reform, leverage, membership and principle effects |
-| [Development and testing](docs/DEVELOPMENT.md) | Local installation, variants, validation and bug reports |
+- [What changes in KMPMP](docs/FEATURES.md) covers forts, stockpiles, construction, diplomacy and the interface.
+- [Country guides](docs/COUNTRY_CHANGES_BY_COUNTRY.md) cover starting conditions, formations and country objectives.
 
 <a name="installation-and-development"></a>
 
 ## Installation
 
-Subscribe to KMPMP on Steam Workshop and enable it in a dedicated launcher
-playset. KMPMP includes adapted versions of the bundled projects. Keep their
-separate Workshop versions out of this playset. All multiplayer participants
-should use matching game and mod versions, playset order and game rules.
+Choose an edition on Steam Workshop.
 
-Check the [mod metadata](src/.metadata/metadata_kmpmp.json) for the declared game
-version. For a local checkout, follow [Development and testing](docs/DEVELOPMENT.md).
+- Multiplayer — [Machiavelli MP Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637)
+- Single-player — [Karesak Community Mod Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3023612694)
+
+Enable one edition in a dedicated launcher playset. Keep standalone versions of
+bundled mods out of that playset. For multiplayer, use the same game and mod
+builds, load order and game rules as the host.
 
 ## Contribute
 
-Bug reports, translations and focused improvements are welcome.
-[CONTRIBUTING.md](CONTRIBUTING.md) is the authoritative development policy;
-[AGENTS.md](AGENTS.md) adds safeguards for AI coding agents.
-Use [GitHub issues](https://github.com/MasterSon-git/vic3-kmpmp/issues) for
-reproducible bugs and proposals.
+Report reproducible bugs on [GitHub](https://github.com/MasterSon-git/vic3-kmpmp/issues).
+See [Contributing](CONTRIBUTING.md) and [Development and testing](docs/DEVELOPMENT.md)
+for local setup and development.
 
 ## Credits
 
