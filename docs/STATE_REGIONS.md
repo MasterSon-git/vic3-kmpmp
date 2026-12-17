@@ -1,6 +1,6 @@
 # State regions
 
-Use the resource examples and state traits below to plan regional industries. The [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) cover other opening changes.
+KMPMP changes which resources some regions can support, adds or adjusts state traits and changes incorporation and decrees. The [country profiles](COUNTRY_CHANGES_BY_COUNTRY.md) cover other starting changes.
 
 [Resources](#country-facing-state-region-economic-changes) · [State traits](#state-traits) · [Incorporation](#incorporation) · [Decrees](#state-decrees)
 
@@ -10,17 +10,12 @@ Use the resource examples and state traits below to plan regional industries. Th
 
 ## Resource opportunities
 
-Start with the goods your opening needs. If Iron is expensive in your market,
-compare the cost of expanding a local mine with importing it. A higher regional
-cap gives you room to expand. Check how many levels already exist and whether
-the state can staff more. In a split region, use the capacity in your own state
-panel when choosing what to build. An undiscovered oil deposit is a later
-opportunity, so plan your opening around goods you can already access.
+The table compares selected regions at the 1836 start. Mining and logging
+figures are building level caps. Farms and plantations share arable land,
+and the oil figures are undiscovered deposits. In a split region, the state
+panel shows the resources available in your holding.
 
-The table compares Vanilla and KMPMP at the 1836 start. Mine and logging figures
-are building level caps. Farms and plantations share arable land.
-
-| Opening | State region | Vanilla → KMPMP |
+| Starting country | State region | Vanilla → KMPMP |
 | --- | --- | --- |
 | Japan and Ezochi | Yezo (split) | Iron 4 → 43, lead 5 → 50, sulfur 22 → 47, logging 9 → 21, coal 59 → 56 |
 | Japan | Tohoku | Coal 6 → 30, arable land 80 → 100 |

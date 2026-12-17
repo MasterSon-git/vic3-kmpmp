@@ -46,7 +46,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### Hungary
 
-- **Opening.** Hungary starts as an Austrian Crown Land. Talk to Austria about your role in the shared market before investing in exports. Ruthenia gains iron mining capacity, and the Great Hungarian Plain has room for more agriculture. [Resource figures](STATE_REGIONS.md#resource-opportunities)
+- **Resources.** Great Hungarian Plain gains arable land and Ruthenia gains iron mining capacity. [State changes](STATE_REGIONS.md#country-facing-state-region-economic-changes)
 
 ### Netherlands
 
@@ -61,7 +61,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### Poland
 
-- **Opening.** Poland starts as a Russian Crown Land. Warszawa has room for more logging. Check the Polish side of Płock before planning coal or iron production, and discuss how to split investment across the two holdings with Russia. The Polish part of Lithuania also gains arable land. [Resource figures](STATE_REGIONS.md#resource-opportunities)
+- **Resources.** Warszawa gains logging capacity. Płock, shared with Russia, gains coal, iron and logging capacity. The Polish part of Lithuania shares its increase in arable land. [State changes](STATE_REGIONS.md#country-facing-state-region-economic-changes)
 
 ### Portugal
 
