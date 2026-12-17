@@ -28,7 +28,7 @@ State changes follow the region as ownership changes. Companies named in a profi
 
 ### Denmark
 
-- **Campaign.** Denmark holds Zealand at the start, satisfying one gate for [Scandinavia](#scandinavia). Protestant Devout get the Work Ethic mortality reduction. Danish West Indies holdings share the Caribbean Sea plantation bonus and the region’s increase in arable land. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [State traits](STATE_REGIONS.md#state-traits)
+- **Campaign.** Denmark holds Zealand at the start, satisfying one gate for [Scandinavia](#scandinavia). Protestant Devout get the Work Ethic mortality reduction. Danish West Indies holdings share the Caribbean Sea plantation bonus. [Trait](POLITICS_AND_DIPLOMACY.md#interest-group-trait-effects-and-country-assignments) · [State traits](STATE_REGIONS.md#state-traits)
 - **Companies.** A.P. Møller and Chr. Hansen are among the companies with Danish preferred headquarters. [Companies](COMPANIES.md#company-building-scopes-and-prosperity-effects)
 
 ### France
