@@ -1,0 +1,10 @@
+﻿# kmpmp: List each state in the existing Scandinavian homeland regions (#424).
+kmpmp_scandinavian_objective_state = {
+    base = state
+    conditions = {
+        is_target_in_global_variable_list = {
+            name = states_sca
+            target = state_region
+        }
+    }
+}

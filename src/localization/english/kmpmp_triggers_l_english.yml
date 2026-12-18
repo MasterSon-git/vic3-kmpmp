@@ -32,9 +32,9 @@
 
 # prepared for cooltip
 #  kmpmp_owns_all_sca_states_tooltip: "HIER #tooltippable_name #tooltip:[GetPlayer.GetTooltipTag],DATA_TEST_TOOLTIP,ListOfStateRegionTooltip $NAME$#!#!"
- kmpmp_owns_all_sca_states_tooltip: "Owns all Scandinavian States" # kmpmp
 
 #  DATA_STATE_REGION_NAME_TOOLTIP:1 "#title States in [StateRegion.GetName] ([concept_state_region])#!\n[StateRegion.GetStatesDesc]\n[concept_state_region_desc]"
 #  DATA_TEST_TOOLTIP: "a test string"
 
  kmpmp_war_support_lower_or_equal_than_tt: "[SCOPE.sCountry('target_country').GetAdjectiveNoFormatting] [concept_war_support] is lower or equal than [SCOPE.GetValue('target_value')|0v]" # kmpmp
+ any_kmpmp_scandinavian_objective_state_all: "Own all required Scandinavian states" # kmpmp
