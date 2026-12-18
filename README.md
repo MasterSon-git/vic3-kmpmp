@@ -1,9 +1,6 @@
-# KMPMP — Karesak Multiplayer Mod Pack
+# KMPMP — Machiavelli MP Mod
 
-KMPMP adapts Victoria 3 for organised multiplayer. It combines community mods
-with changes to combat, construction, diplomacy and country objectives. Build
-forts, stockpile goods, manage private investment and explore new campaign goals
-for countries such as Russia, Japan and the Ottoman Empire.
+KMPMP (Karesak Multiplayer Mod Pack) is the project behind the **Machiavelli MP Mod**, its multiplayer Workshop release for organised Victoria 3 games. It combines community mods with changes to combat, construction, diplomacy and country objectives. Build forts, stockpile goods, manage private investment and explore new campaign goals for countries such as Russia, Japan and the Ottoman Empire. The companion single-player variant is published as **Karesak Community Mod Pack**.
 
 <a name="country-documentation"></a>
 
@@ -16,14 +13,14 @@ for countries such as Russia, Japan and the Ottoman Empire.
 
 ## Installation
 
-Choose an edition on Steam Workshop.
+Choose a variant on Steam Workshop.
 
 - Multiplayer — [Machiavelli MP Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637)
 - Single-player — [Karesak Community Mod Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=3023612694)
 
-Enable one edition in a dedicated launcher playset. Keep standalone versions of
-bundled mods out of that playset. For multiplayer, use the same game and mod
-builds, load order and game rules as the host.
+Enable one variant in a dedicated launcher playset. Keep standalone versions of
+bundled mods out of that playset. For multiplayer, use the same variant, load
+order and game rules as the host.
 
 ## Contribute
 
@@ -49,6 +46,6 @@ authors and source links.
 ## Licensing
 
 Original KMPMP code uses **0BSD**; original creative contributions use **CC0 1.0**.
-Attribution for that original work is optional and appreciated; commercial reuse
-is permitted. Third-party and game-derived material retains its own terms and
-is excluded from these grants. See [LICENSE.md](LICENSE.md) for the scope.
+Attribution for original work is optional and appreciated. Third-party and
+game-derived material retains its own terms and is excluded from these grants.
+See [LICENSE.md](LICENSE.md) for the scope.

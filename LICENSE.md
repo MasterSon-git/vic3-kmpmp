@@ -9,8 +9,9 @@ original contributions under the following terms:
 | Script/GUI code, repository tooling, documentation and templates | [0BSD](LICENSES/0BSD.txt) |
 | Creative contributions, including original graphics, icons and localization prose | [CC0 1.0](LICENSES/CC0-1.0.txt) |
 
-These terms permit modification, redistribution and commercial reuse of that
-original work. Attribution is optional and appreciated.
+These terms govern use, modification and redistribution of the listed original
+contributions according to the linked license texts. Attribution is optional
+and appreciated.
 
 ## Third-party scope
 

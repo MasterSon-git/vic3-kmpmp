@@ -1,13 +1,30 @@
 # Development and testing
 
+## Prerequisites
+
 Use Git and PowerShell on Windows. The mod needs no compilation; the deployment
-scripts use `robocopy`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for development rules.
+scripts use `robocopy`. The validation commands require **Node.js 18.15 or newer**;
+verify the installed version with `node --version`. The scripts use Node.js built-in
+modules and need no `npm install`. See [CONTRIBUTING.md](../CONTRIBUTING.md) for
+development rules.
+
+### PowerShell execution policy
+
+Windows PowerShell may block `.ps1` scripts under the current execution policy.
+Check the effective settings with `Get-ExecutionPolicy -List`. To allow scripts
+for only the current PowerShell session, run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
+in that session before invoking repository scripts. The setting is discarded when
+the session closes. `MachinePolicy` or `UserPolicy` set by Group Policy takes
+precedence; do not change a persistent machine or user policy just to run these
+scripts.
 
 ## Source and variants
 
-The deployment scripts copy the shared `src/` payload, select variant metadata
-and thumbnail, and skip directory placeholders. The test package overlays
-`src_test/` on the shared payload.
+The deployment scripts copy the shared `src/` payload and select the metadata
+and thumbnail for each variant. The test variant overlays `src_test/` on that
+shared payload. Only the `src_test/` overlay copy excludes the marker files
+`_placeholder.txt`, `_placeholder.gui` and `_placeholder.yml`; the standard
+multiplayer and single-player copies do not apply that exclusion.
 
 | Command from repository root | Default local mod folder |
 | --- | --- |
@@ -15,7 +32,7 @@ and thumbnail, and skip directory placeholders. The test package overlays
 | `.\scripts\copy-to-vic3-kmpmp_test.ps1` | `vic3-kmpmp-test` (test overlay) |
 | `.\scripts\copy-to-vic3-kspmp.ps1` | `vic3-kspmp` (Karesak Community Mod Pack) |
 
-The single-player edition is published on Steam as **Karesak Community Mod
+The single-player variant is published on Steam as **Karesak Community Mod
 Pack**. Its deployment excludes directories named `defines` and `map`, then
 restores `gfx/map/textures/` and `common/defines/kmpmp_00_defines.txt`.
 The `map_data/` directory is included.
@@ -27,9 +44,18 @@ destination files.** Verify the destination and close the game before replacing
 its mod folder. Use a dedicated playset with one variant and keep installed
 Vanilla and Workshop files read-only.
 
+### Local branch cleanup
+
+The optional `scripts/git-delete-local-branches-not-on-remote.ps1` utility checks
+out `main`, prunes `origin`, then force-deletes local branches whose upstream is
+reported as gone. This can remove branch references for unmerged or unpushed
+work. Inspect `git branch -vv` and preserve any needed commits before running it;
+it is not part of routine setup and should not be run as a general cleanup step.
+
 When preparing a release, set the same `version` in all three
 [variant metadata files](../src/.metadata) using `<supported_game_version>+<YYYYMMDD>`.
-`supported_game_version` declares game compatibility.
+`supported_game_version` declares game compatibility. The `version` value adds
+the shared build-date suffix used for multiplayer build matching.
 
 ## Testing and bug reports
 

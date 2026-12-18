@@ -18,6 +18,11 @@ or minus before a crop marks a change in what can be grown.
 **Split** marks a region with more than one owner in 1836. Use the state panel
 to see the share available in your holding.
 
+This table lists regions with resource differences; it is not a complete index of
+every map region. Journal Entry requirements can refer to regions that do not
+appear here. For example, **Fate in the East** checks Minsk and Riga separately;
+those regions are not the North and South Livonia entries listed below.
+
 | State region | Vanilla → KMPMP |
 | --- | --- |
 | Adana (split) | Arable land 15 → 30 · Iron mining — → 20 |
@@ -122,7 +127,7 @@ to see the share available in your holding.
 | Styria | Sulfur mining — → 15 |
 | Svealand | Arable land 30 → 45 · Coal mining — → 15 |
 | Tabriz | Coal mining 20 → 30 · Iron mining 20 → 35 · Logging 5 → 8 |
-| Talinn | Arable land 22 → 50 |
+| Tallinn | Arable land 22 → 50 |
 | Tasmania | Arable land 15 → 25 |
 | Tiflis (split) | Undiscovered oil — → 60 |
 | Tohoku | Arable land 80 → 100 · Coal mining 6 → 30 |

@@ -1,4 +1,4 @@
-// Read-only static compatibility checks. Requires Node.js 18+.
+// Read-only static compatibility checks. Requires Node.js 18.15+ for the full validator toolchain.
 // node scripts/validate-1.15.cjs "C:/.../Victoria 3/game"
 const fs = require('node:fs');
 const path = require('node:path');
