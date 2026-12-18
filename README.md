@@ -8,7 +8,6 @@ KMPMP (Karesak Multiplayer Mod Pack) is the project behind the **Machiavelli MP 
 
 - [What changes in KMPMP](docs/FEATURES.md) covers forts, stockpiles, construction, diplomacy and the interface.
 - [Country guides](docs/COUNTRY_CHANGES_BY_COUNTRY.md) cover starting conditions, formations and country objectives.
-- [DLC requirements](docs/DLC.md) explains whether downloadable content is needed and which features are conditional.
 
 <a name="installation-and-development"></a>
 
@@ -26,15 +25,17 @@ version and complete mod build ID, load order and game rules as the host. See
 
 ## Supported game version and multiplayer build ID
 
-The multiplayer, test and single-player metadata currently support **Victoria 3 1.15.3**. Check `supported_game_version` in the metadata for the declared game version. The multiplayer metadata's `version` field is the build ID; it follows `<supported_game_version>+<YYYYMMDD>`, and its date suffix changes with each release.
+The current supported Victoria 3 version is listed on the [Machiavelli MP Mod Steam Workshop page](https://steamcommunity.com/sharedfiles/filedetails/?id=3009203637) and in the game launcher. Use those as the compatibility references rather than a version number in this README.
 
-To check the build installed from Steam Workshop, open this file in the Machiavelli MP Mod folder:
+## Multiplayer build ID (optional troubleshooting)
+
+For normal play, subscribe to the Machiavelli MP Mod in Steam and use the same variant, load order and game rules as the host. You do not need to inspect metadata as part of ordinary installation.
+
+Only when the host is troubleshooting a mod-build mismatch, compare the complete `version` values in the installed mod metadata. For the Steam Workshop installation, the file is:
 
 `C:\Program Files (x86)\Steam\steamapps\workshop\content\529340\3009203637\.metadata\metadata.json`
 
-The path shown is the default Steam library location. In another Steam library, use the same path below that library's `steamapps` folder. `529340` is Victoria 3's Steam app ID and `3009203637` is the Machiavelli MP Mod Workshop item ID.
-
-Read the `version` field in `metadata.json` and compare the **entire value** with the host's value, including the `+YYYYMMDD` suffix. Do not copy a build ID from an old guide or compare only the supported game-version prefix. For a locally deployed copy, check that copy's `.metadata/metadata.json` instead.
+The path shown is the default Steam library location. In another Steam library, use the same path below that library's `steamapps` folder. `529340` is Victoria 3's Steam app ID and `3009203637` is the Machiavelli MP Mod Workshop item ID. Compare the entire `version` value, including its `+YYYYMMDD` build-date suffix; do not compare only the game-version prefix. For a locally deployed copy, check that copy's `.metadata/metadata.json` instead.
 
 ## Contribute
 

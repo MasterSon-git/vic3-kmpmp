@@ -54,9 +54,8 @@ it is not part of routine setup and should not be run as a general cleanup step.
 
 When preparing a release, set the same `version` in all three
 [variant metadata files](../src/.metadata) using `<supported_game_version>+<YYYYMMDD>`.
-`supported_game_version` declares game compatibility. All three current
-metadata files set it to `1.15.3`; the `version` value adds the shared build date
-suffix used for multiplayer build matching.
+`supported_game_version` declares game compatibility. The `version` value adds
+the shared build-date suffix used for multiplayer build matching.
 
 ## Testing and bug reports
 
